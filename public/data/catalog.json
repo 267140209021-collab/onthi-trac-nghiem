@@ -1,0 +1,30 @@
+{
+  "appTitle": "Ôn Thi Trắc Nghiệm",
+  "appSubtitle": "Hệ thống ôn luyện cá nhân hóa — Lưu tiến trình tự động",
+  "subjects": [
+    {
+      "id": "triet-hoc-mac-lenin",
+      "name": "Triết học Mác - Lênin",
+      "shortName": "Triết học",
+      "icon": "book-open",
+      "color": "#4f46e5",
+      "description": "Ngân hàng câu hỏi ôn thi đại học theo Giáo trình Triết học Mác - Lênin (Bộ GD&ĐT, 2021).",
+      "sections": [
+        {
+          "id": "chuong-3-cndvls",
+          "name": "Chương 3: Chủ nghĩa duy vật lịch sử",
+          "description": "Nghiên cứu các quy luật chung nhất của sự vận động và phát triển xã hội loài người.",
+          "quizzes": [
+            {
+              "id": "triet-chuong3-phan1-htktxh",
+              "title": "Phần 1: Học thuyết hình thái kinh tế - xã hội (100 câu)",
+              "description": "Gồm 4 chuyên đề trọng tâm kèm giải thích chi tiết và các câu bẫy/dễ nhầm thường gặp trong đề thi.",
+              "questionCount": 100,
+              "file": "data/triet-hoc/chuong3-phan1-htktxh.json"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

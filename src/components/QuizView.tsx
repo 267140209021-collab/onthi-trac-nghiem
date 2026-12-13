@@ -1,0 +1,1015 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import {
+  ArrowLeft,
+  ArrowRight,
+  CheckCircle2,
+  Filter,
+  Flame,
+  Grid2x2,
+  Keyboard,
+  Pause,
+  Play,
+  RotateCcw,
+  Shuffle,
+  Sparkles,
+  Star,
+  Timer,
+  X,
+  XCircle,
+} from 'lucide-react';
+import type {
+  AppSettings,
+  AutoAdvanceDelay,
+  FilterType,
+  Question,
+  QuizMeta,
+  QuizProgress,
+} from '../types';
+
+interface QuizViewProps {
+  quiz: QuizMeta;
+  questions: Question[];
+  progress: QuizProgress;
+  settings: AppSettings;
+  initialFilter?: FilterType;
+  onUpdateProgress: (next: QuizProgress) => void;
+  onUpdateSettings: (patch: Partial<AppSettings>) => void;
+  onBack: () => void;
+}
+
+const OPTION_LABELS = ['A', 'B', 'C', 'D'];
+const DELAY_OPTIONS: { value: AutoAdvanceDelay; label: string }[] = [
+  { value: 1200, label: '1.2s' },
+  { value: 1800, label: '1.8s' },
+  { value: 2500, label: '2.5s' },
+];
+
+function shuffleArray<T>(items: T[]): T[] {
+  const arr = [...items];
+  for (let i = arr.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+export function QuizView({
+  quiz,
+  questions,
+  progress,
+  settings,
+  initialFilter = 'all',
+  onUpdateProgress,
+  onUpdateSettings,
+  onBack,
+}: QuizViewProps) {
+  const [filter, setFilter] = useState<FilterType>(initialFilter);
+  const [topicFilter, setTopicFilter] = useState<string>('all');
+  const [shuffledOrder, setShuffledOrder] = useState<number[] | null>(null);
+  const [mapOpenMobile, setMapOpenMobile] = useState(false);
+
+  // Pin currently viewed question so answering in "unanswered" or "wrong" filter
+  // doesn't immediately hide the question before the user sees the explanation.
+  const [pinnedId, setPinnedId] = useState<number | null>(null);
+
+  // Auto-advance countdown state
+  const [countdownMs, setCountdownMs] = useState<number | null>(null);
+  const [countdownPaused, setCountdownPaused] = useState(false);
+  const timerRef = useRef<number | null>(null);
+
+  const topics = useMemo(() => {
+    const seen = new Set<string>();
+    const list: string[] = [];
+    for (const q of questions) {
+      if (q.topic && !seen.has(q.topic)) {
+        seen.add(q.topic);
+        list.push(q.topic);
+      }
+    }
+    return list;
+  }, [questions]);
+
+  const orderedQuestions = useMemo(() => {
+    if (!shuffledOrder) return questions;
+    const map = new Map(questions.map((q) => [q.id, q]));
+    return shuffledOrder.map((id) => map.get(id)).filter((q): q is Question => Boolean(q));
+  }, [questions, shuffledOrder]);
+
+  const matchesBaseFilter = useCallback(
+    (q: Question, f: FilterType) => {
+      if (topicFilter !== 'all' && q.topic !== topicFilter) return false;
+      const ans = progress.answers[q.id];
+      const isAnswered = ans !== undefined;
+      switch (f) {
+        case 'starred':
+          return progress.starred.includes(q.id);
+        case 'hard':
+          return progress.hard.includes(q.id);
+        case 'wrong':
+          return isAnswered && ans !== q.answer;
+        case 'unanswered':
+          return !isAnswered;
+        default:
+          return true;
+      }
+    },
+    [progress.answers, progress.hard, progress.starred, topicFilter]
+  );
+
+  const filterCounts = useMemo(() => {
+    const topicPool =
+      topicFilter === 'all' ? questions : questions.filter((q) => q.topic === topicFilter);
+    let starred = 0;
+    let hard = 0;
+    let wrong = 0;
+    let unanswered = 0;
+    let correct = 0;
+    for (const q of topicPool) {
+      if (progress.starred.includes(q.id)) starred++;
+      if (progress.hard.includes(q.id)) hard++;
+      const ans = progress.answers[q.id];
+      if (ans === undefined) {
+        unanswered++;
+      } else if (ans === q.answer) {
+        correct++;
+      } else {
+        wrong++;
+      }
+    }
+    return {
+      all: topicPool.length,
+      starred,
+      hard,
+      wrong,
+      unanswered,
+      correct,
+      answered: topicPool.length - unanswered,
+    };
+  }, [questions, topicFilter, progress.answers, progress.hard, progress.starred]);
+
+  const filteredQuestions = useMemo(() => {
+    return orderedQuestions.filter((q) => matchesBaseFilter(q, filter) || q.id === pinnedId);
+  }, [orderedQuestions, matchesBaseFilter, filter, pinnedId]);
+
+  const [currentId, setCurrentId] = useState<number | null>(() => {
+    if (
+      progress.currentQuestionId !== null &&
+      questions.some((q) => q.id === progress.currentQuestionId)
+    ) {
+      return progress.currentQuestionId;
+    }
+    return questions[0]?.id ?? null;
+  });
+
+  // Ensure currentId stays valid within filteredQuestions
+  const currentIndex = useMemo(() => {
+    if (filteredQuestions.length === 0) return -1;
+    const idx = filteredQuestions.findIndex((q) => q.id === currentId);
+    return idx >= 0 ? idx : 0;
+  }, [filteredQuestions, currentId]);
+
+  const currentQuestion = currentIndex >= 0 ? filteredQuestions[currentIndex] : null;
+
+  useEffect(() => {
+    if (currentQuestion && currentQuestion.id !== currentId) {
+      setCurrentId(currentQuestion.id);
+    }
+  }, [currentQuestion, currentId]);
+
+  const stopCountdown = useCallback(() => {
+    if (timerRef.current !== null) {
+      window.clearInterval(timerRef.current);
+      timerRef.current = null;
+    }
+    setCountdownMs(null);
+    setCountdownPaused(false);
+  }, []);
+
+  // Cleanup timer on unmount
+  useEffect(() => {
+    return () => {
+      if (timerRef.current !== null) {
+        window.clearInterval(timerRef.current);
+      }
+    };
+  }, []);
+
+  const goToQuestion = useCallback(
+    (targetId: number) => {
+      stopCountdown();
+      setPinnedId(null);
+      setCurrentId(targetId);
+      onUpdateProgress({
+        ...progress,
+        currentQuestionId: targetId,
+      });
+    },
+    [onUpdateProgress, progress, stopCountdown]
+  );
+
+  const goNext = useCallback(() => {
+    if (filteredQuestions.length === 0) return;
+    stopCountdown();
+    // If current question was pinned (no longer matches filter), stay at same index
+    // (which becomes the next matching question once unpinned)
+    const nextList = orderedQuestions.filter((q) => matchesBaseFilter(q, filter));
+    if (nextList.length === 0) {
+      setPinnedId(null);
+      return;
+    }
+    if (pinnedId !== null && !matchesBaseFilter(currentQuestion!, filter)) {
+      const currPosInOrdered = orderedQuestions.findIndex((q) => q.id === currentQuestion!.id);
+      const after = nextList.find(
+        (q) => orderedQuestions.findIndex((oq) => oq.id === q.id) > currPosInOrdered
+      );
+      const target = after ?? nextList[0];
+      setPinnedId(null);
+      setCurrentId(target.id);
+      onUpdateProgress({ ...progress, currentQuestionId: target.id });
+      return;
+    }
+    if (currentIndex < filteredQuestions.length - 1) {
+      const nextQ = filteredQuestions[currentIndex + 1];
+      setPinnedId(null);
+      setCurrentId(nextQ.id);
+      onUpdateProgress({ ...progress, currentQuestionId: nextQ.id });
+    }
+  }, [
+    currentIndex,
+    currentQuestion,
+    filter,
+    filteredQuestions,
+    matchesBaseFilter,
+    onUpdateProgress,
+    orderedQuestions,
+    pinnedId,
+    progress,
+    stopCountdown,
+  ]);
+
+  const goPrev = useCallback(() => {
+    if (currentIndex > 0) {
+      const prevQ = filteredQuestions[currentIndex - 1];
+      goToQuestion(prevQ.id);
+    }
+  }, [currentIndex, filteredQuestions, goToQuestion]);
+
+  // Keep a ref to latest goNext for interval callback
+  const goNextRef = useRef(goNext);
+  useEffect(() => {
+    goNextRef.current = goNext;
+  }, [goNext]);
+
+  const startCountdown = useCallback(
+    (delayMs: number) => {
+      stopCountdown();
+      setCountdownMs(delayMs);
+      setCountdownPaused(false);
+      const step = 50;
+      timerRef.current = window.setInterval(() => {
+        setCountdownMs((prev) => {
+          if (prev === null) return null;
+          const next = prev - step;
+          if (next <= 0) {
+            if (timerRef.current !== null) {
+              window.clearInterval(timerRef.current);
+              timerRef.current = null;
+            }
+            window.setTimeout(() => goNextRef.current(), 0);
+            return null;
+          }
+          return next;
+        });
+      }, step);
+    },
+    [stopCountdown]
+  );
+
+  const togglePauseCountdown = useCallback(() => {
+    if (countdownMs === null) return;
+    if (countdownPaused) {
+      startCountdown(countdownMs);
+    } else {
+      if (timerRef.current !== null) {
+        window.clearInterval(timerRef.current);
+        timerRef.current = null;
+      }
+      setCountdownPaused(true);
+    }
+  }, [countdownMs, countdownPaused, startCountdown]);
+
+  const handleSelectOption = useCallback(
+    (optionIndex: number) => {
+      if (!currentQuestion) return;
+      const alreadyAnswered = progress.answers[currentQuestion.id] !== undefined;
+      if (alreadyAnswered) return;
+
+      const isCorrect = optionIndex === currentQuestion.answer;
+      setPinnedId(currentQuestion.id);
+
+      const nextProgress: QuizProgress = {
+        ...progress,
+        answers: {
+          ...progress.answers,
+          [currentQuestion.id]: optionIndex,
+        },
+        correctMap: {
+          ...progress.correctMap,
+          [currentQuestion.id]: isCorrect,
+        },
+        currentQuestionId: currentQuestion.id,
+      };
+      onUpdateProgress(nextProgress);
+
+      // Start auto-advance if enabled and there is another question to advance to
+      const hasMore =
+        currentIndex < filteredQuestions.length - 1 ||
+        (filter === 'unanswered' && filterCounts.unanswered > 1);
+      if (settings.autoAdvance && hasMore) {
+        startCountdown(settings.autoAdvanceDelay);
+      }
+    },
+    [
+      currentIndex,
+      currentQuestion,
+      filter,
+      filterCounts.unanswered,
+      filteredQuestions.length,
+      onUpdateProgress,
+      progress,
+      settings.autoAdvance,
+      settings.autoAdvanceDelay,
+      startCountdown,
+    ]
+  );
+
+  const handleToggleStar = useCallback(() => {
+    if (!currentQuestion) return;
+    const exists = progress.starred.includes(currentQuestion.id);
+    const starred = exists
+      ? progress.starred.filter((id) => id !== currentQuestion.id)
+      : [...progress.starred, currentQuestion.id];
+    if (filter === 'starred' && exists) {
+      setPinnedId(currentQuestion.id);
+    }
+    onUpdateProgress({ ...progress, starred });
+  }, [currentQuestion, filter, onUpdateProgress, progress]);
+
+  const handleToggleHard = useCallback(() => {
+    if (!currentQuestion) return;
+    const exists = progress.hard.includes(currentQuestion.id);
+    const hard = exists
+      ? progress.hard.filter((id) => id !== currentQuestion.id)
+      : [...progress.hard, currentQuestion.id];
+    if (filter === 'hard' && exists) {
+      setPinnedId(currentQuestion.id);
+    }
+    onUpdateProgress({ ...progress, hard });
+  }, [currentQuestion, filter, onUpdateProgress, progress]);
+
+  const handleToggleShuffle = () => {
+    stopCountdown();
+    setPinnedId(null);
+    if (shuffledOrder) {
+      setShuffledOrder(null);
+    } else {
+      const shuffledIds = shuffleArray(questions.map((q) => q.id));
+      setShuffledOrder(shuffledIds);
+      setCurrentId(shuffledIds[0] ?? null);
+    }
+  };
+
+  const handleResetFiltered = () => {
+    const idsToReset = filteredQuestions.map((q) => q.id);
+    if (idsToReset.length === 0) return;
+    if (
+      !window.confirm(
+        `Làm lại ${idsToReset.length} câu hỏi đang hiển thị trong bộ lọc hiện tại? (Các đánh dấu ⭐ và 🔥 vẫn được giữ nguyên)`
+      )
+    ) {
+      return;
+    }
+    stopCountdown();
+    setPinnedId(null);
+    const nextAnswers = { ...progress.answers };
+    const nextCorrect = { ...progress.correctMap };
+    for (const id of idsToReset) {
+      delete nextAnswers[id];
+      delete nextCorrect[id];
+    }
+    onUpdateProgress({
+      ...progress,
+      answers: nextAnswers,
+      correctMap: nextCorrect,
+      currentQuestionId: idsToReset[0] ?? null,
+    });
+    setCurrentId(idsToReset[0] ?? null);
+  };
+
+  // Keyboard shortcuts
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      const target = e.target as HTMLElement | null;
+      if (
+        target &&
+        (target.tagName === 'INPUT' ||
+          target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT' ||
+          target.isContentEditable)
+      ) {
+        return;
+      }
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+
+      const key = e.key.toLowerCase();
+      if (key === 'a' || key === '1') {
+        e.preventDefault();
+        handleSelectOption(0);
+      } else if (key === 'b' || key === '2') {
+        e.preventDefault();
+        handleSelectOption(1);
+      } else if (key === 'c' || key === '3') {
+        e.preventDefault();
+        handleSelectOption(2);
+      } else if (key === 'd' || key === '4') {
+        e.preventDefault();
+        handleSelectOption(3);
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        goNext();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        goPrev();
+      } else if (key === 's') {
+        e.preventDefault();
+        handleToggleStar();
+      } else if (key === 'h') {
+        e.preventDefault();
+        handleToggleHard();
+      } else if (e.key === ' ') {
+        if (countdownMs !== null) {
+          e.preventDefault();
+          togglePauseCountdown();
+        }
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [
+    countdownMs,
+    goNext,
+    goPrev,
+    handleSelectOption,
+    handleToggleHard,
+    handleToggleStar,
+    togglePauseCountdown,
+  ]);
+
+  const selectedAnswer =
+    currentQuestion !== null ? progress.answers[currentQuestion.id] : undefined;
+  const isAnswered = selectedAnswer !== undefined;
+  const isStarred = currentQuestion !== null && progress.starred.includes(currentQuestion.id);
+  const isHard = currentQuestion !== null && progress.hard.includes(currentQuestion.id);
+  const accuracy =
+    filterCounts.answered > 0
+      ? Math.round((filterCounts.correct / filterCounts.answered) * 100)
+      : 0;
+
+  const filterButtons: { id: FilterType; label: string; count: number; accent: string }[] = [
+    { id: 'all', label: 'Tất cả', count: filterCounts.all, accent: 'indigo' },
+    { id: 'starred', label: '⭐ Câu hay', count: filterCounts.starred, accent: 'amber' },
+    { id: 'hard', label: '🔥 Câu khó', count: filterCounts.hard, accent: 'orange' },
+    { id: 'wrong', label: '❌ Làm sai', count: filterCounts.wrong, accent: 'rose' },
+    { id: 'unanswered', label: '📝 Chưa làm', count: filterCounts.unanswered, accent: 'slate' },
+  ];
+
+  const renderQuestionMap = () => (
+    <div className="space-y-4">
+      <div className="flex items-center justify-between">
+        <h3 className="font-bold text-sm text-slate-900 dark:text-white flex items-center gap-2">
+          <Grid2x2 className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />
+          Sơ đồ câu hỏi ({filteredQuestions.length})
+        </h3>
+        <span className="text-xs font-semibold text-emerald-600 dark:text-emerald-400">
+          Đúng {filterCounts.correct}/{filterCounts.answered} ({accuracy}%)
+        </span>
+      </div>
+
+      {/* Legend */}
+      <div className="flex flex-wrap gap-x-3 gap-y-1.5 text-[11px] text-slate-500 dark:text-slate-400">
+        <span className="inline-flex items-center gap-1">
+          <span className="w-2.5 h-2.5 rounded-sm bg-emerald-500" /> Đúng
+        </span>
+        <span className="inline-flex items-center gap-1">
+          <span className="w-2.5 h-2.5 rounded-sm bg-rose-500" /> Sai
+        </span>
+        <span className="inline-flex items-center gap-1">
+          <span className="w-2.5 h-2.5 rounded-sm bg-slate-200 dark:bg-slate-700" /> Chưa làm
+        </span>
+        <span className="inline-flex items-center gap-1">⭐ Hay</span>
+        <span className="inline-flex items-center gap-1">🔥 Khó</span>
+      </div>
+
+      <div className="grid grid-cols-5 sm:grid-cols-6 lg:grid-cols-5 gap-2 max-h-[420px] overflow-y-auto pr-1">
+        {filteredQuestions.map((q) => {
+          const ans = progress.answers[q.id];
+          const answered = ans !== undefined;
+          const correct = answered && ans === q.answer;
+          const active = currentQuestion?.id === q.id;
+          const starred = progress.starred.includes(q.id);
+          const hard = progress.hard.includes(q.id);
+
+          let cellClass =
+            'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700';
+          if (answered && correct) {
+            cellClass =
+              'bg-emerald-500/15 dark:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-400/50';
+          } else if (answered && !correct) {
+            cellClass =
+              'bg-rose-500/15 dark:bg-rose-500/20 text-rose-700 dark:text-rose-300 border border-rose-400/50';
+          }
+
+          return (
+            <button
+              key={q.id}
+              onClick={() => {
+                goToQuestion(q.id);
+                setMapOpenMobile(false);
+              }}
+              className={`relative h-10 rounded-xl text-xs font-bold transition-all cursor-pointer flex items-center justify-center ${cellClass} ${
+                active
+                  ? 'ring-2 ring-indigo-600 dark:ring-indigo-400 ring-offset-2 ring-offset-white dark:ring-offset-slate-900 scale-105 z-10'
+                  : ''
+              }`}
+              title={`Câu ${q.id}`}
+            >
+              {q.id}
+              {(starred || hard) && (
+                <span className="absolute -top-1 -right-1 flex items-center text-[9px] leading-none">
+                  {starred && <span>⭐</span>}
+                  {hard && <span>🔥</span>}
+                </span>
+              )}
+            </button>
+          );
+        })}
+      </div>
+    </div>
+  );
+
+  return (
+    <div className="space-y-5">
+      {/* Top Quiz Bar */}
+      <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="min-w-0">
+            <h1 className="font-bold text-base sm:text-lg text-slate-900 dark:text-white truncate">
+              {quiz.title}
+            </h1>
+            <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+              Đã làm {filterCounts.answered}/{filterCounts.all} câu • Đúng {filterCounts.correct}{' '}
+              ({accuracy}%)
+            </p>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              onClick={handleToggleShuffle}
+              className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold transition-colors cursor-pointer ${
+                shuffledOrder
+                  ? 'bg-indigo-600 text-white'
+                  : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200'
+              }`}
+              title="Xáo trộn thứ tự câu hỏi"
+            >
+              <Shuffle className="w-3.5 h-3.5" />
+              {shuffledOrder ? 'Đang xáo trộn' : 'Xáo trộn'}
+            </button>
+
+            <button
+              onClick={handleResetFiltered}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
+              title="Làm lại các câu trong mục đang lọc"
+            >
+              <RotateCcw className="w-3.5 h-3.5" />
+              Làm lại mục lọc
+            </button>
+
+            <button
+              onClick={() => setMapOpenMobile(true)}
+              className="lg:hidden inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 cursor-pointer"
+            >
+              <Grid2x2 className="w-3.5 h-3.5" />
+              Sơ đồ
+            </button>
+
+            <button
+              onClick={onBack}
+              className="inline-flex items-center gap-1 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
+            >
+              <ArrowLeft className="w-3.5 h-3.5" />
+              Thoát
+            </button>
+          </div>
+        </div>
+
+        {/* Filters + Auto-Advance Controls */}
+        <div className="flex flex-col xl:flex-row xl:items-center justify-between gap-3 pt-3 border-t border-slate-100 dark:border-slate-800">
+          {/* Status filter pills */}
+          <div className="flex flex-wrap items-center gap-1.5">
+            {filterButtons.map((btn) => {
+              const active = filter === btn.id;
+              return (
+                <button
+                  key={btn.id}
+                  onClick={() => {
+                    stopCountdown();
+                    setPinnedId(null);
+                    setFilter(btn.id);
+                  }}
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
+                    active
+                      ? 'bg-indigo-600 text-white shadow-sm'
+                      : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300'
+                  }`}
+                >
+                  <span>{btn.label}</span>
+                  <span
+                    className={`px-1.5 py-0.2 rounded-md text-[11px] ${
+                      active
+                        ? 'bg-white/20 text-white'
+                        : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-400'
+                    }`}
+                  >
+                    {btn.count}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Topic + Auto-advance */}
+          <div className="flex flex-wrap items-center gap-2.5">
+            {topics.length > 1 && (
+              <div className="relative inline-flex items-center">
+                <Filter className="w-3.5 h-3.5 text-slate-400 absolute left-2.5 pointer-events-none" />
+                <select
+                  value={topicFilter}
+                  onChange={(e) => {
+                    stopCountdown();
+                    setPinnedId(null);
+                    setTopicFilter(e.target.value);
+                  }}
+                  className="pl-8 pr-7 py-1.5 rounded-xl text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-transparent focus:border-indigo-500 focus:outline-none cursor-pointer max-w-[230px] truncate"
+                  aria-label="Lọc theo chuyên đề"
+                >
+                  <option value="all">Tất cả chuyên đề ({topics.length})</option>
+                  {topics.map((t) => (
+                    <option key={t} value={t}>
+                      {t}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
+
+            {/* Auto-advance toggle + speed */}
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs">
+              <label className="inline-flex items-center gap-1.5 cursor-pointer select-none font-medium text-slate-700 dark:text-slate-200">
+                <input
+                  type="checkbox"
+                  checked={settings.autoAdvance}
+                  onChange={(e) => {
+                    if (!e.target.checked) stopCountdown();
+                    onUpdateSettings({ autoAdvance: e.target.checked });
+                  }}
+                  className="rounded accent-indigo-600 w-3.5 h-3.5 cursor-pointer"
+                />
+                <Timer className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
+                <span>Tự chuyển</span>
+              </label>
+
+              {settings.autoAdvance && (
+                <div className="inline-flex items-center gap-0.5 pl-1 border-l border-slate-300 dark:border-slate-700">
+                  {DELAY_OPTIONS.map((opt) => (
+                    <button
+                      key={opt.value}
+                      onClick={() => onUpdateSettings({ autoAdvanceDelay: opt.value })}
+                      className={`px-1.5 py-0.5 rounded-md text-[11px] font-semibold transition-colors cursor-pointer ${
+                        settings.autoAdvanceDelay === opt.value
+                          ? 'bg-indigo-600 text-white'
+                          : 'text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+                      }`}
+                    >
+                      {opt.label}
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Main Content + Sticky Question Map */}
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
+        {/* Question Card Column */}
+        <div className="lg:col-span-8 space-y-4">
+          {!currentQuestion ? (
+            <div className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-10 text-center space-y-4 shadow-sm">
+              <div className="w-14 h-14 mx-auto rounded-2xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+                <Sparkles className="w-7 h-7" />
+              </div>
+              <div>
+                <h2 className="text-lg font-bold text-slate-900 dark:text-white">
+                  Không có câu hỏi nào trong mục này!
+                </h2>
+                <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                  Bạn đã hoàn thành hết hoặc chưa gắn dấu câu hỏi nào phù hợp với bộ lọc hiện tại.
+                </p>
+              </div>
+              <button
+                onClick={() => {
+                  setFilter('all');
+                  setTopicFilter('all');
+                }}
+                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-semibold text-sm transition-colors cursor-pointer"
+              >
+                Xem tất cả câu hỏi
+              </button>
+            </div>
+          ) : (
+            <div className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-7 shadow-sm space-y-6">
+              {/* Question Header & Bookmark Buttons */}
+              <div className="flex flex-wrap items-center justify-between gap-3">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex items-center px-3 py-1 rounded-xl text-xs font-bold bg-indigo-600 text-white">
+                    Câu {currentQuestion.id}
+                  </span>
+                  <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
+                    ({currentIndex + 1}/{filteredQuestions.length})
+                  </span>
+                  {currentQuestion.topic && (
+                    <span className="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                      {currentQuestion.topic}
+                    </span>
+                  )}
+                </div>
+
+                {/* Personal Bookmark Buttons */}
+                <div className="flex items-center gap-2">
+                  <button
+                    onClick={handleToggleStar}
+                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all cursor-pointer ${
+                      isStarred
+                        ? 'bg-amber-50 dark:bg-amber-950/50 border-amber-300 dark:border-amber-700 text-amber-700 dark:text-amber-300'
+                        : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'
+                    }`}
+                    title="Đánh dấu câu hay nên ôn (Phím tắt: S)"
+                  >
+                    <Star
+                      className={`w-3.5 h-3.5 ${
+                        isStarred ? 'fill-amber-400 text-amber-500' : ''
+                      }`}
+                    />
+                    <span>Câu hay</span>
+                  </button>
+
+                  <button
+                    onClick={handleToggleHard}
+                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all cursor-pointer ${
+                      isHard
+                        ? 'bg-orange-50 dark:bg-orange-950/50 border-orange-300 dark:border-orange-700 text-orange-700 dark:text-orange-300'
+                        : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'
+                    }`}
+                    title="Đánh dấu câu khó cần cày kỹ (Phím tắt: H)"
+                  >
+                    <Flame
+                      className={`w-3.5 h-3.5 ${
+                        isHard ? 'fill-orange-500 text-orange-500' : ''
+                      }`}
+                    />
+                    <span>Câu khó</span>
+                  </button>
+                </div>
+              </div>
+
+              {/* Question Text */}
+              <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-relaxed">
+                {currentQuestion.question}
+              </h2>
+
+              {/* Options */}
+              <div className="space-y-3">
+                {currentQuestion.options.map((optText, idx) => {
+                  const isCorrectOpt = idx === currentQuestion.answer;
+                  const isSelectedOpt = selectedAnswer === idx;
+
+                  let containerStyle =
+                    'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-indigo-400 dark:hover:border-indigo-500 hover:bg-indigo-50/40 dark:hover:bg-indigo-950/20';
+                  let badgeStyle =
+                    'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 group-hover:bg-indigo-600 group-hover:text-white';
+
+                  if (isAnswered) {
+                    if (isCorrectOpt) {
+                      containerStyle =
+                        'border-emerald-500 bg-emerald-50/90 dark:bg-emerald-950/40 text-emerald-950 dark:text-emerald-100 shadow-sm';
+                      badgeStyle = 'bg-emerald-600 text-white';
+                    } else if (isSelectedOpt) {
+                      containerStyle =
+                        'border-rose-500 bg-rose-50/90 dark:bg-rose-950/40 text-rose-950 dark:text-rose-100';
+                      badgeStyle = 'bg-rose-600 text-white';
+                    } else {
+                      containerStyle =
+                        'border-slate-200/70 dark:border-slate-800/70 opacity-60 bg-slate-50/40 dark:bg-slate-900/40';
+                      badgeStyle =
+                        'bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500';
+                    }
+                  }
+
+                  return (
+                    <button
+                      key={idx}
+                      onClick={() => handleSelectOption(idx)}
+                      disabled={isAnswered}
+                      className={`group w-full text-left p-4 rounded-2xl border-2 transition-all duration-150 flex items-start gap-3.5 ${
+                        isAnswered ? 'cursor-default' : 'cursor-pointer active:scale-[0.995]'
+                      } ${containerStyle}`}
+                    >
+                      <span
+                        className={`w-8 h-8 rounded-xl font-bold text-sm flex items-center justify-center shrink-0 transition-colors ${badgeStyle}`}
+                      >
+                        {OPTION_LABELS[idx] ?? idx + 1}
+                      </span>
+                      <span className="flex-1 text-sm sm:text-base leading-relaxed pt-0.5">
+                        {optText}
+                      </span>
+                      {isAnswered && isCorrectOpt && (
+                        <CheckCircle2 className="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-1" />
+                      )}
+                      {isAnswered && isSelectedOpt && !isCorrectOpt && (
+                        <XCircle className="w-5 h-5 text-rose-600 dark:text-rose-400 shrink-0 mt-1" />
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Auto-advance Countdown Banner */}
+              {countdownMs !== null && (
+                <div className="rounded-2xl bg-indigo-50 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-800/60 p-3.5 space-y-2.5">
+                  <div className="flex items-center justify-between gap-3">
+                    <span className="text-xs sm:text-sm font-semibold text-indigo-800 dark:text-indigo-200 flex items-center gap-1.5">
+                      <Timer className="w-4 h-4" />
+                      {countdownPaused
+                        ? 'Đã tạm dừng tự chuyển câu'
+                        : `Tự chuyển câu sau ${(countdownMs / 1000).toFixed(1)}s...`}
+                    </span>
+                    <button
+                      onClick={togglePauseCountdown}
+                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-white dark:bg-slate-900 text-indigo-700 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-700 hover:bg-indigo-100 dark:hover:bg-indigo-900/50 transition-colors cursor-pointer"
+                    >
+                      {countdownPaused ? (
+                        <>
+                          <Play className="w-3.5 h-3.5 fill-current" /> Tiếp tục
+                        </>
+                      ) : (
+                        <>
+                          <Pause className="w-3.5 h-3.5" /> Tạm dừng
+                        </>
+                      )}
+                    </button>
+                  </div>
+                  <div className="w-full h-1.5 rounded-full bg-indigo-200/70 dark:bg-indigo-900 overflow-hidden">
+                    <div
+                      className="h-full bg-indigo-600 dark:bg-indigo-400 transition-all duration-75"
+                      style={{
+                        width: `${Math.max(
+                          0,
+                          Math.min(100, (countdownMs / settings.autoAdvanceDelay) * 100)
+                        )}%`,
+                      }}
+                    />
+                  </div>
+                </div>
+              )}
+
+              {/* Explanation Box */}
+              {isAnswered && currentQuestion.explanation && (
+                <div className="rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 p-4 sm:p-5 space-y-1.5">
+                  <div className="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400 flex items-center gap-1.5">
+                    <Sparkles className="w-3.5 h-3.5" />
+                    Giải thích chi tiết
+                  </div>
+                  <p className="text-sm sm:text-[15px] text-slate-700 dark:text-slate-200 leading-relaxed">
+                    {currentQuestion.explanation}
+                  </p>
+                </div>
+              )}
+
+              {/* Navigation Footer */}
+              <div className="flex items-center justify-between gap-3 pt-4 border-t border-slate-100 dark:border-slate-800">
+                <button
+                  onClick={goPrev}
+                  disabled={currentIndex <= 0}
+                  className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 disabled:opacity-40 disabled:cursor-not-allowed transition-colors cursor-pointer"
+                >
+                  <ArrowLeft className="w-4 h-4" />
+                  Câu trước
+                </button>
+
+                <span className="text-xs sm:text-sm font-semibold text-slate-500 dark:text-slate-400">
+                  {currentIndex + 1} / {filteredQuestions.length}
+                </span>
+
+                <button
+                  onClick={goNext}
+                  disabled={
+                    currentIndex >= filteredQuestions.length - 1 &&
+                    !(pinnedId !== null && !matchesBaseFilter(currentQuestion, filter))
+                  }
+                  className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl text-sm font-semibold bg-indigo-600 hover:bg-indigo-700 text-white disabled:opacity-40 disabled:cursor-not-allowed shadow-sm transition-colors cursor-pointer"
+                >
+                  Câu tiếp
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+              </div>
+            </div>
+          )}
+
+          {/* Keyboard Shortcuts Hint (Desktop) */}
+          <div className="hidden sm:flex items-center justify-center gap-4 text-xs text-slate-400 dark:text-slate-500 py-1">
+            <span className="inline-flex items-center gap-1">
+              <Keyboard className="w-3.5 h-3.5" /> Phím tắt:
+            </span>
+            <span>
+              <kbd className="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono text-[11px]">
+                A-D
+              </kbd>{' '}
+              /{' '}
+              <kbd className="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono text-[11px]">
+                1-4
+              </kbd>{' '}
+              chọn đáp án
+            </span>
+            <span>
+              <kbd className="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono text-[11px]">
+                ←
+              </kbd>{' '}
+              <kbd className="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono text-[11px]">
+                →
+              </kbd>{' '}
+              chuyển câu
+            </span>
+            <span>
+              <kbd className="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono text-[11px]">
+                S
+              </kbd>{' '}
+              ⭐ Hay
+            </span>
+            <span>
+              <kbd className="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono text-[11px]">
+                H
+              </kbd>{' '}
+              🔥 Khó
+            </span>
+            <span>
+              <kbd className="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono text-[11px]">
+                Space
+              </kbd>{' '}
+              Tạm dừng
+            </span>
+          </div>
+        </div>
+
+        {/* Desktop Sticky Question Map */}
+        <aside className="hidden lg:block lg:col-span-4 sticky top-28 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+          {renderQuestionMap()}
+        </aside>
+      </div>
+
+      {/* Mobile Question Map Drawer */}
+      {mapOpenMobile && (
+        <div
+          className="fixed inset-0 z-50 lg:hidden bg-slate-950/60 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4"
+          onClick={() => setMapOpenMobile(false)}
+        >
+          <div
+            className="w-full sm:max-w-md rounded-t-3xl sm:rounded-3xl bg-white dark:bg-slate-900 border-t sm:border border-slate-200 dark:border-slate-800 p-5 max-h-[80vh] overflow-y-auto shadow-2xl"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex justify-end mb-2">
+              <button
+                onClick={() => setMapOpenMobile(false)}
+                className="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
+              >
+                <X className="w-5 h-5" />
+              </button>
+            </div>
+            {renderQuestionMap()}
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

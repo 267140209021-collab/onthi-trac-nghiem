@@ -1,0 +1,180 @@
+import type { AppSettings, BackupPayload, QuizProgress } from '../types';
+
+const SETTINGS_KEY = 'onthi_v1_settings';
+const PROGRESS_PREFIX = 'onthi_v1_quiz_';
+
+export const DEFAULT_SETTINGS: AppSettings = {
+  darkMode: false,
+  autoAdvance: true,
+  autoAdvanceDelay: 1800,
+};
+
+export function createEmptyProgress(): QuizProgress {
+  return {
+    answers: {},
+    correctMap: {},
+    starred: [],
+    hard: [],
+    currentQuestionId: null,
+    updatedAt: 0,
+  };
+}
+
+export function loadSettings(): AppSettings {
+  try {
+    const raw = localStorage.getItem(SETTINGS_KEY);
+    if (!raw) {
+      const prefersDark =
+        typeof window !== 'undefined' &&
+        window.matchMedia?.('(prefers-color-scheme: dark)').matches;
+      return { ...DEFAULT_SETTINGS, darkMode: Boolean(prefersDark) };
+    }
+    const parsed = JSON.parse(raw) as Partial<AppSettings>;
+    return {
+      darkMode: typeof parsed.darkMode === 'boolean' ? parsed.darkMode : DEFAULT_SETTINGS.darkMode,
+      autoAdvance:
+        typeof parsed.autoAdvance === 'boolean' ? parsed.autoAdvance : DEFAULT_SETTINGS.autoAdvance,
+      autoAdvanceDelay:
+        parsed.autoAdvanceDelay === 1200 ||
+        parsed.autoAdvanceDelay === 1800 ||
+        parsed.autoAdvanceDelay === 2500
+          ? parsed.autoAdvanceDelay
+          : DEFAULT_SETTINGS.autoAdvanceDelay,
+      lastQuiz: parsed.lastQuiz,
+    };
+  } catch {
+    return { ...DEFAULT_SETTINGS };
+  }
+}
+
+export function saveSettings(settings: AppSettings): void {
+  try {
+    localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+export function loadQuizProgress(quizId: string): QuizProgress {
+  try {
+    const raw = localStorage.getItem(`${PROGRESS_PREFIX}${quizId}`);
+    if (!raw) return createEmptyProgress();
+    const parsed = JSON.parse(raw) as Partial<QuizProgress>;
+    return {
+      answers: parsed.answers && typeof parsed.answers === 'object' ? parsed.answers : {},
+      correctMap:
+        parsed.correctMap && typeof parsed.correctMap === 'object' ? parsed.correctMap : {},
+      starred: Array.isArray(parsed.starred) ? parsed.starred : [],
+      hard: Array.isArray(parsed.hard) ? parsed.hard : [],
+      currentQuestionId:
+        typeof parsed.currentQuestionId === 'number' ? parsed.currentQuestionId : null,
+      updatedAt: typeof parsed.updatedAt === 'number' ? parsed.updatedAt : 0,
+    };
+  } catch {
+    return createEmptyProgress();
+  }
+}
+
+export function saveQuizProgress(quizId: string, progress: QuizProgress): void {
+  try {
+    localStorage.setItem(
+      `${PROGRESS_PREFIX}${quizId}`,
+      JSON.stringify({ ...progress, updatedAt: Date.now() })
+    );
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
+export function loadAllQuizProgress(): Record<string, QuizProgress> {
+  const result: Record<string, QuizProgress> = {};
+  try {
+    for (let i = 0; i < localStorage.length; i++) {
+      const key = localStorage.key(i);
+      if (key && key.startsWith(PROGRESS_PREFIX)) {
+        const quizId = key.slice(PROGRESS_PREFIX.length);
+        result[quizId] = loadQuizProgress(quizId);
+      }
+    }
+  } catch {
+    // Ignore errors
+  }
+  return result;
+}
+
+export function createBackupPayload(): BackupPayload {
+  return {
+    version: 1,
+    exportedAt: new Date().toISOString(),
+    settings: loadSettings(),
+    progress: loadAllQuizProgress(),
+  };
+}
+
+export function restoreFromBackup(rawJson: string): {
+  ok: boolean;
+  quizCount: number;
+  error?: string;
+} {
+  try {
+    const data = JSON.parse(rawJson) as Partial<BackupPayload>;
+    if (!data || typeof data !== 'object' || !data.progress || typeof data.progress !== 'object') {
+      return { ok: false, quizCount: 0, error: 'File sao lưu không đúng định dạng.' };
+    }
+
+    if (data.settings && typeof data.settings === 'object') {
+      saveSettings({
+        ...DEFAULT_SETTINGS,
+        ...data.settings,
+      });
+    }
+
+    const entries = Object.entries(data.progress);
+    for (const [quizId, prog] of entries) {
+      if (prog && typeof prog === 'object') {
+        saveQuizProgress(quizId, {
+          answers: prog.answers ?? {},
+          correctMap: prog.correctMap ?? {},
+          starred: Array.isArray(prog.starred) ? prog.starred : [],
+          hard: Array.isArray(prog.hard) ? prog.hard : [],
+          currentQuestionId:
+            typeof prog.currentQuestionId === 'number' ? prog.currentQuestionId : null,
+          updatedAt: typeof prog.updatedAt === 'number' ? prog.updatedAt : Date.now(),
+        });
+      }
+    }
+
+    return { ok: true, quizCount: entries.length };
+  } catch {
+    return { ok: false, quizCount: 0, error: 'Không thể đọc file JSON. Vui lòng kiểm tra lại.' };
+  }
+}
+
+export function summarizeProgress(progress: QuizProgress | undefined, totalQuestions: number) {
+  const answeredIds = progress ? Object.keys(progress.answers) : [];
+  const answered = answeredIds.length;
+  let correct = 0;
+  let wrong = 0;
+  if (progress) {
+    for (const idStr of answeredIds) {
+      const id = Number(idStr);
+      if (progress.correctMap[id]) {
+        correct++;
+      } else {
+        wrong++;
+      }
+    }
+  }
+  const accuracy = answered > 0 ? Math.round((correct / answered) * 100) : 0;
+  const percent = totalQuestions > 0 ? Math.min(100, Math.round((answered / totalQuestions) * 100)) : 0;
+  return {
+    answered,
+    correct,
+    wrong,
+    total: totalQuestions,
+    accuracy,
+    percent,
+    starredCount: progress?.starred.length ?? 0,
+    hardCount: progress?.hard.length ?? 0,
+  };
+}

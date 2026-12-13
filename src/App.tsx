@@ -1,0 +1,306 @@
+import { useCallback, useEffect, useMemo, useState } from 'react';
+import { Loader2, AlertTriangle } from 'lucide-react';
+import type {
+  AppSettings,
+  Catalog,
+  FilterType,
+  LastQuizRef,
+  Question,
+  QuizProgress,
+} from './types';
+import {
+  createEmptyProgress,
+  loadAllQuizProgress,
+  loadQuizProgress,
+  loadSettings,
+  saveQuizProgress,
+  saveSettings,
+} from './utils/storage';
+import { Header, type BreadcrumbItem } from './components/Header';
+import { HomeView } from './components/HomeView';
+import { SubjectView } from './components/SubjectView';
+import { SectionView } from './components/SectionView';
+import { QuizView } from './components/QuizView';
+
+type ViewState =
+  | { view: 'home' }
+  | { view: 'subject'; subjectId: string }
+  | { view: 'section'; subjectId: string; sectionId: string }
+  | {
+      view: 'quiz';
+      subjectId: string;
+      sectionId: string;
+      quizId: string;
+      initialFilter?: FilterType;
+    };
+
+export function App() {
+  const [catalog, setCatalog] = useState<Catalog | null>(null);
+  const [catalogError, setCatalogError] = useState<string | null>(null);
+  const [settings, setSettings] = useState<AppSettings>(() => loadSettings());
+  const [allProgress, setAllProgress] = useState<Record<string, QuizProgress>>(() =>
+    loadAllQuizProgress()
+  );
+  const [route, setRoute] = useState<ViewState>({ view: 'home' });
+
+  // Active quiz questions cache
+  const [quizQuestions, setQuizQuestions] = useState<Question[]>([]);
+  const [loadingQuiz, setLoadingQuiz] = useState(false);
+  const [quizError, setQuizError] = useState<string | null>(null);
+
+  // Sync dark mode class on <html>
+  useEffect(() => {
+    const root = document.documentElement;
+    if (settings.darkMode) {
+      root.classList.add('dark');
+    } else {
+      root.classList.remove('dark');
+    }
+    saveSettings(settings);
+  }, [settings]);
+
+  // Fetch catalog.json
+  useEffect(() => {
+    let active = true;
+    fetch('./data/catalog.json')
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json() as Promise<Catalog>;
+      })
+      .then((data) => {
+        if (active) setCatalog(data);
+      })
+      .catch((err) => {
+        if (active) setCatalogError(`Không thể tải danh mục môn học (${String(err)})`);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const updateSettings = useCallback((patch: Partial<AppSettings>) => {
+    setSettings((prev) => {
+      const next = { ...prev, ...patch };
+      saveSettings(next);
+      return next;
+    });
+  }, []);
+
+  const currentSubject = useMemo(() => {
+    if (!catalog || route.view === 'home') return null;
+    return catalog.subjects.find((s) => s.id === route.subjectId) ?? null;
+  }, [catalog, route]);
+
+  const currentSection = useMemo(() => {
+    if (!currentSubject || (route.view !== 'section' && route.view !== 'quiz')) return null;
+    return currentSubject.sections.find((sec) => sec.id === route.sectionId) ?? null;
+  }, [currentSubject, route]);
+
+  const currentQuiz = useMemo(() => {
+    if (!currentSection || route.view !== 'quiz') return null;
+    return currentSection.quizzes.find((q) => q.id === route.quizId) ?? null;
+  }, [currentSection, route]);
+
+  // Fetch quiz JSON when entering quiz view
+  useEffect(() => {
+    if (route.view !== 'quiz' || !currentQuiz) return;
+    let active = true;
+    setLoadingQuiz(true);
+    setQuizError(null);
+    const fileUrl = currentQuiz.file.startsWith('./') ? currentQuiz.file : `./${currentQuiz.file}`;
+    fetch(fileUrl)
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json() as Promise<Question[]>;
+      })
+      .then((data) => {
+        if (active) {
+          setQuizQuestions(data);
+          setLoadingQuiz(false);
+        }
+      })
+      .catch((err) => {
+        if (active) {
+          setQuizError(`Không thể tải bộ đề (${String(err)})`);
+          setLoadingQuiz(false);
+        }
+      });
+    return () => {
+      active = false;
+    };
+  }, [route, currentQuiz]);
+
+  const openQuiz = useCallback(
+    (
+      subjectId: string,
+      sectionId: string,
+      quizId: string,
+      options?: { reset?: boolean; initialFilter?: FilterType }
+    ) => {
+      if (options?.reset) {
+        const existing = loadQuizProgress(quizId);
+        const resetProg: QuizProgress = {
+          ...createEmptyProgress(),
+          starred: existing.starred,
+          hard: existing.hard,
+        };
+        saveQuizProgress(quizId, resetProg);
+        setAllProgress((prev) => ({ ...prev, [quizId]: resetProg }));
+      }
+      updateSettings({ lastQuiz: { subjectId, sectionId, quizId } });
+      setRoute({
+        view: 'quiz',
+        subjectId,
+        sectionId,
+        quizId,
+        initialFilter: options?.initialFilter ?? 'all',
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    },
+    [updateSettings]
+  );
+
+  const handleResumeQuiz = useCallback(
+    (ref: LastQuizRef) => {
+      openQuiz(ref.subjectId, ref.sectionId, ref.quizId);
+    },
+    [openQuiz]
+  );
+
+  const handleUpdateQuizProgress = useCallback((quizId: string, next: QuizProgress) => {
+    saveQuizProgress(quizId, next);
+    setAllProgress((prev) => ({ ...prev, [quizId]: next }));
+  }, []);
+
+  const handleBackupRestored = useCallback(() => {
+    setSettings(loadSettings());
+    setAllProgress(loadAllQuizProgress());
+  }, []);
+
+  const breadcrumbs: BreadcrumbItem[] = useMemo(() => {
+    const items: BreadcrumbItem[] = [];
+    if (currentSubject) {
+      items.push({
+        label: currentSubject.shortName ?? currentSubject.name,
+        onClick: () => setRoute({ view: 'subject', subjectId: currentSubject.id }),
+      });
+    }
+    if (currentSubject && currentSection) {
+      items.push({
+        label: currentSection.name,
+        onClick: () =>
+          setRoute({
+            view: 'section',
+            subjectId: currentSubject.id,
+            sectionId: currentSection.id,
+          }),
+      });
+    }
+    if (currentQuiz) {
+      items.push({ label: currentQuiz.title });
+    }
+    return items;
+  }, [currentQuiz, currentSection, currentSubject]);
+
+  return (
+    <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors">
+      <Header
+        appTitle={catalog?.appTitle ?? 'Ôn Thi Trắc Nghiệm'}
+        breadcrumbs={breadcrumbs}
+        darkMode={settings.darkMode}
+        onToggleDarkMode={() => updateSettings({ darkMode: !settings.darkMode })}
+        onGoHome={() => setRoute({ view: 'home' })}
+        onBackupRestored={handleBackupRestored}
+      />
+
+      <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+        {catalogError ? (
+          <div className="rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 p-6 flex items-center gap-3 text-rose-700 dark:text-rose-300">
+            <AlertTriangle className="w-5 h-5 shrink-0" />
+            <span className="text-sm font-medium">{catalogError}</span>
+          </div>
+        ) : !catalog ? (
+          <div className="flex flex-col items-center justify-center py-24 gap-3 text-slate-500">
+            <Loader2 className="w-8 h-8 animate-spin text-indigo-600" />
+            <span className="text-sm font-medium">Đang tải dữ liệu môn học...</span>
+          </div>
+        ) : route.view === 'home' ? (
+          <HomeView
+            catalog={catalog}
+            allProgress={allProgress}
+            lastQuiz={settings.lastQuiz}
+            onSelectSubject={(subjectId) => {
+              setRoute({ view: 'subject', subjectId });
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            onResumeQuiz={handleResumeQuiz}
+          />
+        ) : route.view === 'subject' && currentSubject ? (
+          <SubjectView
+            subject={currentSubject}
+            allProgress={allProgress}
+            onBack={() => setRoute({ view: 'home' })}
+            onSelectSection={(sectionId) => {
+              setRoute({ view: 'section', subjectId: currentSubject.id, sectionId });
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+          />
+        ) : route.view === 'section' && currentSubject && currentSection ? (
+          <SectionView
+            subject={currentSubject}
+            section={currentSection}
+            allProgress={allProgress}
+            onBack={() => setRoute({ view: 'subject', subjectId: currentSubject.id })}
+            onStartQuiz={(quizId, options) =>
+              openQuiz(currentSubject.id, currentSection.id, quizId, options)
+            }
+          />
+        ) : route.view === 'quiz' && currentSubject && currentSection && currentQuiz ? (
+          loadingQuiz ? (
+            <div className="flex flex-col items-center justify-center py-24 gap-3 text-slate-500">
+              <Loader2 className="w-8 h-8 animate-spin text-indigo-600" />
+              <span className="text-sm font-medium">Đang tải bộ câu hỏi...</span>
+            </div>
+          ) : quizError ? (
+            <div className="rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 p-6 flex items-center gap-3 text-rose-700 dark:text-rose-300">
+              <AlertTriangle className="w-5 h-5 shrink-0" />
+              <span className="text-sm font-medium">{quizError}</span>
+            </div>
+          ) : (
+            <QuizView
+              key={`${currentQuiz.id}-${route.initialFilter ?? 'all'}`}
+              quiz={currentQuiz}
+              questions={quizQuestions}
+              progress={allProgress[currentQuiz.id] ?? createEmptyProgress()}
+              settings={settings}
+              initialFilter={route.initialFilter}
+              onUpdateProgress={(next) => handleUpdateQuizProgress(currentQuiz.id, next)}
+              onUpdateSettings={updateSettings}
+              onBack={() =>
+                setRoute({
+                  view: 'section',
+                  subjectId: currentSubject.id,
+                  sectionId: currentSection.id,
+                })
+              }
+            />
+          )
+        ) : (
+          <HomeView
+            catalog={catalog}
+            allProgress={allProgress}
+            lastQuiz={settings.lastQuiz}
+            onSelectSubject={(subjectId) => setRoute({ view: 'subject', subjectId })}
+            onResumeQuiz={handleResumeQuiz}
+          />
+        )}
+      </main>
+
+      <footer className="border-t border-slate-200/70 dark:border-slate-800/70 py-5 text-center text-xs text-slate-400 dark:text-slate-500">
+        Web App Ôn Thi Trắc Nghiệm Cá Nhân Hóa • Dữ liệu lưu trực tiếp trên trình duyệt của bạn
+      </footer>
+    </div>
+  );
+}
+
+export default App;

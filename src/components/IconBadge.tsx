@@ -1,0 +1,59 @@
+import {
+  BookOpen,
+  Brain,
+  Calculator,
+  Code2,
+  Cpu,
+  Database,
+  FlaskConical,
+  Globe,
+  GraduationCap,
+  Landmark,
+  Scale,
+  Sparkles,
+} from 'lucide-react';
+
+interface IconBadgeProps {
+  icon?: string;
+  color?: string;
+  size?: 'sm' | 'md' | 'lg';
+}
+
+const ICON_MAP = {
+  'book-open': BookOpen,
+  brain: Brain,
+  calculator: Calculator,
+  code: Code2,
+  cpu: Cpu,
+  database: Database,
+  flask: FlaskConical,
+  globe: Globe,
+  graduation: GraduationCap,
+  landmark: Landmark,
+  scale: Scale,
+  sparkles: Sparkles,
+} as const;
+
+export function IconBadge({ icon = 'book-open', color = '#4f46e5', size = 'md' }: IconBadgeProps) {
+  const Icon = ICON_MAP[icon as keyof typeof ICON_MAP] ?? BookOpen;
+  const boxClass =
+    size === 'sm'
+      ? 'w-9 h-9 rounded-xl'
+      : size === 'lg'
+        ? 'w-14 h-14 rounded-2xl'
+        : 'w-12 h-12 rounded-2xl';
+  const iconClass = size === 'sm' ? 'w-4 h-4' : size === 'lg' ? 'w-7 h-7' : 'w-6 h-6';
+
+  return (
+    <div
+      className={`${boxClass} flex items-center justify-center shrink-0 shadow-sm`}
+      style={{
+        backgroundColor: `${color}18`,
+        color,
+        border: `1px solid ${color}33`,
+      }}
+    >
+      <Icon className={iconClass} />
+    </div>
+  );
+}

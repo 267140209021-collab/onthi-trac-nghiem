@@ -1,0 +1,72 @@
+export interface QuizMeta {
+  id: string;
+  title: string;
+  description?: string;
+  questionCount: number;
+  file: string;
+}
+
+export interface Section {
+  id: string;
+  name: string;
+  description?: string;
+  quizzes: QuizMeta[];
+}
+
+export interface Subject {
+  id: string;
+  name: string;
+  shortName?: string;
+  icon?: string;
+  color?: string;
+  description?: string;
+  sections: Section[];
+}
+
+export interface Catalog {
+  appTitle?: string;
+  appSubtitle?: string;
+  subjects: Subject[];
+}
+
+export interface Question {
+  id: number;
+  topic: string;
+  question: string;
+  options: string[];
+  answer: number;
+  explanation?: string;
+}
+
+export interface QuizProgress {
+  answers: Record<number, number>;
+  correctMap: Record<number, boolean>;
+  starred: number[];
+  hard: number[];
+  currentQuestionId: number | null;
+  updatedAt: number;
+}
+
+export type AutoAdvanceDelay = 1200 | 1800 | 2500;
+
+export interface LastQuizRef {
+  subjectId: string;
+  sectionId: string;
+  quizId: string;
+}
+
+export interface AppSettings {
+  darkMode: boolean;
+  autoAdvance: boolean;
+  autoAdvanceDelay: AutoAdvanceDelay;
+  lastQuiz?: LastQuizRef;
+}
+
+export interface BackupPayload {
+  version: 1;
+  exportedAt: string;
+  settings: AppSettings;
+  progress: Record<string, QuizProgress>;
+}
+
+export type FilterType = 'all' | 'starred' | 'hard' | 'wrong' | 'unanswered';
