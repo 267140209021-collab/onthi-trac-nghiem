@@ -1,0 +1,782 @@
+[
+  {
+    "id": 1,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, nguyên nhân sâu xa dẫn đến sự ra đời của nhà nước là gì?",
+    "options": [
+      "Sự thỏa thuận tự nguyện giữa các cá nhân qua khế ước xã hội.",
+      "Sự phát triển của lực lượng sản xuất dẫn đến dư thừa của cải và chế độ tư hữu.",
+      "Mâu thuẫn giai cấp trong xã hội trở nên gay gắt không thể điều hòa.",
+      "Nhu cầu tổ chức bộ máy quản lý thủy lợi và chống ngoại xâm."
+    ],
+    "answer": 1,
+    "explanation": "Nguyên nhân sâu xa dẫn đến sự xuất hiện nhà nước là sự phát triển của lực lượng sản xuất làm dư thừa tương đối của cải, dẫn đến sự ra đời của chế độ tư hữu về tư liệu sản xuất."
+  },
+  {
+    "id": 2,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Nguyên nhân trực tiếp dẫn đến sự ra đời của nhà nước trong lịch sử là gì?",
+    "options": [
+      "Sự phát triển của thương mại và phân công lao động xã hội.",
+      "Sự xuất hiện của chế độ tư hữu về tư liệu sản xuất.",
+      "Mâu thuẫn giai cấp trong xã hội gay gắt không thể điều hòa được.",
+      "Sự gia tăng nhanh chóng của dân số và mở rộng lãnh thổ."
+    ],
+    "answer": 2,
+    "explanation": "Nguyên nhân trực tiếp làm xuất hiện nhà nước là mâu thuẫn giai cấp trong xã hội trở nên gay gắt không thể điều hòa được, đòi hỏi giai cấp thống trị về kinh tế lập ra bộ máy quyền lực để bảo vệ lợi ích của mình."
+  },
+  {
+    "id": 3,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Nhà nước đầu tiên xuất hiện trong hình thái kinh tế - xã hội nào?",
+    "options": [
+      "Cộng sản nguyên thủy.",
+      "Phong kiến.",
+      "Tư bản chủ nghĩa.",
+      "Chiếm hữu nô lệ."
+    ],
+    "answer": 3,
+    "explanation": "Khi chế độ cộng sản nguyên thủy tan rã và xã hội phân hóa thành giai cấp chủ nô và nô lệ, nhà nước chủ nô — nhà nước đầu tiên trong lịch sử nhân loại — đã ra đời."
+  },
+  {
+    "id": 4,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Theo chủ nghĩa duy vật lịch sử, bản chất của nhà nước là gì?",
+    "options": [
+      "Tổ chức chính trị của giai cấp thống trị về kinh tế nhằm bảo vệ trật tự hiện hành và đàn áp sự phản kháng.",
+      "Cơ quan trung lập đứng trên các giai cấp để điều hòa mọi lợi ích xã hội.",
+      "Tổ chức quản lý kinh tế thuần túy, không mang tính giai cấp.",
+      "Thiết chế đạo đức đại diện cho lương tâm chung của toàn nhân loại."
+    ],
+    "answer": 0,
+    "explanation": "Về bản chất, nhà nước là một tổ chức chính trị của một giai cấp thống trị về mặt kinh tế nhằm bảo vệ trật tự hiện hành và đàn áp sự phản kháng của các giai cấp khác."
+  },
+  {
+    "id": 5,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Luận điểm nào của V.I. Lênin phản ánh đúng nguồn gốc và bản chất của nhà nước?",
+    "options": [
+      "Nhà nước là cơ quan làm dịu và xóa bỏ hoàn toàn mâu thuẫn giai cấp.",
+      "Nhà nước là sản phẩm và biểu hiện của những mâu thuẫn giai cấp không thể điều hòa được.",
+      "Nhà nước ra đời trước khi xã hội có sự phân chia giai cấp.",
+      "Nhà nước tồn tại vĩnh viễn cùng với sự tồn tại của loài người."
+    ],
+    "answer": 1,
+    "explanation": "Trong tác phẩm Nhà nước và cách mạng, V.I. Lênin khẳng định: \"Nhà nước là sản phẩm và biểu hiện của những mâu thuẫn giai cấp không thể điều hòa được\"."
+  },
+  {
+    "id": 6,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Theo Ph. Ăngghen, nhà nước có bao nhiêu đặc trưng cơ bản để phân biệt với tổ chức thị tộc, bộ lạc?",
+    "options": [
+      "2 đặc trưng.",
+      "4 đặc trưng.",
+      "3 đặc trưng.",
+      "5 đặc trưng."
+    ],
+    "answer": 2,
+    "explanation": "Ph. Ăngghen chỉ ra 3 đặc trưng cơ bản của nhà nước: quản lý cư dân trên một vùng lãnh thổ nhất định; có hệ thống cơ quan quyền lực chuyên nghiệp mang tính cưỡng chế; và có hệ thống thuế khóa."
+  },
+  {
+    "id": 7,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Đặc trưng nào sau đây KHÔNG phải là một trong ba đặc trưng cơ bản của nhà nước?",
+    "options": [
+      "Quản lý cư dân trên một vùng lãnh thổ nhất định.",
+      "Có hệ thống các cơ quan quyền lực chuyên nghiệp mang tính cưỡng chế.",
+      "Có hệ thống thuế khóa để nuôi bộ máy chính quyền và duy trì xã hội.",
+      "Quản lý cư dân dựa trên quan hệ huyết thống cùng tổ tiên."
+    ],
+    "answer": 3,
+    "explanation": "Quản lý cư dân theo quan hệ huyết thống là đặc điểm của tổ chức thị tộc, bộ lạc thời nguyên thủy; còn nhà nước quản lý cư dân theo đơn vị hành chính - lãnh thổ."
+  },
+  {
+    "id": 8,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Điểm khác biệt căn bản trong phương thức quản lý dân cư của nhà nước so với tổ chức thị tộc là gì?",
+    "options": [
+      "Nhà nước phân chia và quản lý cư dân theo đơn vị hành chính - lãnh thổ, không theo huyết thống.",
+      "Nhà nước chỉ quản lý những người thuộc giai cấp thống trị về kinh tế.",
+      "Nhà nước quản lý dân cư hoàn toàn bằng uy tín đạo đức, không cần cưỡng chế.",
+      "Nhà nước chỉ quản lý cư dân tập trung ở khu vực đô thị."
+    ],
+    "answer": 0,
+    "explanation": "Khác với thị tộc tập hợp người theo dòng máu huyết thống, nhà nước phân chia và quản lý dân cư theo khu vực hành chính - lãnh thổ bất kể nguồn gốc huyết thống."
+  },
+  {
+    "id": 9,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Hệ thống các cơ quan quyền lực chuyên nghiệp mang tính cưỡng chế của nhà nước gồm những bộ phận nào?",
+    "options": [
+      "Các hội đoàn nghệ thuật, văn học và tổ chức xã hội tự nguyện.",
+      "Quân đội, cảnh sát, nhà tù, tòa án và bộ máy hành chính.",
+      "Các tổ chức tôn giáo, giáo hội và cơ sở tín ngưỡng.",
+      "Các doanh nghiệp tư nhân, tập đoàn kinh tế và hợp tác xã."
+    ],
+    "answer": 1,
+    "explanation": "Nhà nước thiết lập bộ máy quyền lực công cộng đặc biệt tách khỏi nhân dân, gồm lực lượng vũ trang (quân đội, cảnh sát), nhà tù, tòa án và hệ thống cơ quan hành chính cưỡng chế."
+  },
+  {
+    "id": 10,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Mục đích chủ yếu của hệ thống thuế khóa trong nhà nước là gì?",
+    "options": [
+      "Xóa bỏ hoàn toàn thu nhập của mọi tầng lớp dân cư.",
+      "Thay thế hoàn toàn hoạt động sản xuất vật chất trong xã hội.",
+      "Tạo nguồn tài chính nuôi bộ máy chính quyền và duy trì hoạt động xã hội.",
+      "Chỉ dùng để tài trợ cho các hoạt động nghi lễ tôn giáo."
+    ],
+    "answer": 2,
+    "explanation": "Để nuôi sống bộ máy quan lại, quân đội, cảnh sát tách khỏi sản xuất trực tiếp và duy trì các công việc công cộng, nhà nước tất yếu đặt ra hệ thống thuế khóa bắt buộc."
+  },
+  {
+    "id": 11,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Xét theo bản chất của quyền lực, nhà nước có hai chức năng cơ bản nào?",
+    "options": [
+      "Chức năng kinh tế và chức năng văn hóa.",
+      "Chức năng lập pháp và chức năng tư pháp.",
+      "Chức năng đối nội và chức năng đối ngoại.",
+      "Chức năng thống trị chính trị (giai cấp) và chức năng xã hội."
+    ],
+    "answer": 3,
+    "explanation": "Xét theo bản chất của quyền lực nhà nước, nhà nước thực hiện hai chức năng cơ bản là chức năng thống trị chính trị của giai cấp cầm quyền và chức năng xã hội."
+  },
+  {
+    "id": 12,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Trong hai chức năng thống trị chính trị và chức năng xã hội của nhà nước, chức năng nào giữ vai trò quyết định?",
+    "options": [
+      "Chức năng thống trị chính trị (chức năng giai cấp).",
+      "Chức năng xã hội.",
+      "Cả hai chức năng giữ vai trò quyết định ngang nhau.",
+      "Chức năng đối ngoại."
+    ],
+    "answer": 0,
+    "explanation": "Chức năng thống trị chính trị (chức năng giai cấp) giữ vai trò cơ bản và quyết định, chi phối mục đích và cách thức thực hiện chức năng xã hội của nhà nước."
+  },
+  {
+    "id": 13,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Chức năng xã hội của nhà nước được biểu hiện trực tiếp ở hoạt động nào sau đây?",
+    "options": [
+      "Trấn áp các cuộc khởi nghĩa của giai cấp bị trị.",
+      "Quản lý, điều hành các công việc chung như thủy lợi, giao thông, y tế, giáo dục.",
+      "Bảo vệ đặc quyền bóc lột của giai cấp thống trị.",
+      "Xây dựng hệ thống nhà tù để giam giữ lực lượng đối lập."
+    ],
+    "answer": 1,
+    "explanation": "Chức năng xã hội là việc nhà nước nhân danh xã hội đứng ra quản lý, điều hành những công việc chung phục vụ đời sống cộng đồng như thủy lợi, giao thông, y tế, giáo dục, môi trường..."
+  },
+  {
+    "id": 14,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Vì sao mọi nhà nước (kể cả nhà nước của giai cấp bóc lột) đều phải thực hiện chức năng xã hội?",
+    "options": [
+      "Vì giai cấp thống trị luôn đặt lợi ích của giai cấp bị trị lên trên hết.",
+      "Vì chức năng xã hội thay thế hoàn toàn chức năng thống trị giai cấp.",
+      "Vì nếu xã hội hỗn loạn, tan rã thì giai cấp thống trị cũng không giữ được địa vị.",
+      "Vì luật pháp quốc tế bắt buộc mọi nhà nước cổ đại phải thực hiện."
+    ],
+    "answer": 2,
+    "explanation": "Mọi nhà nước đều phải duy trì sự ổn định tối thiểu của đời sống cộng đồng thông qua chức năng xã hội; nếu xã hội sụp đổ hay rối loạn thì sự thống trị của giai cấp cầm quyền cũng không thể tồn tại."
+  },
+  {
+    "id": 15,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Xét theo phạm vi tác động của quyền lực, nhà nước có hai chức năng cơ bản nào?",
+    "options": [
+      "Chức năng kinh tế và chức năng quân sự.",
+      "Chức năng giai cấp và chức năng xã hội.",
+      "Chức năng hành chính và chức năng ngoại giao.",
+      "Chức năng đối nội và chức năng đối ngoại."
+    ],
+    "answer": 3,
+    "explanation": "Căn cứ vào phạm vi tác động của quyền lực nhà nước, các hoạt động của nhà nước được chia thành chức năng đối nội và chức năng đối ngoại."
+  },
+  {
+    "id": 16,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Trong mối quan hệ giữa chức năng đối nội và chức năng đối ngoại của nhà nước, chức năng nào giữ vai trò chủ yếu, quyết định?",
+    "options": [
+      "Chức năng đối nội.",
+      "Chức năng đối ngoại.",
+      "Hai chức năng tồn tại hoàn toàn độc lập nhau.",
+      "Tùy thuộc vào diện tích lãnh thổ của từng quốc gia."
+    ],
+    "answer": 0,
+    "explanation": "Chức năng đối nội giữ vai trò chủ yếu và quyết định, làm cơ sở cho chính sách đối ngoại; ngược lại, chức năng đối ngoại phục vụ và tạo điều kiện thuận lợi cho chức năng đối nội."
+  },
+  {
+    "id": 17,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Chức năng đối nội của nhà nước nhằm mục đích chủ yếu nào?",
+    "options": [
+      "Mở rộng quan hệ hợp tác kinh tế với các quốc gia khác.",
+      "Duy trì trật tự kinh tế, xã hội, chính trị và các trật tự hiện có trong nước.",
+      "Bảo vệ biên giới lãnh thổ trước sự xâm lược từ bên ngoài.",
+      "Tham gia các tổ chức liên chính phủ trên thế giới."
+    ],
+    "answer": 1,
+    "explanation": "Chức năng đối nội là toàn bộ các hoạt động trong phạm vi quốc gia nhằm duy trì trật tự kinh tế, chính trị, xã hội và bảo vệ chế độ hiện hành."
+  },
+  {
+    "id": 18,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Chức năng đối ngoại của nhà nước thể hiện ở nội dung nào sau đây?",
+    "options": [
+      "Ban hành luật thuế thu nhập cá nhân trong nước.",
+      "Tổ chức hệ thống giáo dục phổ thông cho công dân.",
+      "Bảo vệ độc lập, chủ quyền lãnh thổ và thiết lập quan hệ với các nước khác.",
+      "Điều tiết giá cả hàng hóa trên thị trường nội địa."
+    ],
+    "answer": 2,
+    "explanation": "Chức năng đối ngoại thể hiện trong quan hệ với các quốc gia và tổ chức quốc tế nhằm bảo vệ độc lập, chủ quyền lãnh thổ và mở rộng hợp tác kinh tế, chính trị, văn hóa."
+  },
+  {
+    "id": 19,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Trong kiến trúc thượng tầng của xã hội có giai cấp, vì sao nhà nước tác động mạnh mẽ nhất đến cơ sở hạ tầng?",
+    "options": [
+      "Vì nhà nước là yếu tố duy nhất tồn tại trong kiến trúc thượng tầng.",
+      "Vì nhà nước không chịu sự quy định của cơ sở hạ tầng.",
+      "Vì nhà nước chỉ thực hiện chức năng tuyên truyền đạo đức.",
+      "Vì nhà nước nắm quyền lực công cộng, pháp luật, bộ máy cưỡng chế và công cụ kinh tế."
+    ],
+    "answer": 3,
+    "explanation": "Nhà nước là thiết chế có quyền lực mạnh nhất trong kiến trúc thượng tầng vì nắm trong tay pháp luật bắt buộc chung, bộ máy bạo lực chuyên nghiệp và các nguồn lực kinh tế to lớn."
+  },
+  {
+    "id": 20,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "\"Thuyết khế ước xã hội\" giải thích nguồn gốc của nhà nước như thế nào?",
+    "options": [
+      "Nhà nước là kết quả của một bản hợp đồng tự nguyện giữa các cá nhân trong xã hội.",
+      "Nhà nước ra đời do mâu thuẫn giai cấp không thể điều hòa được.",
+      "Nhà nước là sản phẩm trực tiếp do Thượng đế tạo ra.",
+      "Nhà nước là sự mở rộng tự nhiên của quyền lực gia trưởng trong gia đình."
+    ],
+    "answer": 0,
+    "explanation": "Thuyết khế ước xã hội (của các nhà tư tưởng tư sản như Hobbes, Locke, Rousseau) cho rằng nhà nước ra đời từ sự thỏa thuận tự nguyện giữa các cá nhân nhằm bảo vệ quyền tự nhiên và trật tự chung."
+  },
+  {
+    "id": 21,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Điểm hạn chế cơ bản của các học thuyết phi mácxít về nhà nước là gì?",
+    "options": [
+      "Quá nhấn mạnh vai trò của đấu tranh giai cấp trong sự hình thành nhà nước.",
+      "Che giấu hoặc phủ nhận bản chất giai cấp và nguồn gốc kinh tế - xã hội của nhà nước.",
+      "Phủ nhận hoàn toàn sự tồn tại của hệ thống pháp luật trong xã hội.",
+      "Khẳng định nhà nước sẽ tự tiêu vong trong tương lai cộng sản."
+    ],
+    "answer": 1,
+    "explanation": "Các học thuyết phi mácxít (thần quyền, gia trưởng, khế ước xã hội...) đều coi nhà nước là cơ quan siêu giai cấp đứng trên xã hội, qua đó che giấu nguồn gốc kinh tế và bản chất giai cấp của nó."
+  },
+  {
+    "id": 22,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Trong xã hội cộng sản nguyên thủy, vì sao chưa xuất hiện nhà nước?",
+    "options": [
+      "Vì con người thời kỳ đó chưa biết sống thành cộng đồng.",
+      "Vì lãnh thổ sinh sống quá rộng lớn không thể quản lý.",
+      "Vì chưa có chế độ tư hữu, chưa có giai cấp và đối kháng giai cấp.",
+      "Vì các thủ lĩnh bộ lạc từ chối thiết lập bộ máy nhà nước."
+    ],
+    "answer": 2,
+    "explanation": "Xã hội cộng sản nguyên thủy dựa trên sở hữu công cộng, chưa có chế độ tư hữu và chưa có phân hóa giai cấp đối kháng nên chưa xuất hiện nhu cầu khách quan lập ra nhà nước."
+  },
+  {
+    "id": 23,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Quyền lực công cộng trong xã hội cộng sản nguyên thủy khác với quyền lực nhà nước ở điểm nào?",
+    "options": [
+      "Có quân đội thường trực và hệ thống nhà tù chuyên nghiệp.",
+      "Thu thuế bắt buộc từ mọi thành viên trong thị tộc.",
+      "Bảo vệ quyền tư hữu tài sản của tầng lớp giàu có.",
+      "Gắn liền với cộng đồng, dựa trên uy tín và phong tục, không có bộ máy cưỡng chế tách rời."
+    ],
+    "answer": 3,
+    "explanation": "Trong xã hội nguyên thủy, quyền lực công cộng hòa nhập trực tiếp vào cộng đồng, do các tù trưởng có uy tín thực thi dựa trên phong tục, tập quán, không có bộ máy cưỡng chế chuyên nghiệp tách khỏi dân."
+  },
+  {
+    "id": 24,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Theo chủ nghĩa Mác - Lênin, nhà nước là một phạm trù mang tính chất nào?",
+    "options": [
+      "Phạm trù lịch sử — có phát sinh, phát triển và sẽ tự tiêu vong khi hết điều kiện tồn tại.",
+      "Phạm trù vĩnh cửu, tồn tại mãi mãi cùng xã hội loài người.",
+      "Phạm trù tự nhiên không phụ thuộc vào trình độ sản xuất.",
+      "Phạm trù thuần túy pháp lý không liên quan đến kinh tế."
+    ],
+    "answer": 0,
+    "explanation": "Nhà nước không tồn tại vĩnh viễn mà là phạm trù lịch sử: nó chỉ ra đời khi xuất hiện giai cấp đối kháng và sẽ tự tiêu vong khi giai cấp cùng những cơ sở sinh ra nó không còn nữa."
+  },
+  {
+    "id": 25,
+    "topic": "Chuyên đề 1: Nguồn gốc, bản chất, đặc trưng và chức năng của nhà nước",
+    "question": "Điều kiện cơ bản để nhà nước \"tự tiêu vong\" theo dự báo của C. Mác và Ph. Ăngghen là gì?",
+    "options": [
+      "Khi ban hành sắc lệnh giải tán ngay toàn bộ cơ quan nhà nước sau cách mạng.",
+      "Khi xã hội cộng sản phát triển ở giai đoạn cao, không còn giai cấp và tự quản xã hội đạt trình độ cao.",
+      "Khi các quốc gia trên thế giới ký hiệp ước hòa bình vĩnh viễn.",
+      "Khi công cụ lao động phát triển đến mức con người không cần lao động."
+    ],
+    "answer": 1,
+    "explanation": "Nhà nước không bị \"xóa bỏ\" bằng sắc lệnh mà sẽ \"tự tiêu vong\" dần khi xã hội cộng sản đạt trình độ cao, không còn giai cấp đối kháng và quyền tự quản xã hội phát triển hoàn thiện."
+  },
+  {
+    "id": 26,
+    "topic": "Chuyên đề 2: Các kiểu, hình thức nhà nước và Nhà nước pháp quyền XHCN Việt Nam",
+    "question": "Căn cứ chủ yếu để phân chia các \"kiểu nhà nước\" trong lịch sử là gì?",
+    "options": [
+      "Quy mô diện tích lãnh thổ và dân số của quốc gia.",
+      "Cách thức tổ chức bầu cử nguyên thủ quốc gia.",
+      "Bản chất giai cấp của nhà nước và cơ sở hạ tầng sinh ra nó.",
+      "Trình độ phát triển của văn học, nghệ thuật và tôn giáo."
+    ],
+    "answer": 2,
+    "explanation": "Kiểu nhà nước được phân định dựa trên bản chất giai cấp thống trị cầm quyền và cơ sở hạ tầng (quan hệ sản xuất thống trị) mà nhà nước đó bảo vệ."
+  },
+  {
+    "id": 27,
+    "topic": "Chuyên đề 2: Các kiểu, hình thức nhà nước và Nhà nước pháp quyền XHCN Việt Nam",
+    "question": "Trong lịch sử nhân loại đã và đang tồn tại bốn kiểu nhà nước nào?",
+    "options": [
+      "Nhà nước quân chủ, cộng hòa, liên bang và đơn nhất.",
+      "Nhà nước cổ đại, trung đại, cận đại và hiện đại.",
+      "Nhà nước nông nghiệp, công nghiệp, thương mại và dịch vụ.",
+      "Nhà nước chủ nô, phong kiến, tư sản và vô sản (XHCN)."
+    ],
+    "answer": 3,
+    "explanation": "Tương ứng với 4 hình thái kinh tế - xã hội có giai cấp (hoặc quá độ lên không giai cấp), lịch sử có 4 kiểu nhà nước: chủ nô, phong kiến, tư sản và vô sản (xã hội chủ nghĩa)."
+  },
+  {
+    "id": 28,
+    "topic": "Chuyên đề 2: Các kiểu, hình thức nhà nước và Nhà nước pháp quyền XHCN Việt Nam",
+    "question": "Phạm trù \"hình thức nhà nước\" dùng để chỉ yếu tố nào?",
+    "options": [
+      "Cách thức tổ chức và phương thức thực hiện quyền lực nhà nước của giai cấp thống trị.",
+      "Bản chất giai cấp thống trị của nhà nước đó.",
+      "Mục tiêu tăng trưởng kinh tế của nhà nước.",
+      "Hệ tư tưởng tôn giáo chủ đạo của quốc gia."
+    ],
+    "answer": 0,
+    "explanation": "Hình thức nhà nước chỉ cách thức tổ chức bộ máy quyền lực và phương thức thực hiện quyền lực nhà nước (hình thức chính thể, cấu trúc lãnh thổ và chế độ chính trị) của giai cấp thống trị."
+  },
+  {
+    "id": 29,
+    "topic": "Chuyên đề 2: Các kiểu, hình thức nhà nước và Nhà nước pháp quyền XHCN Việt Nam",
+    "question": "Các hình thức nhà nước tiêu biểu của kiểu nhà nước phong kiến là gì?",
+    "options": [
+      "Cộng hòa đại nghị và Cộng hòa tổng thống.",
+      "Quân chủ phân quyền (cát cứ) và Quân chủ tập quyền.",
+      "Công xã Pari và Nhà nước Xôviết.",
+      "Cộng hòa quý tộc chủ nô và Cộng hòa dân chủ chủ nô."
+    ],
+    "answer": 1,
+    "explanation": "Nhà nước phong kiến chủ yếu tồn tại dưới hai hình thức chính thể tiêu biểu là quân chủ phân quyền (cát cứ lãnh địa) và quân chủ tập quyền (chuyên chế trung ương)."
+  },
+  {
+    "id": 30,
+    "topic": "Chuyên đề 2: Các kiểu, hình thức nhà nước và Nhà nước pháp quyền XHCN Việt Nam",
+    "question": "Các hình thức tổ chức quyền lực phổ biến của kiểu nhà nước tư sản hiện nay gồm:",
+    "options": [
+      "Quân chủ chuyên chế phong kiến và quân chủ cát cứ.",
+      "Cộng hòa dân chủ chủ nô và quân chủ chủ nô.",
+      "Cộng hòa đại nghị, cộng hòa tổng thống, cộng hòa hỗn hợp, quân chủ lập hiến.",
+      "Nhà nước Xôviết và Công xã Pari."
+    ],
+    "answer": 2,
+    "explanation": "Nhà nước tư sản có nhiều hình thức phong phú như cộng hòa đại nghị, cộng hòa tổng thống, cộng hòa hỗn hợp và quân chủ lập hiến, nhưng đều mang bản chất chuyên chính tư sản."
+  },
+  {
+    "id": 31,
+    "topic": "Chuyên đề 2: Các kiểu, hình thức nhà nước và Nhà nước pháp quyền XHCN Việt Nam",
+    "question": "Vì sao V.I. Lênin gọi nhà nước vô sản là kiểu nhà nước đặc biệt (\"nửa nhà nước\")?",
+    "options": [
+      "Vì nhà nước vô sản không có pháp luật và không có lực lượng vũ trang.",
+      "Vì nhà nước vô sản chỉ tồn tại trong thời gian vài tháng sau cách mạng.",
+      "Vì nhà nước vô sản không thực hiện chức năng quản lý kinh tế.",
+      "Vì đó là nhà nước của đa số nhân dân chuyên chính với thiểu số bóc lột, hướng tới tự tiêu vong."
+    ],
+    "answer": 3,
+    "explanation": "Khác với mọi nhà nước bóc lột trước đó (thiểu số thống trị đa số), nhà nước vô sản là nhà nước của đa số nhân dân lao động trấn áp thiểu số bóc lột và tự tạo điều kiện để nhà nước tự tiêu vong."
+  },
+  {
+    "id": 32,
+    "topic": "Chuyên đề 2: Các kiểu, hình thức nhà nước và Nhà nước pháp quyền XHCN Việt Nam",
+    "question": "Hình thức nhà nước vô sản đầu tiên xuất hiện trong lịch sử nhân loại là gì?",
+    "options": [
+      "Công xã Pari (1871).",
+      "Nhà nước Xôviết (1917).",
+      "Cộng hòa dân chủ nhân dân.",
+      "Cộng hòa xã hội chủ nghĩa."
+    ],
+    "answer": 0,
+    "explanation": "Công xã Pari năm 1871 tại Pháp tuy chỉ tồn tại 72 ngày nhưng là hình thức nhà nước vô sản đầu tiên trong lịch sử nhân loại."
+  },
+  {
+    "id": 33,
+    "topic": "Chuyên đề 2: Các kiểu, hình thức nhà nước và Nhà nước pháp quyền XHCN Việt Nam",
+    "question": "Mối quan hệ giữa \"kiểu nhà nước\" và \"hình thức nhà nước\" thể hiện như thế nào?",
+    "options": [
+      "Mỗi kiểu nhà nước chỉ có duy nhất một hình thức nhà nước cố định.",
+      "Cùng một kiểu nhà nước có thể tồn tại dưới nhiều hình thức khác nhau tùy điều kiện lịch sử.",
+      "Hình thức nhà nước quyết định hoàn toàn bản chất giai cấp của kiểu nhà nước.",
+      "Kiểu nhà nước và hình thức nhà nước là hai khái niệm đồng nhất."
+    ],
+    "answer": 1,
+    "explanation": "Cùng một kiểu nhà nước (bản chất giai cấp giống nhau) có thể biểu hiện qua nhiều hình thức tổ chức quyền lực khác nhau tùy thuộc vào truyền thống lịch sử và tương quan giai cấp của từng nước."
+  },
+  {
+    "id": 34,
+    "topic": "Chuyên đề 2: Các kiểu, hình thức nhà nước và Nhà nước pháp quyền XHCN Việt Nam",
+    "question": "Bản chất của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam hiện nay là gì?",
+    "options": [
+      "Nhà nước đa đảng đối lập theo mô hình tam quyền phân lập tư sản.",
+      "Nhà nước chỉ phục vụ lợi ích riêng của một nhóm doanh nghiệp lớn.",
+      "Nhà nước của nhân dân, do nhân dân, vì nhân dân, dưới sự lãnh đạo của Đảng Cộng sản Việt Nam.",
+      "Nhà nước quản lý xã hội hoàn toàn bằng phong tục tập quán."
+    ],
+    "answer": 2,
+    "explanation": "Nhà nước pháp quyền XHCN Việt Nam mang bản chất giai cấp công nhân, tính nhân dân rộng rãi và tính dân tộc sâu sắc: là Nhà nước của nhân dân, do nhân dân, vì nhân dân do Đảng Cộng sản Việt Nam lãnh đạo."
+  },
+  {
+    "id": 35,
+    "topic": "Chuyên đề 2: Các kiểu, hình thức nhà nước và Nhà nước pháp quyền XHCN Việt Nam",
+    "question": "Nguyên tắc tổ chức quyền lực trong Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là gì?",
+    "options": [
+      "Tam quyền phân lập tuyệt đối, tách rời và đối lập giữa lập pháp, hành pháp, tư pháp.",
+      "Tập trung toàn bộ quyền lực vào một cá nhân duy nhất không cần kiểm soát.",
+      "Phân quyền cát cứ cho từng địa phương tự ban hành hiến pháp riêng.",
+      "Quyền lực nhà nước là thống nhất, có sự phân công, phối hợp và kiểm soát giữa các cơ quan."
+    ],
+    "answer": 3,
+    "explanation": "Theo Hiến pháp Việt Nam, quyền lực nhà nước là thống nhất, có sự phân công, phối hợp và kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp và tư pháp."
+  },
+  {
+    "id": 36,
+    "topic": "Chuyên đề 2: Các kiểu, hình thức nhà nước và Nhà nước pháp quyền XHCN Việt Nam",
+    "question": "Cơ sở nền tảng giai cấp của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là gì?",
+    "options": [
+      "Liên minh giữa giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức.",
+      "Liên minh giữa giai cấp tư sản và tầng lớp tiểu tư sản.",
+      "Riêng giai cấp công nhân, không cần liên minh với các tầng lớp khác.",
+      "Liên minh giữa các tổ chức tôn giáo trong nước."
+    ],
+    "answer": 0,
+    "explanation": "Nhà nước pháp quyền XHCN Việt Nam được xây dựng trên nền tảng liên minh giữa giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức."
+  },
+  {
+    "id": 37,
+    "topic": "Chuyên đề 2: Các kiểu, hình thức nhà nước và Nhà nước pháp quyền XHCN Việt Nam",
+    "question": "Trong Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam, yếu tố nào giữ vị trí tối thượng trong quản lý xã hội?",
+    "options": [
+      "Ý chí cá nhân của người đứng đầu cơ quan hành chính.",
+      "Hiến pháp và pháp luật.",
+      "Lệ làng và hương ước truyền thống.",
+      "Các quy ước nội bộ của doanh nghiệp."
+    ],
+    "answer": 1,
+    "explanation": "Đặc trưng cốt lõi của Nhà nước pháp quyền là thượng tôn Hiến pháp và pháp luật: mọi cơ quan, tổ chức và công dân đều sống và làm việc theo Hiến pháp và pháp luật."
+  },
+  {
+    "id": 38,
+    "topic": "Chuyên đề 2: Các kiểu, hình thức nhà nước và Nhà nước pháp quyền XHCN Việt Nam",
+    "question": "Mục tiêu tổng quát mà Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam hướng tới phục vụ là gì?",
+    "options": [
+      "Tăng trưởng kinh tế bằng mọi giá, không cần bảo vệ môi trường.",
+      "Xây dựng nền kinh tế đóng kín, tách biệt với thế giới.",
+      "Dân giàu, nước mạnh, dân chủ, công bằng, văn minh.",
+      "Duy trì sự phân hóa giàu nghèo tuyệt đối trong xã hội."
+    ],
+    "answer": 2,
+    "explanation": "Nhà nước pháp quyền XHCN Việt Nam hoạt động vì mục tiêu tổng quát: \"Dân giàu, nước mạnh, dân chủ, công bằng, văn minh\", bảo đảm và bảo vệ quyền con người, quyền công dân."
+  },
+  {
+    "id": 39,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Nguồn gốc sâu xa dẫn đến sự bùng nổ của cách mạng xã hội là gì?",
+    "options": [
+      "Sự bất mãn nhất thời của một nhóm trí thức trẻ.",
+      "Sự can thiệp quân sự từ các quốc gia bên ngoài.",
+      "Thiên tai, dịch bệnh kéo dài làm giảm sút sản lượng nông nghiệp.",
+      "Mâu thuẫn giữa lực lượng sản xuất tiến bộ với quan hệ sản xuất đã lỗi thời, lạc hậu."
+    ],
+    "answer": 3,
+    "explanation": "Nguồn gốc sâu xa của mọi cuộc cách mạng xã hội là mâu thuẫn kinh tế khách quan giữa lực lượng sản xuất phát triển ngày càng cao với quan hệ sản xuất cũ đã lỗi thời, kìm hãm."
+  },
+  {
+    "id": 40,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Nguồn gốc trực tiếp dẫn đến cách mạng xã hội trong xã hội có đối kháng giai cấp là gì?",
+    "options": [
+      "Cuộc đấu tranh giai cấp gay gắt giữa giai cấp cách mạng và giai cấp thống trị phản động.",
+      "Sự phát triển của khoa học và kỹ thuật hiện đại.",
+      "Sự thay đổi của hệ thống giáo dục quốc dân.",
+      "Sự ra đời của các trào lưu nghệ thuật mới."
+    ],
+    "answer": 0,
+    "explanation": "Mâu thuẫn LLSX - QHSX được biểu hiện về mặt xã hội thành cuộc đấu tranh giai cấp gay gắt giữa giai cấp cách mạng và giai cấp thống trị lỗi thời — đó là nguồn gốc trực tiếp của cách mạng xã hội."
+  },
+  {
+    "id": 41,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Theo nghĩa rộng, cách mạng xã hội được hiểu là gì?",
+    "options": [
+      "Sự thay đổi người đứng đầu nhà nước thông qua bầu cử định kỳ.",
+      "Sự thay đổi căn bản về chất toàn bộ đời sống xã hội, chuyển từ HTKTXH lỗi thời lên HTKTXH mới cao hơn.",
+      "Những điều chỉnh nhỏ lẻ về chính sách thuế và hành chính.",
+      "Cuộc binh biến do một nhóm sĩ quan thực hiện để giành quyền lực."
+    ],
+    "answer": 1,
+    "explanation": "Theo nghĩa rộng, cách mạng xã hội là sự thay đổi căn bản về chất trên mọi lĩnh vực đời sống xã hội, là phương thức chuyển từ một hình thái kinh tế - xã hội lỗi thời lên hình thái mới tiến bộ hơn."
+  },
+  {
+    "id": 42,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Theo nghĩa hẹp, cách mạng xã hội được hiểu là gì?",
+    "options": [
+      "Quá trình tích lũy dần dần về lượng trong khuôn khổ xã hội cũ.",
+      "Cuộc cải cách giáo dục và văn hóa trong phạm vi một quốc gia.",
+      "Đỉnh cao của đấu tranh giai cấp, cuộc đấu tranh lật đổ chính quyền cũ, thiết lập chính quyền mới tiến bộ hơn.",
+      "Sự đổi mới công nghệ sản xuất trong các nhà máy công nghiệp."
+    ],
+    "answer": 2,
+    "explanation": "Theo nghĩa hẹp, cách mạng xã hội là đỉnh cao của đấu tranh giai cấp nhằm lật đổ chế độ chính trị đã lỗi thời và thiết lập chính quyền nhà nước mới của giai cấp tiến bộ."
+  },
+  {
+    "id": 43,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Vấn đề cơ bản của mọi cuộc cách mạng xã hội là vấn đề nào?",
+    "options": [
+      "Vấn đề tăng trưởng xuất khẩu hàng hóa.",
+      "Vấn đề cải cách chữ viết và ngôn ngữ.",
+      "Vấn đề phân chia lại địa giới hành chính.",
+      "Vấn đề chính quyền nhà nước."
+    ],
+    "answer": 3,
+    "explanation": "V.I. Lênin khẳng định vấn đề chính quyền nhà nước là vấn đề cơ bản của mọi cuộc cách mạng, bởi chỉ khi giành được chính quyền thì giai cấp cách mạng mới cải tạo được xã hội cũ và xây dựng xã hội mới."
+  },
+  {
+    "id": 44,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Điểm khác biệt cơ bản giữa \"cách mạng xã hội\" và \"tiến hóa xã hội\" là gì?",
+    "options": [
+      "Cách mạng là bước nhảy thay đổi căn bản về chất; tiến hóa là thay đổi dần dần về lượng trong chế độ cũ.",
+      "Cách mạng xã hội không cần đến tiến hóa xã hội làm tiền đề.",
+      "Tiến hóa xã hội luôn sử dụng bạo lực vũ trang, còn cách mạng thì không.",
+      "Cách mạng xã hội và tiến hóa xã hội là hai khái niệm đồng nhất."
+    ],
+    "answer": 0,
+    "explanation": "Tiến hóa xã hội tạo ra sự biến đổi dần dần về lượng (tiền đề) trong khuôn khổ chế độ cũ, còn cách mạng xã hội thực hiện bước nhảy vọt làm thay đổi căn bản về chất của chế độ xã hội."
+  },
+  {
+    "id": 45,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Điểm khác biệt cơ bản giữa \"cách mạng xã hội\" và \"cải cách xã hội\" là gì?",
+    "options": [
+      "Cải cách xã hội làm thay đổi toàn diện bản chất chế độ kinh tế - chính trị.",
+      "Cải cách chỉ tạo thay đổi bộ phận trong khuôn khổ chế độ hiện tồn, không đổi bản chất chế độ.",
+      "Cải cách xã hội luôn do giai cấp bị trị tiến hành bằng khởi nghĩa vũ trang.",
+      "Cách mạng xã hội luôn bài trừ mọi cuộc cải cách tiến bộ."
+    ],
+    "answer": 1,
+    "explanation": "Cải cách xã hội chỉ thay đổi từng bộ phận, từng lĩnh vực riêng lẻ trong khuôn khổ hình thái kinh tế - xã hội cũ mà không làm thay đổi căn bản bản chất giai cấp của chế độ."
+  },
+  {
+    "id": 46,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Điểm khác biệt cơ bản giữa \"cách mạng xã hội\" và \"đảo chính\" là gì?",
+    "options": [
+      "Đảo chính luôn có sự tham gia đông đảo của toàn thể quần chúng nhân dân.",
+      "Đảo chính là phương thức thay đổi căn bản hình thái kinh tế - xã hội.",
+      "Đảo chính chỉ là tranh giành quyền lực giữa các nhóm cầm quyền bằng bạo lực, không đổi bản chất chế độ.",
+      "Đảo chính luôn mang lại tiến bộ xã hội vượt bậc."
+    ],
+    "answer": 2,
+    "explanation": "Đảo chính là thủ đoạn tranh giành quyền lực giữa các phe phái trong nội bộ giai cấp thống trị (thường bằng bạo lực quân sự) mà không có phong trào quần chúng và không làm thay đổi bản chất chế độ."
+  },
+  {
+    "id": 47,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Tính chất của một cuộc cách mạng xã hội được quy định bởi yếu tố nào?",
+    "options": [
+      "Thời gian diễn ra cuộc cách mạng đó dài hay ngắn.",
+      "Số lượng vũ khí được sử dụng trong cuộc cách mạng.",
+      "Vị trí địa lý của quốc gia nơi nổ ra cách mạng.",
+      "Nhiệm vụ giải quyết mâu thuẫn kinh tế - xã hội mà cách mạng đặt ra (xóa chế độ nào, lập chế độ nào)."
+    ],
+    "answer": 3,
+    "explanation": "Tính chất của mỗi cuộc cách mạng xã hội (tư sản, dân tộc dân chủ nhân dân, vô sản...) được xác định bởi nhiệm vụ giải quyết mâu thuẫn kinh tế - xã hội, đánh đổ chế độ nào và thiết lập chế độ nào."
+  },
+  {
+    "id": 48,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Lực lượng của cách mạng xã hội bao gồm những ai?",
+    "options": [
+      "Những giai cấp, tầng lớp có lợi ích gắn bó với cách mạng, tham gia phong trào thực hiện mục đích cách mạng.",
+      "Chỉ bao gồm một nhóm nhỏ các nhà lãnh đạo chính trị.",
+      "Toàn bộ giai cấp thống trị phản động đang cầm quyền.",
+      "Chỉ bao gồm lực lượng quân đội chuyên nghiệp."
+    ],
+    "answer": 0,
+    "explanation": "Lực lượng cách mạng xã hội là toàn thể những giai cấp, tầng lớp người có lợi ích gắn bó với cách mạng và thúc đẩy cách mạng phát triển, tham gia vào phong trào cách mạng."
+  },
+  {
+    "id": 49,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Động lực của cách mạng xã hội là những giai cấp nào?",
+    "options": [
+      "Những giai cấp đứng trung lập, chờ đợi kết quả cách mạng.",
+      "Những giai cấp có lợi ích gắn bó chặt chẽ, lâu dài với cách mạng, tích cực, kiên quyết và triệt để cách mạng.",
+      "Giai cấp đại diện cho quan hệ sản xuất lỗi thời.",
+      "Các lực lượng bảo thủ muốn duy trì nguyên trạng xã hội."
+    ],
+    "answer": 1,
+    "explanation": "Động lực của cách mạng là những giai cấp giữ vai trò nòng cốt, có lợi ích gắn bó chặt chẽ và lâu dài nhất với cách mạng, có tính tự giác, tích cực, kiên quyết và triệt để nhất."
+  },
+  {
+    "id": 50,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Giai cấp lãnh đạo của một cuộc cách mạng xã hội phải là giai cấp như thế nào?",
+    "options": [
+      "Giai cấp có truyền thống lịch sử lâu đời nhất.",
+      "Giai cấp nắm giữ nhiều ruộng đất nhất trong xã hội.",
+      "Giai cấp có hệ tư tưởng tiến bộ, đại diện cho phương thức sản xuất tiến bộ của thời đại.",
+      "Giai cấp có mối quan hệ mật thiết nhất với chế độ cũ."
+    ],
+    "answer": 2,
+    "explanation": "Giai cấp lãnh đạo cách mạng phải là giai cấp có hệ tư tưởng tiên tiến, đại diện cho xu hướng phát triển của lực lượng sản xuất và phương thức sản xuất tiến bộ của thời đại."
+  },
+  {
+    "id": 51,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Theo V.I. Lênin, điều kiện khách quan để cách mạng xã hội nổ ra là sự chín muồi của yếu tố nào?",
+    "options": [
+      "Sự giúp đỡ toàn diện từ bên ngoài.",
+      "Sự thỏa hiệp của giai cấp thống trị.",
+      "Sự hoàn thành công nghiệp hóa hiện đại.",
+      "Tình thế cách mạng."
+    ],
+    "answer": 3,
+    "explanation": "Điều kiện khách quan tất yếu để một cuộc cách mạng xã hội có thể bùng nổ là sự chín muồi của \"tình thế cách mạng\" — cuộc khủng hoảng toàn diện trong xã hội."
+  },
+  {
+    "id": 52,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Ba dấu hiệu cơ bản của \"tình thế cách mạng\" theo phân tích của V.I. Lênin là gì?",
+    "options": [
+      "Giai cấp thống trị không thể thống trị như cũ; quần chúng không muốn sống như cũ; tính tích cực quần chúng tăng vọt.",
+      "Kinh tế tăng trưởng nhanh; đời sống nhân dân ổn định; nhà nước được củng cố vững chắc.",
+      "Chiến tranh kết thúc; pháp luật được nới lỏng; thương mại phát triển mạnh.",
+      "Giai cấp thống trị tự nguyện trao quyền; quần chúng thụ động; không có đảng lãnh đạo."
+    ],
+    "answer": 0,
+    "explanation": "V.I. Lênin nêu 3 dấu hiệu của tình thế cách mạng: giai cấp thống trị khủng hoảng không thể cai trị như cũ; nỗi khốn khổ của quần chúng lên cao khiến họ không thể sống như cũ; và tính tích cực hành động cách mạng của quần chúng tăng vọt."
+  },
+  {
+    "id": 53,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Nhân tố chủ quan quyết định trực tiếp đến thắng lợi của cách mạng xã hội là gì?",
+    "options": [
+      "Sự suy yếu tự nhiên của giai cấp thống trị.",
+      "Sự trưởng thành về ý chí, tổ chức, đường lối đúng đắn của giai cấp cách mạng và chính đảng lãnh đạo.",
+      "Điều kiện thời tiết và địa hình thuận lợi.",
+      "Sự ủng hộ của giai cấp bóc lột cũ."
+    ],
+    "answer": 1,
+    "explanation": "Tình thế cách mạng chỉ tạo khả năng nổ ra cách mạng; muốn cách mạng thành công phải có nhân tố chủ quan chín muồi gồm ý chí quyết tâm, lực lượng tổ chức chặt chẽ và đường lối đúng đắn của giai cấp lãnh đạo cùng chính đảng."
+  },
+  {
+    "id": 54,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "\"Thời cơ cách mạng\" được hiểu đúng là gì?",
+    "options": [
+      "Bất kỳ thời điểm nào giai cấp cách mạng muốn khởi nghĩa.",
+      "Thời điểm kinh tế đất nước đang phát triển ổn định nhất.",
+      "Thời điểm đặc biệt khi điều kiện khách quan và nhân tố chủ quan đã chín muồi, kết hợp chặt chẽ.",
+      "Thời điểm diễn ra các cuộc bầu cử định kỳ trong hòa bình."
+    ],
+    "answer": 2,
+    "explanation": "Thời cơ cách mạng là thời điểm lịch sử đặc biệt ngắn ngủi khi cả điều kiện khách quan (tình thế cách mạng) lẫn nhân tố chủ quan đều đã chín muồi và kết hợp nhuần nhuyễn, quyết định thành bại của khởi nghĩa."
+  },
+  {
+    "id": 55,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Hai phương pháp cơ bản để thực hiện cách mạng xã hội là gì?",
+    "options": [
+      "Phương pháp kinh tế và phương pháp ngoại giao.",
+      "Phương pháp giáo dục và phương pháp hành chính.",
+      "Phương pháp tự phát và phương pháp cải lương.",
+      "Phương pháp bạo lực cách mạng và phương pháp hòa bình."
+    ],
+    "answer": 3,
+    "explanation": "Tùy theo hoàn cảnh lịch sử và tương quan lực lượng cụ thể, cách mạng xã hội được tiến hành bằng hai phương pháp cơ bản là phương pháp bạo lực cách mạng và phương pháp hòa bình."
+  },
+  {
+    "id": 56,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Vì sao trong lịch sử, bạo lực cách mạng thường là phương pháp phổ biến để giành chính quyền?",
+    "options": [
+      "Vì giai cấp thống trị phản động không tự nguyện từ bỏ địa vị mà luôn dùng bạo lực đàn áp quần chúng.",
+      "Vì giai cấp cách mạng luôn ưa thích sử dụng bạo lực vũ trang.",
+      "Vì phương pháp hòa bình không bao giờ tồn tại về mặt lý thuyết.",
+      "Vì bạo lực là mục đích cuối cùng của mọi cuộc cách mạng."
+    ],
+    "answer": 0,
+    "explanation": "Bạo lực cách mạng trở thành phương pháp phổ biến vì giai cấp thống trị phản động không bao giờ tự nguyện từ bỏ đặc quyền mà luôn dùng bộ máy bạo lực phản cách mạng để đàn áp nhân dân."
+  },
+  {
+    "id": 57,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Điều kiện để có thể thực hiện cách mạng xã hội bằng phương pháp hòa bình là gì?",
+    "options": [
+      "Giai cấp cách mạng từ bỏ mục tiêu giành chính quyền nhà nước.",
+      "Giai cấp thống trị không còn bộ máy bạo lực đáng kể hoặc mất ý chí chống cự, lực lượng cách mạng áp đảo.",
+      "Quần chúng nhân dân không cần tham gia đấu tranh chính trị.",
+      "Chỉ cần sự kêu gọi đạo đức từ các tổ chức quốc tế."
+    ],
+    "answer": 1,
+    "explanation": "Phương pháp hòa bình (rất quý nhưng hiếm trong lịch sử) chỉ khả thi khi giai cấp thống trị không còn bộ máy bạo lực đáng kể hoặc mất ý chí phản kháng trước sức mạnh áp đảo của lực lượng cách mạng."
+  },
+  {
+    "id": 58,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "C. Mác đã ví vai trò của cách mạng xã hội đối với sự phát triển lịch sử như hình ảnh nào?",
+    "options": [
+      "\"Bánh xe tĩnh tại của thời gian\".",
+      "\"Chiếc phanh hãm của xã hội\".",
+      "\"Đầu tàu của lịch sử\".",
+      "\"Gương phản chiếu thụ động của tự nhiên\"."
+    ],
+    "answer": 2,
+    "explanation": "C. Mác đã ví \"Cách mạng là đầu tàu của lịch sử\" để khẳng định vai trò đột phá, mở đường cho lực lượng sản xuất phát triển và đẩy nhanh tiến trình tiến bộ của xã hội loài người."
+  },
+  {
+    "id": 59,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Xu hướng mới của cách mạng xã hội trên thế giới hiện nay dưới tác động của toàn cầu hóa là gì?",
+    "options": [
+      "Xóa bỏ hoàn toàn mọi mâu thuẫn cơ bản của chủ nghĩa tư bản.",
+      "Không còn bất kỳ phong trào đấu tranh nào của nhân dân lao động.",
+      "Mọi quốc gia đều quay trở lại chế độ phong kiến chuyên chế.",
+      "Xu hướng đối thoại, hòa bình, hợp tác và đấu tranh vì dân chủ, tiến bộ xã hội ngày càng mở rộng."
+    ],
+    "answer": 3,
+    "explanation": "Trong bối cảnh toàn cầu hóa và Cách mạng khoa học - công nghệ hiện nay, cách mạng xã hội có nhiều biểu hiện mới với xu hướng đối thoại, hòa bình, hợp tác và đấu tranh rộng rãi vì dân chủ, công bằng và tiến bộ xã hội."
+  },
+  {
+    "id": 60,
+    "topic": "Chuyên đề 3: Cách mạng xã hội — Nguồn gốc, bản chất, điều kiện và vai trò",
+    "question": "Thắng lợi của Cách mạng Tháng Tám năm 1945 ở Việt Nam là minh chứng tiêu biểu nhất cho bài học lý luận nào?",
+    "options": [
+      "Chuẩn bị chu đáo nhân tố chủ quan, đánh giá đúng tình thế và chớp đúng thời cơ cách mạng.",
+      "Chờ đợi sự giải phóng tự động từ bên ngoài.",
+      "Chỉ tiến hành cải cách hành chính trong khuôn khổ chế độ thực dân.",
+      "Tiến hành đảo chính quân sự không cần quần chúng nhân dân."
+    ],
+    "answer": 0,
+    "explanation": "Cách mạng Tháng Tám năm 1945 thắng lợi nhanh gọn, ít đổ máu là mẫu mực của nghệ thuật chuẩn bị lực lượng chủ quan chu đáo, dự báo chính xác tình thế và chớp đúng thời cơ ngàn năm có một."
+  }
+]

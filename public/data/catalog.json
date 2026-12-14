@@ -30,6 +30,13 @@
               "file": "data/triet-hoc/chuong3-phan2-giaicap-dantoc.json"
             },
             {
+              "id": "triet-chuong3-phan3-nhanuoc-cmxh",
+              "title": "Phần III: Nhà nước và cách mạng xã hội (60 câu)",
+              "description": "Gồm 3 chuyên đề: Nguồn gốc & bản chất nhà nước, Các kiểu hình thức nhà nước & Nhà nước pháp quyền XHCN Việt Nam, Cách mạng xã hội.",
+              "questionCount": 60,
+              "file": "data/triet-hoc/chuong3-phan3-nhanuoc-cmxh.json"
+            },
+            {
               "id": "triet-chuong3-phan4-ythucxahoi",
               "title": "Phần IV: Ý thức xã hội (80 câu)",
               "description": "Gồm 4 chuyên đề: Tồn tại xã hội, Kết cấu & tính giai cấp của YTXH, 7 hình thái YTXH, Quan hệ biện chứng TTXH - YTXH.",
