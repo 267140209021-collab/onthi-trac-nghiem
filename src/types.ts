@@ -59,6 +59,7 @@ export interface AppSettings {
   darkMode: boolean;
   autoAdvance: boolean;
   autoAdvanceDelay: AutoAdvanceDelay;
+  shuffleOptions: boolean;
   lastQuiz?: LastQuizRef;
 }
 

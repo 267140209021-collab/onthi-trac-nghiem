@@ -1,0 +1,912 @@
+[
+  {
+    "id": 1,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Định nghĩa khoa học hoàn chỉnh nhất về giai cấp được V.I. Lênin trình bày trong tác phẩm nào?",
+    "options": [
+      "Nhà nước và cách mạng.",
+      "Sáng kiến vĩ đại.",
+      "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán.",
+      "Bệnh ấu trĩ \"tả khuynh\" trong phong trào cộng sản."
+    ],
+    "answer": 1,
+    "explanation": "V.I. Lênin đã đưa ra định nghĩa kinh điển và hoàn chỉnh nhất về giai cấp trong tác phẩm Sáng kiến vĩ đại (1919)."
+  },
+  {
+    "id": 2,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Theo định nghĩa của V.I. Lênin, dấu hiệu nào giữ vai trò quyết định nhất để phân biệt các giai cấp trong xã hội?",
+    "options": [
+      "Địa vị trong hệ thống sản xuất xã hội.",
+      "Vai trò trong tổ chức quản lý lao động xã hội.",
+      "Quan hệ sở hữu đối với tư liệu sản xuất.",
+      "Phương thức và quy mô hưởng thụ của cải xã hội."
+    ],
+    "answer": 2,
+    "explanation": "Trong bốn đặc trưng của giai cấp mà V.I. Lênin nêu ra, quan hệ đối với tư liệu sản xuất (quyền sở hữu TLSX) là đặc trưng cơ bản và quyết định nhất."
+  },
+  {
+    "id": 3,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Thực chất của quan hệ giai cấp trong xã hội có đối kháng giai cấp là gì?",
+    "options": [
+      "Sự phân công lao động xã hội giữa lao động trí óc và chân tay.",
+      "Sự chênh lệch về mức thu nhập và điều kiện sinh hoạt vật chất.",
+      "Sự cạnh tranh kinh tế giữa các thành phần sở hữu khác nhau.",
+      "Tập đoàn này chiếm đoạt lao động của tập đoàn khác do đối lập địa vị kinh tế."
+    ],
+    "answer": 3,
+    "explanation": "Thực chất của quan hệ giai cấp đối kháng là quan hệ bóc lột: tập đoàn người nắm giữ tư liệu sản xuất chiếm đoạt lao động của tập đoàn người không có hoặc có ít tư liệu sản xuất."
+  },
+  {
+    "id": 4,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Nguyên nhân sâu xa dẫn đến sự ra đời của giai cấp trong lịch sử là gì?",
+    "options": [
+      "Sự phát triển của lực lượng sản xuất làm xuất hiện \"của dư\".",
+      "Sự xuất hiện của chế độ tư hữu về tư liệu sản xuất.",
+      "Sự phân hóa giàu nghèo qua trao đổi hàng hóa và chiến tranh.",
+      "Sự ra đời của nhà nước và hệ thống pháp luật thành văn."
+    ],
+    "answer": 0,
+    "explanation": "Nguyên nhân sâu xa là sự phát triển của lực lượng sản xuất làm tăng năng suất lao động và xuất hiện \"của dư\", tạo khả năng khách quan cho người này chiếm đoạt lao động của người khác."
+  },
+  {
+    "id": 5,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Nguyên nhân trực tiếp dẫn đến sự ra đời của giai cấp trong xã hội là gì?",
+    "options": [
+      "Sự phát triển của lực lượng sản xuất đến trình độ kim loại.",
+      "Sự hình thành chế độ tư hữu về tư liệu sản xuất.",
+      "Sự xuất hiện của phân công lao động xã hội lần thứ nhất.",
+      "Sự ra đời của bộ máy quyền lực nhà nước chiếm hữu nô lệ."
+    ],
+    "answer": 1,
+    "explanation": "Chế độ tư hữu về tư liệu sản xuất là nguyên nhân trực tiếp biến khả năng phân hóa xã hội thành hiện thực, dẫn tới sự xuất hiện các giai cấp đối kháng."
+  },
+  {
+    "id": 6,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Đặc trưng nào sau đây KHÔNG nằm trong định nghĩa về giai cấp của V.I. Lênin?",
+    "options": [
+      "Khác nhau về địa vị trong một hệ thống sản xuất xã hội nhất định.",
+      "Khác nhau về vai trò trong tổ chức lao động xã hội.",
+      "Khác nhau về trình độ học vấn và năng lực tư duy cá nhân.",
+      "Khác nhau về cách thức và phần của cải xã hội được hưởng."
+    ],
+    "answer": 2,
+    "explanation": "V.I. Lênin xác định giai cấp dựa trên các quan hệ kinh tế khách quan (địa vị sản xuất, sở hữu TLSX, vai trò tổ chức lao động, hưởng thụ của cải), không dựa trên trình độ học vấn hay năng lực cá nhân."
+  },
+  {
+    "id": 7,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Theo chủ nghĩa duy vật lịch sử, giai cấp là một phạm trù mang tính chất nào?",
+    "options": [
+      "Phạm trù kinh tế - chính trị vĩnh viễn của xã hội loài người.",
+      "Phạm trù tự nhiên gắn với sự khác biệt năng lực cá nhân.",
+      "Phạm trù tâm lý phản ánh ý thức phân tầng của cộng đồng.",
+      "Phạm trù lịch sử chỉ gắn với những giai đoạn phát triển nhất định của sản xuất."
+    ],
+    "answer": 3,
+    "explanation": "Giai cấp là một phạm trù lịch sử: nó chỉ ra đời khi sản xuất đạt đến trình độ có của dư và chế độ tư hữu, và sẽ bị xóa bỏ khi LLSX phát triển rất cao và chế độ tư hữu bị thủ tiêu."
+  },
+  {
+    "id": 8,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Hai con đường chủ yếu dẫn đến sự phân hóa giai cấp khi chế độ cộng sản nguyên thủy tan rã là gì?",
+    "options": [
+      "Phân hóa nội bộ cộng đồng thành giàu - nghèo và biến tù binh chiến tranh thành nô lệ.",
+      "Phát triển thương mại đường biển và mở rộng hệ thống tiền tệ kim loại.",
+      "Tách thủ công nghiệp khỏi nông nghiệp và hình thành các đô thị cổ đại.",
+      "Hình thành các tôn giáo lớn và ban hành các bộ luật thành văn đầu tiên."
+    ],
+    "answer": 0,
+    "explanation": "Giai cấp hình thành qua hai con đường cơ bản: phân hóa tự nhiên trong nội bộ công xã (kẻ có chức quyền lợi dụng chiếm đoạt tài sản chung) và chiến tranh biến tù binh thành nô lệ."
+  },
+  {
+    "id": 9,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Kết cấu xã hội - giai cấp trong một xã hội có giai cấp bao gồm những bộ phận cơ bản nào?",
+    "options": [
+      "Giai cấp thống trị, giai cấp bị trị và các tổ chức chính trị - xã hội.",
+      "Giai cấp cơ bản, giai cấp không cơ bản và các tầng lớp trung gian.",
+      "Giai cấp công nhân, giai cấp nông dân và đội ngũ trí thức.",
+      "Giai cấp sở hữu tư liệu sản xuất và giai cấp lao động làm thuê."
+    ],
+    "answer": 1,
+    "explanation": "Kết cấu xã hội - giai cấp gồm hai giai cấp cơ bản (đại diện PTSX thống trị), các giai cấp không cơ bản (tàn dư hoặc mầm mống) và các tầng lớp xã hội trung gian."
+  },
+  {
+    "id": 10,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Giai cấp cơ bản trong một xã hội nhất định là những giai cấp gắn liền với yếu tố nào?",
+    "options": [
+      "Phương thức sản xuất tàn dư của chế độ xã hội trước đó.",
+      "Phương thức sản xuất mầm mống của chế độ xã hội tương lai.",
+      "Phương thức sản xuất thống trị của xã hội đó.",
+      "Kiến trúc thượng tầng chính trị - pháp lý của xã hội đó."
+    ],
+    "answer": 2,
+    "explanation": "Giai cấp cơ bản là những giai cấp gắn với phương thức sản xuất thống trị, quyết định bản chất và sự tồn tại của xã hội đó (ví dụ: tư sản và vô sản dưới CNTB)."
+  },
+  {
+    "id": 11,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Giai cấp không cơ bản trong một xã hội nhất định là những giai cấp gắn liền với yếu tố nào?",
+    "options": [
+      "Phương thức sản xuất thống trị đang giữ vai trò chủ đạo.",
+      "Các thiết chế văn hóa, giáo dục và tôn giáo của xã hội.",
+      "Hoạt động quản lý bộ máy hành chính và lực lượng vũ trang.",
+      "Phương thức sản xuất tàn dư của xã hội cũ hoặc mầm mống của xã hội mới."
+    ],
+    "answer": 3,
+    "explanation": "Giai cấp không cơ bản gắn với phương thức sản xuất tàn dư của xã hội cũ đang tan rã hoặc phương thức sản xuất mầm mống của xã hội tương lai đang hình thành."
+  },
+  {
+    "id": 12,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Trong xã hội có giai cấp, tầng lớp trí thức được xếp vào bộ phận nào của kết cấu xã hội - giai cấp?",
+    "options": [
+      "Một tầng lớp xã hội trung gian, không có hệ tư tưởng kinh tế độc lập.",
+      "Một giai cấp cơ bản gắn với phương thức sản xuất hiện đại.",
+      "Một giai cấp không cơ bản gắn với phương thức sản xuất mầm mống.",
+      "Một giai cấp thống trị về mặt tinh thần và tư tưởng."
+    ],
+    "answer": 0,
+    "explanation": "Trí thức không phải là một giai cấp độc lập vì không gắn với một phương thức sản xuất riêng biệt, mà là tầng lớp trung gian phục vụ cho các giai cấp nhất định trong lịch sử."
+  },
+  {
+    "id": 13,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Cặp giai cấp nào sau đây là hai giai cấp cơ bản đối kháng của hình thái kinh tế - xã hội phong kiến?",
+    "options": [
+      "Chủ nô và nô lệ.",
+      "Địa chủ và nông dân.",
+      "Tư sản và vô sản.",
+      "Quý tộc và thợ thủ công."
+    ],
+    "answer": 1,
+    "explanation": "Hai giai cấp cơ bản đối kháng trong chế độ phong kiến là giai cấp địa chủ (nắm ruộng đất) và giai cấp nông dân (nông nô)."
+  },
+  {
+    "id": 14,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Điều kiện khách quan tiên quyết để xóa bỏ hoàn toàn giai cấp trong lịch sử là gì?",
+    "options": [
+      "Xóa bỏ hoàn toàn sự phân công lao động xã hội giữa các ngành nghề.",
+      "Thực hiện phân phối bình quân tuyệt đối mọi tư liệu tiêu dùng.",
+      "Lực lượng sản xuất phát triển rất cao và xóa bỏ chế độ tư hữu về tư liệu sản xuất.",
+      "Nâng cao trình độ văn hóa để các giai cấp tự nguyện hòa giải lợi ích."
+    ],
+    "answer": 2,
+    "explanation": "Chỉ khi lực lượng sản xuất phát triển rất cao và chế độ tư hữu về tư liệu sản xuất bị xóa bỏ triệt để thì mới có đủ điều kiện vật chất để thủ tiêu hoàn toàn giai cấp."
+  },
+  {
+    "id": 15,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Quan hệ giữa các giai cấp cơ bản trong xã hội có đối kháng giai cấp có đặc điểm nào?",
+    "options": [
+      "Hoàn toàn tách biệt, không có mối liên hệ kinh tế nào với nhau.",
+      "Thống nhất tuyệt đối về lợi ích cơ bản trong quá trình sản xuất.",
+      "Chỉ đối lập về mặt tư tưởng và tôn giáo, không đối lập về kinh tế.",
+      "Vừa phụ thuộc lẫn nhau trong sản xuất, vừa đối lập về lợi ích cơ bản."
+    ],
+    "answer": 3,
+    "explanation": "Hai giai cấp cơ bản đối kháng là hai mặt đối lập trong cùng một phương thức sản xuất: chúng vừa nương tựa vào nhau để sản xuất, vừa đối lập căn bản về lợi ích kinh tế."
+  },
+  {
+    "id": 16,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Vì sao giai cấp thống trị về kinh tế luôn trở thành giai cấp thống trị về chính trị?",
+    "options": [
+      "Vì nắm tư liệu sản xuất chủ yếu nên lập ra nhà nước để bảo vệ lợi ích kinh tế của mình.",
+      "Vì giai cấp thống trị về kinh tế luôn chiếm tỷ lệ dân số đông đảo nhất xã hội.",
+      "Vì mọi thành viên trong xã hội đều tự nguyện ủy quyền quản lý cho người giàu.",
+      "Vì quyền lực chính trị là một bộ phận kỹ thuật nằm bên trong công cụ lao động."
+    ],
+    "answer": 0,
+    "explanation": "Do nắm giữ tư liệu sản xuất chủ yếu (quyền lực kinh tế), giai cấp thống trị thiết lập bộ máy nhà nước và pháp luật để duy trì, bảo vệ địa vị và lợi ích của mình."
+  },
+  {
+    "id": 17,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Điểm mới căn bản trong học thuyết của C. Mác về giai cấp so với các nhà sử học tư sản trước đó là gì?",
+    "options": [
+      "Là người đầu tiên phát hiện ra sự tồn tại của các giai cấp trong xã hội.",
+      "Chứng minh sự tồn tại của giai cấp gắn với giai đoạn lịch sử nhất định và tất yếu dẫn tới chuyên chính vô sản, tiến tới xã hội không giai cấp.",
+      "Là người đầu tiên ghi chép lại các cuộc khởi nghĩa nông dân trong lịch sử châu Âu.",
+      "Chứng minh giai cấp bắt nguồn từ sự khác biệt về tài năng và đạo đức cá nhân."
+    ],
+    "answer": 1,
+    "explanation": "Trong thư gửi Vâyđơmayơ (1852), C. Mác nêu rõ công lao mới của mình là chứng minh tính lịch sử của giai cấp, tính tất yếu của chuyên chính vô sản và bước quá độ lên xã hội không giai cấp."
+  },
+  {
+    "id": 18,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Khi phân tích kết cấu xã hội - giai cấp của một xã hội cụ thể, phương pháp luận duy vật lịch sử đòi hỏi điều gì?",
+    "options": [
+      "Chỉ tập trung vào hai giai cấp cơ bản, bỏ qua các tầng lớp trung gian.",
+      "Căn cứ chủ yếu vào mức thu nhập cá nhân để phân định giai cấp.",
+      "Xem xét toàn diện các giai cấp cơ bản, không cơ bản và tầng lớp trung gian trong sự vận động lịch sử.",
+      "Xem xét kết cấu giai cấp trong trạng thái ổn định, bất biến qua các thời kỳ."
+    ],
+    "answer": 2,
+    "explanation": "Phân tích kết cấu xã hội - giai cấp phải toàn diện, khách quan, đặt các giai cấp cơ bản, không cơ bản và tầng lớp trung gian trong mối liên hệ và sự vận động lịch sử cụ thể."
+  },
+  {
+    "id": 19,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Thuyết phân tầng xã hội của một số nhà xã hội học tư sản hiện đại có hạn chế cơ bản nào?",
+    "options": [
+      "Quá nhấn mạnh vai trò của đấu tranh giai cấp trong sự phát triển xã hội.",
+      "Tuyệt đối hóa vai trò của quan hệ sở hữu đối với tư liệu sản xuất.",
+      "Chỉ nghiên cứu các xã hội cổ đại mà bỏ qua xã hội công nghiệp hiện đại.",
+      "Chỉ dựa vào tiêu chí thu nhập, nghề nghiệp, học vấn nhằm xóa nhòa bản chất đối kháng giai cấp."
+    ],
+    "answer": 3,
+    "explanation": "Thuyết phân tầng xã hội tư sản tách rời quan hệ sở hữu tư liệu sản xuất, chỉ dùng các dấu hiệu bề ngoài như thu nhập, nghề nghiệp, uy tín nhằm che giấu bản chất bóc lột và đối kháng giai cấp."
+  },
+  {
+    "id": 20,
+    "topic": "Chuyên đề 1: Giai cấp — Định nghĩa, đặc trưng, nguồn gốc và kết cấu",
+    "question": "Quan hệ nào trong ba mặt của quan hệ sản xuất quy định trực tiếp địa vị kinh tế - xã hội của các giai cấp?",
+    "options": [
+      "Quan hệ sở hữu đối với tư liệu sản xuất.",
+      "Quan hệ trong tổ chức và quản lý sản xuất.",
+      "Quan hệ trong phân phối sản phẩm lao động.",
+      "Quan hệ trao đổi hàng hóa trên thị trường."
+    ],
+    "answer": 0,
+    "explanation": "Quan hệ sở hữu đối với tư liệu sản xuất quyết định địa vị của mỗi tập đoàn người là chủ sở hữu thống trị hay người lao động làm thuê bị trị."
+  },
+  {
+    "id": 21,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Tính tất yếu của đấu tranh giai cấp trong xã hội có giai cấp bắt nguồn trực tiếp từ đâu?",
+    "options": [
+      "Sự khác biệt về trình độ văn hóa và tín ngưỡng giữa các tầng lớp.",
+      "Sự đối lập về lợi ích căn bản không thể điều hòa được giữa các giai cấp.",
+      "Sự tuyên truyền, kích động của các nhà tư tưởng đối lập.",
+      "Sự mâu thuẫn giữa các thế hệ trong quá trình chuyển giao quyền lực."
+    ],
+    "answer": 1,
+    "explanation": "Đấu tranh giai cấp là tất yếu khách quan bắt nguồn trực tiếp từ sự đối lập không thể điều hòa về lợi ích kinh tế căn bản giữa giai cấp bị bóc lột và giai cấp bóc lột."
+  },
+  {
+    "id": 22,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Thực chất của đấu tranh giai cấp trong xã hội có đối kháng giai cấp là gì?",
+    "options": [
+      "Cuộc cạnh tranh kinh tế giữa các tập đoàn sở hữu tư liệu sản xuất.",
+      "Cuộc tranh luận lý luận giữa các hệ tư tưởng triết học khác nhau.",
+      "Cuộc đấu tranh của quần chúng bị áp bức, bóc lột chống lại giai cấp áp bức, bóc lột nhằm lật đổ ách thống trị của chúng.",
+      "Cuộc cải cách hành chính nhằm điều chỉnh mức phân phối thu nhập xã hội."
+    ],
+    "answer": 2,
+    "explanation": "Theo V.I. Lênin, thực chất của đấu tranh giai cấp là cuộc đấu tranh của quần chúng bị tước hết quyền, bị áp bức và lao động chống lại bọn có đặc quyền, bọn áp bức và ăn bám nhằm lật đổ ách thống trị."
+  },
+  {
+    "id": 23,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Trong xã hội có giai cấp đối kháng, đấu tranh giai cấp giữ vai trò như thế nào đối với tiến trình lịch sử?",
+    "options": [
+      "Là nguyên nhân sâu xa duy nhất của mọi biến đổi kinh tế - xã hội.",
+      "Là nhân tố kìm hãm sự phát triển của khoa học và lực lượng sản xuất.",
+      "Là hiện tượng chính trị ngẫu nhiên, không tác động đến cơ sở hạ tầng.",
+      "Là động lực trực tiếp, quan trọng thúc đẩy sự phát triển của lịch sử."
+    ],
+    "answer": 3,
+    "explanation": "Trong xã hội có đối kháng giai cấp, đấu tranh giai cấp là một trong những động lực trực tiếp và quan trọng thúc đẩy giải quyết mâu thuẫn LLSX - QHSX, đưa lịch sử tiến lên."
+  },
+  {
+    "id": 24,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Đỉnh cao của đấu tranh giai cấp dẫn đến sự thay thế hình thái kinh tế - xã hội cũ bằng hình thái mới cao hơn là gì?",
+    "options": [
+      "Cách mạng xã hội.",
+      "Cải cách xã hội.",
+      "Tiến hóa xã hội.",
+      "Đảo chính chính trị."
+    ],
+    "answer": 0,
+    "explanation": "Cách mạng xã hội là đỉnh cao của đấu tranh giai cấp, xóa bỏ quan hệ sản xuất cũ lỗi thời cùng KTTT của nó để xác lập hình thái kinh tế - xã hội mới tiến bộ hơn."
+  },
+  {
+    "id": 25,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Cuộc đấu tranh giai cấp nào được chủ nghĩa Mác - Lênin xác định là cuộc đấu tranh giai cấp cuối cùng trong lịch sử?",
+    "options": [
+      "Cuộc đấu tranh của giai cấp nông dân chống giai cấp địa chủ.",
+      "Cuộc đấu tranh của giai cấp vô sản chống giai cấp tư sản.",
+      "Cuộc đấu tranh của giai cấp tư sản chống chế độ phong kiến.",
+      "Cuộc đấu tranh của giai cấp nô lệ chống giai cấp chủ nô."
+    ],
+    "answer": 1,
+    "explanation": "Đấu tranh của giai cấp vô sản chống giai cấp tư sản là cuộc đấu tranh giai cấp cuối cùng vì mục tiêu của nó là xóa bỏ triệt để chế độ tư hữu và mọi giai cấp nói chung."
+  },
+  {
+    "id": 26,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Khi chưa giành được chính quyền, cuộc đấu tranh giai cấp của giai cấp vô sản diễn ra dưới ba hình thức cơ bản nào?",
+    "options": [
+      "Đấu tranh vũ trang, đấu tranh ngoại giao và đấu tranh nghị trường.",
+      "Đấu tranh tự phát, đấu tranh tự giác và đấu tranh cải lương.",
+      "Đấu tranh kinh tế, đấu tranh chính trị và đấu tranh tư tưởng.",
+      "Đấu tranh văn hóa, đấu tranh pháp lý và đấu tranh tôn giáo."
+    ],
+    "answer": 2,
+    "explanation": "Khi chưa có chính quyền, đấu tranh giai cấp của giai cấp vô sản diễn ra dưới ba hình thức cơ bản gắn kết nhau: đấu tranh kinh tế, đấu tranh chính trị và đấu tranh tư tưởng."
+  },
+  {
+    "id": 27,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Trong ba hình thức đấu tranh cơ bản của giai cấp vô sản khi chưa có chính quyền, hình thức nào giữ vai trò quyết định nhất?",
+    "options": [
+      "Đấu tranh kinh tế.",
+      "Đấu tranh tư tưởng.",
+      "Đấu tranh nghị trường.",
+      "Đấu tranh chính trị."
+    ],
+    "answer": 3,
+    "explanation": "Đấu tranh chính trị là hình thức cao nhất và giữ vai trò quyết định nhất vì nó nhằm đánh đổ ách thống trị của giai cấp tư sản, giành chính quyền về tay giai cấp vô sản."
+  },
+  {
+    "id": 28,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Mục tiêu trực tiếp của hình thức đấu tranh kinh tế của giai cấp vô sản dưới chế độ tư bản là gì?",
+    "options": [
+      "Bảo vệ những lợi ích thiết thực hằng ngày như tăng lương, giảm giờ làm, cải thiện điều kiện lao động.",
+      "Lật đổ ngay lập tức nhà nước tư sản và thiết lập chuyên chính vô sản.",
+      "Xóa bỏ hoàn toàn hệ tư tưởng tư sản trong đời sống tinh thần xã hội.",
+      "Thành lập các tổ chức vũ trang cách mạng của giai cấp công nhân."
+    ],
+    "answer": 0,
+    "explanation": "Đấu tranh kinh tế trực tiếp bảo vệ lợi ích hằng ngày của công nhân (tăng lương, ngày làm 8 giờ, cải thiện điều kiện làm việc), qua đó tập hợp và giác ngộ lực lượng."
+  },
+  {
+    "id": 29,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Hạn chế căn bản nếu giai cấp công nhân chỉ dừng lại ở đấu tranh kinh tế mà không tiến lên đấu tranh chính trị là gì?",
+    "options": [
+      "Làm suy giảm ngay lập tức năng suất lao động của toàn xã hội.",
+      "Không thể xóa bỏ chế độ bóc lột tư bản chủ nghĩa và dễ rơi vào chủ nghĩa cải lương.",
+      "Khiến giai cấp tư sản tự nguyện nhượng lại quyền sở hữu tư liệu sản xuất.",
+      "Làm mất đi hoàn toàn vai trò của tổ chức công đoàn trong nhà máy."
+    ],
+    "answer": 1,
+    "explanation": "Đấu tranh kinh tế đơn thuần không đụng chạm tới quyền sở hữu tư bản và bộ máy nhà nước tư sản, nên không thể xóa bỏ chế độ bóc lột và dễ dẫn tới chủ nghĩa cải lương."
+  },
+  {
+    "id": 30,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Nhiệm vụ trọng tâm của đấu tranh tư tưởng của giai cấp vô sản khi chưa có chính quyền là gì?",
+    "options": [
+      "Thương lượng với giới chủ tư bản để cải thiện tiền lương và phúc lợi.",
+      "Tổ chức tổng bãi công nhằm làm tê liệt hệ thống giao thông vận tải.",
+      "Đập tan hệ tư tưởng tư sản và vũ trang hệ tư tưởng Mác - Lênin cho quần chúng.",
+      "Trực tiếp xây dựng bộ máy hành chính quản lý kinh tế nhà nước."
+    ],
+    "answer": 2,
+    "explanation": "Đấu tranh tư tưởng có nhiệm vụ phê phán, đập tan hệ tư tưởng tư sản và truyền bá chủ nghĩa Mác - Lênin để giác ngộ, vũ trang lý luận cách mạng cho giai cấp công nhân và nhân dân."
+  },
+  {
+    "id": 31,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Vì sao trong thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội, đấu tranh giai cấp vẫn là một tất yếu khách quan?",
+    "options": [
+      "Vì giai cấp vô sản vẫn chưa giành được chính quyền nhà nước.",
+      "Vì toàn bộ tư liệu sản xuất chủ yếu vẫn nằm trong tay giai cấp tư sản.",
+      "Vì chủ nghĩa xã hội không chủ trương phát triển lực lượng sản xuất hiện đại.",
+      "Vì các thế lực thù địch vẫn chống phá và cơ sở kinh tế nảy sinh bóc lột vẫn còn tồn tại."
+    ],
+    "answer": 3,
+    "explanation": "Trong thời kỳ quá độ, các giai cấp bóc lột bị đánh đổ vẫn tìm cách chống phá, nền sản xuất nhỏ và nhiều thành phần kinh tế vẫn còn cơ sở nảy sinh bóc lột, cùng tàn dư tư tưởng cũ chưa mất ngay."
+  },
+  {
+    "id": 32,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Điểm khác biệt căn bản về điều kiện của đấu tranh giai cấp trong thời kỳ quá độ lên CNXH so với thời kỳ trước đó là gì?",
+    "options": [
+      "Giai cấp vô sản từ địa vị bị trị đã trở thành giai cấp lãnh đạo, nắm chính quyền nhà nước.",
+      "Đấu tranh giai cấp chỉ còn diễn ra duy nhất dưới hình thức bạo lực vũ trang.",
+      "Không còn sự tồn tại của liên minh giữa giai cấp công nhân với giai cấp nông dân.",
+      "Giai cấp tư sản vẫn giữ vai trò chi phối tuyệt đối đối với kiến trúc thượng tầng."
+    ],
+    "answer": 0,
+    "explanation": "Trong thời kỳ quá độ, tương quan lực lượng thay đổi căn bản: giai cấp vô sản đã nắm chính quyền nhà nước và trở thành giai cấp lãnh đạo xã hội."
+  },
+  {
+    "id": 33,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Theo V.I. Lênin, hai nhiệm vụ chiến lược cơ bản của đấu tranh giai cấp trong thời kỳ quá độ lên CNXH là gì?",
+    "options": [
+      "Xóa bỏ ngay mọi thành phần kinh tế tư nhân và đóng cửa nền kinh tế quốc dân.",
+      "Bảo vệ vững chắc thành quả cách mạng và cải tạo xã hội cũ, xây dựng xã hội mới toàn diện.",
+      "Chỉ tập trung trấn áp bằng bạo lực hành chính, tạm dừng phát triển kinh tế.",
+      "Chờ đợi cách mạng vô sản thắng lợi đồng loạt ở tất cả các nước tư bản phát triển."
+    ],
+    "answer": 1,
+    "explanation": "Hai nhiệm vụ chiến lược trong thời kỳ quá độ là bảo vệ vững chắc thành quả cách mạng trước sự chống phá và cải tạo xã hội cũ, xây dựng thành công xã hội mới (trong đó xây dựng là cơ bản, lâu dài)."
+  },
+  {
+    "id": 34,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Hình thức của đấu tranh giai cấp trong thời kỳ quá độ lên chủ nghĩa xã hội có đặc điểm nào sau đây?",
+    "options": [
+      "Chỉ sử dụng biện pháp hành chính và bạo lực cách mạng.",
+      "Chỉ sử dụng biện pháp tuyên truyền, giáo dục thuyết phục.",
+      "Đa dạng, kết hợp cả bạo lực và hòa bình, hành chính và giáo dục, kinh tế và tư tưởng.",
+      "Chỉ diễn ra trong lĩnh vực đối ngoại, không diễn ra trong đời sống nội địa."
+    ],
+    "answer": 2,
+    "explanation": "Do tính chất phức tạp của thời kỳ quá độ, đấu tranh giai cấp diễn ra với nhiều hình thức đa dạng: có đổ máu và không đổ máu, bằng bạo lực và hòa bình, kinh tế, hành chính và giáo dục."
+  },
+  {
+    "id": 35,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Đấu tranh giai cấp trong thời kỳ quá độ lên CNXH ở Việt Nam hiện nay diễn ra trong điều kiện đặc thù nào?",
+    "options": [
+      "Quá độ từ một nước tư bản phát triển cao sang chủ nghĩa xã hội.",
+      "Nền kinh tế kế hoạch hóa tập trung bao cấp khép kín, đơn thành phần.",
+      "Xã hội đã hoàn toàn xóa bỏ xong mọi giai cấp và tầng lớp xã hội.",
+      "Quá độ bỏ qua chế độ TBCN, phát triển kinh tế thị trường định hướng XHCN và hội nhập quốc tế."
+    ],
+    "answer": 3,
+    "explanation": "Ở Việt Nam, đấu tranh giai cấp hiện nay diễn ra trong điều kiện quá độ bỏ qua chế độ TBCN, phát triển kinh tế thị trường định hướng XHCN và mở cửa hội nhập quốc tế sâu rộng."
+  },
+  {
+    "id": 36,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Nội dung nào sau đây KHÔNG thuộc nội dung chủ yếu của đấu tranh giai cấp ở Việt Nam hiện nay?",
+    "options": [
+      "Tịch thu toàn bộ tài sản của kinh tế tư nhân và xóa bỏ kinh tế thị trường ngay lập tức.",
+      "Thực hiện thắng lợi công nghiệp hóa, hiện đại hóa, khắc phục tình trạng nước nghèo, kém phát triển.",
+      "Thực hiện công bằng xã hội, chống áp bức, bất công, ngăn chặn tư tưởng và hành động tiêu cực.",
+      "Làm thất bại mọi âm mưu chống phá của các thế lực thù địch, bảo vệ độc lập dân tộc và CNXH."
+    ],
+    "answer": 0,
+    "explanation": "Đảng ta chủ trương phát triển nền kinh tế nhiều thành phần trong đó kinh tế tư nhân là một động lực quan trọng, không tịch thu hay xóa bỏ kinh tế thị trường."
+  },
+  {
+    "id": 37,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Động lực chủ yếu để phát triển đất nước trong điều kiện hiện nay ở Việt Nam được Đảng ta xác định là gì?",
+    "options": [
+      "Đẩy mạnh xung đột lợi ích giữa các thành phần kinh tế trong nước.",
+      "Đại đoàn kết toàn dân tộc trên nền tảng liên minh công - nông - trí thức dưới sự lãnh đạo của Đảng.",
+      "Chỉ dựa vào nguồn vốn đầu tư trực tiếp và công nghệ từ nước ngoài.",
+      "Đề cao tuyệt đối vai trò của kinh tế tư nhân trên lợi ích cộng đồng."
+    ],
+    "answer": 1,
+    "explanation": "Đảng ta xác định động lực chủ yếu để phát triển đất nước là đại đoàn kết toàn dân tộc trên cơ sở liên minh giữa giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức do Đảng lãnh đạo."
+  },
+  {
+    "id": 38,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Trong đấu tranh giai cấp, liên minh giai cấp được hiểu đúng là gì?",
+    "options": [
+      "Sự hợp nhất vĩnh viễn làm mất đi mọi khác biệt giữa các giai cấp.",
+      "Sự thỏa hiệp vô nguyên tắc với giai cấp thống trị phản động.",
+      "Sự liên kết giữa các giai cấp, tầng lớp có lợi ích cơ bản thống nhất hoặc mục tiêu chung.",
+      "Sự phân chia quyền lực nhà nước giữa các đảng phái đối lập."
+    ],
+    "answer": 2,
+    "explanation": "Liên minh giai cấp là sự liên kết giữa các giai cấp, tầng lớp có những lợi ích cơ bản thống nhất (hoặc mục tiêu chiến lược, sách lược chung) nhằm tạo sức mạnh tổng hợp trong đấu tranh."
+  },
+  {
+    "id": 39,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Đấu tranh giai cấp có tác dụng như thế nào đối với bản thân các giai cấp cách mạng?",
+    "options": [
+      "Làm suy yếu ý chí chính trị và tính tổ chức của giai cấp cách mạng.",
+      "Không tạo ra bất kỳ thay đổi nào về trình độ nhận thức của giai cấp cách mạng.",
+      "Tất yếu biến giai cấp cách mạng thành giai cấp bóc lột mới sau thắng lợi.",
+      "Rèn luyện, làm trưởng thành về ý thức, tổ chức và năng lực lãnh đạo xã hội."
+    ],
+    "answer": 3,
+    "explanation": "Thông qua thực tiễn đấu tranh giai cấp, các giai cấp cách mạng tự cải tạo mình, trưởng thành về ý thức chính trị, kỷ luật tổ chức và năng lực lãnh đạo xã hội."
+  },
+  {
+    "id": 40,
+    "topic": "Chuyên đề 2: Đấu tranh giai cấp và đấu tranh giai cấp của giai cấp vô sản",
+    "question": "Trong Tuyên ngôn của Đảng Cộng sản, C. Mác và Ph. Ăngghen khẳng định lịch sử các xã hội từ khi có giai cấp đến nay là lịch sử của cái gì?",
+    "options": [
+      "Lịch sử của đấu tranh giai cấp.",
+      "Lịch sử của các cuộc chiến tranh tôn giáo.",
+      "Lịch sử của sự phát triển các trào lưu nghệ thuật.",
+      "Lịch sử của các vĩ nhân và triều đại phong kiến."
+    ],
+    "answer": 0,
+    "explanation": "Mở đầu Chương I Tuyên ngôn của Đảng Cộng sản (1848), C. Mác và Ph. Ăngghen khẳng định: \"Lịch sử tất cả các xã hội tồn tại từ trước đến ngày nay chỉ là lịch sử đấu tranh giai cấp\" (tính từ khi có giai cấp)."
+  },
+  {
+    "id": 41,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Trình tự phát triển từ thấp đến cao của các hình thức cộng đồng người trong lịch sử nhân loại là:",
+    "options": [
+      "Bộ lạc → Thị tộc → Bộ tộc → Dân tộc.",
+      "Thị tộc → Bộ lạc → Bộ tộc → Dân tộc.",
+      "Thị tộc → Bộ tộc → Bộ lạc → Dân tộc.",
+      "Bộ tộc → Thị tộc → Bộ lạc → Dân tộc."
+    ],
+    "answer": 1,
+    "explanation": "Các hình thức cộng đồng người trong lịch sử phát triển tuần tự từ thấp đến cao theo trình tự: Thị tộc → Bộ lạc → Bộ tộc → Dân tộc."
+  },
+  {
+    "id": 42,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Hình thức cộng đồng người đầu tiên trong lịch sử loài người, dựa trên quan hệ huyết thống cùng tổ tiên, là gì?",
+    "options": [
+      "Bộ lạc.",
+      "Bộ tộc.",
+      "Thị tộc.",
+      "Dân tộc."
+    ],
+    "answer": 2,
+    "explanation": "Thị tộc là thiết chế xã hội và hình thức cộng đồng người đầu tiên trong lịch sử, gồm những người có cùng huyết thống, chung tổ tiên, lao động và hưởng thụ chung."
+  },
+  {
+    "id": 43,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Bộ lạc là hình thức cộng đồng người được hình thành trên cơ sở nào?",
+    "options": [
+      "Sự liên kết của nhiều quốc gia phong kiến độc lập.",
+      "Sự phát triển của thị trường tư bản chủ nghĩa thống nhất.",
+      "Sự phân chia hành chính của nhà nước chiếm hữu nô lệ.",
+      "Sự liên kết của nhiều thị tộc có quan hệ huyết thống hoặc hôn nhân."
+    ],
+    "answer": 3,
+    "explanation": "Bộ lạc là tập hợp của nhiều thị tộc có cùng nguồn gốc hoặc liên kết qua quan hệ hôn nhân, sống trên cùng địa bàn và có ngôn ngữ, tập quán chung."
+  },
+  {
+    "id": 44,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Điểm khác biệt cơ bản của bộ tộc so với thị tộc và bộ lạc là gì?",
+    "options": [
+      "Hình thành gắn với xã hội có giai cấp và nhà nước, dựa trên lãnh thổ thay vì huyết thống thuần túy.",
+      "Hoàn toàn dựa trên quan hệ huyết thống cùng một tổ tiên chung.",
+      "Chưa có sự phân chia giai cấp và chưa có bộ máy quyền lực nhà nước.",
+      "Có nền kinh tế thị trường thống nhất ở trình độ công nghiệp hóa cao."
+    ],
+    "answer": 0,
+    "explanation": "Bộ tộc hình thành khi xã hội có giai cấp và nhà nước xuất hiện (chiếm hữu nô lệ, phong kiến), các thành viên gắn kết theo địa vực lãnh thổ thay vì huyết thống thuần túy."
+  },
+  {
+    "id": 45,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Trong 5 đặc trưng cơ bản của dân tộc hiện đại, đặc trưng nào giữ vai trò quan trọng nhất tạo nên sự gắn kết bền vững?",
+    "options": [
+      "Cộng đồng thống nhất về nguồn gốc huyết thống.",
+      "Cộng đồng thống nhất về kinh tế.",
+      "Cộng đồng thống nhất về tín ngưỡng tôn giáo.",
+      "Cộng đồng thống nhất về điều kiện khí hậu."
+    ],
+    "answer": 1,
+    "explanation": "Cộng đồng thống nhất về kinh tế (mối liên hệ kinh tế chặt chẽ, thị trường thống nhất) là cơ sở vật chất bền vững nhất gắn kết các thành viên trong một dân tộc."
+  },
+  {
+    "id": 46,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Theo Giáo trình Triết học Mác - Lênin (2021), cộng đồng dân tộc có bao nhiêu đặc trưng cơ bản?",
+    "options": [
+      "3 đặc trưng.",
+      "4 đặc trưng.",
+      "5 đặc trưng.",
+      "6 đặc trưng."
+    ],
+    "answer": 2,
+    "explanation": "Giáo trình Triết học Mác - Lênin (2021) nêu 5 đặc trưng cơ bản của dân tộc: cộng đồng ổn định trên một lãnh thổ; thống nhất về ngôn ngữ; thống nhất về kinh tế; bền vững về văn hóa, tâm lý, tính cách; có một nhà nước và pháp luật thống nhất."
+  },
+  {
+    "id": 47,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Yếu tố nào sau đây KHÔNG phải là một trong 5 đặc trưng cơ bản của dân tộc theo chủ nghĩa Mác - Lênin?",
+    "options": [
+      "Có một lãnh thổ thống nhất.",
+      "Có một ngôn ngữ thống nhất và một nền kinh tế thống nhất.",
+      "Có một nền văn hóa, tâm lý, tính cách và nhà nước, pháp luật thống nhất.",
+      "Có cùng một tôn giáo duy nhất và nguồn gốc huyết thống thuần nhất."
+    ],
+    "answer": 3,
+    "explanation": "Một dân tộc có thể gồm nhiều tộc người (nhiều nguồn gốc huyết thống) và nhiều tôn giáo khác nhau; tôn giáo duy nhất hay huyết thống thuần nhất không phải đặc trưng của dân tộc."
+  },
+  {
+    "id": 48,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Đặc trưng nào tạo nên bản sắc riêng biệt và sức sống trường tồn của mỗi dân tộc?",
+    "options": [
+      "Cộng đồng bền vững về văn hóa và tâm lý, tính cách.",
+      "Quy mô diện tích lãnh thổ và biên giới rộng lớn.",
+      "Số lượng dân số và mật độ dân cư đông đảo.",
+      "Trình độ khai thác tài nguyên khoáng sản tự nhiên."
+    ],
+    "answer": 0,
+    "explanation": "Văn hóa và tâm lý, tính cách dân tộc là yếu tố đặc sắc tạo nên bản sắc riêng giúp phân biệt dân tộc này với dân tộc khác và tạo sức sống trường tồn."
+  },
+  {
+    "id": 49,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Ở châu Âu, sự hình thành các dân tộc gắn liền trực tiếp với quá trình lịch sử nào?",
+    "options": [
+      "Sự ra đời của chế độ chiếm hữu nô lệ cổ đại.",
+      "Sự phát triển của chủ nghĩa tư bản, xóa bỏ cát cứ phong kiến và lập thị trường thống nhất.",
+      "Sự bành trướng của các đế quốc phong kiến phân quyền.",
+      "Sự tan rã của chế độ cộng sản nguyên thủy."
+    ],
+    "answer": 1,
+    "explanation": "Ở châu Âu, các dân tộc hình thành gắn liền với sự ra đời và phát triển của chủ nghĩa tư bản, xóa bỏ tình trạng cát cứ phong kiến và thiết lập thị trường dân tộc thống nhất."
+  },
+  {
+    "id": 50,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Đặc thù nổi bật trong quá trình hình thành dân tộc Việt Nam so với các dân tộc ở châu Âu là gì?",
+    "options": [
+      "Chỉ hình thành sau khi chủ nghĩa tư bản phát triển mạnh ở trong nước.",
+      "Hình thành hoàn toàn nhờ quá trình giao lưu văn hóa với phương Tây.",
+      "Hình thành rất sớm, trước chủ nghĩa tư bản, gắn với trị thủy nông nghiệp và chống ngoại xâm.",
+      "Không trải qua giai đoạn bộ lạc và bộ tộc trong lịch sử cổ đại."
+    ],
+    "answer": 2,
+    "explanation": "Dân tộc Việt Nam hình thành rất sớm (trước CNTB) do yêu cầu khách quan của công cuộc trị thủy phát triển nông nghiệp lúa nước và đoàn kết đấu tranh chống giặc ngoại xâm."
+  },
+  {
+    "id": 51,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Nhân tố chính trị - pháp lý đảm bảo tính thống nhất và chủ quyền của một quốc gia - dân tộc là gì?",
+    "options": [
+      "Hệ thống các phong tục, tập quán và hương ước địa phương.",
+      "Hệ thống các tổ chức tôn giáo và tín ngưỡng dân gian.",
+      "Các hiệp hội nghề nghiệp và tổ chức kinh tế tự phát.",
+      "Một nhà nước và hệ thống pháp luật thống nhất."
+    ],
+    "answer": 3,
+    "explanation": "Một nhà nước và hệ thống pháp luật thống nhất là đặc trưng chính trị - pháp lý quan trọng bảo đảm chủ quyền quốc gia và sự thống nhất của cộng đồng dân tộc."
+  },
+  {
+    "id": 52,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Lãnh thổ của một dân tộc theo quan điểm triết học Mác - Lênin bao gồm phạm vi nào?",
+    "options": [
+      "Toàn bộ vùng đất, vùng biển, hải đảo và vùng trời thuộc chủ quyền quốc gia.",
+      "Chỉ bao gồm phần đất liền nơi cộng đồng dân cư tập trung sinh sống.",
+      "Chỉ bao gồm các khu vực đô thị và trung tâm kinh tế - chính trị.",
+      "Những vùng đất có thể thay đổi tùy tiện không cần ranh giới pháp lý."
+    ],
+    "answer": 0,
+    "explanation": "Lãnh thổ dân tộc là không gian sinh tồn thiêng liêng bao gồm toàn bộ vùng đất, vùng biển, hải đảo, lòng đất và vùng trời thuộc chủ quyền quốc gia."
+  },
+  {
+    "id": 53,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Trong một quốc gia đa tộc người, tính thống nhất về ngôn ngữ của dân tộc được thể hiện như thế nào?",
+    "options": [
+      "Xóa bỏ hoàn toàn tiếng nói, chữ viết của các tộc người thiểu số.",
+      "Có một ngôn ngữ chung của quốc gia đồng thời tôn trọng, bảo tồn ngôn ngữ các tộc người.",
+      "Mỗi địa phương sử dụng ngôn ngữ riêng, không cần ngôn ngữ giao tiếp chung.",
+      "Chỉ sử dụng ngoại ngữ trong hệ thống văn bản hành chính nhà nước."
+    ],
+    "answer": 1,
+    "explanation": "Quốc gia đa tộc người có một ngôn ngữ phổ thông chung để giao tiếp, quản lý thống nhất, đồng thời tôn trọng, bảo tồn và phát triển tiếng nói, chữ viết của các tộc người anh em."
+  },
+  {
+    "id": 54,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Nhân tố nào xét đến cùng quyết định sự chuyển biến từ hình thức cộng đồng người thấp lên cao trong lịch sử?",
+    "options": [
+      "Sự thay đổi của điều kiện khí hậu và hoàn cảnh địa lý.",
+      "Ý chí chủ quan của các thủ lĩnh bộ lạc và vua chúa.",
+      "Sự phát triển của phương thức sản xuất vật chất.",
+      "Sự gia tăng quy mô của các lễ hội tôn giáo."
+    ],
+    "answer": 2,
+    "explanation": "Sự phát triển của lực lượng sản xuất và phương thức sản xuất vật chất là nguyên nhân sâu xa quyết định sự phát triển các hình thức cộng đồng người từ thị tộc đến dân tộc."
+  },
+  {
+    "id": 55,
+    "topic": "Chuyên đề 3: Dân tộc và các hình thức cộng đồng người trong lịch sử",
+    "question": "Khái niệm \"dân tộc\" trong Giáo trình Triết học Mác - Lênin (Chương 3) được tiếp cận chủ yếu theo nghĩa nào?",
+    "options": [
+      "Nghĩa hẹp — chỉ một tộc người cụ thể trong một quốc gia.",
+      "Nghĩa sinh học — chỉ một chủng tộc có chung đặc điểm di truyền.",
+      "Nghĩa tôn giáo — chỉ cộng đồng những người cùng chung đức tin.",
+      "Nghĩa rộng — chỉ cộng đồng quốc gia - dân tộc thống nhất về lãnh thổ, kinh tế, văn hóa, nhà nước."
+    ],
+    "answer": 3,
+    "explanation": "Trong Chương 3 Triết học Mác - Lênin, dân tộc được xem xét chủ yếu theo nghĩa rộng là một cộng đồng quốc gia - dân tộc ổn định, hình thức cộng đồng người phổ biến hiện nay."
+  },
+  {
+    "id": 56,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Trong mối quan hệ biện chứng giữa giai cấp và dân tộc, yếu tố nào quyết định khuynh hướng phát triển và tính chất của dân tộc?",
+    "options": [
+      "Quan hệ giai cấp.",
+      "Điều kiện địa lý của dân tộc.",
+      "Truyền thống tâm lý của dân tộc.",
+      "Quy mô dân số của dân tộc."
+    ],
+    "answer": 0,
+    "explanation": "Quan hệ giai cấp giữ vai trò quyết định đối với dân tộc: giai cấp nào đại diện phương thức sản xuất thống trị sẽ lãnh đạo dân tộc và quy định tính chất, xu hướng phát triển của dân tộc đó."
+  },
+  {
+    "id": 57,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Theo chủ nghĩa Mác - Lênin, nguyên nhân căn bản của tình trạng áp bức dân tộc là gì?",
+    "options": [
+      "Sự khác biệt về ngôn ngữ và văn hóa giữa các dân tộc.",
+      "Chế độ áp bức, bóc lột giai cấp dựa trên sở hữu tư nhân về TLSX.",
+      "Sự chênh lệch về diện tích lãnh thổ giữa các quốc gia.",
+      "Sự khác biệt về điều kiện tự nhiên giữa các châu lục."
+    ],
+    "answer": 1,
+    "explanation": "Áp bức giai cấp là nguồn gốc sâu xa của áp bức dân tộc; muốn xóa bỏ triệt để tình trạng dân tộc này áp bức dân tộc khác thì phải xóa bỏ chế độ người bóc lột người."
+  },
+  {
+    "id": 58,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Trong mỗi thời đại lịch sử, giai cấp nào sẽ trở thành lực lượng lãnh đạo dân tộc?",
+    "options": [
+      "Giai cấp có số lượng thành viên đông đảo nhất xã hội.",
+      "Giai cấp có truyền thống lịch sử lâu đời nhất.",
+      "Giai cấp đại diện cho phương thức sản xuất mới, tiến bộ của thời đại.",
+      "Giai cấp nắm giữ quyền lực tôn giáo lớn nhất quốc gia."
+    ],
+    "answer": 2,
+    "explanation": "Giai cấp đại diện cho phương thức sản xuất mới, tiến bộ và có lợi ích phù hợp với lợi ích chung của dân tộc sẽ trở thành lực lượng lãnh đạo dân tộc trong thời đại đó."
+  },
+  {
+    "id": 59,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Luận điểm nào phản ánh đúng sự tác động trở lại của vấn đề dân tộc đối với vấn đề giai cấp?",
+    "options": [
+      "Vấn đề dân tộc hoàn toàn phụ thuộc thụ động vào vấn đề giai cấp.",
+      "Giải phóng dân tộc tự động đồng nghĩa với việc xóa bỏ hoàn toàn giai cấp.",
+      "Sự hình thành dân tộc làm thu hẹp không gian của đấu tranh giai cấp.",
+      "Đấu tranh giải phóng dân tộc là điều kiện, tiền đề cho đấu tranh giải phóng giai cấp."
+    ],
+    "answer": 3,
+    "explanation": "Vấn đề dân tộc tác động mạnh mẽ trở lại vấn đề giai cấp: ở các nước thuộc địa, đấu tranh giải phóng dân tộc tạo điều kiện, tiền đề tiên quyết để tiến lên giải phóng giai cấp."
+  },
+  {
+    "id": 60,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Theo Tuyên ngôn của Đảng Cộng sản, để hoàn thành sứ mệnh lịch sử của mình, giai cấp vô sản trước hết phải làm gì?",
+    "options": [
+      "Tự xây dựng mình thành giai cấp dân tộc, giành chính quyền và lãnh đạo dân tộc.",
+      "Xóa bỏ ngay biên giới quốc gia trước khi giành chính quyền.",
+      "Đứng ngoài mọi phong trào đấu tranh giải phóng dân tộc.",
+      "Liên minh vô điều kiện với giai cấp tư sản thống trị."
+    ],
+    "answer": 0,
+    "explanation": "C. Mác và Ph. Ăngghen chỉ rõ giai cấp vô sản mỗi nước trước hết phải giành lấy chính quyền, tự vươn lên thành giai cấp dân tộc và tự mình trở thành dân tộc."
+  },
+  {
+    "id": 61,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Khái niệm \"nhân loại\" trong triết học Mác - Lênin dùng để chỉ cộng đồng nào?",
+    "options": [
+      "Tập hợp các quốc gia phát triển nhất về kinh tế trên thế giới.",
+      "Toàn thể cộng đồng người sống trên Trái Đất, thống nhất trên cơ sở bản chất xã hội.",
+      "Cộng đồng những người thuộc cùng một giai cấp thống trị.",
+      "Tập hợp các tổ chức liên chính phủ trên phạm vi toàn cầu."
+    ],
+    "answer": 1,
+    "explanation": "Nhân loại là khái niệm chỉ toàn thể cộng đồng người sống trên Trái Đất không phân biệt chủng tộc, tôn giáo, giai cấp hay dân tộc, gắn kết trên cơ sở bản chất xã hội của con người."
+  },
+  {
+    "id": 62,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Cơ sở khách quan tạo nên sự thống nhất của toàn nhân loại là gì?",
+    "options": [
+      "Sự giống nhau tuyệt đối về chế độ chính trị ở mọi quốc gia.",
+      "Sự thống nhất về một ngôn ngữ và một tôn giáo duy nhất.",
+      "Bản chất xã hội của con người và nhu cầu hợp tác giải quyết các vấn đề chung toàn cầu.",
+      "Ý chí áp đặt của các cường quốc kinh tế lớn nhất."
+    ],
+    "answer": 2,
+    "explanation": "Sự thống nhất của nhân loại dựa trên bản chất xã hội chung của con người, sự phát triển của giao lưu quốc tế và yêu cầu hợp tác giải quyết các vấn đề chung toàn cầu."
+  },
+  {
+    "id": 63,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Trong xã hội có đối kháng giai cấp, mối quan hệ giữa lợi ích giai cấp, dân tộc và nhân loại có đặc điểm gì?",
+    "options": [
+      "Luôn luôn thống nhất tuyệt đối, không bao giờ nảy sinh mâu thuẫn.",
+      "Luôn luôn đối lập hoàn toàn, không thể kết hợp hài hòa với nhau.",
+      "Tồn tại hoàn toàn biệt lập, không tác động hay ảnh hưởng lẫn nhau.",
+      "Vừa thống nhất vừa có thể mâu thuẫn tùy thuộc vào bản chất giai cấp cầm quyền."
+    ],
+    "answer": 3,
+    "explanation": "Lợi ích giai cấp, dân tộc và nhân loại có quan hệ biện chứng phức tạp: thống nhất khi giai cấp cầm quyền tiến bộ, nhưng mâu thuẫn gay gắt khi giai cấp thống trị phản động, ích kỷ."
+  },
+  {
+    "id": 64,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Lợi ích của giai cấp nào về căn bản thống nhất với lợi ích chân chính của dân tộc và lợi ích tiến bộ của nhân loại?",
+    "options": [
+      "Giai cấp vô sản (giai cấp công nhân).",
+      "Giai cấp chủ nô.",
+      "Giai cấp địa chủ phong kiến.",
+      "Giai cấp tư sản độc quyền."
+    ],
+    "answer": 0,
+    "explanation": "Vì giai cấp công nhân đại diện cho phương thức sản xuất hiện đại và không có lợi ích bóc lột riêng, nên lợi ích căn bản của nó thống nhất với lợi ích dân tộc và nhân loại tiến bộ."
+  },
+  {
+    "id": 65,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Sự phát triển của nền văn minh nhân loại tác động như thế nào đến cuộc đấu tranh giải phóng giai cấp và dân tộc?",
+    "options": [
+      "Làm mất đi hoàn toàn tính cần thiết của đấu tranh giải phóng dân tộc.",
+      "Tạo ra những điều kiện, tiền đề vật chất và tinh thần thuận lợi cho đấu tranh giải phóng.",
+      "Kìm hãm sự phát triển kinh tế của các dân tộc đang phát triển.",
+      "Không có bất kỳ mối liên hệ nào với vấn đề giai cấp và dân tộc."
+    ],
+    "answer": 1,
+    "explanation": "Thành tựu khoa học, kinh tế, văn hóa và sự tiến bộ của nhân loại tạo ra những tiền đề vật chất và tinh thần quan trọng hỗ trợ sự nghiệp giải phóng giai cấp và dân tộc."
+  },
+  {
+    "id": 66,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Quan điểm sai lầm nào tuyệt đối hóa lợi ích dân tộc hẹp hòi, xâm phạm lợi ích của các dân tộc khác và nhân loại?",
+    "options": [
+      "Chủ nghĩa quốc tế vô sản.",
+      "Chủ nghĩa nhân đạo cộng sản.",
+      "Chủ nghĩa dân tộc cực đoan, vị kỷ (sô vanh).",
+      "Tinh thần yêu nước chân chính."
+    ],
+    "answer": 2,
+    "explanation": "Chủ nghĩa dân tộc cực đoan, vị kỷ (chủ nghĩa sô vanh) đặt lợi ích hẹp hòi của dân tộc mình lên trên, chà đạp lợi ích các dân tộc khác và đi ngược lợi ích chung của nhân loại."
+  },
+  {
+    "id": 67,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Chủ tịch Hồ Chí Minh đã vận dụng sáng tạo mối quan hệ giữa giai cấp và dân tộc vào điều kiện Việt Nam như thế nào?",
+    "options": [
+      "Tách rời hoàn toàn cuộc đấu tranh giải phóng dân tộc khỏi cách mạng vô sản.",
+      "Chờ cách mạng vô sản ở chính quốc thắng lợi rồi mới giải phóng dân tộc.",
+      "Chỉ tập trung đấu tranh kinh tế, không cần giành độc lập dân tộc.",
+      "Đặt nhiệm vụ giải phóng dân tộc lên hàng đầu, gắn độc lập dân tộc với chủ nghĩa xã hội."
+    ],
+    "answer": 3,
+    "explanation": "Ở một nước thuộc địa nửa phong kiến, Hồ Chí Minh sáng tạo đặt nhiệm vụ giải phóng dân tộc lên trên hết, trước hết, gắn chặt độc lập dân tộc với chủ nghĩa xã hội."
+  },
+  {
+    "id": 68,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Trong đường lối đối ngoại và hội nhập quốc tế hiện nay, Đảng ta vận dụng mối quan hệ giai cấp - dân tộc - nhân loại theo phương châm nào?",
+    "options": [
+      "Kết hợp sức mạnh dân tộc với sức mạnh thời đại; bảo đảm lợi ích quốc gia - dân tộc tối cao trên cơ sở luật pháp quốc tế.",
+      "Đóng cửa tự cấp tự túc để bảo vệ tuyệt đối bản sắc văn hóa dân tộc.",
+      "Hy sinh độc lập tự chủ để đổi lấy tăng trưởng kinh tế bằng mọi giá.",
+      "Chỉ thiết lập quan hệ ngoại giao với các nước có cùng chế độ chính trị."
+    ],
+    "answer": 0,
+    "explanation": "Đảng ta kết hợp chặt chẽ sức mạnh dân tộc với sức mạnh thời đại, bảo đảm cao nhất lợi ích quốc gia - dân tộc trên cơ sở các nguyên tắc cơ bản của Hiến chương LHQ và luật pháp quốc tế."
+  },
+  {
+    "id": 69,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Khi giải quyết các vấn đề toàn cầu hiện nay (biến đổi khí hậu, dịch bệnh, hòa bình), cần quán triệt quan điểm nào?",
+    "options": [
+      "Mỗi quốc gia tự giải quyết riêng rẽ, không cần hợp tác quốc tế.",
+      "Kết hợp hài hòa lợi ích quốc gia - dân tộc với lợi ích chung của toàn nhân loại.",
+      "Coi đây chỉ là trách nhiệm riêng của các nước đang phát triển.",
+      "Xóa bỏ chủ quyền quốc gia để thành lập một chính phủ toàn cầu duy nhất."
+    ],
+    "answer": 1,
+    "explanation": "Các vấn đề toàn cầu đòi hỏi sự chung tay hợp tác quốc tế trên tinh thần kết hợp hài hòa lợi ích quốc gia - dân tộc với lợi ích chung của toàn nhân loại."
+  },
+  {
+    "id": 70,
+    "topic": "Chuyên đề 4: Mối quan hệ giai cấp — dân tộc — nhân loại",
+    "question": "Nhận định nào sau đây phản ánh đúng nhất triển vọng của mối quan hệ giai cấp, dân tộc và nhân loại?",
+    "options": [
+      "Khi toàn cầu hóa phát triển, bản sắc văn hóa của mọi dân tộc sẽ lập tức biến mất.",
+      "Mâu thuẫn giai cấp và áp bức dân tộc là quy luật vĩnh viễn không thể giải quyết.",
+      "Sự nghiệp giải phóng giai cấp công nhân gắn liền với giải phóng dân tộc và giải phóng toàn nhân loại.",
+      "Lợi ích nhân loại luôn đối lập tuyệt đối với lợi ích của mọi dân tộc độc lập."
+    ],
+    "answer": 2,
+    "explanation": "Theo chủ nghĩa Mác - Lênin, sự nghiệp giải phóng giai cấp công nhân gắn bó hữu cơ với giải phóng các dân tộc bị áp bức và tiến tới giải phóng toàn nhân loại khỏi mọi áp bức, bóc lột."
+  }
+]

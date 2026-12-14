@@ -7,6 +7,7 @@ export const DEFAULT_SETTINGS: AppSettings = {
   darkMode: false,
   autoAdvance: true,
   autoAdvanceDelay: 1800,
+  shuffleOptions: true,
 };
 
 export function createEmptyProgress(): QuizProgress {
@@ -40,6 +41,10 @@ export function loadSettings(): AppSettings {
         parsed.autoAdvanceDelay === 2500
           ? parsed.autoAdvanceDelay
           : DEFAULT_SETTINGS.autoAdvanceDelay,
+      shuffleOptions:
+        typeof parsed.shuffleOptions === 'boolean'
+          ? parsed.shuffleOptions
+          : DEFAULT_SETTINGS.shuffleOptions,
       lastQuiz: parsed.lastQuiz,
     };
   } catch {

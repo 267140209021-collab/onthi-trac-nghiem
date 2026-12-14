@@ -1,267 +1,267 @@
 [
   {
     "id": 1,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Theo quan điểm của chủ nghĩa duy vật lịch sử, quá trình sản xuất xã hội bao gồm ba phương diện cơ bản nào?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Theo chủ nghĩa duy vật lịch sử, quá trình sản xuất xã hội bao gồm ba phương diện cơ bản nào?",
     "options": [
-      "Sản xuất vật chất, sản xuất văn hóa và sản xuất tinh thần.",
+      "Sản xuất vật chất, sản xuất văn hóa và sản xuất tư tưởng.",
       "Sản xuất vật chất, sản xuất tinh thần và sản xuất ra bản thân con người.",
       "Sản xuất công nghiệp, sản xuất nông nghiệp và sản xuất dịch vụ.",
-      "Sản xuất tư liệu tiêu dùng, sản xuất tư liệu sản xuất và sản xuất tri thức."
+      "Sản xuất tư liệu sản xuất, sản xuất tư liệu tiêu dùng và sản xuất tri thức."
     ],
     "answer": 1,
-    "explanation": "Theo Giáo trình Triết học Mác - Lênin, sản xuất xã hội luôn bao gồm ba phương diện không tách rời nhau là: sản xuất vật chất, sản xuất tinh thần và sản xuất ra bản thân con người."
+    "explanation": "Theo Giáo trình Triết học Mác - Lênin, sản xuất xã hội bao gồm ba phương diện gắn bó chặt chẽ không tách rời nhau: sản xuất vật chất, sản xuất tinh thần và sản xuất ra bản thân con người."
   },
   {
     "id": 2,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Trong ba loại hình của sản xuất xã hội, loại hình nào giữ vai trò là cơ sở của sự tồn tại và phát triển xã hội?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Trong ba phương diện của sản xuất xã hội, phương diện nào giữ vai trò là cơ sở của sự tồn tại và phát triển xã hội?",
     "options": [
       "Sản xuất tinh thần.",
       "Sản xuất ra bản thân con người.",
       "Sản xuất vật chất.",
-      "Cả ba loại hình có vai trò ngang nhau."
+      "Cả ba phương diện có vai trò ngang nhau."
     ],
     "answer": 2,
-    "explanation": "Sản xuất vật chất tạo ra của cải vật chất nuôi sống con người và là cơ sở quyết định sự tồn tại, vận động và phát triển của toàn bộ xã hội."
+    "explanation": "Sản xuất vật chất tạo ra của cải duy trì đời sống con người và là nền tảng quyết định sự tồn tại, vận động, phát triển của toàn bộ xã hội."
   },
   {
     "id": 3,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Theo chủ nghĩa duy vật lịch sử, sản xuất vật chất là quá trình con người sử dụng công cụ lao động tác động trực tiếp hoặc gián tiếp vào đối tượng nào để tạo ra của cải xã hội?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Sản xuất vật chất là quá trình con người sử dụng công cụ lao động tác động trực tiếp hoặc gián tiếp vào đối tượng nào để tạo ra của cải xã hội?",
     "options": [
-      "Các quan hệ xã hội hiện tồn.",
-      "Các dạng vật chất của giới tự nhiên.",
-      "Đời sống tinh thần của cộng đồng.",
-      "Các thiết chế chính trị - pháp lý."
+      "Các quan hệ kinh tế - xã hội hiện tồn.",
+      "Đời sống tinh thần của cộng đồng dân cư.",
+      "Các thiết chế chính trị và pháp luật hiện hành.",
+      "Các dạng vật chất của giới tự nhiên."
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Sản xuất vật chất là quá trình con người sử dụng công cụ lao động tác động trực tiếp hoặc gián tiếp vào tự nhiên, cải biến các dạng vật chất của giới tự nhiên để tạo ra của cải xã hội."
   },
   {
     "id": 4,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
     "question": "Hoạt động nào được C. Mác và Ph. Ăngghen xác định là \"hành vi lịch sử đầu tiên\" của con người?",
     "options": [
-      "Hoạt động tư duy trừu tượng và sáng tạo ngôn ngữ.",
-      "Hoạt động đấu tranh giai cấp và thiết lập nhà nước.",
-      "Hoạt động sản xuất vật chất tạo ra tư liệu sinh hoạt.",
-      "Hoạt động sáng tạo nghệ thuật và tín ngưỡng tôn giáo."
+      "Sản xuất vật chất tạo ra tư liệu sinh hoạt.",
+      "Sáng tạo ngôn ngữ và tư duy trừu tượng.",
+      "Đấu tranh giai cấp và thiết lập nhà nước.",
+      "Sáng tạo nghệ thuật và tín ngưỡng nguyên thủy."
     ],
-    "answer": 2,
-    "explanation": "Để làm ra lịch sử, trước hết con người phải sống được (ăn, uống, ở, mặc...); do đó hành vi lịch sử đầu tiên là sản xuất ra tư liệu sinh hoạt nhằm thỏa mãn nhu cầu vật chất."
+    "answer": 0,
+    "explanation": "Để làm ra lịch sử, trước hết con người phải sống được (ăn, uống, ở, mặc...); vì vậy hành vi lịch sử đầu tiên là sản xuất vật chất tạo ra tư liệu sinh hoạt."
   },
   {
     "id": 5,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
     "question": "Điểm khác biệt căn bản nhất giữa hoạt động sản xuất của con người với hoạt động bản năng của động vật là gì?",
     "options": [
-      "Con người biết sống thành bầy đàn và phân công tìm kiếm thức ăn.",
-      "Con người chỉ khai thác những sản phẩm có sẵn trong giới tự nhiên.",
-      "Con người biết chế tạo, sử dụng công cụ lao động và cải biến giới tự nhiên một cách có ý thức.",
-      "Con người có thể tồn tại mà không cần phụ thuộc vào giới tự nhiên."
+      "Con người biết sống thành cộng đồng và tìm kiếm thức ăn chung.",
+      "Con người biết chế tạo, sử dụng công cụ lao động để cải biến tự nhiên có ý thức.",
+      "Con người biết khai thác trực tiếp các sản phẩm có sẵn trong tự nhiên.",
+      "Con người có thể tồn tại hoàn toàn độc lập với giới tự nhiên."
     ],
-    "answer": 2,
+    "answer": 1,
     "explanation": "Động vật chỉ thích nghi thụ động với tự nhiên bằng bản năng, còn con người biết chế tạo và sử dụng công cụ lao động để cải biến tự nhiên một cách chủ động, có mục đích."
   },
   {
     "id": 6,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Trong các luận điểm sau, luận điểm nào thể hiện đúng vai trò của sản xuất vật chất đối với sự hình thành các quan hệ xã hội?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Nhận định nào phản ánh đúng vai trò của sản xuất vật chất đối với sự hình thành các quan hệ xã hội?",
     "options": [
-      "Các quan hệ chính trị, pháp luật, đạo đức là tiền đề sinh ra sản xuất vật chất.",
-      "Sản xuất vật chất là tiền đề trực tiếp tạo ra các quan hệ xã hội khác nhau của con người.",
-      "Sản xuất vật chất chỉ tạo ra quan hệ kinh tế, không liên quan đến đạo đức hay tôn giáo.",
-      "Các quan hệ xã hội hình thành hoàn toàn ngẫu nhiên, độc lập với sản xuất vật chất."
+      "Các quan hệ chính trị, pháp luật là tiền đề sinh ra sản xuất vật chất.",
+      "Sản xuất vật chất chỉ tạo ra quan hệ kinh tế, không ảnh hưởng đến đạo đức.",
+      "Sản xuất vật chất là tiền đề trực tiếp tạo ra các quan hệ xã hội khác nhau.",
+      "Các quan hệ xã hội hình thành ngẫu nhiên, độc lập với sản xuất vật chất."
     ],
-    "answer": 1,
-    "explanation": "Trong quá trình sản xuất vật chất, con người buộc phải liên kết với nhau, từ đó làm nảy sinh các quan hệ kinh tế và trên nền tảng đó hình thành toàn bộ các quan hệ chính trị, pháp luật, đạo đức..."
+    "answer": 2,
+    "explanation": "Trong quá trình sản xuất vật chất, con người buộc phải liên kết với nhau tạo nên các quan hệ kinh tế, từ đó hình thành nên các quan hệ chính trị, pháp luật, đạo đức, văn hóa."
   },
   {
     "id": 7,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Nhận định nào sau đây là SAI khi nói về vai trò của sản xuất vật chất?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Nhận định nào sau đây KHÔNG đúng khi nói về vai trò của sản xuất vật chất?",
     "options": [
-      "Là tiền đề trực tiếp tạo ra tư liệu sinh hoạt nhằm duy trì sự tồn tại của con người.",
-      "Là điều kiện chủ yếu sáng tạo ra bản thân con người, hình thành ngôn ngữ và tư duy.",
-      "Là cơ sở để giải thích mọi hiện tượng trong đời sống xã hội.",
-      "Là yếu tố duy nhất quyết định trực tiếp mọi hình thái ý thức xã hội mà không cần thông qua khâu trung gian nào."
+      "Là tiền đề trực tiếp tạo ra tư liệu sinh hoạt duy trì sự tồn tại của con người.",
+      "Là điều kiện chủ yếu sáng tạo ra bản thân con người, ngôn ngữ và tư duy.",
+      "Là cơ sở khoa học để giải thích các hiện tượng trong đời sống xã hội.",
+      "Là yếu tố duy nhất quyết định trực tiếp mọi hình thái ý thức không qua trung gian."
     ],
     "answer": 3,
-    "explanation": "Sản xuất vật chất quyết định xét đến cùng đời sống xã hội, nhưng không phải là yếu tố duy nhất quyết định trực tiếp mọi hình thái ý thức (nhiều hình thái như triết học, tôn giáo, nghệ thuật chịu tác động qua các khâu trung gian và có tính độc lập tương đối)."
+    "explanation": "Sản xuất vật chất quyết định xét đến cùng đời sống xã hội, nhưng không quyết định trực tiếp không qua trung gian mọi hình thái ý thức; nhiều hình thái ý thức có tính độc lập tương đối."
   },
   {
     "id": 8,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Theo quan điểm duy vật lịch sử, để giải thích đúng và triệt để các hiện tượng trong đời sống tinh thần của xã hội, cần phải xuất phát từ đâu?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Theo chủ nghĩa duy vật lịch sử, để giải thích đúng và triệt để các hiện tượng trong đời sống tinh thần của xã hội, cần xuất phát từ đâu?",
     "options": [
-      "Ý chí chủ quan của các vĩ nhân, lãnh tụ.",
       "Nền sản xuất vật chất của xã hội.",
+      "Ý chí chủ quan của các vĩ nhân, lãnh tụ.",
       "Truyền thống văn hóa và phong tục tập quán.",
       "Hệ thống pháp luật và đạo đức hiện hành."
     ],
-    "answer": 1,
-    "explanation": "Đời sống tinh thần là sự phản ánh đời sống vật chất; muốn giải thích đúng nguồn gốc các hiện tượng tinh thần phải xuất phát từ nền sản xuất vật chất của xã hội."
+    "answer": 0,
+    "explanation": "Vì sản xuất vật chất là nền tảng của đời sống xã hội, nên muốn giải thích đúng đắn và tận gốc các hiện tượng tinh thần phải xuất phát từ nền sản xuất vật chất."
   },
   {
     "id": 9,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
     "question": "Luận điểm \"Không thể dùng tinh thần để giải thích đời sống tinh thần\" được rút ra trực tiếp từ nguyên lý nào?",
     "options": [
-      "Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội.",
       "Đấu tranh giai cấp là động lực trực tiếp của lịch sử.",
+      "Sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội.",
       "Quần chúng nhân dân là chủ thể sáng tạo chân chính của lịch sử.",
-      "Ý thức xã hội có tính độc lập tương đối."
+      "Ý thức xã hội có tính độc lập tương đối so với tồn tại xã hội."
     ],
-    "answer": 0,
-    "explanation": "Vì sản xuất vật chất là cơ sở của tồn tại và phát triển xã hội, nên không thể lấy ý thức, tinh thần để giải thích nguồn gốc của chính đời sống tinh thần mà phải tìm ở phương thức sản xuất vật chất."
+    "answer": 1,
+    "explanation": "Từ nguyên lý sản xuất vật chất là cơ sở của sự tồn tại và phát triển xã hội, chủ nghĩa duy vật lịch sử khẳng định phải giải thích đời sống tinh thần từ điều kiện vật chất chứ không lấy tinh thần giải thích tinh thần."
   },
   {
     "id": 10,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Theo Ph. Ăngghen, yếu tố nào đóng vai trò quyết định trực tiếp trong việc chuyển biến từ vượn thành người?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Theo Ph. Ăngghen, nhân tố nào đóng vai trò quyết định trực tiếp trong quá trình chuyển biến từ vượn thành người?",
     "options": [
       "Sự thay đổi khí hậu và môi trường tự nhiên.",
+      "Sự xuất hiện của tôn giáo và tín ngưỡng nguyên thủy.",
       "Hoạt động lao động sản xuất vật chất.",
-      "Sự xuất hiện của tôn giáo nguyên thủy.",
-      "Sự hình thành chế độ tư hữu."
+      "Sự hình thành chế độ tư hữu về tư liệu sản xuất."
     ],
-    "answer": 1,
-    "explanation": "Trong tác phẩm \"Tác dụng của lao động trong quá trình chuyển biến từ vượn thành người\", Ph. Ăngghen khẳng định chính lao động sản xuất đã sáng tạo ra bản thân con người."
+    "answer": 2,
+    "explanation": "Trong tác phẩm Tác dụng của lao động trong sự chuyển biến từ vượn thành người, Ph. Ăngghen khẳng định chính lao động đã sáng tạo ra bản thân con người."
   },
   {
     "id": 11,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Sản xuất vật chất có tính chất nào sau đây?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Sản xuất vật chất mang những tính chất cơ bản nào sau đây?",
     "options": [
-      "Tính khách quan, tính xã hội, tính lịch sử và tính sáng tạo.",
       "Tính chủ quan, tính cá nhân và tính bất biến.",
-      "Tính tự phát, tính bản năng và tính tuần hoàn khép kín.",
-      "Tính siêu nhiên, tính tĩnh tại và tính phi lịch sử."
+      "Tính tự phát, tính bản năng và tính tuần hoàn.",
+      "Tính siêu nhiên, tính tĩnh tại và tính phi lịch sử.",
+      "Tính khách quan, tính xã hội, tính lịch sử và tính sáng tạo."
     ],
-    "answer": 0,
-    "explanation": "Sản xuất vật chất diễn ra tuân theo quy luật khách quan, luôn mang tính xã hội (có sự hợp tác), biến đổi theo từng giai đoạn lịch sử và mang tính sáng tạo không ngừng của con người."
+    "answer": 3,
+    "explanation": "Sản xuất vật chất luôn diễn ra theo quy luật khách quan, mang tính xã hội (con người liên kết với nhau), biến đổi theo từng giai đoạn lịch sử và không ngừng sáng tạo."
   },
   {
     "id": 12,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Trong quá trình sản xuất vật chất, con người đồng thời tiến hành những mối quan hệ nào?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Trong quá trình sản xuất vật chất, con người đồng thời tiến hành những mối quan hệ cơ bản nào?",
     "options": [
-      "Chỉ có quan hệ giữa con người với giới tự nhiên.",
-      "Chỉ có quan hệ giữa con người với con người.",
       "Quan hệ giữa con người với tự nhiên và quan hệ giữa con người với con người.",
+      "Chỉ có mối quan hệ giữa con người với giới tự nhiên.",
+      "Chỉ có mối quan hệ kinh tế giữa con người với con người.",
       "Quan hệ giữa con người với lực lượng siêu nhiên và với chính mình."
     ],
-    "answer": 2,
-    "explanation": "Sản xuất vật chất luôn là sự thống nhất hai mặt: quan hệ giữa con người với tự nhiên (biểu hiện ở lực lượng sản xuất) và quan hệ giữa con người với con người (biểu hiện ở quan hệ sản xuất)."
+    "answer": 0,
+    "explanation": "C. Mác chỉ rõ để sản xuất, con người luôn đồng thời thực hiện hai mối quan hệ song trùng: quan hệ với tự nhiên (lực lượng sản xuất) và quan hệ với nhau (quan hệ sản xuất)."
   },
   {
     "id": 13,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Phạm trù nào dùng để chỉ cách thức con người tiến hành quá trình sản xuất vật chất ở những giai đoạn lịch sử nhất định của xã hội loài người?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Phạm trù nào dùng để chỉ cách thức con người tiến hành quá trình sản xuất vật chất ở những giai đoạn lịch sử nhất định?",
     "options": [
       "Lực lượng sản xuất.",
-      "Quan hệ sản xuất.",
       "Phương thức sản xuất.",
+      "Quan hệ sản xuất.",
       "Cơ sở hạ tầng."
     ],
-    "answer": 2,
-    "explanation": "Phương thức sản xuất là cách thức con người thực hiện quá trình sản xuất vật chất ở những giai đoạn lịch sử nhất định của xã hội loài người."
+    "answer": 1,
+    "explanation": "Phương thức sản xuất là cách thức con người tiến hành quá trình sản xuất vật chất ở những giai đoạn lịch sử nhất định của xã hội loài người."
   },
   {
     "id": 14,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Phương thức sản xuất là sự thống nhất giữa hai mặt nào?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Phương thức sản xuất là sự thống nhất giữa hai mặt cơ bản nào?",
     "options": [
       "Cơ sở hạ tầng và kiến trúc thượng tầng.",
-      "Lực lượng sản xuất với một trình độ nhất định và quan hệ sản xuất tương ứng.",
       "Tồn tại xã hội và ý thức xã hội.",
+      "Lực lượng sản xuất ở một trình độ nhất định và quan hệ sản xuất tương ứng.",
       "Người lao động và công cụ lao động."
     ],
-    "answer": 1,
-    "explanation": "Mỗi phương thức sản xuất đều là sự thống nhất biện chứng giữa lực lượng sản xuất ở một trình độ phát triển nhất định và quan hệ sản xuất tương ứng."
+    "answer": 2,
+    "explanation": "Mỗi phương thức sản xuất là sự thống nhất biện chứng giữa lực lượng sản xuất ở một trình độ nhất định với quan hệ sản xuất tương ứng."
   },
   {
     "id": 15,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Điền từ thích hợp vào câu nói của C. Mác: \"Những thời đại kinh tế khác nhau không phải ở chỗ chúng sản xuất ra cái gì, mà là ở chỗ chúng sản xuất bằng cách nào, với những ... nào\".",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Điền từ vào câu nói kinh điển của C. Mác: \"Những thời đại kinh tế khác nhau không phải ở chỗ chúng sản xuất ra cái gì, mà là ở chỗ chúng sản xuất bằng cách nào, với những ... nào\".",
     "options": [
       "đối tượng lao động.",
-      "tư liệu lao động.",
       "quan hệ phân phối.",
-      "thiết chế chính trị."
+      "thiết chế chính trị.",
+      "tư liệu lao động."
     ],
-    "answer": 1,
-    "explanation": "C. Mác nhấn mạnh vai trò phân định thời đại kinh tế của cách thức sản xuất và tư liệu lao động (trong đó cốt lõi là công cụ lao động)."
+    "answer": 3,
+    "explanation": "Trong bộ Tư bản, C. Mác khẳng định tiêu chuẩn phân biệt các thời đại kinh tế là cách thức sản xuất và những tư liệu lao động (đặc biệt là công cụ lao động) được sử dụng."
   },
   {
     "id": 16,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Nhân tố nào xét đến cùng quyết định sự thay thế các chế độ xã hội trong lịch sử?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Nhân tố nào xét đến cùng quyết định sự thay thế các chế độ xã hội trong lịch sử nhân loại?",
     "options": [
+      "Sự thay đổi của phương thức sản xuất vật chất.",
       "Sự thay đổi của điều kiện địa lý và khí hậu.",
       "Sự tăng trưởng của dân số và mật độ dân số.",
-      "Sự thay đổi của phương thức sản xuất vật chất.",
-      "Sự thay đổi của hệ tư tưởng tôn giáo."
+      "Sự thay đổi của các hệ tư tưởng tôn giáo."
     ],
-    "answer": 2,
-    "explanation": "Điều kiện địa lý và dân số chỉ ảnh hưởng, còn sự thay đổi của phương thức sản xuất vật chất mới là nhân tố quyết định sự thay thế các chế độ xã hội từ thấp đến cao."
+    "answer": 0,
+    "explanation": "Khi phương thức sản xuất thay đổi thì toàn bộ kết cấu kinh tế, chính trị, xã hội thay đổi theo, dẫn đến sự thay thế các chế độ xã hội trong lịch sử."
   },
   {
     "id": 17,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Trong giáo trình Triết học Mác - Lênin, ý nghĩa phương pháp luận cơ bản nhất rút ra từ vai trò của sản xuất vật chất là gì?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Ý nghĩa phương pháp luận cơ bản nhất rút ra từ vai trò của sản xuất vật chất đối với hoạt động thực tiễn là gì?",
     "options": [
-      "Muốn phát triển xã hội trước hết phải cải tạo ý thức đạo đức của con người.",
-      "Muốn nhận thức và cải tạo xã hội phải xuất phát từ đời sống sản xuất, từ nền sản xuất vật chất xã hội.",
+      "Muốn phát triển xã hội trước hết phải cải tạo ý thức đạo đức cá nhân.",
+      "Muốn nhận thức và cải tạo xã hội phải xuất phát từ đời sống sản xuất vật chất.",
       "Muốn phát triển kinh tế chỉ cần chú trọng tăng dân số và khai thác tài nguyên.",
       "Muốn thay đổi chế độ xã hội chỉ cần ban hành hiến pháp và pháp luật mới."
     ],
     "answer": 1,
-    "explanation": "Vì sản xuất vật chất là cơ sở của mọi hiện tượng xã hội, nên cả trong nhận thức lẫn cải tạo xã hội đều phải xuất phát từ nền sản xuất vật chất."
+    "explanation": "Vì sản xuất vật chất giữ vai trò nền tảng quyết định nên trong nhận thức và cải tạo xã hội phải xuất phát từ đời sống sản xuất vật chất và ưu tiên phát triển sản xuất."
   },
   {
     "id": 18,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Khi nói \"sản xuất vật chất là điều kiện chủ yếu sáng tạo ra bản thân con người\", điều đó có nghĩa là gì?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Luận điểm \"sản xuất vật chất là điều kiện chủ yếu sáng tạo ra bản thân con người\" được hiểu đúng là gì?",
     "options": [
-      "Sản xuất vật chất thay thế hoàn toàn quá trình sinh sản tự nhiên của con người.",
-      "Nhờ lao động sản xuất mà con người hoàn thiện thể chất, hình thành ngôn ngữ, tư duy, tình cảm và đạo đức.",
+      "Sản xuất vật chất thay thế hoàn toàn quá trình sinh sản tự nhiên.",
       "Con người chỉ tồn tại về mặt sinh học khi tham gia sản xuất vật chất.",
+      "Nhờ lao động sản xuất mà con người hoàn thiện thể chất, ngôn ngữ, tư duy và đạo đức.",
       "Sản xuất vật chất làm mất đi hoàn toàn mặt sinh học của con người."
     ],
-    "answer": 1,
-    "explanation": "Thông qua lao động sản xuất vật chất, bàn tay và bộ óc con người ngày càng hoàn thiện, đồng thời ngôn ngữ, tư duy, tình cảm và các phẩm chất xã hội được hình thành."
+    "answer": 2,
+    "explanation": "Thông qua lao động sản xuất vật chất, con người không ngừng phát triển thể lực, bàn tay, bộ óc, hình thành ngôn ngữ, tư duy và các phẩm chất xã hội."
   },
   {
     "id": 19,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Trong lịch sử, quan điểm cho rằng sự phát triển của xã hội bắt nguồn từ ý thức, tư tưởng, đạo đức hoặc ý muốn của Thượng đế thuộc lập trường nào?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Quan điểm cho rằng sự phát triển của xã hội bắt nguồn từ ý thức, tư tưởng, đạo đức hoặc ý muốn Thượng đế thuộc lập trường nào?",
     "options": [
       "Chủ nghĩa duy vật lịch sử.",
-      "Chủ nghĩa duy tâm về lịch sử.",
       "Chủ nghĩa duy vật chất phác.",
-      "Thuyết tiến hóa xã hội."
+      "Thuyết tiến hóa xã hội.",
+      "Chủ nghĩa duy tâm về lịch sử."
     ],
-    "answer": 1,
-    "explanation": "Chủ nghĩa duy tâm về lịch sử giải thích động lực phát triển xã hội bằng các yếu tố tinh thần (tư tưởng, đạo đức, ý chí vĩ nhân hoặc lực lượng siêu nhiên)."
+    "answer": 3,
+    "explanation": "Chủ nghĩa duy tâm về lịch sử tuyệt đối hóa vai trò của ý thức, tư tưởng hoặc lực lượng siêu nhiên, coi đó là động lực quyết định tiến trình lịch sử."
   },
   {
     "id": 20,
-    "topic": "Chủ đề 1: Sản xuất vật chất",
-    "question": "Quan điểm nào sau đây phản ánh đúng mối quan hệ giữa sản xuất vật chất và sản xuất tinh thần?",
+    "topic": "Chuyên đề 1: Sản xuất vật chất",
+    "question": "Quan điểm nào phản ánh đúng mối quan hệ biện chứng giữa sản xuất vật chất và sản xuất tinh thần?",
     "options": [
-      "Sản xuất tinh thần quyết định sản xuất vật chất.",
-      "Sản xuất vật chất quyết định sản xuất tinh thần, đồng thời sản xuất tinh thần có tác động trở lại sản xuất vật chất.",
-      "Sản xuất vật chất và sản xuất tinh thần tồn tại hoàn toàn độc lập với nhau.",
-      "Sản xuất tinh thần là cơ sở vật chất trực tiếp của sản xuất vật chất."
+      "Sản xuất vật chất quyết định sản xuất tinh thần; sản xuất tinh thần tác động trở lại sản xuất vật chất.",
+      "Sản xuất tinh thần giữ vai trò quyết định hoàn toàn đối với sản xuất vật chất.",
+      "Sản xuất vật chất và sản xuất tinh thần tồn tại song song, hoàn toàn độc lập nhau.",
+      "Sản xuất tinh thần là nền tảng vật chất trực tiếp của sản xuất vật chất."
     ],
-    "answer": 1,
-    "explanation": "Đây là mối quan hệ biện chứng: sản xuất vật chất giữ vai trò quyết định, nhưng sản xuất tinh thần (khoa học, giáo dục, tư tưởng...) có tính độc lập tương đối và tác động trở lại mạnh mẽ."
+    "answer": 0,
+    "explanation": "Theo chủ nghĩa duy vật lịch sử, sản xuất vật chất giữ vai trò quyết định đối với sản xuất tinh thần, đồng thời sản xuất tinh thần có tính độc lập tương đối và tác động trở lại mạnh mẽ."
   },
   {
     "id": 21,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
     "question": "Lực lượng sản xuất là sự kết hợp giữa hai yếu tố cơ bản nào?",
     "options": [
       "Người lao động và công cụ lao động.",
@@ -270,51 +270,51 @@
       "Khoa học công nghệ và người quản lý."
     ],
     "answer": 1,
-    "explanation": "Lực lượng sản xuất là sự kết hợp giữa người lao động với tư liệu sản xuất, tạo ra sức sản xuất và năng lực thực tiễn cải biến giới tự nhiên."
+    "explanation": "Lực lượng sản xuất là sự kết hợp giữa người lao động (với thể lực, trí lực, kỹ năng) và tư liệu sản xuất (gồm đối tượng lao động và tư liệu lao động)."
   },
   {
     "id": 22,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
     "question": "Trong kết cấu của lực lượng sản xuất, tư liệu sản xuất bao gồm những bộ phận nào?",
     "options": [
       "Người lao động và công cụ lao động.",
-      "Đối tượng lao động và tư liệu lao động.",
       "Công cụ lao động và phương tiện lao động.",
+      "Đối tượng lao động và tư liệu lao động.",
       "Tài nguyên thiên nhiên và khoa học kỹ thuật."
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "Tư liệu sản xuất gồm hai bộ phận hợp thành là đối tượng lao động (cái con người tác động vào) và tư liệu lao động (cái con người dùng để tác động)."
   },
   {
     "id": 23,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
     "question": "Tư liệu lao động trong lực lượng sản xuất gồm hai bộ phận nào?",
     "options": [
-      "Đối tượng lao động có sẵn trong tự nhiên và đối tượng lao động đã qua chế biến.",
-      "Công cụ lao động và phương tiện lao động.",
+      "Đối tượng lao động có sẵn và đã qua chế biến.",
       "Thể lực và trí lực của người lao động.",
-      "Sở hữu tư liệu sản xuất và tổ chức quản lý sản xuất."
+      "Sở hữu tư liệu sản xuất và tổ chức quản lý.",
+      "Công cụ lao động và phương tiện lao động."
     ],
-    "answer": 1,
-    "explanation": "Tư liệu lao động được chia thành công cụ lao động (trực tiếp tác động vào đối tượng lao động) và phương tiện lao động (nhà xưởng, kho bãi, giao thông... hỗ trợ quá trình sản xuất)."
+    "answer": 3,
+    "explanation": "Tư liệu lao động bao gồm công cụ lao động (trực tiếp tác động vào đối tượng lao động) và phương tiện lao động (nhà xưởng, kho bãi, đường sá, hệ thống vận tải...)."
   },
   {
     "id": 24,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "(Câu dễ nhầm) Trong lực lượng sản xuất, nhân tố nào là nhân tố hàng đầu giữ vai trò QUYẾT ĐỊNH?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Trong kết cấu của lực lượng sản xuất, nhân tố nào là nhân tố hàng đầu giữ vai trò quyết định?",
     "options": [
+      "Người lao động.",
       "Công cụ lao động.",
       "Đối tượng lao động.",
-      "Người lao động.",
       "Phương tiện lao động."
     ],
-    "answer": 2,
-    "explanation": "Cần phân biệt rõ: Người lao động là nhân tố hàng đầu giữ vai trò QUYẾT ĐỊNH trong LLSX; còn công cụ lao động là yếu tố động nhất, cách mạng nhất."
+    "answer": 0,
+    "explanation": "Người lao động là nhân tố hàng đầu giữ vai trò quyết định vì chính con người chế tạo, cải tiến và trực tiếp vận hành tư liệu sản xuất."
   },
   {
     "id": 25,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "(Câu dễ nhầm) Trong lực lượng sản xuất, yếu tố nào là yếu tố ĐỘNG NHẤT, CÁCH MẠNG NHẤT?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Trong lực lượng sản xuất, yếu tố nào là yếu tố động nhất và cách mạng nhất?",
     "options": [
       "Người lao động.",
       "Công cụ lao động.",
@@ -322,167 +322,167 @@
       "Phương tiện lao động."
     ],
     "answer": 1,
-    "explanation": "Công cụ lao động luôn được con người cải tiến, phát minh không ngừng nên là yếu tố động nhất, cách mạng nhất trong lực lượng sản xuất."
+    "explanation": "Công cụ lao động là yếu tố động nhất và cách mạng nhất trong lực lượng sản xuất vì luôn được con người cải tiến không ngừng nhằm tăng năng suất lao động."
   },
   {
     "id": 26,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
     "question": "Vì sao người lao động giữ vai trò quyết định hàng đầu trong lực lượng sản xuất?",
     "options": [
       "Vì người lao động có số lượng đông đảo nhất trong xã hội.",
-      "Vì người lao động trực tiếp sáng tạo ra công cụ lao động, sử dụng tư liệu sản xuất và quyết định hiệu quả của quá trình sản xuất.",
-      "Vì người lao động luôn là người sở hữu toàn bộ tư liệu sản xuất.",
-      "Vì người lao động không phụ thuộc vào trình độ công cụ lao động."
+      "Vì người lao động luôn là chủ sở hữu toàn bộ tư liệu sản xuất.",
+      "Vì người lao động trực tiếp sáng tạo, sử dụng công cụ lao động và quyết định hiệu quả sản xuất.",
+      "Vì người lao động hoạt động hoàn toàn không phụ thuộc vào công cụ lao động."
     ],
-    "answer": 1,
-    "explanation": "Tư liệu sản xuất dù hiện đại đến đâu cũng do con người chế tạo ra và chỉ phát huy tác dụng khi được người lao động vận hành, sử dụng."
+    "answer": 2,
+    "explanation": "Tư liệu sản xuất dù hiện đại đến đâu cũng chỉ là vật vô tri nếu thiếu con người trực tiếp sáng tạo, vận hành và phát huy hiệu quả của nó."
   },
   {
     "id": 27,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Yếu tố nào được coi là \"thước đo trình độ chinh phục tự nhiên của con người\" và là \"tiêu chuẩn để phân biệt các thời đại kinh tế khác nhau\"?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Yếu tố nào được coi là \"thước đo trình độ chinh phục tự nhiên của con người\" và \"tiêu chuẩn phân biệt các thời đại kinh tế\"?",
     "options": [
       "Đối tượng lao động.",
-      "Công cụ lao động.",
       "Quan hệ phân phối sản phẩm.",
-      "Phương tiện giao thông vận tải."
+      "Phương tiện giao thông vận tải.",
+      "Công cụ lao động."
     ],
-    "answer": 1,
-    "explanation": "Trình độ phát triển của công cụ lao động phản ánh trực tiếp năng lực cải biến tự nhiên của con người và là tiêu chuẩn phân biệt các thời đại kinh tế (đồ đá, đồ đồng, máy hơi nước, tự động hóa...)."
+    "answer": 3,
+    "explanation": "Công cụ lao động phản ánh trực tiếp năng lực cải biến tự nhiên của con người và là tiêu chuẩn khách quan để phân biệt các thời đại kinh tế (đồ đá, đồ đồng, cơ khí, tự động hóa...)."
   },
   {
     "id": 28,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
     "question": "Trong các yếu tố sau đây, yếu tố nào KHÔNG thuộc tư liệu sản xuất?",
     "options": [
-      "Máy móc, thiết bị sản xuất.",
-      "Nhà xưởng, kho bãi, bến cảng.",
-      "Nguyên liệu, nhiên liệu, đất đai canh tác.",
-      "Kỹ năng, kinh nghiệm và thể lực của người công nhân."
+      "Kỹ năng, kinh nghiệm và thể lực của người công nhân.",
+      "Máy móc, thiết bị sản xuất trong nhà máy.",
+      "Nhà xưởng, kho bãi, bến cảng và đường sá phục vụ sản xuất.",
+      "Nguyên liệu, nhiên liệu và đất đai canh tác."
     ],
-    "answer": 3,
-    "explanation": "Kỹ năng, kinh nghiệm và thể lực thuộc về yếu tố \"người lao động\", không thuộc tư liệu sản xuất (gồm công cụ, phương tiện và đối tượng lao động)."
+    "answer": 0,
+    "explanation": "Kỹ năng, kinh nghiệm và thể lực thuộc về nhân tố người lao động, không thuộc tư liệu sản xuất (máy móc, nhà xưởng, nguyên nhiên liệu...)."
   },
   {
     "id": 29,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Đặc trưng chủ yếu của lực lượng sản xuất hiện đại ngày nay là gì?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Đặc trưng nổi bật của lực lượng sản xuất hiện đại ngày nay là gì?",
     "options": [
-      "Lao động thủ công chiếm tỷ trọng tuyệt đối.",
+      "Lao động thủ công vẫn chiếm tỷ trọng tuyệt đối.",
       "Khoa học đã trở thành lực lượng sản xuất trực tiếp.",
       "Đối tượng lao động hoàn toàn chỉ lấy từ tự nhiên có sẵn.",
       "Vai trò của người lao động bị thay thế hoàn toàn bởi máy móc."
     ],
     "answer": 1,
-    "explanation": "Trong thời đại cách mạng khoa học - công nghệ hiện đại, khoa học thâm nhập sâu vào mọi yếu tố của LLSX và trở thành lực lượng sản xuất trực tiếp."
+    "explanation": "Trong thời đại hiện nay, tri thức khoa học kết tinh trực tiếp vào công cụ lao động, quy trình công nghệ và trình độ người lao động, trở thành lực lượng sản xuất trực tiếp."
   },
   {
     "id": 30,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
     "question": "Lực lượng sản xuất biểu hiện mối quan hệ nào của con người trong quá trình sản xuất?",
     "options": [
-      "Mối quan hệ giữa con người với con người.",
+      "Mối quan hệ kinh tế giữa con người với con người.",
+      "Mối quan hệ chính trị giữa giai cấp thống trị và giai cấp bị trị.",
       "Mối quan hệ giữa con người với giới tự nhiên.",
-      "Mối quan hệ giữa giai cấp thống trị và giai cấp bị trị.",
-      "Mối quan hệ giữa nhà nước và công dân."
+      "Mối quan hệ pháp lý giữa nhà nước và công dân."
     ],
-    "answer": 1,
-    "explanation": "Lực lượng sản xuất phản ánh mối quan hệ giữa con người với giới tự nhiên (năng lực chinh phục tự nhiên), còn quan hệ sản xuất phản ánh mối quan hệ giữa người với người."
+    "answer": 2,
+    "explanation": "Lực lượng sản xuất thể hiện năng lực thực tiễn và mối quan hệ giữa con người với giới tự nhiên trong quá trình sản xuất vật chất."
   },
   {
     "id": 31,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
     "question": "Trình độ phát triển của lực lượng sản xuất KHÔNG được biểu hiện ở yếu tố nào sau đây?",
     "options": [
-      "Trình độ của công cụ lao động và trình độ tổ chức, phân công lao động xã hội.",
-      "Trình độ ứng dụng khoa học vào sản xuất.",
-      "Trình độ kinh nghiệm, kỹ năng của người lao động.",
+      "Trình độ của công cụ lao động và phân công lao động xã hội.",
+      "Trình độ ứng dụng khoa học và công nghệ vào sản xuất.",
+      "Trình độ kinh nghiệm, kỹ năng nghề nghiệp của người lao động.",
       "Trình độ hoàn thiện của hệ thống pháp luật và tòa án."
     ],
     "answer": 3,
-    "explanation": "Hệ thống pháp luật và tòa án thuộc về kiến trúc thượng tầng, không phải là biểu hiện trình độ của lực lượng sản xuất."
+    "explanation": "Hệ thống pháp luật và tòa án thuộc về kiến trúc thượng tầng, không phải yếu tố biểu hiện trình độ phát triển của lực lượng sản xuất."
   },
   {
     "id": 32,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Quan hệ sản xuất là tổng hợp các quan hệ kinh tế - vật chất giữa người với người trong quá trình sản xuất vật chất, bao gồm ba mặt nào?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Quan hệ sản xuất là tổng hợp các quan hệ kinh tế - vật chất giữa người với người trong sản xuất, gồm ba mặt nào?",
     "options": [
-      "Quan hệ sở hữu đối với tư liệu sản xuất; quan hệ trong tổ chức và quản lý sản xuất; quan hệ trong phân phối sản phẩm lao động.",
-      "Quan hệ giữa người lao động với công cụ lao động; quan hệ giữa người với tự nhiên; quan hệ trao đổi hàng hóa.",
+      "Quan hệ sở hữu đối với TLSX; quan hệ tổ chức quản lý; quan hệ phân phối sản phẩm.",
+      "Quan hệ người với công cụ; quan hệ người với tự nhiên; quan hệ trao đổi.",
       "Quan hệ sở hữu tư nhân; quan hệ chính trị; quan hệ pháp quyền.",
       "Quan hệ sản xuất thống trị; quan hệ sản xuất tàn dư; quan hệ sản xuất mầm mống."
     ],
     "answer": 0,
-    "explanation": "Cấu trúc của quan hệ sản xuất gồm ba mặt thống nhất: sở hữu tư liệu sản xuất, tổ chức - quản lý sản xuất và phân phối sản phẩm lao động."
+    "explanation": "Quan hệ sản xuất gồm ba mặt thống nhất hữu cơ: sở hữu đối với tư liệu sản xuất, tổ chức quản lý sản xuất và phân phối sản phẩm lao động."
   },
   {
     "id": 33,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Trong ba mặt của quan hệ sản xuất, mặt nào giữ vai trò QUYẾT ĐỊNH nhất?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Trong ba mặt của quan hệ sản xuất, mặt nào giữ vai trò quyết định nhất?",
     "options": [
       "Quan hệ trong tổ chức và quản lý sản xuất.",
-      "Quan hệ về phân phối sản phẩm lao động.",
       "Quan hệ về sở hữu đối với tư liệu sản xuất.",
-      "Cả ba mặt đều có vai trò quyết định như nhau."
+      "Quan hệ về phân phối sản phẩm lao động.",
+      "Cả ba mặt đều có vai trò quyết định ngang nhau."
     ],
-    "answer": 2,
-    "explanation": "Quan hệ sở hữu đối với tư liệu sản xuất là quan hệ xuất phát, cơ bản và giữ vai trò quyết định đối với quan hệ tổ chức - quản lý và quan hệ phân phối."
+    "answer": 1,
+    "explanation": "Quan hệ sở hữu đối với tư liệu sản xuất giữ vai trò xuất phát và quyết định, vì ai nắm tư liệu sản xuất chủ yếu thì người đó chi phối tổ chức quản lý và phân phối sản phẩm."
   },
   {
     "id": 34,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
     "question": "Trong ba mặt của quan hệ sản xuất, mặt nào tác động trực tiếp đến lợi ích của người lao động, tạo động lực thúc đẩy hoặc kìm hãm sản xuất?",
     "options": [
       "Quan hệ về sở hữu đối với tư liệu sản xuất.",
-      "Quan hệ về phân phối sản phẩm lao động.",
       "Quan hệ giữa con người với giới tự nhiên.",
+      "Quan hệ về phân phối sản phẩm lao động.",
       "Quan hệ giữa các đảng phái chính trị."
     ],
-    "answer": 1,
-    "explanation": "Quan hệ phân phối sản phẩm lao động gắn trực tiếp với lợi ích kinh tế của người lao động, từ đó kích thích hoặc kìm hãm tính tích cực sản xuất."
+    "answer": 2,
+    "explanation": "Quan hệ phân phối sản phẩm lao động gắn trực tiếp với thu nhập và lợi ích kinh tế của người lao động, do đó tạo động lực thúc đẩy hoặc làm triệt tiêu động lực sản xuất."
   },
   {
     "id": 35,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "(Câu bẫy) Quan hệ sản xuất được hình thành như thế nào trong quá trình lịch sử?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Quan hệ sản xuất được hình thành như thế nào trong quá trình lịch sử?",
     "options": [
       "Hình thành một cách chủ quan theo ý muốn của nhà nước.",
-      "Hình thành một cách khách quan, không phụ thuộc vào ý thức của con người.",
       "Hình thành từ sự thỏa thuận đạo đức giữa các giai cấp.",
-      "Hình thành hoàn toàn từ ý chí của giai cấp bị trị."
+      "Hình thành hoàn toàn từ ý chí của giai cấp bị trị.",
+      "Hình thành một cách khách quan, không phụ thuộc vào ý thức con người."
     ],
-    "answer": 1,
-    "explanation": "Quan hệ sản xuất là quan hệ vật chất - kinh tế khách quan, hình thành tất yếu tương ứng với một trình độ phát triển nhất định của lực lượng sản xuất, không phụ thuộc vào ý muốn chủ quan."
+    "answer": 3,
+    "explanation": "Quan hệ sản xuất là quan hệ kinh tế - vật chất tất yếu hình thành một cách khách quan trong quá trình sản xuất, không phụ thuộc vào ý muốn chủ quan của con người."
   },
   {
     "id": 36,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
     "question": "Quy luật nào được coi là quy luật cơ bản nhất của sự vận động và phát triển xã hội?",
     "options": [
+      "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất.",
       "Quy luật cơ sở hạ tầng quyết định kiến trúc thượng tầng.",
       "Quy luật tồn tại xã hội quyết định ý thức xã hội.",
-      "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất.",
-      "Quy luật đấu tranh giai cấp."
+      "Quy luật đấu tranh giai cấp trong xã hội có đối kháng giai cấp."
     ],
-    "answer": 2,
-    "explanation": "Quy luật QHSX phù hợp với trình độ phát triển của LLSX chi phối trực tiếp phương thức sản xuất - nền tảng của toàn bộ đời sống xã hội, nên là quy luật cơ bản nhất."
+    "answer": 0,
+    "explanation": "Quy luật QHSX phù hợp với trình độ phát triển của LLSX chi phối sự biến đổi của phương thức sản xuất, từ đó chi phối toàn bộ sự vận động và phát triển của xã hội."
   },
   {
     "id": 37,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Trong mối quan hệ biện chứng giữa lực lượng sản xuất và quan hệ sản xuất, yếu tố nào là nội dung vật chất, yếu tố nào là hình thức xã hội?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Trong mối quan hệ biện chứng giữa LLSX và QHSX, yếu tố nào là nội dung vật chất, yếu tố nào là hình thức xã hội?",
     "options": [
-      "Quan hệ sản xuất là nội dung vật chất, lực lượng sản xuất là hình thức xã hội.",
-      "Lực lượng sản xuất là nội dung vật chất, quan hệ sản xuất là hình thức xã hội.",
+      "QHSX là nội dung vật chất, LLSX là hình thức xã hội.",
+      "LLSX là nội dung vật chất, QHSX là hình thức xã hội.",
       "Cả hai đều là hình thức xã hội của phương thức sản xuất.",
       "Cả hai đều là nội dung vật chất của cơ sở hạ tầng."
     ],
     "answer": 1,
-    "explanation": "Lực lượng sản xuất là nội dung vật chất của quá trình sản xuất, còn quan hệ sản xuất là hình thức xã hội của quá trình đó; nội dung quyết định hình thức."
+    "explanation": "Trong phương thức sản xuất, lực lượng sản xuất là nội dung vật chất - kỹ thuật, còn quan hệ sản xuất là hình thức xã hội của quá trình sản xuất."
   },
   {
     "id": 38,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
     "question": "Sự vận động và phát triển của phương thức sản xuất bắt đầu từ sự biến đổi của yếu tố nào?",
     "options": [
       "Quan hệ sản xuất.",
@@ -491,77 +491,77 @@
       "Ý thức xã hội."
     ],
     "answer": 2,
-    "explanation": "Lực lượng sản xuất (trước hết là công cụ lao động) luôn biến đổi trước, kéo theo sự biến đổi của quan hệ sản xuất và toàn bộ phương thức sản xuất."
+    "explanation": "Lực lượng sản xuất là yếu tố thường xuyên biến đổi, phát triển nhanh nhất (bắt đầu từ công cụ lao động), kéo theo sự biến đổi của quan hệ sản xuất và phương thức sản xuất."
   },
   {
     "id": 39,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
     "question": "Khi lực lượng sản xuất phát triển đến một trình độ nhất định sẽ tất yếu dẫn đến điều gì?",
     "options": [
-      "Quan hệ sản xuất cũ tự động biến mất mà không có mâu thuẫn nào.",
-      "Làm nảy sinh mâu thuẫn gay gắt với quan hệ sản xuất cũ đã lỗi thời, đòi hỏi phải xóa bỏ quan hệ sản xuất cũ, thiết lập quan hệ sản xuất mới phù hợp.",
+      "Quan hệ sản xuất cũ tự động biến mất mà không nảy sinh mâu thuẫn.",
       "Lực lượng sản xuất ngừng phát triển để chờ quan hệ sản xuất cũ.",
-      "Quan hệ sản xuất quyết định kéo lùi trình độ lực lượng sản xuất vĩnh viễn."
+      "Quan hệ sản xuất kéo lùi trình độ lực lượng sản xuất vĩnh viễn.",
+      "Mâu thuẫn với QHSX cũ lỗi thời, đòi hỏi xóa bỏ QHSX cũ và thiết lập QHSX mới phù hợp."
     ],
-    "answer": 1,
-    "explanation": "Khi LLSX phát triển vượt qua khuôn khổ QHSX cũ, mâu thuẫn gay gắt nảy sinh, tất yếu đòi hỏi xóa bỏ QHSX lỗi thời để thiết lập QHSX mới mở đường cho LLSX phát triển."
+    "answer": 3,
+    "explanation": "Khi LLSX phát triển vượt qua khuôn khổ QHSX cũ đang dần trở thành xiềng xích kìm hãm, mâu thuẫn gay gắt tất yếu đòi hỏi xóa bỏ QHSX cũ và xác lập QHSX mới phù hợp."
   },
   {
     "id": 40,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Trong xã hội có đối kháng giai cấp, mâu thuẫn giữa lực lượng sản xuất mới và quan hệ sản xuất cũ lỗi thời biểu hiện về mặt xã hội là gì?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Trong xã hội có đối kháng giai cấp, mâu thuẫn giữa LLSX mới và QHSX cũ lỗi thời biểu hiện về mặt xã hội là gì?",
     "options": [
-      "Mâu thuẫn giữa các thế hệ trong gia đình.",
-      "Mâu thuẫn và đấu tranh giai cấp giữa giai cấp bị trị cách mạng với giai cấp thống trị phản động.",
-      "Mâu thuẫn giữa thành thị và nông thôn.",
+      "Đấu tranh giai cấp giữa giai cấp bị trị cách mạng với giai cấp thống trị phản động.",
+      "Mâu thuẫn giữa các thế hệ trong gia đình truyền thống.",
+      "Mâu thuẫn giữa khu vực thành thị và khu vực nông thôn.",
       "Mâu thuẫn giữa lao động trí óc và lao động chân tay."
     ],
-    "answer": 1,
-    "explanation": "Mâu thuẫn kinh tế giữa LLSX mới và QHSX cũ được biểu hiện về mặt xã hội thành mâu thuẫn và đấu tranh giai cấp, đỉnh cao là cách mạng xã hội."
+    "answer": 0,
+    "explanation": "Mâu thuẫn kinh tế giữa LLSX mới và QHSX cũ trong xã hội có giai cấp đối kháng được biểu hiện về mặt xã hội thành cuộc đấu tranh giai cấp và đỉnh cao là cách mạng xã hội."
   },
   {
     "id": 41,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "(Câu bẫy) Quan hệ sản xuất kìm hãm sự phát triển của lực lượng sản xuất trong trường hợp nào?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Quan hệ sản xuất kìm hãm sự phát triển của lực lượng sản xuất trong trường hợp nào?",
     "options": [
-      "Chỉ khi quan hệ sản xuất lạc hậu hơn so với trình độ phát triển của lực lượng sản xuất.",
-      "Chỉ khi quan hệ sản xuất \"vượt trước\" một cách giả tạo so với trình độ phát triển của lực lượng sản xuất.",
-      "Cả khi quan hệ sản xuất lạc hậu hơn lẫn khi \"vượt trước\" không tương xứng với trình độ phát triển của lực lượng sản xuất.",
+      "Chỉ khi quan hệ sản xuất lạc hậu hơn trình độ lực lượng sản xuất.",
+      "Cả khi QHSX lạc hậu hơn lẫn khi \"vượt trước\" giả tạo so với trình độ LLSX.",
+      "Chỉ khi quan hệ sản xuất \"vượt trước\" giả tạo so với trình độ lực lượng sản xuất.",
       "Khi quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất."
     ],
-    "answer": 2,
-    "explanation": "QHSX không phù hợp ở cả hai thái cực — lạc hậu hơn hoặc \"vượt trước\" giả tạo so với trình độ LLSX — đều kìm hãm sự phát triển của lực lượng sản xuất."
+    "answer": 1,
+    "explanation": "QHSX không phù hợp đều kìm hãm LLSX trong cả hai trường hợp: lạc hậu hơn trình độ LLSX hoặc bị đẩy \"vượt trước\" một cách chủ quan, giả tạo so với trình độ thực tế của LLSX."
   },
   {
     "id": 42,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Trạng thái \"phù hợp\" của quan hệ sản xuất với trình độ phát triển của lực lượng sản xuất được hiểu như thế nào là đúng nhất?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Trạng thái \"phù hợp\" của QHSX với trình độ phát triển của LLSX được hiểu như thế nào là đúng nhất?",
     "options": [
       "Là trạng thái tuyệt đối, vĩnh viễn không bao giờ thay đổi.",
-      "Là sự kết hợp đúng đắn giữa các yếu tố cấu thành lực lượng sản xuất và quan hệ sản xuất, tạo địa bàn tối ưu cho lực lượng sản xuất phát triển.",
       "Là việc thiết lập ngay chế độ công hữu tuyệt đối ở mọi trình độ sản xuất.",
-      "Là việc giữ nguyên quan hệ sản xuất cũ dù công cụ lao động đã thay đổi."
+      "Là sự kết hợp đúng đắn giữa các yếu tố của LLSX và QHSX, tạo địa bàn tối ưu cho LLSX phát triển.",
+      "Là việc giữ nguyên quan hệ sản xuất cũ dù công cụ lao động đã đổi mới."
     ],
-    "answer": 1,
-    "explanation": "Sự phù hợp là trạng thái kết hợp hài hòa giữa các yếu tố của LLSX và ba mặt của QHSX, tạo địa bàn đầy đủ, tối ưu cho LLSX phát triển."
+    "answer": 2,
+    "explanation": "Sự phù hợp là trạng thái kết hợp hài hòa giữa các yếu tố của LLSX và ba mặt của QHSX, tạo điều kiện tối ưu để sử dụng hiệu quả tư liệu sản xuất và người lao động."
   },
   {
     "id": 43,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Nhận định nào sau đây là SAI về sự tác động trở lại của quan hệ sản xuất đối với lực lượng sản xuất?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Nhận định nào sau đây KHÔNG đúng về sự tác động trở lại của quan hệ sản xuất đối với lực lượng sản xuất?",
     "options": [
-      "Quan hệ sản xuất quy định mục đích xã hội của nền sản xuất.",
-      "Quan hệ sản xuất tác động đến thái độ của người lao động và việc ứng dụng khoa học công nghệ.",
-      "Quan hệ sản xuất có thể thúc đẩy hoặc kìm hãm sự phát triển của lực lượng sản xuất.",
-      "Quan hệ sản xuất đóng vai trò quyết định hoàn toàn tính chất và trình độ của lực lượng sản xuất."
+      "QHSX quy định mục đích xã hội của nền sản xuất.",
+      "QHSX tác động đến thái độ người lao động và việc ứng dụng khoa học công nghệ.",
+      "QHSX có thể thúc đẩy hoặc kìm hãm sự phát triển của LLSX.",
+      "QHSX đóng vai trò quyết định hoàn toàn tính chất và trình độ của LLSX."
     ],
     "answer": 3,
-    "explanation": "LLSX mới là yếu tố quyết định QHSX; QHSX chỉ có tính độc lập tương đối và tác động trở lại (thúc đẩy hoặc kìm hãm) chứ không quyết định hoàn toàn LLSX."
+    "explanation": "LLSX mới là yếu tố quyết định QHSX; còn QHSX chỉ có tính độc lập tương đối và tác động trở lại thúc đẩy hoặc kìm hãm LLSX chứ không quyết định hoàn toàn LLSX."
   },
   {
     "id": 44,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất vận động theo chu trình biện chứng nào?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Quy luật QHSX phù hợp với trình độ phát triển của LLSX vận động theo chu trình biện chứng nào?",
     "options": [
       "Phù hợp → không phù hợp → phù hợp mới cao hơn.",
       "Không phù hợp → phù hợp → giữ nguyên vĩnh viễn.",
@@ -569,64 +569,64 @@
       "Lặp lại y nguyên trạng thái ban đầu theo vòng tròn khép kín."
     ],
     "answer": 0,
-    "explanation": "Sự vận động diễn ra không ngừng theo vòng xoáy ốc đi lên: phù hợp → không phù hợp → giải quyết mâu thuẫn → phù hợp mới ở trình độ cao hơn."
+    "explanation": "Quy luật vận động không ngừng theo vòng xoáy ốc đi lên: từ phù hợp chuyển sang không phù hợp khi LLSX phát triển, rồi giải quyết mâu thuẫn để đạt tới sự phù hợp mới ở trình độ cao hơn."
   },
   {
     "id": 45,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Trong điều kiện lực lượng sản xuất ở Việt Nam còn nhiều trình độ khác nhau (từ thủ công đến hiện đại), việc xây dựng quan hệ sản xuất cần thực hiện theo hướng nào?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Trong điều kiện LLSX ở Việt Nam còn nhiều trình độ khác nhau (từ thủ công đến hiện đại), việc xây dựng QHSX cần thực hiện theo hướng nào?",
     "options": [
       "Chỉ duy trì duy nhất chế độ công hữu toàn dân.",
-      "Xóa bỏ hoàn toàn kinh tế tư nhân ngay lập tức.",
       "Phát triển nền kinh tế nhiều thành phần, đa dạng hóa các hình thức sở hữu và phân phối.",
+      "Xóa bỏ hoàn toàn kinh tế tư nhân ngay lập tức.",
       "Tư nhân hóa toàn bộ nền kinh tế quốc dân."
     ],
-    "answer": 2,
-    "explanation": "LLSX nhiều trình độ đòi hỏi QHSX tương ứng phải đa dạng về hình thức sở hữu, thành phần kinh tế và hình thức phân phối để giải phóng mọi nguồn lực."
+    "answer": 1,
+    "explanation": "Vì LLSX nước ta còn đa trình độ nên QHSX tương ứng phải đa dạng về hình thức sở hữu, tổ chức quản lý và phân phối thông qua nền kinh tế nhiều thành phần."
   },
   {
     "id": 46,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Sai lầm chủ quan, duy ý chí trong thời kỳ trước Đổi mới (trước năm 1986) ở nước ta biểu hiện rõ nhất ở việc vi phạm quy luật này như thế nào?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Sai lầm chủ quan, duy ý chí thời kỳ trước Đổi mới (trước 1986) ở nước ta biểu hiện rõ nhất ở việc vi phạm quy luật này như thế nào?",
     "options": [
-      "Duy trì quá lâu quan hệ sản xuất phong kiến.",
-      "Nóng vội thiết lập quan hệ sản xuất công hữu thuần nhất, vượt quá xa trình độ còn thấp kém của lực lượng sản xuất.",
+      "Duy trì quá lâu quan hệ sản xuất phong kiến lạc hậu.",
       "Không chú trọng xây dựng nhà nước xã hội chủ nghĩa.",
+      "Nóng vội thiết lập QHSX công hữu thuần nhất, vượt quá xa trình độ còn thấp của LLSX.",
       "Phát triển quá nhanh lực lượng sản xuất hiện đại."
     ],
-    "answer": 1,
-    "explanation": "Trước năm 1986, ta đã nóng vội xóa bỏ các thành phần kinh tế khác để thiết lập QHSX công hữu thuần nhất khi LLSX còn rất thấp kém, làm triệt tiêu động lực sản xuất."
+    "answer": 2,
+    "explanation": "Trước năm 1986, ta đã chủ quan nóng vội xóa bỏ các thành phần kinh tế ngoài công hữu để lập QHSX công hữu thuần nhất vượt quá trình độ LLSX còn thấp kém, gây kìm hãm sản xuất."
   },
   {
     "id": 47,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Ý nghĩa phương pháp luận của quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất đòi hỏi trong thực tiễn phát triển kinh tế phải bắt đầu từ đâu?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Ý nghĩa phương pháp luận của quy luật QHSX phù hợp với trình độ phát triển của LLSX đòi hỏi phát triển kinh tế phải bắt đầu từ đâu?",
     "options": [
-      "Bắt đầu từ phát triển lực lượng sản xuất, trước hết là phát triển lực lượng lao động và công cụ lao động.",
-      "Bắt đầu từ việc thay đổi hoàn toàn chế độ sở hữu bằng mệnh lệnh hành chính.",
-      "Bắt đầu từ việc cải cách hệ thống giáo dục tôn giáo.",
-      "Bắt đầu từ việc tăng cường kiểm soát giá cả thị trường."
+      "Thay đổi hoàn toàn chế độ sở hữu bằng mệnh lệnh hành chính.",
+      "Cải cách hệ thống giáo dục tôn giáo trong xã hội.",
+      "Tăng cường kiểm soát giá cả bằng cơ chế bao cấp.",
+      "Phát triển LLSX, trước hết là phát triển lực lượng lao động và công cụ lao động."
     ],
-    "answer": 0,
-    "explanation": "Vì LLSX giữ vai trò quyết định, trong thực tiễn muốn phát triển kinh tế phải bắt đầu từ phát triển LLSX (trước hết là con người và công cụ lao động), đồng thời từng bước cải biến QHSX phù hợp."
+    "answer": 3,
+    "explanation": "Muốn phát triển kinh tế phải bắt đầu từ phát triển LLSX (nâng cao chất lượng nguồn nhân lực và hiện đại hóa công cụ lao động), đồng thời từng bước hoàn thiện QHSX phù hợp."
   },
   {
     "id": 48,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Câu nói nổi tiếng của C. Mác: \"Cái cối xay quay bằng tay đưa lại xã hội có lãnh chúa, cái cối xay chạy bằng hơi nước đưa lại xã hội có nhà tư bản công nghiệp\" minh họa trực tiếp cho quy luật nào?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Câu nói của C. Mác: \"Cái cối xay quay bằng tay đưa lại xã hội có lãnh chúa, cái cối xay chạy bằng hơi nước đưa lại xã hội có nhà tư bản công nghiệp\" minh họa quy luật nào?",
     "options": [
+      "Quy luật QHSX phù hợp với trình độ phát triển của LLSX.",
       "Quy luật cơ sở hạ tầng quyết định kiến trúc thượng tầng.",
       "Quy luật tồn tại xã hội quyết định ý thức xã hội.",
-      "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất.",
       "Quy luật phủ định của phủ định."
     ],
-    "answer": 2,
-    "explanation": "Câu nói chỉ rõ trình độ công cụ lao động (cối xay tay hay hơi nước - LLSX) quyết định trực tiếp kiểu quan hệ sản xuất xã hội (phong kiến hay tư bản chủ nghĩa)."
+    "answer": 0,
+    "explanation": "Câu nói kinh điển này minh họa trực tiếp vai trò quyết định của trình độ công cụ lao động (LLSX) đối với quan hệ sản xuất và kết cấu xã hội tương ứng."
   },
   {
     "id": 49,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Khi nói lực lượng sản xuất mang tính chất xã hội hóa cao (như trong nền đại công nghiệp), điều đó đòi hỏi quan hệ sản xuất tương ứng phải có đặc điểm gì?",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Khi LLSX mang tính chất xã hội hóa cao (như trong nền đại công nghiệp), điều đó đòi hỏi QHSX tương ứng phải có đặc điểm gì?",
     "options": [
       "Dựa trên sở hữu cá thể nhỏ lẻ.",
       "Dựa trên sở hữu xã hội (công hữu) về tư liệu sản xuất chủ yếu.",
@@ -634,311 +634,311 @@
       "Không cần tổ chức quản lý sản xuất."
     ],
     "answer": 1,
-    "explanation": "LLSX xã hội hóa cao mâu thuẫn với chế độ chiếm hữu tư nhân tư bản chủ nghĩa và tất yếu đòi hỏi quan hệ sở hữu xã hội (công hữu) về tư liệu sản xuất chủ yếu."
+    "explanation": "LLSX mang tính xã hội hóa cao tất yếu mâu thuẫn với chế độ chiếm hữu tư nhân TBCN và đòi hỏi QHSX dựa trên chế độ công hữu về các tư liệu sản xuất chủ yếu."
   },
   {
     "id": 50,
-    "topic": "Chủ đề 2: Biện chứng LLSX & QHSX",
-    "question": "Chọn nhận định ĐÚNG NHẤT về mối quan hệ giữa \"tính chất\" và \"trình độ\" của lực lượng sản xuất:",
+    "topic": "Chuyên đề 2: Biện chứng giữa LLSX và QHSX",
+    "question": "Nhận định nào đúng nhất về mối quan hệ giữa \"tính chất\" và \"trình độ\" của lực lượng sản xuất?",
     "options": [
-      "Tính chất của lực lượng sản xuất chỉ là tính cá nhân hoặc tính xã hội hóa trong việc sử dụng tư liệu sản xuất; trình độ chỉ sự phát triển của người lao động và công cụ lao động.",
-      "Tính chất và trình độ của lực lượng sản xuất là hai khái niệm đồng nhất hoàn toàn.",
-      "Tính chất của lực lượng sản xuất do kiến trúc thượng tầng quy định.",
-      "Trình độ của lực lượng sản xuất không liên quan đến khoa học và công nghệ."
+      "Tính chất và trình độ của LLSX là hai khái niệm đồng nhất hoàn toàn.",
+      "Tính chất của LLSX do kiến trúc thượng tầng quy định trực tiếp.",
+      "Tính chất chỉ tính cá nhân hay xã hội hóa trong sử dụng TLSX; trình độ chỉ sự phát triển của người lao động và công cụ lao động.",
+      "Trình độ của LLSX không liên quan đến khoa học và công nghệ."
     ],
-    "answer": 0,
-    "explanation": "Tính chất nói lên tính cá nhân hay tính xã hội hóa trong sử dụng tư liệu sản xuất; trình độ phản ánh mức độ phát triển của công cụ, người lao động, khoa học và phân công lao động."
+    "answer": 2,
+    "explanation": "Tính chất của LLSX nói lên tính chất cá nhân hay tính chất xã hội hóa trong sử dụng TLSX, còn trình độ của LLSX thể hiện mức độ phát triển của công cụ, người lao động, phân công lao động và khoa học công nghệ."
   },
   {
     "id": 51,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "(Câu bẫy kinh điển) Trong triết học Mác - Lênin, phạm trù \"cơ sở hạ tầng\" dùng để chỉ cái gì?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Trong triết học Mác - Lênin, phạm trù \"cơ sở hạ tầng\" dùng để chỉ yếu tố nào của xã hội?",
     "options": [
-      "Toàn bộ hệ thống đường sá, cầu cống, điện, nước, nhà xưởng của một quốc gia.",
-      "Toàn bộ những quan hệ sản xuất của một xã hội trong sự vận động hiện thực của chúng hợp thành cơ cấu kinh tế của xã hội đó.",
+      "Hệ thống đường sá, cầu cống, điện, nước và nhà xưởng của một quốc gia.",
       "Toàn bộ lực lượng sản xuất và điều kiện tự nhiên của một xã hội.",
-      "Toàn bộ tài nguyên khoáng sản và đất đai của một dân tộc."
+      "Toàn bộ tài nguyên khoáng sản và đất đai canh tác của một dân tộc.",
+      "Toàn bộ những quan hệ sản xuất hợp thành cơ cấu kinh tế của một xã hội nhất định."
     ],
-    "answer": 1,
-    "explanation": "Đừng nhầm với nghĩa thông thường (kết cấu hạ tầng vật chất như đường sá, điện nước)! Trong triết học, cơ sở hạ tầng là toàn bộ những quan hệ sản xuất hợp thành cơ cấu kinh tế của xã hội."
+    "answer": 3,
+    "explanation": "Cần tránh nhầm với \"kết cấu hạ tầng\" kỹ thuật (đường sá, điện nước); trong triết học Mác - Lênin, cơ sở hạ tầng là toàn bộ những quan hệ sản xuất hợp thành cơ cấu kinh tế của một xã hội."
   },
   {
     "id": 52,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
     "question": "Cấu trúc của cơ sở hạ tầng trong một xã hội cụ thể bao gồm những loại quan hệ sản xuất nào?",
     "options": [
-      "Quan hệ sở hữu, quan hệ quản lý và quan hệ phân phối.",
       "Quan hệ sản xuất thống trị, quan hệ sản xuất tàn dư và quan hệ sản xuất mầm mống.",
+      "Quan hệ sở hữu, quan hệ quản lý và quan hệ phân phối sản phẩm.",
       "Quan hệ sản xuất công nghiệp, nông nghiệp và dịch vụ.",
       "Quan hệ sản xuất trong nước và quan hệ sản xuất quốc tế."
     ],
-    "answer": 1,
-    "explanation": "Cơ sở hạ tầng của một xã hội cụ thể luôn gồm ba loại: QHSX thống trị, QHSX tàn dư của xã hội cũ và QHSX mầm mống của xã hội tương lai."
+    "answer": 0,
+    "explanation": "Cơ sở hạ tầng của một xã hội cụ thể bao gồm ba loại quan hệ sản xuất: QHSX thống trị, QHSX tàn dư của xã hội cũ và QHSX mầm mống của xã hội tương lai."
   },
   {
     "id": 53,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
     "question": "Trong cấu trúc của cơ sở hạ tầng, loại quan hệ sản xuất nào giữ vai trò chủ đạo, chi phối và quy định bản chất của cơ sở hạ tầng?",
     "options": [
       "Quan hệ sản xuất tàn dư.",
-      "Quan hệ sản xuất mầm mống.",
       "Quan hệ sản xuất thống trị.",
+      "Quan hệ sản xuất mầm mống.",
       "Cả ba loại có vai trò ngang nhau."
     ],
-    "answer": 2,
-    "explanation": "Quan hệ sản xuất thống trị giữ vai trò chủ đạo, chi phối các loại hình QHSX khác và quy định bản chất, đặc trưng của cả cơ sở hạ tầng."
+    "answer": 1,
+    "explanation": "Quan hệ sản xuất thống trị đặc trưng cho cơ sở hạ tầng của xã hội đó, giữ vai trò chủ đạo và chi phối các loại hình quan hệ sản xuất khác."
   },
   {
     "id": 54,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "Phạm trù \"kiến trúc thượng tầng\" dùng để chỉ yếu tố nào của xã hội?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Phạm trù \"kiến trúc thượng tầng\" dùng để chỉ bộ phận nào của xã hội?",
     "options": [
       "Toàn bộ các công trình kiến trúc, đền đài, nhà cửa trong xã hội.",
-      "Toàn bộ những quan điểm, tư tưởng xã hội với những thiết chế xã hội tương ứng cùng những quan hệ nội tại của thượng tầng hình thành trên một cơ sở hạ tầng nhất định.",
-      "Toàn bộ hệ thống cơ quan nhà nước và quân đội.",
-      "Toàn bộ tri thức khoa học tự nhiên của nhân loại."
+      "Toàn bộ hệ thống cơ quan nhà nước và quân đội thường trực.",
+      "Toàn bộ những quan điểm, tư tưởng xã hội với những thiết chế tương ứng hình thành trên một CSHT nhất định.",
+      "Toàn bộ tri thức khoa học tự nhiên và công nghệ của nhân loại."
     ],
-    "answer": 1,
-    "explanation": "Kiến trúc thượng tầng là toàn bộ hệ thống các quan điểm, tư tưởng xã hội cùng các thiết chế chính trị - xã hội tương ứng và quan hệ nội tại giữa chúng, được hình thành trên một CSHT nhất định."
+    "answer": 2,
+    "explanation": "Kiến trúc thượng tầng là toàn bộ những quan điểm, tư tưởng xã hội cùng với những thiết chế xã hội tương ứng và các quan hệ nội tại của thượng tầng hình thành trên một cơ sở hạ tầng nhất định."
   },
   {
     "id": 55,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
     "question": "Cấu trúc của kiến trúc thượng tầng bao gồm hai bộ phận cơ bản nào?",
     "options": [
       "Lực lượng sản xuất và quan hệ sản xuất.",
-      "Hệ thống các hình thái ý thức xã hội (chính trị, pháp quyền, đạo đức, tôn giáo, nghệ thuật, triết học...) và các thiết chế chính trị - xã hội tương ứng (nhà nước, đảng phái, giáo hội, đoàn thể...).",
       "Tồn tại xã hội và tâm lý xã hội.",
-      "Giai cấp thống trị và giai cấp bị trị."
+      "Giai cấp thống trị và giai cấp bị trị.",
+      "Các hình thái ý thức xã hội và các thiết chế chính trị - xã hội tương ứng."
     ],
-    "answer": 1,
-    "explanation": "Kiến trúc thượng tầng gồm hai bộ phận gắn bó chặt chẽ: các hình thái ý thức xã hội (tư tưởng) và các thiết chế chính trị - xã hội tương ứng (tổ chức thực thi)."
+    "answer": 3,
+    "explanation": "Kiến trúc thượng tầng gồm hai bộ phận cơ bản: hệ thống các hình thái ý thức xã hội (chính trị, pháp quyền, đạo đức, tôn giáo, nghệ thuật, triết học...) và các thiết chế tương ứng (nhà nước, đảng phái, giáo hội...)."
   },
   {
     "id": 56,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "Trong kiến trúc thượng tầng của xã hội có đối kháng giai cấp, bộ phận nào có quyền lực mạnh nhất và có tác động trực tiếp nhất đến cơ sở hạ tầng?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Trong kiến trúc thượng tầng của xã hội có đối kháng giai cấp, bộ phận nào có quyền lực mạnh nhất và tác động trực tiếp nhất đến cơ sở hạ tầng?",
     "options": [
+      "Nhà nước.",
       "Giáo hội và các tổ chức tôn giáo.",
       "Các hội đoàn nghệ thuật và văn hóa.",
-      "Nhà nước.",
       "Các trường phái triết học."
     ],
-    "answer": 2,
-    "explanation": "Nhà nước nắm trong tay bộ máy quyền lực công cộng (pháp luật, quân đội, cảnh sát, nhà tù...) nên có sức mạnh lớn nhất và tác động trực tiếp nhất đến cơ sở hạ tầng."
+    "answer": 0,
+    "explanation": "Nhà nước là bộ phận có quyền lực mạnh nhất trong KTTT vì nắm trong tay bộ máy cưỡng chế, pháp luật và công cụ kinh tế, tác động trực tiếp và mạnh mẽ nhất tới CSHT."
   },
   {
     "id": 57,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "Trong các yếu tố của kiến trúc thượng tầng, những yếu tố nào có mối liên hệ TRỰC TIẾP với cơ sở hạ tầng?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Trong các yếu tố của kiến trúc thượng tầng, những yếu tố nào có mối liên hệ trực tiếp với cơ sở hạ tầng?",
     "options": [
-      "Tôn giáo, nghệ thuật, triết học.",
-      "Chính trị, pháp luật.",
-      "Đạo đức, phong tục tập quán.",
-      "Văn học, âm nhạc, hội họa."
+      "Tôn giáo, nghệ thuật và triết học.",
+      "Chính trị và pháp luật.",
+      "Đạo đức và phong tục tập quán.",
+      "Văn học, âm nhạc và hội họa."
     ],
     "answer": 1,
-    "explanation": "Chính trị và pháp luật phản ánh trực tiếp lợi ích kinh tế của giai cấp thống trị nên có mối liên hệ trực tiếp nhất với cơ sở hạ tầng."
+    "explanation": "Chính trị và pháp luật (cùng nhà nước, đảng phái) phản ánh trực tiếp các lợi ích kinh tế nên có mối liên hệ trực tiếp với cơ sở hạ tầng."
   },
   {
     "id": 58,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "Trong các yếu tố của kiến trúc thượng tầng, những yếu tố nào liên hệ GIÁN TIẾP với cơ sở hạ tầng?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Trong các yếu tố của kiến trúc thượng tầng, những yếu tố nào có mối liên hệ gián tiếp với cơ sở hạ tầng?",
     "options": [
       "Chính trị và nhà nước.",
       "Pháp luật và tòa án.",
-      "Triết học, nghệ thuật, tôn giáo.",
+      "Triết học, nghệ thuật và tôn giáo.",
       "Đảng phái chính trị và quân đội."
     ],
     "answer": 2,
-    "explanation": "Triết học, nghệ thuật, tôn giáo ở xa cơ sở kinh tế hơn nên liên hệ gián tiếp với CSHT thông qua chính trị, pháp luật và các yếu tố trung gian."
+    "explanation": "Triết học, nghệ thuật, tôn giáo ở xa cơ sở kinh tế hơn nên chỉ liên hệ và tác động tới cơ sở hạ tầng một cách gián tiếp thông qua chính trị, pháp luật."
   },
   {
     "id": 59,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
     "question": "Vì sao trong xã hội có đối kháng giai cấp, kiến trúc thượng tầng tất yếu mang tính giai cấp sâu sắc?",
     "options": [
       "Vì các nhà tư tưởng muốn tạo ra sự phân biệt giai cấp.",
-      "Vì cơ sở hạ tầng (quan hệ sản xuất) có tính đối kháng giai cấp, quy định tính giai cấp của kiến trúc thượng tầng.",
       "Vì lực lượng sản xuất mang tính giai cấp.",
-      "Vì điều kiện tự nhiên quy định sự phân chia giai cấp."
+      "Vì điều kiện tự nhiên quy định sự phân chia giai cấp.",
+      "Vì cơ sở hạ tầng (QHSX) có tính đối kháng giai cấp quy định tính giai cấp của KTTT."
     ],
-    "answer": 1,
-    "explanation": "Do cơ sở hạ tầng dựa trên chế độ tư hữu mang tính đối kháng giai cấp, nên kiến trúc thượng tầng nảy sinh trên đó tất yếu mang tính giai cấp và bảo vệ lợi ích giai cấp thống trị."
+    "answer": 3,
+    "explanation": "KTTT được sinh ra trên nền tảng CSHT; khi CSHT mang tính đối kháng giai cấp thì KTTT cũng mang tính giai cấp nhằm bảo vệ lợi ích của giai cấp thống trị về kinh tế."
   },
   {
     "id": 60,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "Thực chất của mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng là gì?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Thực chất của mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng là mối quan hệ giữa hai lĩnh vực nào?",
     "options": [
-      "Quan hệ giữa vật chất và ý thức trong giới tự nhiên.",
-      "Quan hệ giữa kinh tế và chính trị trong đời sống xã hội.",
-      "Quan hệ giữa con người và giới tự nhiên.",
-      "Quan hệ giữa cá nhân và gia đình."
+      "Kinh tế và chính trị trong đời sống xã hội.",
+      "Vật chất và ý thức trong giới tự nhiên.",
+      "Con người và giới tự nhiên.",
+      "Cá nhân và gia đình."
     ],
-    "answer": 1,
-    "explanation": "Thực chất của quy luật biện chứng giữa CSHT và KTTT là mối quan hệ biện chứng giữa kinh tế và chính trị, trong đó kinh tế quyết định chính trị, chính trị tác động trở lại kinh tế."
+    "answer": 0,
+    "explanation": "Cơ sở hạ tầng biểu hiện cơ cấu kinh tế, còn kiến trúc thượng tầng tập trung ở lĩnh vực chính trị - tư tưởng; do đó thực chất mối quan hệ này là quan hệ giữa kinh tế và chính trị."
   },
   {
     "id": 61,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
     "question": "Vai trò quyết định của cơ sở hạ tầng đối với kiến trúc thượng tầng KHÔNG biểu hiện ở nội dung nào sau đây?",
     "options": [
-      "Cơ sở hạ tầng nào thì sinh ra kiến trúc thượng tầng tương ứng ấy.",
-      "Giai cấp nào thống trị về kinh tế thì cũng chiếm địa vị thống trị về chính trị và đời sống tinh thần.",
-      "Mọi mâu thuẫn trong kiến trúc thượng tầng xét đến cùng đều bắt nguồn từ mâu thuẫn trong cơ sở hạ tầng.",
-      "Khi cơ sở hạ tầng thay đổi thì ngay lập tức toàn bộ mọi yếu tố của kiến trúc thượng tầng đều biến đổi đồng loạt theo."
+      "CSHT nào thì sinh ra KTTT tương ứng ấy.",
+      "Khi CSHT thay đổi thì ngay lập tức toàn bộ mọi yếu tố của KTTT biến đổi đồng loạt theo.",
+      "Giai cấp nào thống trị về kinh tế thì cũng thống trị về chính trị và đời sống tinh thần.",
+      "Mọi mâu thuẫn trong KTTT xét đến cùng đều bắt nguồn từ mâu thuẫn trong CSHT."
     ],
-    "answer": 3,
-    "explanation": "Khi CSHT thay đổi, KTTT sẽ thay đổi theo nhưng diễn ra phức tạp và không đồng đều (nhiều yếu tố như tôn giáo, đạo đức, nghệ thuật biến đổi rất chậm hoặc được kế thừa)."
+    "answer": 1,
+    "explanation": "Khi CSHT thay đổi, KTTT sớm muộn cũng thay đổi theo nhưng không diễn ra ngay lập tức và đồng loạt; nhiều yếu tố cũ (tôn giáo, tập quán, đạo đức...) còn tồn tại lâu dài."
   },
   {
     "id": 62,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "(Câu dễ nhầm) Khi cơ sở hạ tầng thay đổi căn bản, các bộ phận của kiến trúc thượng tầng biến đổi như thế nào?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Khi cơ sở hạ tầng thay đổi căn bản, các bộ phận của kiến trúc thượng tầng biến đổi như thế nào?",
     "options": [
-      "Biến đổi đồng thời và với tốc độ giống hệt nhau.",
-      "Không biến đổi gì cả vì kiến trúc thượng tầng hoàn toàn độc lập.",
-      "Biến đổi không đồng đều: chính trị, pháp luật biến đổi nhanh; tôn giáo, nghệ thuật, đạo đức biến đổi chậm hơn, thậm chí có yếu tố được kế thừa.",
+      "Biến đổi đồng thời và với tốc độ hoàn toàn giống nhau.",
+      "Không biến đổi vì kiến trúc thượng tầng hoàn toàn độc lập.",
+      "Biến đổi không đồng đều: chính trị, pháp luật đổi nhanh; tôn giáo, nghệ thuật, đạo đức đổi chậm hơn.",
       "Chỉ có tôn giáo và nghệ thuật biến đổi, còn nhà nước giữ nguyên."
     ],
     "answer": 2,
-    "explanation": "Các bộ phận gắn trực tiếp với CSHT (nhà nước, chính trị, pháp luật) thay đổi nhanh; còn tôn giáo, đạo đức, nghệ thuật thay đổi chậm hơn và có tính kế thừa lịch sử."
+    "explanation": "Sự biến đổi của KTTT diễn ra phức tạp và không đồng đều: các yếu tố gắn trực tiếp với CSHT (nhà nước, pháp luật) đổi nhanh, còn tôn giáo, nghệ thuật, đạo đức biến đổi chậm hơn."
   },
   {
     "id": 63,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
     "question": "Nguyên nhân sâu xa dẫn đến sự biến đổi của cơ sở hạ tầng và kéo theo sự biến đổi của kiến trúc thượng tầng là gì?",
     "options": [
-      "Sự phát triển của lực lượng sản xuất.",
       "Sự thay đổi của các học thuyết triết học.",
       "Sự ra đời của các tôn giáo mới.",
-      "Ý chí chủ quan của giai cấp thống trị."
+      "Ý chí chủ quan của giai cấp thống trị.",
+      "Sự phát triển của lực lượng sản xuất."
     ],
-    "answer": 0,
-    "explanation": "Lực lượng sản xuất phát triển làm biến đổi quan hệ sản xuất (tức cơ sở hạ tầng), từ đó kéo theo sự biến đổi của toàn bộ kiến trúc thượng tầng."
+    "answer": 3,
+    "explanation": "Sự phát triển của lực lượng sản xuất làm biến đổi quan hệ sản xuất (CSHT), từ đó kéo theo sự biến đổi căn bản của kiến trúc thượng tầng."
   },
   {
     "id": 64,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
     "question": "Chức năng xã hội cơ bản của kiến trúc thượng tầng là gì?",
     "options": [
+      "Duy trì, bảo vệ, củng cố CSHT đã sinh ra nó và đấu tranh xóa bỏ CSHT, KTTT cũ.",
       "Trực tiếp sản xuất ra của cải vật chất cho xã hội.",
-      "Duy trì, bảo vệ, củng cố cơ sở hạ tầng đã sinh ra nó và đấu tranh xóa bỏ cơ sở hạ tầng, kiến trúc thượng tầng cũ.",
       "Xóa bỏ mọi mâu thuẫn kinh tế trong xã hội.",
       "Thay thế vai trò quyết định của lực lượng sản xuất."
     ],
-    "answer": 1,
-    "explanation": "Mọi yếu tố của KTTT đều nhằm thực hiện chức năng xã hội cơ bản là bảo vệ, củng cố và phát triển cơ sở hạ tầng đã sản sinh ra nó, đồng thời xóa bỏ tàn dư cũ."
+    "answer": 0,
+    "explanation": "Chức năng xã hội của KTTT là bảo vệ, duy trì, củng cố và phát triển CSHT đã sinh ra nó, đồng thời đấu tranh xóa bỏ tàn dư của CSHT và KTTT cũ."
   },
   {
     "id": 65,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
     "question": "Kiến trúc thượng tầng tác động trở lại cơ sở hạ tầng theo hai chiều hướng nào?",
     "options": [
       "Luôn luôn thúc đẩy kinh tế phát triển trong mọi trường hợp.",
+      "Thúc đẩy nếu tác động cùng chiều quy luật kinh tế khách quan; kìm hãm nếu ngược chiều.",
       "Luôn luôn kìm hãm sự phát triển kinh tế.",
-      "Thúc đẩy nếu tác động cùng chiều với quy luật kinh tế khách quan; kìm hãm nếu tác động ngược chiều với quy luật kinh tế khách quan.",
       "Không có bất kỳ sự tác động nào trở lại cơ sở hạ tầng."
     ],
-    "answer": 2,
-    "explanation": "Tác động của KTTT mang tính hai mặt: cùng chiều với quy luật kinh tế khách quan thì thúc đẩy phát triển, ngược chiều thì kìm hãm (nhưng cuối cùng kinh tế vẫn tự mở đường)."
+    "answer": 1,
+    "explanation": "KTTT tác động cùng chiều với các quy luật kinh tế khách quan sẽ thúc đẩy kinh tế phát triển; ngược lại, nếu đi ngược quy luật kinh tế sẽ kìm hãm sự phát triển xã hội."
   },
   {
     "id": 66,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "Các yếu tố của kiến trúc thượng tầng như triết học, đạo đức, tôn giáo, nghệ thuật tác động trở lại cơ sở hạ tầng chủ yếu thông qua khâu trung gian nào?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Các yếu tố như triết học, đạo đức, tôn giáo, nghệ thuật tác động trở lại cơ sở hạ tầng chủ yếu thông qua khâu trung gian nào?",
     "options": [
       "Thông qua công cụ lao động.",
-      "Thông qua nhà nước, pháp luật và các thể chế chính trị tương ứng.",
       "Thông qua điều kiện địa lý.",
-      "Không cần bất kỳ khâu trung gian nào."
+      "Thông qua nhà nước, pháp luật và các thể chế chính trị tương ứng.",
+      "Không cần thông qua bất kỳ khâu trung gian nào."
     ],
-    "answer": 1,
-    "explanation": "Các hình thái ý thức xã hội như triết học, đạo đức, tôn giáo, nghệ thuật thường tác động trở lại CSHT gián tiếp thông qua nhà nước, pháp luật và các thể chế chính trị."
+    "answer": 2,
+    "explanation": "Triết học, đạo đức, tôn giáo, nghệ thuật thường tác động gián tiếp vào CSHT thông qua vai trò trung gian của nhà nước, pháp luật và các thể chế chính trị."
   },
   {
     "id": 67,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "Quan điểm \"Chính trị là sự biểu hiện tập trung của kinh tế\" là của nhà kinh điển nào?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Luận điểm \"Chính trị là sự biểu hiện tập trung của kinh tế\" là của nhà kinh điển nào?",
     "options": [
       "C. Mác.",
       "Ph. Ăngghen.",
-      "V.I. Lênin.",
-      "G.W.F. Hegel."
+      "G.W.F. Hegel.",
+      "V.I. Lênin."
     ],
-    "answer": 2,
+    "answer": 3,
     "explanation": "V.I. Lênin đã khái quát bản chất mối quan hệ kinh tế - chính trị qua luận điểm nổi tiếng: \"Chính trị là sự biểu hiện tập trung của kinh tế\"."
   },
   {
     "id": 68,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "Đặc điểm riêng của cơ sở hạ tầng và kiến trúc thượng tầng trong chủ nghĩa xã hội so với các chế độ xã hội trước đó là gì?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Đặc điểm riêng của cơ sở hạ tầng và kiến trúc thượng tầng trong chủ nghĩa xã hội so với các chế độ trước đó là gì?",
     "options": [
+      "Không hình thành tự phát trong lòng xã hội cũ mà được xây dựng tự giác sau khi giai cấp công nhân giành chính quyền.",
       "Cơ sở hạ tầng XHCN hình thành tự phát trong lòng chế độ tư bản chủ nghĩa.",
-      "Cơ sở hạ tầng và kiến trúc thượng tầng XHCN không hình thành tự phát trong lòng xã hội cũ mà được xây dựng tự giác sau khi giai cấp công nhân giành được chính quyền.",
-      "Kiến trúc thượng tầng XHCN không cần đến vai trò của nhà nước.",
+      "Kiến trúc thượng tầng XHCN không cần đến vai trò quản lý của nhà nước.",
       "Cơ sở hạ tầng XHCN dựa trên chế độ tư hữu tư bản chủ nghĩa."
     ],
-    "answer": 1,
-    "explanation": "Khác với QHSX tư bản có thể nảy sinh tự phát trong lòng phong kiến, CSHT và KTTT XHCN chỉ được thiết lập một cách tự giác sau khi giai cấp công nhân giành được chính quyền."
+    "answer": 0,
+    "explanation": "Khác với các chế độ tư hữu trước đây, CSHT và KTTT XHCN không hình thành tự phát trong lòng xã hội cũ mà được xây dựng tự giác sau khi giai cấp công nhân giành được chính quyền."
   },
   {
     "id": 69,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
     "question": "Trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam hiện nay, cơ sở hạ tầng có đặc điểm gì nổi bật?",
     "options": [
       "Chỉ tồn tại duy nhất một thành phần kinh tế nhà nước.",
-      "Là nền kinh tế quá độ với nhiều hình thức sở hữu, nhiều thành phần kinh tế đan xen, trong đó kinh tế nhà nước giữ vai trò chủ đạo.",
+      "Là nền kinh tế quá độ nhiều hình thức sở hữu, nhiều thành phần kinh tế, kinh tế nhà nước giữ vai trò chủ đạo.",
       "Là nền kinh tế thuần túy tư bản chủ nghĩa.",
       "Là nền kinh tế tự cung tự cấp, đóng kín."
     ],
     "answer": 1,
-    "explanation": "CSHT thời kỳ quá độ ở Việt Nam là cơ cấu kinh tế nhiều thành phần, nhiều hình thức sở hữu đan xen cùng phát triển định hướng XHCN, trong đó kinh tế nhà nước giữ vai trò chủ đạo."
+    "explanation": "CSHT thời kỳ quá độ ở Việt Nam là nền kinh tế thị trường định hướng XHCN với nhiều hình thức sở hữu và nhiều thành phần kinh tế, trong đó kinh tế nhà nước giữ vai trò chủ đạo."
   },
   {
     "id": 70,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
     "question": "Trong kiến trúc thượng tầng ở Việt Nam hiện nay, hệ tư tưởng nào giữ vai trò nền tảng và kim chỉ nam cho hành động?",
     "options": [
-      "Chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh.",
       "Chủ nghĩa thực dụng phương Tây.",
-      "Nho giáo và Đạo giáo.",
+      "Nho giáo và Đạo giáo truyền thống.",
+      "Chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh.",
       "Chủ nghĩa tự do mới."
     ],
-    "answer": 0,
-    "explanation": "Đảng Cộng sản Việt Nam lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng, kim chỉ nam cho hành động trong kiến trúc thượng tầng XHCN."
+    "answer": 2,
+    "explanation": "Đảng Cộng sản Việt Nam lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng và kim chỉ nam cho hành động trong kiến trúc thượng tầng XHCN."
   },
   {
     "id": 71,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "Trong công cuộc đổi mới ở Việt Nam, Đảng Cộng sản Việt Nam giải quyết mối quan hệ giữa đổi mới kinh tế và đổi mới chính trị theo nguyên tắc nào?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Trong công cuộc đổi mới ở Việt Nam, Đảng ta giải quyết mối quan hệ giữa đổi mới kinh tế và đổi mới chính trị theo nguyên tắc nào?",
     "options": [
       "Đổi mới chính trị trước, đổi mới kinh tế sau.",
       "Chỉ đổi mới kinh tế, tuyệt đối không đổi mới chính trị.",
-      "Đổi mới toàn diện cả kinh tế và chính trị, lấy đổi mới kinh tế làm trung tâm, đồng thời từng bước đổi mới chính trị một cách thận trọng, vững chắc.",
-      "Thực hiện đa nguyên chính trị, đa đảng đối lập để phát triển kinh tế."
+      "Thực hiện đa nguyên chính trị, đa đảng đối lập để phát triển kinh tế.",
+      "Đổi mới toàn diện, lấy đổi mới kinh tế làm trung tâm, từng bước đổi mới chính trị thận trọng, vững chắc."
     ],
-    "answer": 2,
-    "explanation": "Vận dụng đúng quy luật CSHT - KTTT, Đảng ta chủ trương đổi mới toàn diện, lấy đổi mới kinh tế làm trọng tâm và từng bước đổi mới chính trị vững chắc, giữ vững ổn định."
+    "answer": 3,
+    "explanation": "Vận dụng quy luật CSHT - KTTT, Đảng ta chủ trương đổi mới toàn diện, lấy đổi mới kinh tế làm trung tâm, đồng thời đổi mới chính trị từng bước thận trọng, giữ vững ổn định."
   },
   {
     "id": 72,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "Nếu tuyệt đối hóa vai trò của cơ sở hạ tầng (kinh tế), coi nhẹ vai trò của kiến trúc thượng tầng (chính trị) thì sẽ rơi vào sai lầm nào?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Nếu tuyệt đối hóa vai trò của cơ sở hạ tầng (kinh tế), coi nhẹ vai trò của kiến trúc thượng tầng (chính trị) sẽ rơi vào sai lầm nào?",
     "options": [
-      "Chủ nghĩa duy tâm chủ quan, duy ý chí.",
       "Chủ nghĩa duy vật tầm thường, chủ nghĩa duy kinh tế.",
+      "Chủ nghĩa duy tâm chủ quan, duy ý chí.",
       "Chủ nghĩa bất khả tri.",
       "Chủ nghĩa tương đối."
     ],
-    "answer": 1,
-    "explanation": "Tuyệt đối hóa kinh tế và phủ nhận tác động tích cực của chính trị, tư tưởng là sai lầm của chủ nghĩa duy vật tầm thường (chủ nghĩa duy kinh tế)."
+    "answer": 0,
+    "explanation": "Tuyệt đối hóa kinh tế và phủ nhận tính độc lập tương đối, vai trò tác động trở lại của chính trị là sai lầm của chủ nghĩa duy vật tầm thường (chủ nghĩa duy kinh tế)."
   },
   {
     "id": 73,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "Nếu tuyệt đối hóa vai trò của kiến trúc thượng tầng (chính trị), bất chấp quy luật kinh tế khách quan thì sẽ dẫn đến sai lầm nào?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Nếu tuyệt đối hóa vai trò của kiến trúc thượng tầng (chính trị), bất chấp quy luật kinh tế khách quan sẽ dẫn đến sai lầm nào?",
     "options": [
       "Chủ nghĩa duy vật siêu hình.",
       "Chủ nghĩa duy tâm, chủ quan, duy ý chí.",
@@ -946,37 +946,37 @@
       "Chủ nghĩa duy vật biện chứng."
     ],
     "answer": 1,
-    "explanation": "Tuyệt đối hóa chính trị, ý chí chủ quan bất chấp điều kiện và quy luật kinh tế khách quan sẽ rơi vào chủ nghĩa duy tâm, chủ quan, duy ý chí."
+    "explanation": "Coi chính trị có thể quyết định tất cả bất chấp quy luật kinh tế khách quan là rơi vào chủ nghĩa duy tâm, chủ quan, duy ý chí."
   },
   {
     "id": 74,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "(Câu bẫy) Trong một xã hội, tại sao có những yếu tố của kiến trúc thượng tầng cũ vẫn còn tồn tại lâu dài dù cơ sở hạ tầng cũ đã bị xóa bỏ?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Tại sao có những yếu tố của kiến trúc thượng tầng cũ vẫn tồn tại lâu dài dù cơ sở hạ tầng cũ đã bị xóa bỏ?",
     "options": [
       "Vì kiến trúc thượng tầng không bao giờ chịu ảnh hưởng của cơ sở hạ tầng.",
-      "Vì kiến trúc thượng tầng có tính độc lập tương đối, tính kế thừa và sức ỳ của thói quen, truyền thống, tâm lý xã hội.",
       "Vì cơ sở hạ tầng mới không có khả năng tạo ra kiến trúc thượng tầng mới.",
+      "Vì KTTT có tính độc lập tương đối, tính kế thừa và sức ỳ của thói quen, truyền thống.",
       "Vì nhà nước mới luôn bảo vệ toàn bộ kiến trúc thượng tầng cũ."
     ],
-    "answer": 1,
-    "explanation": "Nhờ tính độc lập tương đối, tính kế thừa và sức ỳ của phong tục, tâm lý xã hội, nhiều yếu tố của KTTT cũ vẫn tồn tại dai dẳng sau khi CSHT sinh ra nó đã mất đi."
+    "answer": 2,
+    "explanation": "Nhờ tính độc lập tương đối, tính kế thừa lịch sử và sức ỳ tâm lý - truyền thống, nhiều yếu tố của KTTT cũ (đặc biệt là tôn giáo, đạo đức, tập quán) vẫn tồn tại dai dẳng."
   },
   {
     "id": 75,
-    "topic": "Chủ đề 3: Biện chứng CSHT & KTTT",
-    "question": "Nhận định nào sau đây là ĐÚNG về mối quan hệ giữa cơ sở hạ tầng và kiến trúc thượng tầng?",
+    "topic": "Chuyên đề 3: Biện chứng giữa CSHT và KTTT",
+    "question": "Nhận định nào đúng nhất về mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng?",
     "options": [
-      "Cơ sở hạ tầng quyết định kiến trúc thượng tầng một cách tuyệt đối, một chiều.",
-      "Kiến trúc thượng tầng quyết định cơ sở hạ tầng trong thời đại hiện nay.",
-      "Cơ sở hạ tầng quyết định kiến trúc thượng tầng, đồng thời kiến trúc thượng tầng có tính độc lập tương đối và tác động trở lại mạnh mẽ đối với cơ sở hạ tầng.",
-      "Cơ sở hạ tầng và kiến trúc thượng tầng song song tồn tại, không chi phối lẫn nhau."
+      "CSHT quyết định KTTT một cách tuyệt đối, một chiều.",
+      "KTTT quyết định CSHT trong thời đại công nghệ hiện nay.",
+      "CSHT và KTTT song song tồn tại, không chi phối lẫn nhau.",
+      "CSHT quyết định KTTT, đồng thời KTTT có tính độc lập tương đối và tác động trở lại mạnh mẽ đối với CSHT."
     ],
-    "answer": 2,
-    "explanation": "Đây là nội dung cốt lõi của quy luật biện chứng giữa CSHT và KTTT: CSHT quyết định KTTT, còn KTTT độc lập tương đối và tác động trở lại mạnh mẽ."
+    "answer": 3,
+    "explanation": "Đây là nội dung cốt lõi của quy luật biện chứng: CSHT giữ vai trò quyết định đối với KTTT, còn KTTT có tính độc lập tương đối và tác động trở lại mạnh mẽ đối với CSHT."
   },
   {
     "id": 76,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
     "question": "Phạm trù \"hình thái kinh tế - xã hội\" được cấu thành từ ba yếu tố cơ bản nào?",
     "options": [
       "Lực lượng sản xuất, cơ sở hạ tầng (quan hệ sản xuất) và kiến trúc thượng tầng.",
@@ -985,11 +985,11 @@
       "Kinh tế, văn hóa và giáo dục."
     ],
     "answer": 0,
-    "explanation": "Cấu trúc của một hình thái kinh tế - xã hội gồm ba yếu tố cơ bản: lực lượng sản xuất, quan hệ sản xuất (cơ sở hạ tầng) và kiến trúc thượng tầng."
+    "explanation": "Hình thái kinh tế - xã hội có cấu trúc gồm ba yếu tố cơ bản tác động biện chứng: lực lượng sản xuất, quan hệ sản xuất (cơ sở hạ tầng) và kiến trúc thượng tầng."
   },
   {
     "id": 77,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
     "question": "Trong cấu trúc của hình thái kinh tế - xã hội, yếu tố nào là nền tảng vật chất - kỹ thuật của xã hội?",
     "options": [
       "Quan hệ sản xuất.",
@@ -998,167 +998,167 @@
       "Ý thức xã hội."
     ],
     "answer": 1,
-    "explanation": "Lực lượng sản xuất là nền tảng vật chất của xã hội, tiêu chuẩn khách quan để phân biệt các thời đại kinh tế khác nhau."
+    "explanation": "Lực lượng sản xuất là nền tảng vật chất - kỹ thuật của xã hội, tiêu chuẩn khách quan phản ánh trình độ chinh phục tự nhiên của mỗi hình thái kinh tế - xã hội."
   },
   {
     "id": 78,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
-    "question": "(Câu dễ nhầm) Trong cấu trúc của hình thái kinh tế - xã hội, yếu tố nào là tiêu chuẩn KHÁCH QUAN để phân biệt các chế độ xã hội khác nhau trong lịch sử?",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
+    "question": "Trong cấu trúc của hình thái kinh tế - xã hội, yếu tố nào là tiêu chuẩn khách quan để phân biệt các chế độ xã hội khác nhau?",
     "options": [
       "Lực lượng sản xuất.",
-      "Quan hệ sản xuất đặc trưng.",
       "Hình thức nhà nước.",
+      "Quan hệ sản xuất đặc trưng.",
       "Hệ tư tưởng tôn giáo."
     ],
-    "answer": 1,
-    "explanation": "Lưu ý phân biệt: LLSX (công cụ lao động) phân biệt các thời đại kinh tế; còn Quan hệ sản xuất đặc trưng là tiêu chuẩn khách quan để phân biệt các chế độ xã hội khác nhau."
+    "answer": 2,
+    "explanation": "Quan hệ sản xuất là quan hệ cơ bản, ban đầu và quyết định mọi quan hệ xã hội khác, do đó là tiêu chuẩn khách quan để phân biệt chế độ xã hội này với chế độ xã hội khác."
   },
   {
     "id": 79,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
-    "question": "C. Mác đã viết: \"Tôi coi sự phát triển của các hình thái kinh tế - xã hội là một quá trình ...\". Điền cụm từ đúng vào chỗ trống:",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
+    "question": "C. Mác đã viết: \"Tôi coi sự phát triển của các hình thái kinh tế - xã hội là một quá trình ...\". Điền cụm từ đúng:",
     "options": [
       "ngẫu nhiên - lịch sử.",
-      "lịch sử - tự nhiên.",
       "chủ quan - tự giác.",
-      "tuần hoàn - khép kín."
+      "tuần hoàn - khép kín.",
+      "lịch sử - tự nhiên."
     ],
-    "answer": 1,
-    "explanation": "Trong Lời tựa bộ \"Tư bản\", C. Mác khẳng định sự phát triển của các hình thái kinh tế - xã hội là một quá trình lịch sử - tự nhiên."
+    "answer": 3,
+    "explanation": "Trong Lời tựa lần xuất bản thứ nhất bộ Tư bản, C. Mác khẳng định sự phát triển của các hình thái kinh tế - xã hội là một quá trình lịch sử - tự nhiên."
   },
   {
     "id": 80,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
     "question": "Luận điểm \"sự phát triển của các hình thái kinh tế - xã hội là một quá trình lịch sử - tự nhiên\" có nghĩa là gì?",
     "options": [
-      "Xã hội phát triển hoàn toàn giống giới tự nhiên, không có sự tham gia của con người.",
-      "Sự vận động, thay thế các hình thái kinh tế - xã hội tuân theo các quy luật khách quan, không phụ thuộc vào ý muốn chủ quan của con người.",
-      "Mọi quốc gia trên thế giới bắt buộc phải trải qua tuần tự cả 5 hình thái kinh tế - xã hội.",
-      "Tự nhiên quyết định hoàn toàn chế độ chính trị của xã hội loài người."
+      "Sự vận động, thay thế các HTKTXH tuân theo các quy luật khách quan, không phụ thuộc ý muốn chủ quan.",
+      "Xã hội phát triển giống hệt giới tự nhiên, không có sự tham gia của con người.",
+      "Mọi quốc gia trên thế giới bắt buộc phải trải qua tuần tự cả 5 HTKTXH.",
+      "Giới tự nhiên quyết định hoàn toàn chế độ chính trị của xã hội loài người."
     ],
-    "answer": 1,
-    "explanation": "Quá trình lịch sử - tự nhiên nhấn mạnh tính quy luật khách quan, tất yếu của sự vận động và thay thế các hình thái KT-XH, dù diễn ra thông qua hoạt động có ý thức của con người."
+    "answer": 0,
+    "explanation": "Quá trình lịch sử - tự nhiên nghĩa là sự vận động, thay thế nhau của các HTKTXH diễn ra thông qua hoạt động của con người nhưng tuân theo các quy luật khách quan tất yếu."
   },
   {
     "id": 81,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
     "question": "Lịch sử nhân loại xét trên phạm vi toàn thế giới đã và đang trải qua bao nhiêu hình thái kinh tế - xã hội kế tiếp nhau từ thấp đến cao?",
     "options": [
-      "3 hình thái.",
       "4 hình thái.",
       "5 hình thái.",
+      "3 hình thái.",
       "6 hình thái."
     ],
-    "answer": 2,
-    "explanation": "Lịch sử nhân loại đã và đang trải qua 5 hình thái kinh tế - xã hội kế tiếp nhau từ thấp đến cao."
+    "answer": 1,
+    "explanation": "Lịch sử xã hội loài người trên phạm vi toàn thế giới đã và đang trải qua 5 hình thái kinh tế - xã hội kế tiếp nhau từ thấp đến cao."
   },
   {
     "id": 82,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
     "question": "Trình tự kế tiếp nhau của các hình thái kinh tế - xã hội trong lịch sử nhân loại là:",
     "options": [
       "Cộng sản nguyên thủy → Phong kiến → Chiếm hữu nô lệ → Tư bản chủ nghĩa → Cộng sản chủ nghĩa.",
-      "Cộng sản nguyên thủy → Chiếm hữu nô lệ → Phong kiến → Tư bản chủ nghĩa → Cộng sản chủ nghĩa.",
       "Chiếm hữu nô lệ → Cộng sản nguyên thủy → Phong kiến → Tư bản chủ nghĩa → Cộng sản chủ nghĩa.",
+      "Cộng sản nguyên thủy → Chiếm hữu nô lệ → Phong kiến → Tư bản chủ nghĩa → Cộng sản chủ nghĩa.",
       "Cộng sản nguyên thủy → Chiếm hữu nô lệ → Tư bản chủ nghĩa → Phong kiến → Cộng sản chủ nghĩa."
     ],
-    "answer": 1,
-    "explanation": "Trình tự phát triển phổ biến của 5 hình thái KT-XH là: Cộng sản nguyên thủy → Chiếm hữu nô lệ → Phong kiến → Tư bản chủ nghĩa → Cộng sản chủ nghĩa."
+    "answer": 2,
+    "explanation": "Năm hình thái kinh tế - xã hội kế tiếp nhau theo đúng trình tự tiến bộ lịch sử: Cộng sản nguyên thủy → Chiếm hữu nô lệ → Phong kiến → Tư bản chủ nghĩa → Cộng sản chủ nghĩa."
   },
   {
     "id": 83,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
     "question": "Nguồn gốc sâu xa của sự vận động, thay thế nhau giữa các hình thái kinh tế - xã hội là gì?",
     "options": [
-      "Sự phát triển không ngừng của lực lượng sản xuất.",
       "Sự thay đổi của các triều đại phong kiến.",
       "Sự phát triển của tôn giáo và nghệ thuật.",
-      "Sự gia tăng của chiến tranh giữa các quốc gia."
+      "Sự gia tăng của chiến tranh giữa các quốc gia.",
+      "Sự phát triển không ngừng của lực lượng sản xuất."
     ],
-    "answer": 0,
-    "explanation": "Xét đến cùng, chính sự phát triển không ngừng của lực lượng sản xuất làm nảy sinh mâu thuẫn với QHSX cũ, dẫn tới thay đổi CSHT, KTTT và thay thế hình thái KT-XH."
+    "answer": 3,
+    "explanation": "Nguồn gốc sâu xa là sự phát triển không ngừng của lực lượng sản xuất, làm thay đổi quan hệ sản xuất và kéo theo sự thay đổi toàn bộ kiến trúc thượng tầng."
   },
   {
     "id": 84,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
-    "question": "(Câu bẫy) Tiến trình lịch sử - tự nhiên của sự phát triển các hình thái kinh tế - xã hội bao hàm hình thức phát triển nào?",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
+    "question": "Tiến trình lịch sử - tự nhiên của sự phát triển các hình thái kinh tế - xã hội bao hàm hình thức phát triển nào?",
     "options": [
+      "Bao hàm cả sự phát triển tuần tự lẫn sự phát triển \"bỏ qua\" một hay vài HTKTXH ở những quốc gia cụ thể.",
       "Chỉ bao hàm sự phát triển tuần tự qua tất cả các hình thái.",
-      "Chỉ bao hàm sự phát triển nhảy vọt, bỏ qua.",
-      "Bao hàm cả sự phát triển tuần tự lẫn sự phát triển \"bỏ qua\" một hay vài hình thái kinh tế - xã hội ở những quốc gia, dân tộc cụ thể.",
-      "Không theo bất kỳ quy luật nào vì mỗi dân tộc phát triển hoàn toàn ngẫu nhiên."
+      "Chỉ bao hàm sự phát triển nhảy vọt, bỏ qua các hình thái.",
+      "Không theo quy luật nào vì mỗi dân tộc phát triển hoàn toàn ngẫu nhiên."
     ],
-    "answer": 2,
-    "explanation": "Tính lịch sử - tự nhiên không cứng nhắc bắt mọi nước đi tuần tự; nó bao hàm cả phát triển tuần tự lẫn phát triển \"bỏ qua\" ở những dân tộc cụ thể trong điều kiện lịch sử phù hợp."
+    "answer": 0,
+    "explanation": "Tính lịch sử - tự nhiên bao hàm cả quy luật chung (phát triển tuần tự trên phạm vi nhân loại) và tính đặc thù (sự phát triển rút ngắn, \"bỏ qua\" một hay vài HTKTXH ở các quốc gia cụ thể)."
   },
   {
     "id": 85,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
     "question": "Vì sao trong lịch sử, một số quốc gia, dân tộc cụ thể có thể phát triển \"bỏ qua\" một hay vài hình thái kinh tế - xã hội?",
     "options": [
       "Do ý muốn chủ quan của lãnh tụ quốc gia đó.",
-      "Do đặc điểm về lịch sử, không gian, thời gian, điều kiện bên trong và sự tác động, giao lưu quốc tế của thời đại.",
+      "Do đặc điểm lịch sử, không gian, thời gian, điều kiện bên trong và sự giao lưu quốc tế của thời đại.",
       "Do quốc gia đó nằm ngoài sự chi phối của các quy luật khách quan.",
       "Do điều kiện khí hậu thuận lợi hơn các quốc gia khác."
     ],
     "answer": 1,
-    "explanation": "Sự phát triển \"bỏ qua\" cũng tuân theo quy luật khách quan, bắt nguồn từ điều kiện lịch sử - cụ thể bên trong kết hợp với sự tác động, giao lưu của thời đại."
+    "explanation": "Sự phát triển \"bỏ qua\" không phải tùy tiện mà dựa trên những điều kiện khách quan cụ thể về lịch sử, không gian, thời gian, nội lực dân tộc và sự giao lưu, tác động của thời đại."
   },
   {
     "id": 86,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
-    "question": "Ví dụ nào sau đây minh họa cho sự phát triển \"bỏ qua\" một hình thái kinh tế - xã hội trong lịch sử thế giới?",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
+    "question": "Trường hợp nào sau đây là ví dụ điển hình trong lịch sử thế giới về sự phát triển \"bỏ qua\" một hình thái kinh tế - xã hội?",
     "options": [
       "Nước Anh trải qua đủ các giai đoạn từ chiếm hữu nô lệ, phong kiến đến tư bản chủ nghĩa.",
+      "Nước Pháp tiến hành cuộc cách mạng tư sản năm 1789 lật đổ chế độ quân chủ chuyên chế.",
       "Nước Mỹ và nước Úc phát triển lên chủ nghĩa tư bản mà bỏ qua chế độ phong kiến.",
-      "Nước Pháp tiến hành cách mạng tư sản năm 1789.",
-      "Đế quốc La Mã cổ đại phát triển chế độ chiếm hữu nô lệ."
+      "Đế quốc La Mã cổ đại phát triển rực rỡ trên nền tảng chế độ chiếm hữu nô lệ."
     ],
-    "answer": 1,
-    "explanation": "Mỹ và Úc là các ví dụ kinh điển về quốc gia tiến thẳng lên chủ nghĩa tư bản mà bỏ qua hình thái kinh tế - xã hội phong kiến."
+    "answer": 2,
+    "explanation": "Trong lịch sử thế giới, Mỹ và Úc là những ví dụ điển hình về việc phát triển thẳng lên chủ nghĩa tư bản mà bỏ qua giai đoạn phong kiến."
   },
   {
     "id": 87,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
-    "question": "Theo quan điểm của Đảng Cộng sản Việt Nam (từ Đại hội IX), con đường đi lên chủ nghĩa xã hội \"bỏ qua chế độ tư bản chủ nghĩa\" ở nước ta được hiểu đúng là gì?",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
+    "question": "Theo quan điểm của Đảng Cộng sản Việt Nam (từ Đại hội IX), con đường đi lên chủ nghĩa xã hội \"bỏ qua chế độ tư bản chủ nghĩa\" được hiểu đúng là gì?",
     "options": [
       "Bỏ qua hoàn toàn mọi thành tựu kinh tế, khoa học và công nghệ của chủ nghĩa tư bản.",
-      "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, nhưng tiếp thu, kế thừa những thành tựu nhân loại đã đạt được dưới chế độ tư bản chủ nghĩa, đặc biệt về khoa học và công nghệ.",
-      "Xóa bỏ hoàn toàn kinh tế thị trường và thành phần kinh tế tư nhân.",
-      "Không cần phát triển lực lượng sản xuất hiện đại mà tiến thẳng lên chủ nghĩa cộng sản."
+      "Xóa bỏ ngay lập tức kinh tế thị trường và mọi hình thức sở hữu tư nhân trong xã hội.",
+      "Không cần phát triển lực lượng sản xuất hiện đại mà tiến thẳng lên chủ nghĩa cộng sản.",
+      "Bỏ qua việc xác lập vị trí thống trị của QHSX và KTTT tư bản chủ nghĩa, nhưng kế thừa thành tựu nhân loại."
     ],
-    "answer": 1,
-    "explanation": "Bỏ qua chế độ TBCN không phải phủ định sạch trơn mà là bỏ qua vị trí thống trị của QHSX và KTTT TBCN, đồng thời kế thừa thành tựu nhân loại (nhất là khoa học, công nghệ, quản lý) để phát triển nhanh LLSX."
+    "answer": 3,
+    "explanation": "Đại hội IX của Đảng xác định rõ: bỏ qua chế độ TBCN là bỏ qua việc xác lập vị trí thống trị của QHSX và KTTT TBCN, nhưng tiếp thu, kế thừa những thành tựu nhân loại đạt được dưới CNTB, đặc biệt về khoa học - công nghệ."
   },
   {
     "id": 88,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
-    "question": "Giá trị khoa học vĩ đại nhất của học thuyết hình thái kinh tế - xã hội là gì?",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
+    "question": "Giá trị khoa học vĩ đại nhất của học thuyết hình thái kinh tế - xã hội đối với nhận thức lịch sử là gì?",
     "options": [
-      "Giải thích được cấu tạo nguyên tử và quy luật vận động của vũ trụ.",
-      "Đem lại một cuộc cách mạng trong toàn bộ quan niệm về lịch sử xã hội, bác bỏ chủ nghĩa duy tâm về lịch sử và cung cấp phương pháp luận khoa học để nghiên cứu xã hội.",
-      "Chứng minh rằng mọi xã hội đều tồn tại vĩnh viễn không thay đổi.",
-      "Thay thế hoàn toàn các khoa học xã hội cụ thể như sử học, kinh tế học, xã hội học."
+      "Đem lại cuộc cách mạng trong quan niệm về lịch sử xã hội, bác bỏ chủ nghĩa duy tâm và cung cấp phương pháp luận khoa học.",
+      "Giải thích chi tiết cấu tạo vật chất và quy luật vận động cơ học của thế giới tự nhiên.",
+      "Chứng minh rằng mọi chế độ xã hội đều tồn tại ổn định, bất biến qua các thời đại.",
+      "Thay thế hoàn toàn các khoa học xã hội cụ thể như sử học, kinh tế học và xã hội học."
     ],
-    "answer": 1,
-    "explanation": "Học thuyết đã tạo ra cuộc cách mạng trong quan niệm về lịch sử xã hội, chấm dứt sự thống trị của chủ nghĩa duy tâm về lịch sử và đặt nền móng phương pháp luận khoa học cho các khoa học xã hội."
+    "answer": 0,
+    "explanation": "Học thuyết HTKTXH đánh đổ quan niệm duy tâm, siêu hình về lịch sử, lần đầu tiên đặt việc nghiên cứu xã hội trên nền tảng khoa học và phương pháp luận duy vật biện chứng."
   },
   {
     "id": 89,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
     "question": "Trước khi C. Mác xây dựng học thuyết hình thái kinh tế - xã hội, quan niệm nào giữ địa vị thống trị trong việc giải thích lịch sử xã hội?",
     "options": [
       "Chủ nghĩa duy vật biện chứng.",
       "Chủ nghĩa duy tâm về lịch sử.",
       "Chủ nghĩa duy vật lịch sử.",
-      "Thuyết công nghiệp hóa."
+      "Thuyết công nghiệp hóa hiện đại."
     ],
     "answer": 1,
-    "explanation": "Trước C. Mác, ngay cả các nhà duy vật về tự nhiên cũng rơi vào chủ nghĩa duy tâm khi giải thích các hiện tượng lịch sử - xã hội."
+    "explanation": "Trước C. Mác, ngay cả các nhà duy vật về tự nhiên cũng rơi vào chủ nghĩa duy tâm khi giải thích lịch sử xã hội (cho rằng tư tưởng, ý chí hay thần linh quyết định lịch sử)."
   },
   {
     "id": 90,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
     "question": "Nhà kinh điển nào đã khẳng định rằng nhờ có phạm trù hình thái kinh tế - xã hội, lần đầu tiên xã hội học mới trở thành một khoa học thực sự?",
     "options": [
       "G.W.F. Hegel.",
@@ -1167,136 +1167,136 @@
       "A. Smith."
     ],
     "answer": 2,
-    "explanation": "V.I. Lênin đã đánh giá rất cao phát kiến của C. Mác, khẳng định phạm trù hình thái KT-XH lần đầu tiên đặt xã hội học trên cơ sở khoa học thực sự."
+    "explanation": "V.I. Lênin đánh giá rất cao phát kiến của C. Mác và khẳng định chính phạm trù hình thái kinh tế - xã hội đã giúp xã hội học lần đầu tiên trở thành một khoa học thực sự."
   },
   {
     "id": 91,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
-    "question": "Các học thuyết hiện đại ở phương Tây (như thuyết \"ba làn sóng văn minh\" của A. Toffler hay thuyết \"các giai đoạn tăng trưởng kinh tế\" của W. Rostow) có điểm hạn chế cơ bản nào so với học thuyết hình thái kinh tế - xã hội?",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
+    "question": "Các học thuyết phương Tây hiện đại (như thuyết \"ba làn sóng văn minh\" hay \"các giai đoạn tăng trưởng kinh tế\") có hạn chế cơ bản nào so với học thuyết hình thái kinh tế - xã hội?",
     "options": [
-      "Quá coi trọng vai trò của đấu tranh giai cấp.",
-      "Chỉ tiếp cận từ góc độ kỹ thuật - công nghệ mà bỏ qua hoặc làm lu mờ bản chất của quan hệ sản xuất, chế độ sở hữu và quan hệ giai cấp.",
-      "Phủ nhận hoàn toàn vai trò của khoa học và công nghệ.",
-      "Chỉ nghiên cứu các xã hội thời kỳ cổ đại."
+      "Quá nhấn mạnh vai trò của đấu tranh giai cấp trong tiến trình lịch sử.",
+      "Phủ nhận hoàn toàn vai trò của khoa học và công nghệ đối với sản xuất.",
+      "Chỉ tập trung nghiên cứu các xã hội thời kỳ cổ đại và trung đại.",
+      "Chỉ tiếp cận từ góc độ kỹ thuật - công nghệ mà làm lu mờ bản chất của QHSX và quan hệ giai cấp."
     ],
-    "answer": 1,
-    "explanation": "Các học thuyết kỹ trị phương Tây chỉ nhìn vào trình độ kỹ thuật - công nghệ mà bỏ qua mặt quan hệ sản xuất, chế độ sở hữu và mâu thuẫn giai cấp nên không phản ánh đầy đủ bản chất xã hội."
+    "answer": 3,
+    "explanation": "Các học thuyết này có giá trị nhất định ở lát cắt kỹ thuật - công nghệ nhưng bỏ qua quan hệ sở hữu, quan hệ sản xuất và bản chất giai cấp của chế độ xã hội."
   },
   {
     "id": 92,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
-    "question": "Sự thống nhất giữa tính phổ biến và tính đặc thù trong sự phát triển các hình thái kinh tế - xã hội thể hiện như thế nào?",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
+    "question": "Sự thống nhất giữa tính phổ biến và tính đặc thù trong sự phát triển các hình thái kinh tế - xã hội được thể hiện như thế nào?",
     "options": [
-      "Tính phổ biến là quy luật vận động chung từ thấp đến cao; tính đặc thù là con đường, bước đi, hình thức cụ thể (tuần tự hoặc bỏ qua) của từng quốc gia, dân tộc.",
-      "Tính phổ biến và tính đặc thù hoàn toàn loại trừ nhau.",
-      "Chỉ có tính đặc thù của từng dân tộc mới có giá trị, không có quy luật chung.",
-      "Tính phổ biến buộc mọi nước phải sao chép máy móc mô hình của nhau."
+      "Tính phổ biến là quy luật vận động chung từ thấp đến cao; tính đặc thù là con đường, bước đi cụ thể của từng quốc gia.",
+      "Tính phổ biến và tính đặc thù tồn tại tách biệt, hoàn toàn loại trừ lẫn nhau.",
+      "Chỉ có tính đặc thù của từng dân tộc mới có giá trị thực tiễn, không có quy luật chung.",
+      "Tính phổ biến buộc mọi quốc gia phải sao chép nguyên xi mô hình phát triển của nhau."
     ],
     "answer": 0,
-    "explanation": "Quy luật chung chi phối toàn nhân loại đi từ thấp đến cao (tính phổ biến), nhưng mỗi quốc gia lại có con đường, tốc độ và bước đi riêng (tính đặc thù)."
+    "explanation": "Sự phát triển lịch sử thống nhất biện chứng giữa tính phổ biến (quy luật vận động chung từ thấp lên cao) và tính đặc thù (con đường, nhịp độ, bước đi riêng của từng dân tộc)."
   },
   {
     "id": 93,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
-    "question": "Phương thức nào thực hiện bước chuyển biến căn bản từ một hình thái kinh tế - xã hội lỗi thời lên một hình thái kinh tế - xã hội mới cao hơn (trong xã hội có giai cấp đối kháng)?",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
+    "question": "Phương thức nào thực hiện bước chuyển biến căn bản về chất từ một hình thái kinh tế - xã hội lỗi thời lên hình thái mới cao hơn trong xã hội có đối kháng giai cấp?",
     "options": [
-      "Cải cách hành chính nhỏ lẻ.",
+      "Cải cách hành chính bộ phận.",
       "Cách mạng xã hội.",
       "Đảo chính quân sự.",
       "Giáo dục đạo đức đơn thuần."
     ],
     "answer": 1,
-    "explanation": "Trong xã hội có đối kháng giai cấp, cách mạng xã hội là phương thức tất yếu xóa bỏ chế độ xã hội lỗi thời và thiết lập hình thái kinh tế - xã hội mới tiến bộ hơn."
+    "explanation": "Trong xã hội có đối kháng giai cấp, cách mạng xã hội là phương thức tất yếu thực hiện bước nhảy vọt căn bản về chất, thay thế HTKTXH cũ bằng HTKTXH mới tiến bộ hơn."
   },
   {
     "id": 94,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
-    "question": "Theo học thuyết hình thái kinh tế - xã hội, trong xã hội cộng sản nguyên thủy, đặc trưng cơ bản của quan hệ sản xuất là gì?",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
+    "question": "Trong hình thái kinh tế - xã hội cộng sản nguyên thủy, đặc trưng cơ bản của quan hệ sản xuất là gì?",
     "options": [
-      "Sở hữu tư nhân về tư liệu sản xuất và bóc lột lao động.",
+      "Sở hữu tư nhân về tư liệu sản xuất và chế độ bóc lột lao động.",
+      "Sở hữu của giai cấp địa chủ về ruộng đất và phát canh thu tô.",
       "Sở hữu công cộng về tư liệu sản xuất, lao động chung và phân phối bình quân.",
-      "Sở hữu của giai cấp địa chủ về ruộng đất.",
-      "Sở hữu tư bản chủ nghĩa về nhà máy, xí nghiệp."
+      "Sở hữu tư bản chủ nghĩa về nhà máy, xí nghiệp và lao động làm thuê."
     ],
-    "answer": 1,
-    "explanation": "Do công cụ thô sơ và năng suất cực thấp, xã hội cộng sản nguyên thủy dựa trên sở hữu công cộng về tư liệu sản xuất, cùng lao động và phân phối bình quân để sinh tồn."
+    "answer": 2,
+    "explanation": "Do LLSX còn rất thấp kém, xã hội cộng sản nguyên thủy dựa trên sở hữu công cộng về tư liệu sản xuất, lao động tập thể và phân phối bình quân, chưa có giai cấp."
   },
   {
     "id": 95,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
-    "question": "Hình thái kinh tế - xã hội nào là hình thái đầu tiên trong lịch sử có sự phân chia giai cấp và xuất hiện nhà nước?",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
+    "question": "Hình thái kinh tế - xã hội nào là hình thái đầu tiên trong lịch sử nhân loại có sự phân chia giai cấp và xuất hiện nhà nước?",
     "options": [
       "Cộng sản nguyên thủy.",
-      "Chiếm hữu nô lệ.",
       "Phong kiến.",
-      "Tư bản chủ nghĩa."
+      "Tư bản chủ nghĩa.",
+      "Chiếm hữu nô lệ."
     ],
-    "answer": 1,
-    "explanation": "Khi chế độ tư hữu ra đời cùng sản phẩm dư thừa, xã hội chiếm hữu nô lệ xuất hiện — đây là hình thái KT-XH đầu tiên có phân chia giai cấp đối kháng và nhà nước."
+    "answer": 3,
+    "explanation": "Chiếm hữu nô lệ là hình thái kinh tế - xã hội có giai cấp đối kháng (chủ nô - nô lệ) và bộ máy nhà nước đầu tiên trong lịch sử nhân loại."
   },
   {
     "id": 96,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
     "question": "Động lực trực tiếp của sự phát triển xã hội trong các hình thái kinh tế - xã hội có giai cấp đối kháng là gì?",
     "options": [
-      "Sự hài hòa tuyệt đối giữa các giai cấp.",
       "Đấu tranh giai cấp.",
+      "Sự hài hòa tuyệt đối giữa các giai cấp.",
       "Sự phát triển của tín ngưỡng tôn giáo.",
-      "Sự ổn định của khí hậu tự nhiên."
+      "Sự ổn định của điều kiện khí hậu tự nhiên."
     ],
-    "answer": 1,
-    "explanation": "Trong xã hội có giai cấp đối kháng, đấu tranh giai cấp là động lực trực tiếp và quan trọng thúc đẩy lịch sử vận động, phát triển."
+    "answer": 0,
+    "explanation": "Trong xã hội có giai cấp đối kháng, đấu tranh giai cấp là động lực trực tiếp và quan trọng thúc đẩy sự phát triển xã hội và thay thế các HTKTXH."
   },
   {
     "id": 97,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
     "question": "Vận dụng học thuyết hình thái kinh tế - xã hội vào sự nghiệp xây dựng chủ nghĩa xã hội ở Việt Nam hiện nay, nhiệm vụ trung tâm xuyên suốt là gì?",
     "options": [
-      "Phát triển kinh tế, đẩy mạnh công nghiệp hóa, hiện đại hóa gắn với phát triển kinh tế tri thức nhằm xây dựng cơ sở vật chất - kỹ thuật của chủ nghĩa xã hội.",
-      "Đóng cửa nền kinh tế để giữ gìn bản sắc truyền thống.",
-      "Tập trung duy nhất vào phát triển nông nghiệp thủ công.",
-      "Từ bỏ định hướng xã hội chủ nghĩa để chạy theo kinh tế thị trường tự do thuần túy."
+      "Đóng cửa nền kinh tế để bảo vệ tuyệt đối các giá trị truyền thống.",
+      "Phát triển kinh tế, đẩy mạnh công nghiệp hóa, hiện đại hóa gắn với kinh tế tri thức nhằm xây dựng cơ sở vật chất - kỹ thuật của CNXH.",
+      "Tập trung duy nhất vào phát triển nông nghiệp thủ công truyền thống.",
+      "Từ bỏ định hướng xã hội chủ nghĩa để phát triển kinh tế thị trường tự do thuần túy."
     ],
-    "answer": 0,
-    "explanation": "Đẩy mạnh công nghiệp hóa, hiện đại hóa gắn với kinh tế tri thức là nhiệm vụ trung tâm nhằm xây dựng LLSX hiện đại và cơ sở vật chất - kỹ thuật cho chủ nghĩa xã hội."
+    "answer": 1,
+    "explanation": "Vận dụng vai trò nền tảng của LLSX, Đảng ta xác định phát triển kinh tế là nhiệm vụ trung tâm, đẩy mạnh CNH, HĐH gắn với phát triển kinh tế tri thức để xây dựng cơ sở vật chất - kỹ thuật của CNXH."
   },
   {
     "id": 98,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
     "question": "Mối quan hệ giữa ba yếu tố cấu thành hình thái kinh tế - xã hội (LLSX, QHSX, KTTT) được khái quát bằng hai quy luật cơ bản nào?",
     "options": [
-      "Quy luật lượng - chất và quy luật mâu thuẫn.",
+      "Quy luật lượng - chất và quy luật thống nhất, đấu tranh của các mặt đối lập.",
+      "Quy luật giá trị và quy luật cung - cầu trong nền kinh tế hàng hóa.",
       "Quy luật QHSX phù hợp với trình độ phát triển của LLSX và quy luật biện chứng giữa CSHT và KTTT.",
-      "Quy luật giá trị và quy luật cung - cầu.",
       "Quy luật tồn tại xã hội quyết định ý thức xã hội và quy luật phủ định của phủ định."
     ],
-    "answer": 1,
-    "explanation": "Ba yếu tố LLSX - QHSX - KTTT liên kết chặt chẽ với nhau thông qua hai quy luật cơ bản: QHSX phù hợp với trình độ LLSX và biện chứng giữa CSHT và KTTT."
+    "answer": 2,
+    "explanation": "Hai quy luật chi phối trực tiếp cấu trúc và sự vận động của HTKTXH là quy luật QHSX phù hợp với trình độ phát triển của LLSX và quy luật biện chứng giữa CSHT và KTTT."
   },
   {
     "id": 99,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
-    "question": "Nhận định nào sau đây là SAI khi đánh giá về giá trị hiện thời của học thuyết hình thái kinh tế - xã hội?",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
+    "question": "Nhận định nào sau đây KHÔNG đúng khi đánh giá về giá trị hiện thời của học thuyết hình thái kinh tế - xã hội?",
     "options": [
       "Học thuyết vẫn giữ nguyên giá trị khoa học và phương pháp luận trong thời đại ngày nay.",
-      "Học thuyết là cơ sở lý luận khoa học để Đảng Cộng sản Việt Nam hoạch định đường lối đổi mới.",
-      "Do sự sụp đổ của chủ nghĩa xã hội ở Liên Xô và Đông Âu, học thuyết hình thái kinh tế - xã hội đã hoàn toàn lỗi thời và không còn giá trị.",
-      "Cần tiếp tục bổ sung, phát triển học thuyết trên cơ sở tổng kết thực tiễn và thành tựu khoa học hiện đại."
+      "Học thuyết là cơ sở lý luận khoa học để Đảng ta hoạch định đường lối đổi mới đất nước.",
+      "Cần tiếp tục bổ sung, phát triển học thuyết trên cơ sở tổng kết thực tiễn và khoa học hiện đại.",
+      "Do sự sụp đổ của CNXH ở Liên Xô và Đông Âu, học thuyết HTKTXH đã hoàn toàn lỗi thời và không còn giá trị."
     ],
-    "answer": 2,
-    "explanation": "Sự sụp đổ của mô hình XHCN ở Liên Xô và Đông Âu là sự sụp đổ của một mô hình cụ thể do sai lầm chủ quan, không làm mất đi giá trị khoa học và phương pháp luận của học thuyết."
+    "answer": 3,
+    "explanation": "Sự sụp đổ ở Liên Xô và Đông Âu là sự sụp đổ của một mô hình CNXH cụ thể mang nhiều sai lầm chủ quan, không làm mất đi giá trị khoa học và phương pháp luận của học thuyết HTKTXH."
   },
   {
     "id": 100,
-    "topic": "Chủ đề 4: Hình thái KT-XH & Quá trình lịch sử - tự nhiên",
-    "question": "Kết luận nào sau đây phản ánh ĐÚNG NHẤT bản chất khoa học của học thuyết hình thái kinh tế - xã hội?",
+    "topic": "Chuyên đề 4: Quá trình lịch sử - tự nhiên của các HTKTXH",
+    "question": "Kết luận nào phản ánh đúng nhất bản chất khoa học của học thuyết hình thái kinh tế - xã hội?",
     "options": [
-      "Xã hội là một tập hợp ngẫu nhiên của các cá nhân riêng lẻ.",
-      "Xã hội là một cơ thể sống hoàn chỉnh, vận động và phát triển theo những quy luật khách quan, trong đó sản xuất vật chất giữ vai trò nền tảng quyết định.",
-      "Xã hội vận động hoàn toàn theo ý chí của giai cấp thống trị.",
-      "Xã hội phát triển theo đường thẳng tắp, không có mâu thuẫn hay bước quanh co."
+      "Xã hội là một cơ thể sống hoàn chỉnh, vận động theo quy luật khách quan trên nền tảng sản xuất vật chất.",
+      "Xã hội là một tập hợp ngẫu nhiên của các cá nhân riêng lẻ, không tuân theo quy luật chung.",
+      "Xã hội vận động hoàn toàn phụ thuộc vào ý chí chủ quan của giai cấp thống trị.",
+      "Xã hội phát triển theo đường thẳng tắp, tuyệt đối không có mâu thuẫn hay bước quanh co."
     ],
-    "answer": 1,
-    "explanation": "Học thuyết hình thái KT-XH xem xã hội là một cơ thể sống thống nhất, vận động phát triển theo quy luật khách quan trên nền tảng sản xuất vật chất."
+    "answer": 0,
+    "explanation": "Học thuyết HTKTXH coi xã hội là một cơ thể sống chỉnh thể, có kết cấu chặt chẽ và vận động, phát triển theo các quy luật khách quan trên nền tảng sản xuất vật chất."
   }
 ]

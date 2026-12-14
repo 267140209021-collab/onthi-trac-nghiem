@@ -16,11 +16,32 @@
           "description": "Nghiên cứu các quy luật chung nhất của sự vận động và phát triển xã hội loài người.",
           "quizzes": [
             {
-              "id": "triet-chuong3-phan1-htktxh",
-              "title": "Phần 1: Học thuyết hình thái kinh tế - xã hội (100 câu)",
-              "description": "Gồm 4 chuyên đề trọng tâm kèm giải thích chi tiết và các câu bẫy/dễ nhầm thường gặp trong đề thi.",
+              "id": "triet-chuong3-phan1-htktxh-v2",
+              "title": "Phần I: Học thuyết hình thái kinh tế - xã hội (100 câu)",
+              "description": "Bản chuẩn hóa độ nhiễu cao gồm 4 chuyên đề: Sản xuất vật chất, LLSX & QHSX, CSHT & KTTT, Quá trình lịch sử - tự nhiên.",
               "questionCount": 100,
               "file": "data/triet-hoc/chuong3-phan1-htktxh.json"
+            },
+            {
+              "id": "triet-chuong3-phan2-giaicap-dantoc",
+              "title": "Phần II: Giai cấp và dân tộc (70 câu)",
+              "description": "Gồm 4 chuyên đề: Giai cấp, Đấu tranh giai cấp, Dân tộc & các hình thức cộng đồng người, Quan hệ giai cấp - dân tộc - nhân loại.",
+              "questionCount": 70,
+              "file": "data/triet-hoc/chuong3-phan2-giaicap-dantoc.json"
+            },
+            {
+              "id": "triet-chuong3-phan4-ythucxahoi",
+              "title": "Phần IV: Ý thức xã hội (80 câu)",
+              "description": "Gồm 4 chuyên đề: Tồn tại xã hội, Kết cấu & tính giai cấp của YTXH, 7 hình thái YTXH, Quan hệ biện chứng TTXH - YTXH.",
+              "questionCount": 80,
+              "file": "data/triet-hoc/chuong3-phan4-ythucxahoi.json"
+            },
+            {
+              "id": "triet-chuong3-phan5-connguoi",
+              "title": "Phần V: Triết học về con người (60 câu)",
+              "description": "Gồm 4 chuyên đề: Bản chất con người, Tha hóa & giải phóng con người, Cá nhân - xã hội & quần chúng - lãnh tụ, Con người ở Việt Nam.",
+              "questionCount": 60,
+              "file": "data/triet-hoc/chuong3-phan5-connguoi.json"
             }
           ]
         }

@@ -1,0 +1,1042 @@
+[
+  {
+    "id": 1,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Theo chủ nghĩa duy vật lịch sử, phạm trù \"tồn tại xã hội\" dùng để chỉ yếu tố nào?",
+    "options": [
+      "Toàn bộ đời sống tinh thần và các giá trị văn hóa của xã hội.",
+      "Toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội.",
+      "Toàn bộ hệ thống các thiết chế chính trị, pháp luật và nhà nước.",
+      "Toàn bộ điều kiện tự nhiên và tài nguyên khoáng sản chưa qua khai thác."
+    ],
+    "answer": 1,
+    "explanation": "Tồn tại xã hội là toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội trong những giai đoạn lịch sử nhất định."
+  },
+  {
+    "id": 2,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Tồn tại xã hội được cấu thành từ ba yếu tố cơ bản nào?",
+    "options": [
+      "Lực lượng sản xuất, quan hệ sản xuất và kiến trúc thượng tầng.",
+      "Kinh tế, chính trị và văn hóa - tư tưởng trong đời sống xã hội.",
+      "Công cụ lao động, đối tượng lao động và người lao động.",
+      "Phương thức sản xuất vật chất, điều kiện tự nhiên - địa lý và dân số."
+    ],
+    "answer": 3,
+    "explanation": "Ba yếu tố cơ bản cấu thành tồn tại xã hội gồm: phương thức sản xuất vật chất, điều kiện tự nhiên - hoàn cảnh địa lý và dân số (mật độ dân số)."
+  },
+  {
+    "id": 3,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Trong các yếu tố cấu thành tồn tại xã hội, yếu tố nào là cơ bản nhất và giữ vai trò quyết định nhất?",
+    "options": [
+      "Phương thức sản xuất vật chất.",
+      "Điều kiện tự nhiên và hoàn cảnh địa lý.",
+      "Dân số và mật độ dân số.",
+      "Trình độ dân trí và hệ thống giáo dục."
+    ],
+    "answer": 0,
+    "explanation": "Phương thức sản xuất vật chất là yếu tố cơ bản và quyết định nhất trong tồn tại xã hội vì nó trực tiếp quyết định tính chất và sự phát triển của xã hội."
+  },
+  {
+    "id": 4,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Yếu tố \"điều kiện tự nhiên, hoàn cảnh địa lý\" trong tồn tại xã hội có vai trò như thế nào?",
+    "options": [
+      "Quyết định trực tiếp tính chất của chế độ chính trị - xã hội.",
+      "Hoàn toàn không ảnh hưởng đến đời sống sản xuất hiện đại.",
+      "Là điều kiện thường xuyên, tất yếu, tạo thuận lợi hoặc khó khăn cho sản xuất.",
+      "Là yếu tố duy nhất quyết định tốc độ tăng trưởng kinh tế quốc gia."
+    ],
+    "answer": 2,
+    "explanation": "Điều kiện tự nhiên, hoàn cảnh địa lý là điều kiện thường xuyên, tất yếu của sản xuất và đời sống xã hội, có thể thúc đẩy hoặc gây khó khăn cho phát triển kinh tế."
+  },
+  {
+    "id": 5,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Yếu tố \"dân số và mật độ dân số\" tác động đến sự phát triển xã hội chủ yếu thông qua phương diện nào?",
+    "options": [
+      "Trực tiếp quyết định hình thức sở hữu đối với tư liệu sản xuất.",
+      "Quyết định trực tiếp bản chất của hệ tư tưởng thống trị.",
+      "Cung cấp nguồn lực lao động và nhu cầu tiêu dùng, ảnh hưởng tốc độ phát triển.",
+      "Thay thế vai trò của phương thức sản xuất vật chất ở các nước đông dân."
+    ],
+    "answer": 2,
+    "explanation": "Dân số và mật độ dân số tạo nên nguồn lực lao động và quy mô nhu cầu tiêu dùng, từ đó thúc đẩy hoặc kìm hãm nhịp độ phát triển kinh tế - xã hội."
+  },
+  {
+    "id": 6,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Quan điểm sai lầm nào tuyệt đối hóa vai trò của tự nhiên, cho rằng khí hậu và địa lý quyết định hoàn toàn sự phát triển xã hội?",
+    "options": [
+      "Thuyết hoàn cảnh địa lý (địa lý quyết định luận).",
+      "Chủ nghĩa duy vật lịch sử.",
+      "Thuyết khế ước xã hội.",
+      "Chủ nghĩa duy tâm chủ quan."
+    ],
+    "answer": 0,
+    "explanation": "Thuyết hoàn cảnh địa lý (địa lý quyết định luận) tuyệt đối hóa vai trò của khí hậu, địa hình mà bỏ qua vai trò quyết định của phương thức sản xuất vật chất."
+  },
+  {
+    "id": 7,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Quan điểm sai lầm nào coi sự gia tăng dân số là nguyên nhân chủ yếu gây ra đói nghèo và khủng hoảng xã hội?",
+    "options": [
+      "Thuyết hoàn cảnh địa lý.",
+      "Chủ nghĩa duy kinh tế.",
+      "Chủ nghĩa thực chứng mới.",
+      "Thuyết dân số (như học thuyết Malthus)."
+    ],
+    "answer": 3,
+    "explanation": "Thuyết dân số (tiêu biểu là học thuyết Malthus) quy nguyên nhân nghèo đói, khủng hoảng cho tốc độ tăng dân số tự nhiên mà che giấu bản chất của chế độ bóc lột và QHSX lỗi thời."
+  },
+  {
+    "id": 8,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Trong các yếu tố sau đây, yếu tố nào KHÔNG thuộc phạm trù tồn tại xã hội?",
+    "options": [
+      "Trình độ công cụ lao động và cơ cấu quan hệ sản xuất.",
+      "Hệ thống quan điểm đạo đức, pháp quyền và tín ngưỡng tôn giáo.",
+      "Khí hậu, đất đai, sông ngòi và tài nguyên thiên nhiên.",
+      "Quy mô, cơ cấu và tốc độ tăng trưởng dân số."
+    ],
+    "answer": 1,
+    "explanation": "Quan điểm đạo đức, pháp quyền và tín ngưỡng tôn giáo thuộc đời sống tinh thần (ý thức xã hội), không thuộc phạm trù tồn tại xã hội."
+  },
+  {
+    "id": 9,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Vì sao phương thức sản xuất vật chất giữ vai trò quyết định nhất trong các yếu tố của tồn tại xã hội?",
+    "options": [
+      "Vì phương thức sản xuất vật chất không bao giờ thay đổi qua các thời đại.",
+      "Vì điều kiện tự nhiên và dân số chỉ có vai trò trong xã hội nguyên thủy.",
+      "Vì nó quyết định cách thức khai thác tự nhiên, sử dụng nhân lực và tạo ra của cải.",
+      "Vì phương thức sản xuất vật chất bao gồm cả toàn bộ đời sống tinh thần."
+    ],
+    "answer": 2,
+    "explanation": "Phương thức sản xuất vật chất trực tiếp quyết định trình độ khai thác tự nhiên, cách tổ chức lực lượng dân số và khả năng tạo ra của cải duy trì xã hội."
+  },
+  {
+    "id": 10,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Tồn tại xã hội mang tính chất cơ bản nào theo quan điểm của chủ nghĩa duy vật lịch sử?",
+    "options": [
+      "Tính chủ quan, phụ thuộc vào ý muốn của giai cấp thống trị.",
+      "Tính khách quan, tồn tại độc lập với ý thức xã hội và quy định ý thức xã hội.",
+      "Tính tĩnh tại, bất biến qua mọi hình thái kinh tế - xã hội.",
+      "Tính siêu nhiên, bắt nguồn từ ý niệm tuyệt đối."
+    ],
+    "answer": 1,
+    "explanation": "Tồn tại xã hội là thực tại vật chất của đời sống xã hội, mang tính khách quan, có trước và giữ vai trò quyết định đối với ý thức xã hội."
+  },
+  {
+    "id": 11,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Mối quan hệ giữa các yếu tố của tồn tại xã hội (phương thức sản xuất, tự nhiên, dân số) thể hiện như thế nào?",
+    "options": [
+      "Tác động biện chứng trong một chỉnh thể, trong đó phương thức sản xuất quyết định.",
+      "Tồn tại biệt lập, không có sự tác động qua lại lẫn nhau.",
+      "Điều kiện tự nhiên quyết định hoàn toàn phương thức sản xuất và mật độ dân số.",
+      "Dân số quyết định trực tiếp tính chất của công cụ lao động và quan hệ sở hữu."
+    ],
+    "answer": 0,
+    "explanation": "Ba yếu tố của tồn tại xã hội liên hệ, tác động qua lại biện chứng trong một chỉnh thể thống nhất, trong đó phương thức sản xuất vật chất giữ vai trò quyết định."
+  },
+  {
+    "id": 12,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Khi nói tồn tại xã hội bao hàm cả \"quan hệ giữa người với tự nhiên\" và \"quan hệ vật chất giữa người với người\", điều đó đề cập trực tiếp đến yếu tố nào?",
+    "options": [
+      "Hệ thống pháp luật và bộ máy tòa án.",
+      "Tâm lý xã hội và phong tục tập quán.",
+      "Các hình thái ý thức nghệ thuật và tôn giáo.",
+      "Phương thức sản xuất vật chất (sự thống nhất giữa LLSX và QHSX)."
+    ],
+    "answer": 3,
+    "explanation": "Quan hệ giữa người với tự nhiên thể hiện ở LLSX, còn quan hệ kinh tế - vật chất giữa người với người thể hiện ở QHSX; hai mặt đó hợp thành phương thức sản xuất vật chất."
+  },
+  {
+    "id": 13,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Nhận định nào sau đây là ĐÚNG về sự vận động, biến đổi của tồn tại xã hội?",
+    "options": [
+      "Tồn tại xã hội biến đổi chậm hơn rất nhiều so với ý thức xã hội.",
+      "Tồn tại xã hội chỉ biến đổi khi có sự thay đổi lớn về khí hậu toàn cầu.",
+      "Tồn tại xã hội luôn vận động, biến đổi không ngừng, trước hết từ sự phát triển của LLSX.",
+      "Tồn tại xã hội chỉ thay đổi khi các nhà tư tưởng đề xuất học thuyết mới."
+    ],
+    "answer": 2,
+    "explanation": "Tồn tại xã hội không đứng yên mà luôn vận động, biến đổi mạnh mẽ, bắt nguồn trực tiếp từ sự phát triển không ngừng của lực lượng sản xuất và hoạt động thực tiễn."
+  },
+  {
+    "id": 14,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Trong bối cảnh biến đổi khí hậu hiện nay, việc bảo vệ môi trường tự nhiên có ý nghĩa gì xét dưới góc độ phạm trù tồn tại xã hội?",
+    "options": [
+      "Chỉ mang ý nghĩa thẩm mỹ, không liên quan đến sản xuất vật chất.",
+      "Bảo vệ điều kiện vật chất thiết yếu cho sự tồn tại và phát triển bền vững của xã hội.",
+      "Làm kìm hãm sự phát triển của lực lượng sản xuất hiện đại.",
+      "Thay thế hoàn toàn nhiệm vụ phát triển kinh tế - xã hội."
+    ],
+    "answer": 1,
+    "explanation": "Môi trường tự nhiên là một bộ phận cấu thành tồn tại xã hội; bảo vệ môi trường chính là bảo vệ điều kiện sinh tồn vật chất thiết yếu để xã hội phát triển bền vững."
+  },
+  {
+    "id": 15,
+    "topic": "Chuyên đề 1: Tồn tại xã hội và các yếu tố cơ bản",
+    "question": "Cặp phạm trù \"tồn tại xã hội — ý thức xã hội\" thực chất là sự vận dụng cặp phạm trù cơ bản nào của triết học vào đời sống xã hội?",
+    "options": [
+      "Nguyên nhân — kết quả.",
+      "Bản chất — hiện tượng.",
+      "Nội dung — hình thức.",
+      "Vật chất — ý thức."
+    ],
+    "answer": 3,
+    "explanation": "Mối quan hệ giữa tồn tại xã hội và ý thức xã hội là sự vận dụng trực tiếp vấn đề cơ bản của triết học (mối quan hệ giữa vật chất và ý thức) vào lĩnh vực đời sống xã hội."
+  },
+  {
+    "id": 16,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Theo chủ nghĩa duy vật lịch sử, \"ý thức xã hội\" là phạm trù dùng để chỉ yếu tố nào?",
+    "options": [
+      "Mặt tinh thần của đời sống xã hội, hợp thành văn hóa tinh thần, phản ánh tồn tại xã hội.",
+      "Toàn bộ năng lực tư duy logic của một cá nhân riêng lẻ trong cộng đồng.",
+      "Toàn bộ hệ thống máy móc, nhà xưởng và phương tiện giao thông vận tải.",
+      "Chỉ bao gồm hệ thống các văn bản pháp luật do nhà nước ban hành."
+    ],
+    "answer": 0,
+    "explanation": "Ý thức xã hội là mặt tinh thần của đời sống xã hội, bao gồm toàn bộ quan điểm, tư tưởng, tình cảm, tâm trạng, truyền thống... nảy sinh từ tồn tại xã hội và phản ánh tồn tại xã hội."
+  },
+  {
+    "id": 17,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Mối quan hệ giữa \"ý thức xã hội\" và \"ý thức cá nhân\" được thể hiện đúng nhất ở nhận định nào?",
+    "options": [
+      "Ý thức xã hội chỉ là phép cộng cơ học đơn giản của các ý thức cá nhân.",
+      "Ý thức xã hội và ý thức cá nhân tồn tại hoàn toàn tách rời, độc lập nhau.",
+      "Ý thức xã hội tồn tại thông qua ý thức cá nhân theo quan hệ cái chung và cái riêng.",
+      "Ý thức cá nhân quyết định hoàn toàn nội dung của ý thức xã hội."
+    ],
+    "answer": 2,
+    "explanation": "Ý thức xã hội (cái chung) và ý thức cá nhân (cái riêng) tồn tại trong mối liên hệ biện chứng: ý thức xã hội biểu hiện qua ý thức cá nhân, nhưng phong phú và khái quát hơn tổng số các ý thức cá nhân."
+  },
+  {
+    "id": 18,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Căn cứ vào trình độ phản ánh, ý thức xã hội được chia thành hai cấp độ nào?",
+    "options": [
+      "Tâm lý xã hội và hệ tư tưởng xã hội.",
+      "Ý thức xã hội thông thường và ý thức lý luận.",
+      "Ý thức giai cấp và ý thức dân tộc.",
+      "Ý thức tiến bộ và ý thức lạc hậu."
+    ],
+    "answer": 1,
+    "explanation": "Xét theo trình độ phản ánh đối với tồn tại xã hội, ý thức xã hội chia thành ý thức xã hội thông thường (ý thức thường ngày) và ý thức lý luận (ý thức khoa học)."
+  },
+  {
+    "id": 19,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Căn cứ vào phương thức phản ánh (tính tự phát hay tự giác), ý thức xã hội được chia thành hai bộ phận nào?",
+    "options": [
+      "Ý thức thông thường và ý thức khoa học.",
+      "Ý thức chính trị và ý thức đạo đức.",
+      "Ý thức cá nhân và ý thức tập thể.",
+      "Tâm lý xã hội và hệ tư tưởng."
+    ],
+    "answer": 3,
+    "explanation": "Xét theo phương thức và tính tự phát hay tự giác của sự phản ánh, ý thức xã hội gồm tâm lý xã hội (hình thành tự phát) và hệ tư tưởng (hình thành tự giác, có hệ thống)."
+  },
+  {
+    "id": 20,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Ý thức xã hội thông thường (ý thức thường ngày) có đặc điểm nổi bật nào?",
+    "options": [
+      "Là hệ thống các học thuyết triết học và khoa học chặt chẽ, sâu sắc.",
+      "Chỉ tồn tại ở đội ngũ các nhà khoa học và nhà tư tưởng chuyên nghiệp.",
+      "Hình thành trực tiếp từ thực tiễn hằng ngày, chưa được hệ thống hóa, khái quát hóa.",
+      "Luôn phản ánh chính xác bản chất và quy luật khách quan của xã hội."
+    ],
+    "answer": 2,
+    "explanation": "Ý thức xã hội thông thường là những tri thức, quan niệm nảy sinh trực tiếp từ đời sống hằng ngày, mang tính sinh động, cụ thể nhưng chưa được hệ thống hóa, khái quát hóa thành lý luận."
+  },
+  {
+    "id": 21,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Ý thức lý luận (ý thức khoa học) có đặc điểm cơ bản nào?",
+    "options": [
+      "Được tổng hợp, hệ thống hóa, khái quát hóa thành học thuyết dưới dạng khái niệm, quy luật.",
+      "Hình thành hoàn toàn tự phát trong đời sống sinh hoạt hằng ngày.",
+      "Không có bất kỳ mối liên hệ nào với ý thức xã hội thông thường.",
+      "Chỉ phản ánh những hiện tượng bề ngoài, rời rạc của đời sống."
+    ],
+    "answer": 0,
+    "explanation": "Ý thức lý luận là trình độ phản ánh cao, có khả năng khái quát bản chất, quy luật khách quan của hiện thực thành hệ thống khái niệm, phạm trù và học thuyết chặt chẽ."
+  },
+  {
+    "id": 22,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "\"Tâm lý xã hội\" bao gồm những yếu tố chủ yếu nào sau đây?",
+    "options": [
+      "Các học thuyết kinh tế, chính trị và triết học có tính hệ thống cao.",
+      "Tình cảm, ước muốn, thói quen, tập quán hình thành trực tiếp từ đời sống hằng ngày.",
+      "Hệ thống các bộ luật, nghị định và văn bản quy phạm pháp luật.",
+      "Các định luật vật lý, hóa học và quy luật sinh học tự nhiên."
+    ],
+    "answer": 1,
+    "explanation": "Tâm lý xã hội bao gồm toàn bộ tư tưởng, tình cảm, tâm trạng, thói quen, nếp sống, tập quán, truyền thống... của một cộng đồng hình thành trực tiếp dưới ảnh hưởng của đời sống hằng ngày."
+  },
+  {
+    "id": 23,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "\"Hệ tư tưởng\" là bộ phận của ý thức xã hội được hình thành theo cách thức nào?",
+    "options": [
+      "Hình thành một cách tự phát từ thói quen sinh hoạt của quần chúng.",
+      "Hình thành ngẫu nhiên không gắn với lợi ích của giai cấp nào.",
+      "Là bản năng sinh học vốn có của con người từ khi mới sinh ra.",
+      "Được xây dựng tự giác bởi các nhà tư tưởng của một giai cấp và truyền bá trong xã hội."
+    ],
+    "answer": 3,
+    "explanation": "Hệ tư tưởng không hình thành tự phát mà là kết quả tổng kết lý luận tự giác của các nhà tư tưởng đại diện cho một giai cấp nhất định, rồi được truyền bá sâu rộng vào xã hội."
+  },
+  {
+    "id": 24,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Mối quan hệ giữa tâm lý xã hội và hệ tư tưởng được thể hiện đúng nhất ở nhận định nào?",
+    "options": [
+      "Hệ tư tưởng chỉ là sự phản ánh trực tiếp, giản đơn từ tâm lý xã hội.",
+      "Tâm lý xã hội luôn có trình độ khái quát lý luận cao hơn hệ tư tưởng.",
+      "Tâm lý xã hội ảnh hưởng sự thâm nhập của hệ tư tưởng; hệ tư tưởng khoa học định hướng tâm lý xã hội.",
+      "Tâm lý xã hội và hệ tư tưởng hoàn toàn không tác động qua lại với nhau."
+    ],
+    "answer": 2,
+    "explanation": "Tâm lý xã hội tạo điều kiện thuận lợi hoặc cản trở sự thâm nhập của hệ tư tưởng, còn hệ tư tưởng khoa học giúp nâng cao, định hướng và khắc phục tính tự phát của tâm lý xã hội."
+  },
+  {
+    "id": 25,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Trong lịch sử tư tưởng nhân loại, các hệ tư tưởng được phân chia thành hai loại cơ bản nào?",
+    "options": [
+      "Hệ tư tưởng tự nhiên và hệ tư tưởng nhân tạo.",
+      "Hệ tư tưởng khoa học và hệ tư tưởng không khoa học.",
+      "Hệ tư tưởng cá nhân và hệ tư tưởng gia đình.",
+      "Hệ tư tưởng vật chất và hệ tư tưởng sinh học."
+    ],
+    "answer": 1,
+    "explanation": "Căn cứ vào tính chân thực của sự phản ánh hiện thực khách quan, các hệ tư tưởng được chia thành hệ tư tưởng khoa học và hệ tư tưởng không khoa học."
+  },
+  {
+    "id": 26,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Trong xã hội có giai cấp, vì sao ý thức xã hội mang tính giai cấp?",
+    "options": [
+      "Vì mỗi giai cấp sử dụng một ngôn ngữ hoàn toàn khác nhau.",
+      "Vì năng lực tư duy sinh học giữa các giai cấp là khác nhau.",
+      "Vì nhà nước quy định mỗi giai cấp phải theo một tôn giáo riêng.",
+      "Vì các giai cấp có điều kiện sinh hoạt vật chất và lợi ích cơ bản khác nhau, thậm chí đối lập."
+    ],
+    "answer": 3,
+    "explanation": "Trong xã hội có giai cấp, các giai cấp có địa vị kinh tế, điều kiện sinh hoạt vật chất và lợi ích cơ bản khác nhau hoặc đối lập nhau, nên sự phản ánh tồn tại xã hội của họ tất yếu mang tính giai cấp."
+  },
+  {
+    "id": 27,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Tính giai cấp của ý thức xã hội biểu hiện sâu sắc và rõ nét nhất ở bộ phận nào?",
+    "options": [
+      "Hệ tư tưởng.",
+      "Tâm lý xã hội.",
+      "Ý thức thông thường.",
+      "Tri thức kinh nghiệm đời thường."
+    ],
+    "answer": 0,
+    "explanation": "Tính giai cấp biểu hiện ở cả tâm lý xã hội và hệ tư tưởng, nhưng sâu sắc, tập trung và rõ nét nhất là ở hệ tư tưởng vì nó trực tiếp bảo vệ lợi ích giai cấp trên tầm lý luận."
+  },
+  {
+    "id": 28,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Vì sao trong xã hội có giai cấp, \"những tư tưởng của giai cấp thống trị là những tư tưởng thống trị của mỗi thời đại\"?",
+    "options": [
+      "Vì tư tưởng của giai cấp thống trị luôn luôn đúng đắn và khoa học nhất.",
+      "Vì giai cấp bị trị không có khả năng hình thành tư tưởng riêng.",
+      "Vì giai cấp thống trị nắm tư liệu sản xuất vật chất nên đồng thời chi phối tư liệu sản xuất tinh thần.",
+      "Vì giai cấp thống trị có số lượng thành viên đông đảo nhất xã hội."
+    ],
+    "answer": 2,
+    "explanation": "C. Mác và Ph. Ăngghen chỉ rõ: giai cấp nào chi phối những tư liệu sản xuất vật chất thì đồng thời cũng chi phối những tư liệu sản xuất tinh thần (giáo dục, báo chí, thiết chế văn hóa...)."
+  },
+  {
+    "id": 29,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Trong xã hội có giai cấp, bên cạnh những yếu tố mang tính giai cấp sâu sắc, ý thức xã hội còn có yếu tố nào khác?",
+    "options": [
+      "Không, toàn bộ mọi yếu tố của ý thức xã hội đều chỉ mang tính giai cấp thuần túy.",
+      "Có những yếu tố chung mang tính dân tộc và tính nhân loại (ngôn ngữ, chuẩn mực đạo đức phổ quát...).",
+      "Chỉ có duy nhất ý thức tôn giáo là mang tính nhân loại phổ biến.",
+      "Chỉ có ý thức chính trị là không mang tính giai cấp."
+    ],
+    "answer": 1,
+    "explanation": "Bên cạnh dấu ấn giai cấp, ý thức xã hội còn chứa đựng các giá trị chung mang tính dân tộc và tính nhân loại (như ngôn ngữ, tri thức khoa học tự nhiên, các chuẩn mực đạo đức phổ quát...)."
+  },
+  {
+    "id": 30,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Hệ tư tưởng nào được coi là hệ tư tưởng khoa học và cách mạng triệt để nhất của thời đại ngày nay?",
+    "options": [
+      "Hệ tư tưởng phong kiến.",
+      "Hệ tư tưởng tư sản cổ điển.",
+      "Hệ tư tưởng tiểu tư sản.",
+      "Chủ nghĩa Mác - Lênin (hệ tư tưởng của giai cấp công nhân)."
+    ],
+    "answer": 3,
+    "explanation": "Chủ nghĩa Mác - Lênin là hệ tư tưởng khoa học và cách mạng triệt để nhất vì nó phản ánh đúng quy luật khách quan của lịch sử và đại diện cho lợi ích của giai cấp công nhân, nhân dân lao động."
+  },
+  {
+    "id": 31,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "So sánh phạm vi của \"ý thức xã hội\" và \"kiến trúc thượng tầng\", nhận định nào sau đây là đúng?",
+    "options": [
+      "Kiến trúc thượng tầng gồm các hình thái YTXH và thiết chế tương ứng; còn YTXH chỉ thuộc lĩnh vực tinh thần.",
+      "Hai phạm trù hoàn toàn đồng nhất với nhau về nội hàm và ngoại diên.",
+      "Ý thức xã hội bao hàm cả nhà nước, quân đội, cảnh sát và tòa án.",
+      "Kiến trúc thượng tầng không bao hàm bất kỳ hình thái ý thức xã hội nào."
+    ],
+    "answer": 0,
+    "explanation": "Ý thức xã hội chỉ bao gồm đời sống tinh thần (quan điểm, tư tưởng, tâm lý...), còn kiến trúc thượng tầng bao gồm cả các hình thái ý thức xã hội lẫn các thiết chế vật chất - tổ chức tương ứng (nhà nước, đảng phái...)."
+  },
+  {
+    "id": 32,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Tục ngữ, ca dao, kinh nghiệm sản xuất dân gian tích lũy qua nhiều thế hệ thuộc cấp độ nào của ý thức xã hội?",
+    "options": [
+      "Hệ tư tưởng chính trị - pháp quyền.",
+      "Ý thức khoa học chuyên sâu.",
+      "Ý thức xã hội thông thường và tâm lý xã hội.",
+      "Thiết chế chính trị - xã hội."
+    ],
+    "answer": 2,
+    "explanation": "Tục ngữ, ca dao và kinh nghiệm sản xuất dân gian hình thành trực tiếp từ đời sống lao động hằng ngày của nhân dân, thuộc cấp độ ý thức xã hội thông thường và tâm lý xã hội."
+  },
+  {
+    "id": 33,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Tính giai cấp trong tâm lý xã hội biểu hiện rõ nhất ở phương diện nào?",
+    "options": [
+      "Các học thuyết kinh tế chính trị được trình bày thành sách.",
+      "Tình cảm, tâm trạng, thói quen, thiện cảm hay ác cảm của mỗi giai cấp đối với các sự kiện xã hội.",
+      "Các bộ luật hình sự và dân sự do quốc hội ban hành.",
+      "Các công thức toán học và định luật vật lý học."
+    ],
+    "answer": 1,
+    "explanation": "Ở cấp độ tâm lý xã hội, tính giai cấp thể hiện qua sự khác biệt về tình cảm, tâm trạng, thói quen, thiện cảm hay ác cảm đặc trưng của mỗi giai cấp trước các hiện tượng xã hội."
+  },
+  {
+    "id": 34,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Trong xã hội có đối kháng giai cấp, hệ tư tưởng của giai cấp bị trị hình thành trên cơ sở nào?",
+    "options": [
+      "Không bao giờ hình thành được vì luôn bị giai cấp thống trị đàn áp.",
+      "Luôn luôn trùng khớp hoàn toàn với hệ tư tưởng của giai cấp thống trị.",
+      "Chỉ có thể xuất hiện sau khi giai cấp bị trị đã nắm chính quyền nhà nước.",
+      "Hình thành từ điều kiện sống và cuộc đấu tranh chống áp bức, thể hiện khát vọng giải phóng của họ."
+    ],
+    "answer": 3,
+    "explanation": "Hệ tư tưởng của giai cấp bị trị phản ánh trực tiếp địa vị bị áp bức, bóc lột và cuộc đấu tranh của họ, thể hiện ý chí và khát vọng giải phóng xã hội."
+  },
+  {
+    "id": 35,
+    "topic": "Chuyên đề 2: Ý thức xã hội — Khái niệm, kết cấu và tính giai cấp",
+    "question": "Nhận định nào sau đây KHÔNG đúng khi nói về ý thức xã hội?",
+    "options": [
+      "Ý thức xã hội luôn phản ánh chính xác, tức thì và thụ động mọi biến đổi của tồn tại xã hội.",
+      "Ý thức xã hội là sự phản ánh tồn tại xã hội trong những giai đoạn lịch sử nhất định.",
+      "Ý thức xã hội có kết cấu phức tạp, gồm nhiều cấp độ và nhiều hình thái khác nhau.",
+      "Trong xã hội có giai cấp, ý thức xã hội mang tính giai cấp sâu sắc."
+    ],
+    "answer": 0,
+    "explanation": "Ý thức xã hội không phản ánh tồn tại xã hội một cách thụ động, tức thì hay lúc nào cũng chính xác; nó có tính độc lập tương đối (có thể lạc hậu, vượt trước hoặc phản ánh hư ảo)."
+  },
+  {
+    "id": 36,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Theo Giáo trình Triết học Mác - Lênin (2021), ý thức xã hội biểu hiện qua bao nhiêu hình thái chủ yếu?",
+    "options": [
+      "5 hình thái.",
+      "6 hình thái.",
+      "7 hình thái.",
+      "8 hình thái."
+    ],
+    "answer": 2,
+    "explanation": "Giáo trình Triết học Mác - Lênin (2021) trình bày 7 hình thái ý thức xã hội chủ yếu: chính trị, pháp quyền, đạo đức, nghệ thuật (thẩm mỹ), tôn giáo, khoa học và triết học."
+  },
+  {
+    "id": 37,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Bảy hình thái ý thức xã hội chủ yếu được trình bày trong giáo trình bao gồm:",
+    "options": [
+      "Kinh tế, chính trị, văn hóa, giáo dục, y tế, quân sự và ngoại giao.",
+      "Chính trị, pháp quyền, đạo đức, nghệ thuật (thẩm mỹ), tôn giáo, khoa học và triết học.",
+      "Tâm lý xã hội, hệ tư tưởng, phong tục, tập quán, tín ngưỡng, ngôn ngữ và chữ viết.",
+      "Duy vật, duy tâm, biện chứng, siêu hình, khả tri, bất khả tri và nhị nguyên."
+    ],
+    "answer": 1,
+    "explanation": "Bảy hình thái ý thức xã hội chủ yếu gồm: ý thức chính trị, ý thức pháp quyền, ý thức đạo đức, ý thức nghệ thuật (thẩm mỹ), ý thức tôn giáo, ý thức khoa học và ý thức triết học."
+  },
+  {
+    "id": 38,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Hình thái ý thức xã hội nào phản ánh trực tiếp các quan hệ kinh tế thông qua lợi ích giai cấp và thái độ đối với quyền lực nhà nước?",
+    "options": [
+      "Ý thức đạo đức.",
+      "Ý thức nghệ thuật.",
+      "Ý thức tôn giáo.",
+      "Ý thức chính trị."
+    ],
+    "answer": 3,
+    "explanation": "Ý thức chính trị phản ánh trực tiếp nhất các mối quan hệ kinh tế của xã hội bằng ngôn ngữ chính trị, thông qua lợi ích giai cấp và thái độ đối với quyền lực nhà nước."
+  },
+  {
+    "id": 39,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Những hình thái ý thức xã hội nào chỉ xuất hiện và tồn tại trong xã hội có giai cấp và nhà nước?",
+    "options": [
+      "Ý thức chính trị và ý thức pháp quyền.",
+      "Ý thức đạo đức và ý thức nghệ thuật.",
+      "Ý thức tôn giáo và ý thức thẩm mỹ.",
+      "Ý thức khoa học và ý thức thông thường."
+    ],
+    "answer": 0,
+    "explanation": "Ý thức chính trị và ý thức pháp quyền gắn liền với sự phân chia giai cấp và bộ máy nhà nước; chúng không tồn tại trong xã hội cộng sản nguyên thủy."
+  },
+  {
+    "id": 40,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Ý thức pháp quyền phản ánh trực tiếp nội dung cơ bản nào sau đây?",
+    "options": [
+      "Quan niệm về cái đẹp, cái bi, cái hài trong cuộc sống và nghệ thuật.",
+      "Niềm tin vào các lực lượng siêu nhiên, thần linh và thế giới bên kia.",
+      "Tư tưởng, quan điểm về bản chất pháp luật, quyền, nghĩa vụ công dân và tính hợp pháp của hành vi.",
+      "Những quy luật vận động chung nhất của tự nhiên, xã hội và tư duy."
+    ],
+    "answer": 2,
+    "explanation": "Ý thức pháp quyền là toàn bộ các tư tưởng, quan điểm của một giai cấp về bản chất và vai trò của pháp luật, về quyền, nghĩa vụ và tính hợp pháp hay bất hợp pháp của hành vi con người."
+  },
+  {
+    "id": 41,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Điểm khác biệt cơ bản trong phương thức điều chỉnh hành vi giữa ý thức đạo đức và ý thức pháp quyền là gì?",
+    "options": [
+      "Đạo đức mang tính cưỡng chế nhà nước, còn pháp quyền dựa hoàn toàn vào sự tự nguyện.",
+      "Đạo đức điều chỉnh bằng lương tâm, dư luận xã hội; pháp quyền điều chỉnh bằng cưỡng chế nhà nước.",
+      "Đạo đức chỉ tồn tại trong xã hội có giai cấp, còn pháp quyền tồn tại ở mọi xã hội.",
+      "Đạo đức và pháp quyền có phương thức điều chỉnh hoàn toàn giống nhau."
+    ],
+    "answer": 1,
+    "explanation": "Đạo đức điều chỉnh hành vi chủ yếu bằng sức mạnh của lương tâm tự giác và dư luận xã hội, còn pháp quyền gắn với quy phạm pháp luật được bảo đảm bằng quyền lực cưỡng chế của nhà nước."
+  },
+  {
+    "id": 42,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Ý thức đạo đức bao gồm hệ thống các quan niệm về những phạm trù cơ bản nào?",
+    "options": [
+      "Lực lượng sản xuất, quan hệ sản xuất, cơ sở hạ tầng, kiến trúc thượng tầng.",
+      "Giá trị thặng dư, lợi nhuận, tiền lương và địa tô.",
+      "Bản thể luận, nhận thức luận, logic học và phép biện chứng.",
+      "Thiện - ác, tốt - xấu, lương tâm, trách nhiệm, nghĩa vụ, danh dự, hạnh phúc, công bằng."
+    ],
+    "answer": 3,
+    "explanation": "Ý thức đạo đức phản ánh quan hệ giữa cá nhân với xã hội thông qua các phạm trù đặc thù như thiện - ác, tốt - xấu, lương tâm, nghĩa vụ, trách nhiệm, danh dự, hạnh phúc, công bằng."
+  },
+  {
+    "id": 43,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Trong các yếu tố cấu thành ý thức đạo đức, yếu tố nào đóng vai trò là nhân tố cốt lõi phản ánh sâu sắc bản chất nhân văn của đạo đức?",
+    "options": [
+      "Tình cảm đạo đức và lương tâm tự giác của con người.",
+      "Hệ thống hình phạt hành chính của cơ quan công quyền.",
+      "Các quy trình kỹ thuật trong sản xuất công nghiệp.",
+      "Các tín điều thần học bất biến qua các thời đại."
+    ],
+    "answer": 0,
+    "explanation": "Tình cảm đạo đức (và lương tâm tự giác) biến tri thức đạo đức thành niềm tin và hành vi tự nguyện, phản ánh rõ nét nhất bản chất nhân văn của đạo đức."
+  },
+  {
+    "id": 44,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Ý thức nghệ thuật (ý thức thẩm mỹ) phản ánh hiện thực khách quan bằng phương thức đặc thù nào?",
+    "options": [
+      "Bằng hệ thống các khái niệm, định luật, công thức toán học trừu tượng.",
+      "Bằng các điều khoản luật pháp mang tính bắt buộc chung.",
+      "Bằng các hình tượng nghệ thuật sinh động, gợi cảm, điển hình hóa hiện thực.",
+      "Bằng các tín điều tôn giáo siêu nhiên."
+    ],
+    "answer": 2,
+    "explanation": "Khác với khoa học dùng khái niệm logic trừu tượng, nghệ thuật phản ánh thế giới bằng hình tượng nghệ thuật cụ thể, sinh động, giàu cảm xúc và mang tính điển hình cao."
+  },
+  {
+    "id": 45,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Giá trị cốt lõi mà nghệ thuật chân chính hướng con người tới là gì?",
+    "options": [
+      "Quyền lực chính trị tuyệt đối.",
+      "Chân — Thiện — Mỹ.",
+      "Lợi nhuận kinh tế bằng mọi giá.",
+      "Sự tách rời hoàn toàn khỏi đời sống hiện thực."
+    ],
+    "answer": 1,
+    "explanation": "Nghệ thuật chân chính giáo dục thẩm mỹ, nâng cao tâm hồn và hướng con người vươn tới các giá trị cao đẹp: Chân (sự thật), Thiện (điều tốt) và Mỹ (cái đẹp)."
+  },
+  {
+    "id": 46,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Theo Ph. Ăngghen, bản chất của tôn giáo là gì?",
+    "options": [
+      "Sự phản ánh khoa học, chính xác các quy luật của giới tự nhiên.",
+      "Hệ thống các chuẩn mực pháp lý điều chỉnh quan hệ sở hữu.",
+      "Sản phẩm thuần túy của trí tưởng tượng nghệ thuật cá nhân.",
+      "Sự phản ánh hư ảo sức mạnh tự nhiên và xã hội dưới hình thức các lực lượng siêu nhiên."
+    ],
+    "answer": 3,
+    "explanation": "Trong Chống Đuyrinh, Ph. Ăngghen chỉ rõ mọi tôn giáo chẳng qua chỉ là sự phản ánh hư ảo vào đầu óc con người những sức mạnh bên ngoài (tự nhiên và xã hội) chi phối đời sống hằng ngày của họ."
+  },
+  {
+    "id": 47,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Tôn giáo ra đời và tồn tại do những nguồn gốc cơ bản nào?",
+    "options": [
+      "Nguồn gốc tự nhiên, kinh tế - xã hội; nguồn gốc nhận thức và nguồn gốc tâm lý.",
+      "Chỉ do nguồn gốc nhận thức kém phát triển của người nguyên thủy.",
+      "Chỉ do sự áp đặt bằng bạo lực của giai cấp thống trị.",
+      "Do sự tiến hóa sinh học của bộ não con người."
+    ],
+    "answer": 0,
+    "explanation": "Tôn giáo có ba nguồn gốc cơ bản: nguồn gốc tự nhiên và kinh tế - xã hội (bất lực trước thiên nhiên, áp bức xã hội), nguồn gốc nhận thức và nguồn gốc tâm lý (sợ hãi, mong cầu bình an)."
+  },
+  {
+    "id": 48,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Câu nói của C. Mác: \"Tôn giáo là tiếng thở dài của chúng sinh bị áp bức... Tôn giáo là thuốc phiện của nhân dân\" nhấn mạnh điều gì?",
+    "options": [
+      "Tôn giáo hoàn toàn chỉ có tác động tích cực đối với mọi cuộc cách mạng.",
+      "Cần dùng bạo lực hành chính để cấm đoán ngay lập tức mọi hoạt động tôn giáo.",
+      "Tôn giáo vừa xoa dịu nỗi đau tinh thần của người bị áp bức, vừa dễ ru ngủ ý chí đấu tranh của họ.",
+      "Tôn giáo là nguyên nhân duy nhất gây ra mọi cuộc chiến tranh trong lịch sử."
+    ],
+    "answer": 2,
+    "explanation": "Hình ảnh \"thuốc phiện\" của C. Mác mang ý nghĩa hai mặt: tôn giáo là liều thuốc giảm đau tinh thần cho người khổ cực, đồng thời làm tê liệt, ru ngủ ý chí đấu tranh cải tạo hiện thực."
+  },
+  {
+    "id": 49,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Ý thức khoa học khác với ý thức tôn giáo ở điểm căn bản nào?",
+    "options": [
+      "Khoa học chỉ nghiên cứu thế giới tinh thần, còn tôn giáo nghiên cứu giới tự nhiên.",
+      "Khoa học phản ánh chân thực quy luật qua thực tiễn; tôn giáo phản ánh hư ảo dựa trên niềm tin siêu nhiên.",
+      "Khoa học dựa trên niềm tin tuyệt đối không cần chứng minh, còn tôn giáo dựa trên thực nghiệm.",
+      "Khoa học và tôn giáo hoàn toàn đồng nhất về phương pháp nhận thức."
+    ],
+    "answer": 1,
+    "explanation": "Khoa học phản ánh chân thực, khách quan các quy luật hiện thực và được kiểm chứng bằng thực tiễn, đối lập với sự phản ánh hư ảo dựa trên đức tin siêu nhiên của tôn giáo."
+  },
+  {
+    "id": 50,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Đối tượng phản ánh của ý thức khoa học là gì?",
+    "options": [
+      "Chỉ bao gồm các hiện tượng vật lý và hóa học trong giới tự nhiên.",
+      "Chỉ bao gồm đời sống tình cảm và thẩm mỹ của con người.",
+      "Các thế lực siêu nhiên nằm ngoài không gian và thời gian.",
+      "Bản chất và các quy luật vận động, phát triển của tự nhiên, xã hội và tư duy."
+    ],
+    "answer": 3,
+    "explanation": "Ý thức khoa học hướng tới nhận thức bản chất và các quy luật khách quan của cả tự nhiên, xã hội và tư duy (khoa học tự nhiên, khoa học xã hội và khoa học tư duy)."
+  },
+  {
+    "id": 51,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Hình thái ý thức xã hội nào được coi là hình thức đặc biệt và cao nhất của tri thức, đóng vai trò hạt nhân lý luận của thế giới quan?",
+    "options": [
+      "Ý thức triết học.",
+      "Ý thức nghệ thuật.",
+      "Ý thức đạo đức.",
+      "Ý thức pháp quyền."
+    ],
+    "answer": 0,
+    "explanation": "Ý thức triết học có trình độ khái quát cao nhất, cung cấp thế giới quan và phương pháp luận chung nhất nên là hạt nhân lý luận của thế giới quan."
+  },
+  {
+    "id": 52,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Trong các hình thái ý thức xã hội, hình thái nào giữ vai trò định hướng, chi phối mạnh mẽ nhất đối với các hình thái khác trong xã hội có giai cấp?",
+    "options": [
+      "Ý thức nghệ thuật.",
+      "Ý thức đạo đức thông thường.",
+      "Ý thức chính trị.",
+      "Tâm lý tôn giáo."
+    ],
+    "answer": 2,
+    "explanation": "Trong xã hội có giai cấp, ý thức chính trị gắn trực tiếp với lợi ích kinh tế và quyền lực nhà nước nên giữ vai trò định hướng, chi phối mạnh mẽ các hình thái ý thức khác."
+  },
+  {
+    "id": 53,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Quan điểm đúng đắn của chủ nghĩa Mác - Lênin trong việc giải quyết vấn đề tôn giáo trong thời kỳ quá độ lên CNXH là gì?",
+    "options": [
+      "Xóa bỏ tôn giáo bằng các sắc lệnh cấm đoán hành chính.",
+      "Tôn trọng tự do tín ngưỡng, đồng thời xóa bỏ nguồn gốc xã hội sinh ảo tưởng tôn giáo qua phát triển kinh tế, khoa học.",
+      "Coi tôn giáo là hệ tư tưởng chủ đạo của nhà nước xã hội chủ nghĩa.",
+      "Kỳ thị và phân biệt đối xử với đồng bào có đạo trong đời sống xã hội."
+    ],
+    "answer": 1,
+    "explanation": "Chủ nghĩa Mác - Lênin chủ trương tôn trọng quyền tự do tín ngưỡng, không dùng mệnh lệnh hành chính cấm đoán, mà khắc phục dần nguồn gốc xã hội của ảo tưởng tôn giáo thông qua phát triển kinh tế, giáo dục, khoa học."
+  },
+  {
+    "id": 54,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Trong thời đại cách mạng công nghiệp lần thứ tư hiện nay, hình thái ý thức xã hội nào ngày càng trở thành động lực trực tiếp của sản xuất vật chất?",
+    "options": [
+      "Ý thức tôn giáo.",
+      "Ý thức huyền thoại.",
+      "Tâm lý tiểu nông.",
+      "Ý thức khoa học."
+    ],
+    "answer": 3,
+    "explanation": "Cùng với kinh tế tri thức và Cách mạng công nghiệp 4.0, ý thức khoa học (tri thức khoa học - công nghệ) ngày càng thấm sâu vào mọi yếu tố sản xuất và trở thành lực lượng sản xuất trực tiếp."
+  },
+  {
+    "id": 55,
+    "topic": "Chuyên đề 3: Các hình thái ý thức xã hội chủ yếu",
+    "question": "Điểm khác biệt giữa ý thức triết học và các khoa học cụ thể là gì?",
+    "options": [
+      "Khoa học cụ thể nghiên cứu quy luật riêng biệt; triết học nghiên cứu quy luật chung nhất của tự nhiên, xã hội, tư duy.",
+      "Triết học là \"khoa học của mọi khoa học\", bao trùm và thay thế tất cả các khoa học cụ thể.",
+      "Triết học không cần dựa trên thành tựu của các khoa học cụ thể.",
+      "Các khoa học cụ thể không cần đến thế giới quan và phương pháp luận triết học."
+    ],
+    "answer": 0,
+    "explanation": "Mỗi khoa học cụ thể nghiên cứu quy luật của một lĩnh vực riêng biệt, còn triết học tổng kết thành tựu các khoa học để khám phá những quy luật phổ biến nhất chi phối cả tự nhiên, xã hội và tư duy."
+  },
+  {
+    "id": 56,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Vai trò quyết định của tồn tại xã hội đối với ý thức xã hội được thể hiện đúng nhất ở nội dung nào?",
+    "options": [
+      "Tồn tại xã hội quyết định ý thức xã hội một cách máy móc, một chiều.",
+      "Khi tồn tại xã hội thay đổi thì ngay lập tức toàn bộ ý thức xã hội biến mất.",
+      "Tồn tại xã hội là nguồn gốc, cơ sở của YTXH; khi tồn tại xã hội đổi thì sớm muộn YTXH đổi theo.",
+      "Tồn tại xã hội chỉ quyết định ý thức chính trị, không quyết định đạo đức và nghệ thuật."
+    ],
+    "answer": 2,
+    "explanation": "Tồn tại xã hội là nguồn gốc khách quan sản sinh và quy định nội dung, bản chất của ý thức xã hội; khi tồn tại xã hội biến đổi căn bản thì sớm hay muộn ý thức xã hội cũng biến đổi theo."
+  },
+  {
+    "id": 57,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Tính độc lập tương đối của ý thức xã hội được biểu hiện qua bao nhiêu phương diện cơ bản?",
+    "options": [
+      "3 biểu hiện.",
+      "5 biểu hiện.",
+      "4 biểu hiện.",
+      "6 biểu hiện."
+    ],
+    "answer": 1,
+    "explanation": "Tính độc lập tương đối của YTXH có 5 biểu hiện cơ bản: thường lạc hậu hơn TTXH; có thể vượt trước TTXH; có tính kế thừa; sự tác động qua lại giữa các hình thái YTXH; và YTXH tác động trở lại TTXH."
+  },
+  {
+    "id": 58,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Biểu hiện nào sau đây KHÔNG thuộc 5 biểu hiện về tính độc lập tương đối của ý thức xã hội?",
+    "options": [
+      "Ý thức xã hội thường lạc hậu hơn tồn tại xã hội.",
+      "Ý thức xã hội có thể vượt trước tồn tại xã hội và có tính kế thừa.",
+      "Sự tác động qua lại giữa các hình thái YTXH và YTXH tác động trở lại tồn tại xã hội.",
+      "Ý thức xã hội quyết định hoàn toàn và sản sinh ra tồn tại xã hội."
+    ],
+    "answer": 3,
+    "explanation": "Tính độc lập của YTXH chỉ là tương đối; YTXH không bao giờ quyết định hoàn toàn hay sản sinh ra tồn tại xã hội (đó là quan điểm của chủ nghĩa duy tâm)."
+  },
+  {
+    "id": 59,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Nguyên nhân chủ yếu nào dẫn đến hiện tượng ý thức xã hội thường lạc hậu hơn so với tồn tại xã hội?",
+    "options": [
+      "Tồn tại xã hội biến đổi nhanh hơn ý thức; sức ỳ của thói quen, tập quán; và lợi ích của giai cấp lạc hậu.",
+      "Bản chất của ý thức xã hội không bao giờ có khả năng phản ánh hiện thực.",
+      "Tồn tại xã hội luôn đứng yên bất động trong suốt lịch sử.",
+      "Con người hoàn toàn không có nhu cầu thay đổi các tư tưởng cũ."
+    ],
+    "answer": 0,
+    "explanation": "Có 3 nguyên nhân chính: TTXH biến đổi nhanh nên YTXH không phản ánh kịp; sức mạnh bảo thủ của thói quen, truyền thống, tập quán; và sự níu giữ có chủ đích của các giai cấp lạc hậu vì lợi ích của chúng."
+  },
+  {
+    "id": 60,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Hiện tượng tâm lý trọng nam khinh nữ, mê tín dị đoan hay thói quen sản xuất nhỏ lẻ vẫn tồn tại trong xã hội hiện đại minh chứng cho điều gì?",
+    "options": [
+      "Ý thức xã hội có thể vượt trước tồn tại xã hội.",
+      "Sự tác động qua lại giữa các hình thái ý thức xã hội.",
+      "Ý thức xã hội thường lạc hậu hơn tồn tại xã hội.",
+      "Ý thức xã hội hoàn toàn độc lập với tồn tại xã hội."
+    ],
+    "answer": 2,
+    "explanation": "Dù cơ sở kinh tế phong kiến, tiểu nông đã thay đổi căn bản, nhưng các tàn dư tư tưởng và thói quen cũ vẫn tồn tại dai dẳng, minh chứng rõ cho tính lạc hậu của YTXH so với TTXH."
+  },
+  {
+    "id": 61,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Trong những điều kiện nhất định, loại tư tưởng nào có thể \"vượt trước\" tồn tại xã hội?",
+    "options": [
+      "Những quan niệm bảo thủ, giáo điều của giai cấp thống trị cũ.",
+      "Những tư tưởng khoa học tiên tiến, phản ánh đúng quy luật khách quan, dự báo tương lai.",
+      "Những tưởng tượng hoang đường, tách rời hoàn toàn thực tiễn.",
+      "Mọi loại ý thức thông thường trong đời sống hằng ngày."
+    ],
+    "answer": 1,
+    "explanation": "Những tư tưởng, lý luận khoa học tiên tiến có thể phản ánh đúng các mối liên hệ bản chất, quy luật vận động khách quan nên có khả năng dự báo tương lai, đi trước tồn tại xã hội."
+  },
+  {
+    "id": 62,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Tư tưởng khoa học tiên tiến \"vượt trước\" tồn tại xã hội có mâu thuẫn với nguyên lý \"tồn tại xã hội quyết định ý thức xã hội\" không? Vì sao?",
+    "options": [
+      "Có mâu thuẫn, vì lúc này ý thức xã hội đã trở thành cái quyết định tồn tại xã hội.",
+      "Có mâu thuẫn, chứng tỏ nguyên lý duy vật lịch sử chỉ đúng trong xã hội cổ đại.",
+      "Không mâu thuẫn, vì tồn tại xã hội và ý thức xã hội vốn không liên quan nhau.",
+      "Không mâu thuẫn, vì tư tưởng đó vẫn bắt nguồn từ tồn tại xã hội và phản ánh đúng quy luật của nó."
+    ],
+    "answer": 3,
+    "explanation": "Tư tưởng khoa học vượt trước không thoát ly tồn tại xã hội mà xét đến cùng vẫn bắt nguồn từ chính tồn tại xã hội hiện thời và phản ánh chính xác xu hướng vận động khách quan của nó."
+  },
+  {
+    "id": 63,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Học thuyết Mác về chủ nghĩa cộng sản khoa học ra đời ngay trong lòng xã hội tư bản thế kỷ XIX là ví dụ điển hình cho tính chất nào?",
+    "options": [
+      "Ý thức xã hội có thể vượt trước tồn tại xã hội.",
+      "Ý thức xã hội thường lạc hậu hơn tồn tại xã hội.",
+      "Sức ỳ của phong tục tập quán truyền thống.",
+      "Sự bất biến của hệ tư tưởng qua các thời đại."
+    ],
+    "answer": 0,
+    "explanation": "Từ việc phân tích sâu sắc mâu thuẫn của CNTB thế kỷ XIX, C. Mác đã dự báo khoa học về sự ra đời tất yếu của chủ nghĩa cộng sản — minh chứng kinh điển cho khả năng vượt trước của YTXH."
+  },
+  {
+    "id": 64,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Tính kế thừa trong sự phát triển của ý thức xã hội được hiểu đúng nhất là gì?",
+    "options": [
+      "Sao chép nguyên xi toàn bộ mọi tư tưởng của thời đại trước không cần chọn lọc.",
+      "Phủ định sạch trơn mọi giá trị tinh thần quá khứ để xây dựng cái mới từ đầu.",
+      "Tiếp thu có chọn lọc các giá trị tinh thần quá khứ; trong xã hội có giai cấp, tính kế thừa mang tính giai cấp.",
+      "Chỉ kế thừa các tư tưởng tôn giáo, không kế thừa khoa học và nghệ thuật."
+    ],
+    "answer": 2,
+    "explanation": "Mỗi thời đại không bắt đầu từ con số không mà tiếp thu có chọn lọc di sản tư tưởng của các thế hệ trước; trong xã hội có giai cấp, việc chọn lọc đó luôn mang tính giai cấp."
+  },
+  {
+    "id": 65,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Vì sao một nước có trình độ kinh tế chưa cao vẫn có thể đạt đỉnh cao về triết học hoặc nghệ thuật (như Đức đầu thế kỷ XIX)?",
+    "options": [
+      "Vì kinh tế không hề có tác động gì đến đời sống tinh thần.",
+      "Do tính kế thừa và tính độc lập tương đối trong sự phát triển của ý thức xã hội.",
+      "Do điều kiện khí hậu ở các nước đó thuận lợi cho việc sáng tác.",
+      "Do giai cấp thống trị ở các nước đó không áp bức nhân dân."
+    ],
+    "answer": 1,
+    "explanation": "Ph. Ăngghen chỉ ra rằng nhờ tính kế thừa di sản tư tưởng và tính độc lập tương đối của YTXH, một nước lạc hậu hơn về kinh tế vẫn có thể \"đóng vai cây vĩ cầm thứ nhất\" về triết học."
+  },
+  {
+    "id": 66,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Trong xã hội có giai cấp, tính kế thừa của ý thức xã hội mang tính giai cấp thể hiện ở chỗ nào?",
+    "options": [
+      "Chỉ có giai cấp thống trị mới được phép kế thừa di sản văn hóa.",
+      "Giai cấp tiến bộ sẽ kế thừa toàn bộ tư tưởng phản động của chế độ cũ.",
+      "Mọi giai cấp đều kế thừa giống hệt nhau toàn bộ di sản quá khứ.",
+      "Các giai cấp khác nhau kế thừa những nội dung tư tưởng quá khứ phù hợp với lợi ích của mình."
+    ],
+    "answer": 3,
+    "explanation": "Các giai cấp tiên tiến kế thừa những di sản tư tưởng tiến bộ, nhân văn của quá khứ, còn các giai cấp phản động thường khôi phục những tư tưởng bảo thủ để bảo vệ lợi ích của chúng."
+  },
+  {
+    "id": 67,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Sự tác động qua lại giữa các hình thái ý thức xã hội thể hiện như thế nào trong lịch sử?",
+    "options": [
+      "Các hình thái YTXH tác động, bổ sung nhau; mỗi thời đại thường có một hình thái giữ vai trò chi phối.",
+      "Các hình thái ý thức xã hội tồn tại tách biệt, không ảnh hưởng lẫn nhau.",
+      "Tôn giáo luôn giữ vai trò chi phối tuyệt đối trong mọi thời đại lịch sử.",
+      "Nghệ thuật luôn quyết định nội dung của pháp luật và chính trị."
+    ],
+    "answer": 0,
+    "explanation": "Các hình thái ý thức xã hội luôn tác động qua lại lẫn nhau, và ở từng thời đại lịch sử cụ thể thường nổi lên một hình thái giữ vai trò chi phối mạnh mẽ các hình thái khác."
+  },
+  {
+    "id": 68,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Ở Tây Âu thời Trung cổ, hình thái ý thức xã hội nào giữ vai trò thống trị, chi phối mạnh mẽ các hình thái khác?",
+    "options": [
+      "Ý thức khoa học.",
+      "Ý thức pháp quyền tư sản.",
+      "Ý thức tôn giáo (thần học Kitô giáo).",
+      "Ý thức chính trị vô sản."
+    ],
+    "answer": 2,
+    "explanation": "Trong đêm trường Trung cổ ở Tây Âu, ý thức tôn giáo (thần học Kitô giáo) bao trùm và chi phối mạnh mẽ cả triết học, đạo đức, nghệ thuật, pháp luật và chính trị."
+  },
+  {
+    "id": 69,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Biểu hiện nào được coi là biểu hiện quan trọng nhất của tính độc lập tương đối của ý thức xã hội?",
+    "options": [
+      "Ý thức xã hội thường lạc hậu hơn tồn tại xã hội.",
+      "Ý thức xã hội tác động trở lại tồn tại xã hội.",
+      "Tâm lý xã hội hình thành trực tiếp từ đời sống.",
+      "Ý thức thông thường tồn tại phổ biến trong nhân dân."
+    ],
+    "answer": 1,
+    "explanation": "Sự tác động trở lại của ý thức xã hội đối với tồn tại xã hội là biểu hiện quan trọng nhất của tính độc lập tương đối vì nó trực tiếp ảnh hưởng tới chiều hướng và tốc độ phát triển xã hội."
+  },
+  {
+    "id": 70,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Ý thức xã hội tác động trở lại tồn tại xã hội theo hai chiều hướng nào?",
+    "options": [
+      "Luôn luôn thúc đẩy tồn tại xã hội phát triển trong mọi trường hợp.",
+      "Luôn luôn kìm hãm sự phát triển của tồn tại xã hội.",
+      "Không có bất kỳ sự tác động nào trở lại tồn tại xã hội.",
+      "YTXH tiến bộ, khoa học thúc đẩy phát triển; YTXH lạc hậu, phản động kìm hãm phát triển."
+    ],
+    "answer": 3,
+    "explanation": "Ý thức xã hội tiến bộ, phản ánh đúng quy luật khách quan sẽ thúc đẩy TTXH phát triển; ngược lại, ý thức xã hội lạc hậu, phản động sẽ cản trở, kìm hãm sự phát triển xã hội."
+  },
+  {
+    "id": 71,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Mức độ tác động trở lại của ý thức xã hội đối với tồn tại xã hội phụ thuộc vào yếu tố nào?",
+    "options": [
+      "Điều kiện lịch sử, bản chất giai cấp mang tư tưởng, tính khoa học và mức độ thâm nhập vào quần chúng.",
+      "Chỉ phụ thuộc vào mong muốn chủ quan của một vài cá nhân kiệt xuất.",
+      "Chỉ phụ thuộc vào số lượng sách báo và tài liệu được in ấn.",
+      "Hoàn toàn không phụ thuộc vào hoạt động thực tiễn của con người."
+    ],
+    "answer": 0,
+    "explanation": "Hiệu quả tác động của YTXH phụ thuộc vào điều kiện lịch sử cụ thể, bản chất tiến bộ hay phản động của giai cấp mang tư tưởng, tính khoa học của tư tưởng và mức độ thâm nhập vào quần chúng."
+  },
+  {
+    "id": 72,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Ý thức xã hội tác động trở lại tồn tại xã hội thông qua con đường nào?",
+    "options": [
+      "Tự thân tư tưởng trực tiếp biến đổi vật chất mà không cần con người.",
+      "Thông qua sự can thiệp của các lực lượng siêu nhiên.",
+      "Thông qua hoạt động thực tiễn của con người (đặc biệt là quần chúng nhân dân).",
+      "Thông qua sự thay đổi tự nhiên của khí hậu và địa lý."
+    ],
+    "answer": 2,
+    "explanation": "Tự bản thân tư tưởng không thể làm thay đổi hiện thực vật chất; nó chỉ trở thành sức mạnh vật chất khi thâm nhập vào quần chúng và được hiện thực hóa qua hoạt động thực tiễn."
+  },
+  {
+    "id": 73,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Ý nghĩa phương pháp luận cơ bản rút ra từ nguyên lý \"tồn tại xã hội quyết định ý thức xã hội\" là gì?",
+    "options": [
+      "Chỉ cần tuyên truyền đạo đức là đủ để thay đổi căn bản nền kinh tế.",
+      "Muốn nhận thức và cải tạo đời sống tinh thần phải xuất phát từ tồn tại xã hội, trước hết là sản xuất vật chất.",
+      "Coi nhẹ vai trò của công tác tư tưởng, văn hóa và giáo dục.",
+      "Phủ nhận hoàn toàn khả năng sáng tạo của tư duy con người."
+    ],
+    "answer": 1,
+    "explanation": "Vì TTXH quyết định YTXH nên muốn giải thích và cải tạo đời sống tinh thần phải bắt đầu từ việc cải tạo tồn tại xã hội, trọng tâm là phát triển nền sản xuất vật chất."
+  },
+  {
+    "id": 74,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Ý nghĩa phương pháp luận cơ bản rút ra từ \"tính độc lập tương đối của ý thức xã hội\" là gì?",
+    "options": [
+      "Tuyệt đối hóa vai trò của tư tưởng, bất chấp điều kiện vật chất khách quan.",
+      "Xóa bỏ hoàn toàn mọi phong tục, tập quán truyền thống của dân tộc.",
+      "Thụ động chờ kinh tế phát triển rồi ý thức xã hội sẽ tự động tốt lên.",
+      "Coi trọng công tác tư tưởng, văn hóa, giáo dục; kế thừa có chọn lọc và kiên trì xóa bỏ tàn dư lạc hậu."
+    ],
+    "answer": 3,
+    "explanation": "Tính độc lập tương đối của YTXH đòi hỏi phải tích cực tiến hành công tác tư tưởng, văn hóa, giáo dục, biết kế thừa có chọn lọc di sản tinh thần và kiên trì đấu tranh xóa bỏ tàn dư lạc hậu."
+  },
+  {
+    "id": 75,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc là sự vận dụng trực tiếp biểu hiện nào của ý thức xã hội?",
+    "options": [
+      "Tính kế thừa trong sự phát triển của ý thức xã hội.",
+      "Quy luật đấu tranh giai cấp bằng bạo lực vũ trang.",
+      "Thuyết hoàn cảnh địa lý quyết định văn hóa.",
+      "Quan điểm phủ định sạch trơn quá khứ."
+    ],
+    "answer": 0,
+    "explanation": "Xây dựng văn hóa tiên tiến, đậm đà bản sắc dân tộc vận dụng trực tiếp tính kế thừa biện chứng của YTXH: giữ gìn, phát huy giá trị truyền thống tốt đẹp gắn với tiếp thu tinh hoa văn hóa nhân loại."
+  },
+  {
+    "id": 76,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Quan điểm của Đảng: \"Văn hóa thực sự trở thành nền tảng tinh thần vững chắc của xã hội, là sức mạnh nội sinh quan trọng\" vận dụng nguyên lý nào?",
+    "options": [
+      "Ý thức xã hội hoàn toàn thụ động trước tồn tại xã hội.",
+      "Ý thức xã hội luôn lạc hậu hơn tồn tại xã hội.",
+      "Vai trò tác động trở lại to lớn của ý thức xã hội tiến bộ đối với tồn tại xã hội.",
+      "Tồn tại xã hội không có ảnh hưởng gì đến văn hóa."
+    ],
+    "answer": 2,
+    "explanation": "Coi văn hóa là nền tảng tinh thần và sức mạnh nội sinh phát triển đất nước chính là sự vận dụng sâu sắc nguyên lý về vai trò tác động trở lại mạnh mẽ của YTXH tiến bộ đối với TTXH."
+  },
+  {
+    "id": 77,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Vì sao công cuộc đấu tranh xóa bỏ các hủ tục, thói quen lạc hậu phải được tiến hành thường xuyên, kiên trì và lâu dài?",
+    "options": [
+      "Vì các hủ tục lạc hậu không thể nào thay đổi được.",
+      "Vì YTXH thường lạc hậu hơn tồn tại xã hội, có sức ỳ lớn của thói quen, không thể xóa ngay bằng mệnh lệnh.",
+      "Vì tồn tại xã hội không còn vận động và biến đổi nữa.",
+      "Vì pháp luật không có tác dụng gì trong đời sống xã hội."
+    ],
+    "answer": 1,
+    "explanation": "Do ý thức xã hội thường lạc hậu hơn tồn tại xã hội và chịu sức ỳ rất lớn của tập quán, thói quen nhiều đời nên không thể xóa bỏ hủ tục bằng mệnh lệnh tức thời mà phải kiên trì, bền bỉ."
+  },
+  {
+    "id": 78,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Nếu chỉ chú trọng phát triển kinh tế mà xem nhẹ xây dựng đời sống văn hóa, đạo đức thì sẽ vi phạm nguyên lý nào?",
+    "options": [
+      "Nguyên lý tồn tại xã hội quyết định ý thức xã hội.",
+      "Nguyên lý dân số là yếu tố cơ bản của tồn tại xã hội.",
+      "Nguyên lý điều kiện tự nhiên quyết định phương thức sản xuất.",
+      "Tính độc lập tương đối và vai trò tác động trở lại của ý thức xã hội đối với tồn tại xã hội."
+    ],
+    "answer": 3,
+    "explanation": "Coi nhẹ văn hóa, đạo đức là bỏ qua tính độc lập tương đối và vai trò tác động trở lại của ý thức xã hội; suy thoái đạo đức, tư tưởng sẽ trực tiếp kìm hãm và phá hoại tăng trưởng kinh tế."
+  },
+  {
+    "id": 79,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Luận điểm: \"Không phải ý thức của con người quyết định tồn tại của họ; trái lại, tồn tại xã hội của họ quyết định ý thức của họ\" là của ai?",
+    "options": [
+      "C. Mác.",
+      "G.W.F. Hegel.",
+      "L. Feuerbach.",
+      "V.I. Lênin."
+    ],
+    "answer": 0,
+    "explanation": "Đây là luận điểm kinh điển của C. Mác trong Lời tựa cuốn Góp phần phê phán khoa kinh tế chính trị (1859), đặt nền móng cho chủ nghĩa duy vật lịch sử."
+  },
+  {
+    "id": 80,
+    "topic": "Chuyên đề 4: Quan hệ biện chứng giữa TTXH và YTXH",
+    "question": "Kết luận nào phản ánh đúng nhất quan điểm duy vật lịch sử về mối quan hệ giữa tồn tại xã hội và ý thức xã hội?",
+    "options": [
+      "Tồn tại xã hội và ý thức xã hội quyết định lẫn nhau một cách ngang bằng.",
+      "Ý thức xã hội là cái có trước và sản sinh ra tồn tại xã hội.",
+      "Tồn tại xã hội quyết định YTXH, đồng thời YTXH có tính độc lập tương đối và tác động trở lại mạnh mẽ.",
+      "Tồn tại xã hội quyết định ý thức xã hội một cách tuyệt đối, một chiều."
+    ],
+    "answer": 2,
+    "explanation": "Quan điểm duy vật lịch sử khẳng định mối quan hệ biện chứng hai chiều: TTXH giữ vai trò quyết định đối với YTXH, đồng thời YTXH có tính độc lập tương đối và tác động trở lại mạnh mẽ đối với TTXH."
+  }
+]

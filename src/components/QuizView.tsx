@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
   ArrowRight,
+  ArrowUpDown,
   CheckCircle2,
   Filter,
   Flame,
@@ -51,6 +52,37 @@ function shuffleArray<T>(items: T[]): T[] {
     [arr[i], arr[j]] = [arr[j], arr[i]];
   }
   return arr;
+}
+
+function getOptionOrder(
+  quizId: string,
+  questionId: number,
+  optionCount: number,
+  enabled: boolean
+): number[] {
+  const indices = Array.from({ length: optionCount }, (_, i) => i);
+  if (!enabled || optionCount <= 1) return indices;
+
+  // Deterministic seeded shuffle per (quizId, questionId) to break repeating answer key patterns
+  const key = `${quizId}#${questionId}`;
+  let h = 2166136261;
+  for (let i = 0; i < key.length; i++) {
+    h ^= key.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  let seed = h >>> 0;
+  const nextRand = () => {
+    seed = (seed + 0x6d2b79f5) >>> 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+
+  for (let i = indices.length - 1; i > 0; i--) {
+    const j = Math.floor(nextRand() * (i + 1));
+    [indices[i], indices[j]] = [indices[j], indices[i]];
+  }
+  return indices;
 }
 
 export function QuizView({
@@ -169,6 +201,16 @@ export function QuizView({
   }, [filteredQuestions, currentId]);
 
   const currentQuestion = currentIndex >= 0 ? filteredQuestions[currentIndex] : null;
+
+  const optionOrder = useMemo(() => {
+    if (!currentQuestion) return [];
+    return getOptionOrder(
+      quiz.id,
+      currentQuestion.id,
+      currentQuestion.options.length,
+      settings.shuffleOptions
+    );
+  }, [quiz.id, currentQuestion, settings.shuffleOptions]);
 
   useEffect(() => {
     if (currentQuestion && currentQuestion.id !== currentId) {
@@ -424,16 +466,20 @@ export function QuizView({
       const key = e.key.toLowerCase();
       if (key === 'a' || key === '1') {
         e.preventDefault();
-        handleSelectOption(0);
+        const origIdx = optionOrder[0];
+        if (origIdx !== undefined) handleSelectOption(origIdx);
       } else if (key === 'b' || key === '2') {
         e.preventDefault();
-        handleSelectOption(1);
+        const origIdx = optionOrder[1];
+        if (origIdx !== undefined) handleSelectOption(origIdx);
       } else if (key === 'c' || key === '3') {
         e.preventDefault();
-        handleSelectOption(2);
+        const origIdx = optionOrder[2];
+        if (origIdx !== undefined) handleSelectOption(origIdx);
       } else if (key === 'd' || key === '4') {
         e.preventDefault();
-        handleSelectOption(3);
+        const origIdx = optionOrder[3];
+        if (origIdx !== undefined) handleSelectOption(origIdx);
       } else if (e.key === 'ArrowRight') {
         e.preventDefault();
         goNext();
@@ -462,6 +508,7 @@ export function QuizView({
     handleSelectOption,
     handleToggleHard,
     handleToggleStar,
+    optionOrder,
     togglePauseCountdown,
   ]);
 
@@ -584,6 +631,19 @@ export function QuizView({
             >
               <Shuffle className="w-3.5 h-3.5" />
               {shuffledOrder ? 'Đang xáo trộn' : 'Xáo trộn'}
+            </button>
+
+            <button
+              onClick={() => onUpdateSettings({ shuffleOptions: !settings.shuffleOptions })}
+              className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold transition-colors cursor-pointer ${
+                settings.shuffleOptions
+                  ? 'bg-emerald-600 text-white'
+                  : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200'
+              }`}
+              title="Trộn vị trí đáp án A-D để tránh học vẹt hoặc lộ quy luật đáp án"
+            >
+              <ArrowUpDown className="w-3.5 h-3.5" />
+              Trộn A-D
             </button>
 
             <button
@@ -801,9 +861,10 @@ export function QuizView({
 
               {/* Options */}
               <div className="space-y-3">
-                {currentQuestion.options.map((optText, idx) => {
-                  const isCorrectOpt = idx === currentQuestion.answer;
-                  const isSelectedOpt = selectedAnswer === idx;
+                {optionOrder.map((origIdx, displayIdx) => {
+                  const optText = currentQuestion.options[origIdx];
+                  const isCorrectOpt = origIdx === currentQuestion.answer;
+                  const isSelectedOpt = selectedAnswer === origIdx;
 
                   let containerStyle =
                     'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-indigo-400 dark:hover:border-indigo-500 hover:bg-indigo-50/40 dark:hover:bg-indigo-950/20';
@@ -829,8 +890,8 @@ export function QuizView({
 
                   return (
                     <button
-                      key={idx}
-                      onClick={() => handleSelectOption(idx)}
+                      key={origIdx}
+                      onClick={() => handleSelectOption(origIdx)}
                       disabled={isAnswered}
                       className={`group w-full text-left p-4 rounded-2xl border-2 transition-all duration-150 flex items-start gap-3.5 ${
                         isAnswered ? 'cursor-default' : 'cursor-pointer active:scale-[0.995]'
@@ -839,7 +900,7 @@ export function QuizView({
                       <span
                         className={`w-8 h-8 rounded-xl font-bold text-sm flex items-center justify-center shrink-0 transition-colors ${badgeStyle}`}
                       >
-                        {OPTION_LABELS[idx] ?? idx + 1}
+                        {OPTION_LABELS[displayIdx] ?? displayIdx + 1}
                       </span>
                       <span className="flex-1 text-sm sm:text-base leading-relaxed pt-0.5">
                         {optText}
