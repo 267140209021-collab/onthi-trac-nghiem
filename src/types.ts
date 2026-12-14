@@ -71,3 +71,13 @@ export interface BackupPayload {
 }
 
 export type FilterType = 'all' | 'starred' | 'hard' | 'wrong' | 'unanswered';
+
+export interface CloudSyncConfig {
+  token: string;
+  gistId: string;
+  username?: string;
+  autoSync: boolean;
+  lastSyncedAt?: number;
+}
+
+export type SyncStatus = 'disconnected' | 'idle' | 'syncing' | 'synced' | 'error';

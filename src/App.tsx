@@ -1,12 +1,14 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Loader2, AlertTriangle } from 'lucide-react';
 import type {
   AppSettings,
   Catalog,
+  CloudSyncConfig,
   FilterType,
   LastQuizRef,
   Question,
   QuizProgress,
+  SyncStatus,
 } from './types';
 import {
   createEmptyProgress,
@@ -16,7 +18,15 @@ import {
   saveQuizProgress,
   saveSettings,
 } from './utils/storage';
+import {
+  clearCloudSyncConfig,
+  loadCloudSyncConfig,
+  saveCloudSyncConfig,
+  syncWithGist,
+  type SyncResult,
+} from './utils/cloudSync';
 import { Header, type BreadcrumbItem } from './components/Header';
+import { CloudSyncModal } from './components/CloudSyncModal';
 import { HomeView } from './components/HomeView';
 import { SubjectView } from './components/SubjectView';
 import { SectionView } from './components/SectionView';
@@ -42,6 +52,22 @@ export function App() {
     loadAllQuizProgress()
   );
   const [route, setRoute] = useState<ViewState>({ view: 'home' });
+
+  // Cloud Sync (GitHub Gist) state
+  const [syncConfig, setSyncConfig] = useState<CloudSyncConfig | null>(() => loadCloudSyncConfig());
+  const [syncStatus, setSyncStatus] = useState<SyncStatus>(() =>
+    loadCloudSyncConfig() ? 'idle' : 'disconnected'
+  );
+  const [syncError, setSyncError] = useState<string | null>(null);
+  const [syncModalOpen, setSyncModalOpen] = useState(false);
+  const syncInFlightRef = useRef(false);
+  const syncQueuedRef = useRef(false);
+  const syncDebounceRef = useRef<number | null>(null);
+  const lastAutoPullRef = useRef<number>(0);
+  const syncConfigRef = useRef<CloudSyncConfig | null>(syncConfig);
+  useEffect(() => {
+    syncConfigRef.current = syncConfig;
+  }, [syncConfig]);
 
   // Active quiz questions cache
   const [quizQuestions, setQuizQuestions] = useState<Question[]>([]);
@@ -130,6 +156,107 @@ export function App() {
     };
   }, [route, currentQuiz]);
 
+  const runCloudSync = useCallback(async () => {
+    const cfg = syncConfigRef.current;
+    if (!cfg) return;
+    if (syncInFlightRef.current) {
+      syncQueuedRef.current = true;
+      return;
+    }
+    syncInFlightRef.current = true;
+    setSyncStatus('syncing');
+    setSyncError(null);
+    try {
+      const res = await syncWithGist(cfg);
+      setSyncConfig(res.config);
+      lastAutoPullRef.current = Date.now();
+      if (res.localChanged) {
+        setSettings(loadSettings());
+        setAllProgress(loadAllQuizProgress());
+      }
+      setSyncStatus('synced');
+    } catch (err) {
+      setSyncStatus('error');
+      setSyncError(err instanceof Error ? err.message : 'Đồng bộ thất bại.');
+    } finally {
+      syncInFlightRef.current = false;
+      if (syncQueuedRef.current) {
+        syncQueuedRef.current = false;
+        window.setTimeout(() => {
+          void runCloudSync();
+        }, 400);
+      }
+    }
+  }, []);
+
+  const scheduleAutoSync = useCallback(() => {
+    const cfg = syncConfigRef.current;
+    if (!cfg || !cfg.autoSync) return;
+    if (syncDebounceRef.current !== null) {
+      window.clearTimeout(syncDebounceRef.current);
+    }
+    syncDebounceRef.current = window.setTimeout(() => {
+      syncDebounceRef.current = null;
+      void runCloudSync();
+    }, 2200);
+  }, [runCloudSync]);
+
+  // Initial pull on app open + auto-pull when switching back to tab or reconnecting online
+  useEffect(() => {
+    if (syncConfigRef.current?.autoSync) {
+      void runCloudSync();
+    }
+
+    const handleVisibilityOrOnline = () => {
+      if (document.visibilityState !== 'visible') return;
+      const cfg = syncConfigRef.current;
+      if (!cfg || !cfg.autoSync) return;
+      if (Date.now() - lastAutoPullRef.current < 15000) return;
+      void runCloudSync();
+    };
+
+    document.addEventListener('visibilitychange', handleVisibilityOrOnline);
+    window.addEventListener('online', handleVisibilityOrOnline);
+    return () => {
+      document.removeEventListener('visibilitychange', handleVisibilityOrOnline);
+      window.removeEventListener('online', handleVisibilityOrOnline);
+      if (syncDebounceRef.current !== null) {
+        window.clearTimeout(syncDebounceRef.current);
+      }
+    };
+  }, [runCloudSync]);
+
+  const handleCloudConnected = useCallback((result: SyncResult) => {
+    setSyncConfig(result.config);
+    setSyncStatus('synced');
+    setSyncError(null);
+    lastAutoPullRef.current = Date.now();
+    if (result.localChanged) {
+      setSettings(loadSettings());
+      setAllProgress(loadAllQuizProgress());
+    }
+  }, []);
+
+  const handleToggleAutoSync = useCallback((enabled: boolean) => {
+    setSyncConfig((prev) => {
+      if (!prev) return null;
+      const next = { ...prev, autoSync: enabled };
+      saveCloudSyncConfig(next);
+      return next;
+    });
+  }, []);
+
+  const handleDisconnectCloud = useCallback(() => {
+    if (syncDebounceRef.current !== null) {
+      window.clearTimeout(syncDebounceRef.current);
+      syncDebounceRef.current = null;
+    }
+    clearCloudSyncConfig();
+    setSyncConfig(null);
+    setSyncStatus('disconnected');
+    setSyncError(null);
+  }, []);
+
   const openQuiz = useCallback(
     (
       subjectId: string,
@@ -139,13 +266,13 @@ export function App() {
     ) => {
       if (options?.reset) {
         const existing = loadQuizProgress(quizId);
-        const resetProg: QuizProgress = {
+        const resetProg = saveQuizProgress(quizId, {
           ...createEmptyProgress(),
           starred: existing.starred,
           hard: existing.hard,
-        };
-        saveQuizProgress(quizId, resetProg);
+        });
         setAllProgress((prev) => ({ ...prev, [quizId]: resetProg }));
+        scheduleAutoSync();
       }
       updateSettings({ lastQuiz: { subjectId, sectionId, quizId } });
       setRoute({
@@ -157,7 +284,7 @@ export function App() {
       });
       window.scrollTo({ top: 0, behavior: 'smooth' });
     },
-    [updateSettings]
+    [scheduleAutoSync, updateSettings]
   );
 
   const handleResumeQuiz = useCallback(
@@ -167,15 +294,20 @@ export function App() {
     [openQuiz]
   );
 
-  const handleUpdateQuizProgress = useCallback((quizId: string, next: QuizProgress) => {
-    saveQuizProgress(quizId, next);
-    setAllProgress((prev) => ({ ...prev, [quizId]: next }));
-  }, []);
+  const handleUpdateQuizProgress = useCallback(
+    (quizId: string, next: QuizProgress) => {
+      const saved = saveQuizProgress(quizId, next);
+      setAllProgress((prev) => ({ ...prev, [quizId]: saved }));
+      scheduleAutoSync();
+    },
+    [scheduleAutoSync]
+  );
 
   const handleBackupRestored = useCallback(() => {
     setSettings(loadSettings());
     setAllProgress(loadAllQuizProgress());
-  }, []);
+    scheduleAutoSync();
+  }, [scheduleAutoSync]);
 
   const breadcrumbs: BreadcrumbItem[] = useMemo(() => {
     const items: BreadcrumbItem[] = [];
@@ -208,9 +340,23 @@ export function App() {
         appTitle={catalog?.appTitle ?? 'Ôn Thi Trắc Nghiệm'}
         breadcrumbs={breadcrumbs}
         darkMode={settings.darkMode}
+        syncStatus={syncStatus}
+        onOpenCloudSync={() => setSyncModalOpen(true)}
         onToggleDarkMode={() => updateSettings({ darkMode: !settings.darkMode })}
         onGoHome={() => setRoute({ view: 'home' })}
         onBackupRestored={handleBackupRestored}
+      />
+
+      <CloudSyncModal
+        open={syncModalOpen}
+        config={syncConfig}
+        status={syncStatus}
+        errorMessage={syncError}
+        onClose={() => setSyncModalOpen(false)}
+        onConnected={handleCloudConnected}
+        onSyncNow={runCloudSync}
+        onToggleAutoSync={handleToggleAutoSync}
+        onDisconnect={handleDisconnectCloud}
       />
 
       <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">

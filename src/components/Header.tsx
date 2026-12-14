@@ -1,10 +1,13 @@
 import { useRef, useState } from 'react';
 import {
   ChevronRight,
+  Cloud,
+  CloudOff,
   Download,
   GraduationCap,
   Home,
   Moon,
+  RefreshCw,
   Save,
   Sun,
   Upload,
@@ -12,6 +15,7 @@ import {
   CheckCircle2,
   AlertCircle,
 } from 'lucide-react';
+import type { SyncStatus } from '../types';
 import { createBackupPayload, restoreFromBackup } from '../utils/storage';
 
 export interface BreadcrumbItem {
@@ -23,6 +27,8 @@ interface HeaderProps {
   appTitle: string;
   breadcrumbs: BreadcrumbItem[];
   darkMode: boolean;
+  syncStatus: SyncStatus;
+  onOpenCloudSync: () => void;
   onToggleDarkMode: () => void;
   onGoHome: () => void;
   onBackupRestored: () => void;
@@ -32,6 +38,8 @@ export function Header({
   appTitle,
   breadcrumbs,
   darkMode,
+  syncStatus,
+  onOpenCloudSync,
   onToggleDarkMode,
   onGoHome,
   onBackupRestored,
@@ -103,16 +111,56 @@ export function Header({
 
             <div className="flex items-center gap-2 shrink-0">
               <button
+                onClick={onOpenCloudSync}
+                className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors cursor-pointer ${
+                  syncStatus === 'synced' || syncStatus === 'idle'
+                    ? 'bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/60 dark:hover:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800/60'
+                    : syncStatus === 'syncing'
+                    ? 'bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-800/60'
+                    : syncStatus === 'error'
+                    ? 'bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 border border-rose-200/70 dark:border-rose-800/60'
+                    : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/90 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200'
+                }`}
+                title="Đồng bộ tự động giữa máy tính và điện thoại qua GitHub Gist"
+              >
+                {syncStatus === 'syncing' ? (
+                  <RefreshCw className="w-4 h-4 animate-spin" />
+                ) : syncStatus === 'error' ? (
+                  <CloudOff className="w-4 h-4" />
+                ) : (
+                  <Cloud className="w-4 h-4" />
+                )}
+                <span className="hidden sm:inline">
+                  {syncStatus === 'syncing'
+                    ? 'Đang đồng bộ...'
+                    : syncStatus === 'synced' || syncStatus === 'idle'
+                    ? 'Đã đồng bộ'
+                    : syncStatus === 'error'
+                    ? 'Lỗi đồng bộ'
+                    : 'Đồng bộ Cloud'}
+                </span>
+                <span className="sm:hidden">
+                  {syncStatus === 'syncing'
+                    ? 'Sync...'
+                    : syncStatus === 'synced' || syncStatus === 'idle'
+                    ? 'Cloud'
+                    : syncStatus === 'error'
+                    ? 'Lỗi'
+                    : 'Cloud'}
+                </span>
+              </button>
+
+              <button
                 onClick={() => {
                   setFeedback(null);
                   setModalOpen(true);
                 }}
                 className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/90 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
-                title="Sao lưu / Khôi phục tiến trình"
+                title="Sao lưu / Khôi phục file JSON thủ công"
               >
                 <Save className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />
-                <span className="hidden sm:inline">Sao lưu / Khôi phục</span>
-                <span className="sm:hidden">Sao lưu</span>
+                <span className="hidden md:inline">Sao lưu JSON</span>
+                <span className="md:hidden">JSON</span>
               </button>
 
               <button

@@ -80,14 +80,32 @@ export function loadQuizProgress(quizId: string): QuizProgress {
   }
 }
 
-export function saveQuizProgress(quizId: string, progress: QuizProgress): void {
+export function saveQuizProgress(
+  quizId: string,
+  progress: QuizProgress,
+  options?: { preserveTimestamp?: boolean }
+): QuizProgress {
+  const stamped: QuizProgress = {
+    ...progress,
+    updatedAt:
+      options?.preserveTimestamp && typeof progress.updatedAt === 'number'
+        ? progress.updatedAt
+        : Date.now(),
+  };
   try {
-    localStorage.setItem(
-      `${PROGRESS_PREFIX}${quizId}`,
-      JSON.stringify({ ...progress, updatedAt: Date.now() })
-    );
+    localStorage.setItem(`${PROGRESS_PREFIX}${quizId}`, JSON.stringify(stamped));
   } catch {
     // Ignore storage quota errors
+  }
+  return stamped;
+}
+
+export function saveAllQuizProgress(
+  progressMap: Record<string, QuizProgress>,
+  options?: { preserveTimestamp?: boolean }
+): void {
+  for (const [quizId, prog] of Object.entries(progressMap)) {
+    saveQuizProgress(quizId, prog, options);
   }
 }
 
@@ -137,15 +155,19 @@ export function restoreFromBackup(rawJson: string): {
     const entries = Object.entries(data.progress);
     for (const [quizId, prog] of entries) {
       if (prog && typeof prog === 'object') {
-        saveQuizProgress(quizId, {
-          answers: prog.answers ?? {},
-          correctMap: prog.correctMap ?? {},
-          starred: Array.isArray(prog.starred) ? prog.starred : [],
-          hard: Array.isArray(prog.hard) ? prog.hard : [],
-          currentQuestionId:
-            typeof prog.currentQuestionId === 'number' ? prog.currentQuestionId : null,
-          updatedAt: typeof prog.updatedAt === 'number' ? prog.updatedAt : Date.now(),
-        });
+        saveQuizProgress(
+          quizId,
+          {
+            answers: prog.answers ?? {},
+            correctMap: prog.correctMap ?? {},
+            starred: Array.isArray(prog.starred) ? prog.starred : [],
+            hard: Array.isArray(prog.hard) ? prog.hard : [],
+            currentQuestionId:
+              typeof prog.currentQuestionId === 'number' ? prog.currentQuestionId : null,
+            updatedAt: typeof prog.updatedAt === 'number' ? prog.updatedAt : Date.now(),
+          },
+          { preserveTimestamp: true }
+        );
       }
     }
 
