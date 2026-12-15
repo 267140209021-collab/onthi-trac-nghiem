@@ -1,0 +1,548 @@
+[
+  {
+    "id": 1,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Theo quan điểm của chủ nghĩa Mác-Lênin thì nguyên nhân chủ yếu làm xuất hiện Nhà nước là?",
+    "options": [
+      "Do có sự phân hóa lao động trong xã hội",
+      "Do có sự phân hóa giai cấp và đấu tranh giai cấp trong xã hội",
+      "Do địa hình, khí hậu không thuận lợi nên con người phải hợp sức lại để phát triển sản xuất",
+      "Do các thành viên trong xã hội lập ra"
+    ],
+    "answer": 1,
+    "explanation": "Theo chủ nghĩa Mác-Lênin, Nhà nước ra đời từ hai tiền đề cơ bản là tiền đề kinh tế (chế độ tư hữu) và tiền đề xã hội (sự phân hóa giai cấp và đấu tranh giai cấp không thể điều hòa). Khi mâu thuẫn giai cấp trở nên gay gắt, giai cấp thống trị cần một bộ máy quyền lực đặc biệt để duy trì trật tự và bảo vệ lợi ích của mình."
+  },
+  {
+    "id": 2,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Nhà nước chưa tồn tại trong hình thái kinh tế - xã hội nào?",
+    "options": [
+      "Hình thái kinh tế - xã hội Công xã nguyên thủy",
+      "Hình thái kinh tế - xã hội Cộng sản nguyên thủy",
+      "Hình thái kinh tế - xã hội Cộng sản chủ nghĩa",
+      "Hình thái kinh tế - xã hội Chiếm hữu nô lệ"
+    ],
+    "answer": 1,
+    "explanation": "Trong học thuyết Mác-Lênin về 5 hình thái kinh tế - xã hội, hình thái kinh tế - xã hội Cộng sản nguyên thủy chưa có chế độ tư hữu và chưa phân chia giai cấp nên chưa tồn tại Nhà nước. Nhà nước chỉ bắt đầu xuất hiện khi hình thái kinh tế - xã hội Chiếm hữu nô lệ ra đời."
+  },
+  {
+    "id": 3,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Tổ chức thị tộc trong xã hội Cộng sản nguyên thủy là?",
+    "options": [
+      "Một tổ chức kinh tế",
+      "Một tập đoàn người có cùng quan hệ huyết thống",
+      "Một xã hội độc lập",
+      "Một đơn vị độc lập"
+    ],
+    "answer": 1,
+    "explanation": "Thị tộc là tế bào cơ sở của xã hội Cộng sản nguyên thủy, được hình thành trên cơ sở một tập đoàn người có cùng quan hệ huyết thống, cùng lao động và hưởng thụ chung."
+  },
+  {
+    "id": 4,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Khi nghiên cứu về tổ chức thị tộc thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Thị tộc là gia đình trong xã hội Cộng sản nguyên thủy",
+      "Trong thị tộc đã có sự phân công lao động chuyên môn hóa ngành nghề",
+      "Thị tộc là đơn vị kinh tế đầu tiên của xã hội cộng sản nguyên thủy",
+      "Tổ chức thị tộc gắn liền với nền kinh tế sản xuất"
+    ],
+    "answer": 2,
+    "explanation": "Thị tộc là đơn vị kinh tế đầu tiên của xã hội cộng sản nguyên thủy, gắn liền với nền kinh tế tự nhiên (săn bắt, hái lượm) và sở hữu chung về tư liệu sản xuất. Trong thị tộc mới chỉ có phân công lao động tự nhiên theo giới tính, lứa tuổi chứ chưa chuyên môn hóa ngành nghề."
+  },
+  {
+    "id": 5,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Theo quan điểm của chủ nghĩa Mác-Lênin về Nhà nước thì?",
+    "options": [
+      "Nhà nước là hiện tượng tự nhiên",
+      "Nhà nước là hiện tượng xã hội mang tính lịch sử",
+      "Nhà nước là hiện tượng xã hội",
+      "Nhà nước là hiện tượng xuất hiện và tồn tại cùng với sự xuất hiện, tồn tại của lịch sử xã hội loài người"
+    ],
+    "answer": 1,
+    "explanation": "Chủ nghĩa Mác-Lênin khẳng định Nhà nước là một hiện tượng xã hội mang tính lịch sử, không phải hiện tượng tự nhiên hay vĩnh cửu. Nhà nước chỉ xuất hiện khi xã hội có tư hữu và phân chia giai cấp, và sẽ tự tiêu vong khi những điều kiện tồn tại của nó không còn."
+  },
+  {
+    "id": 6,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Dân cư trong xã hội cộng sản nguyên thủy được phân bố theo?",
+    "options": [
+      "Tôn giáo",
+      "Quan hệ huyết thống",
+      "Đơn vị hành chính lãnh thổ",
+      "Hội đồng thị tộc, hội đồng bộ lạc"
+    ],
+    "answer": 1,
+    "explanation": "Trong xã hội cộng sản nguyên thủy, dân cư được tổ chức và phân bố dựa trên quan hệ huyết thống (thị tộc, bào tộc, bộ lạc). Chỉ đến khi Nhà nước ra đời, dân cư mới được phân chia theo đơn vị hành chính lãnh thổ không phụ thuộc vào huyết thống."
+  },
+  {
+    "id": 7,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Khi nghiên cứu về nguồn gốc Nhà nước, xem Nhà nước là hiện tượng siêu nhiên, vĩnh cửu, đó là quan điểm của?",
+    "options": [
+      "Thuyết thần học",
+      "Thuyết gia trưởng",
+      "Thuyết khế ước xã hội",
+      "Thuyết bạo lực"
+    ],
+    "answer": 0,
+    "explanation": "Thuyết thần học (thần quyền) cho rằng Thượng đế là đấng sáng tạo ra thế giới và Nhà nước, do đó quyền lực Nhà nước là siêu nhiên, vĩnh cửu và sự phục tùng quyền lực Nhà nước là tất yếu."
+  },
+  {
+    "id": 8,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Khi nghiên cứu về tổ chức thị tộc thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Thị tộc là đơn vị kinh tế đầu tiên của xã hội cộng sản nguyên thủy",
+      "Trong thị tộc đã hình thành hội đồng thị tộc",
+      "Trong thị tộc đã hình thành các giai cấp khác nhau",
+      "Thị tộc tồn tại gắn liền với nền kinh tế tự nhiên"
+    ],
+    "answer": 2,
+    "explanation": "Trong tổ chức thị tộc của xã hội cộng sản nguyên thủy, mọi thành viên đều bình đẳng dựa trên chế độ sở hữu chung, chưa có tư hữu nên chưa hình thành các giai cấp đối kháng."
+  },
+  {
+    "id": 9,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Những quy phạm xã hội tồn tại trong xã hội cộng sản nguyên thủy là?",
+    "options": [
+      "Đạo đức, tập quán, pháp luật",
+      "Tập quán, tín điều tôn giáo, luật pháp",
+      "Tín điều tôn giáo, tập quán pháp",
+      "Đạo đức, tập quán, tín điều tôn giáo"
+    ],
+    "answer": 3,
+    "explanation": "Xã hội cộng sản nguyên thủy chưa có Nhà nước nên chưa tồn tại pháp luật hay tập quán pháp. Các quan hệ cộng đồng thời kỳ này được điều chỉnh bởi đạo đức, tập quán và tín điều tôn giáo."
+  },
+  {
+    "id": 10,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Trong các quan điểm phi mácxít về nguồn gốc Nhà nước thì quan điểm nào được coi là tiến bộ nhất?",
+    "options": [
+      "Quan điểm của những nhà nghiên cứu theo thuyết thần học",
+      "Quan điểm của những nhà nghiên cứu theo thuyết gia trưởng",
+      "Quan điểm của những nhà nghiên cứu theo thuyết khế ước xã hội",
+      "Quan điểm của những nhà nghiên cứu theo thuyết bạo lực"
+    ],
+    "answer": 2,
+    "explanation": "Thuyết khế ước xã hội (với các đại diện như J. Locke, J.J. Rousseau) được coi là tiến bộ nhất trong các học thuyết phi Mácxít vì khẳng định chủ quyền thuộc về nhân dân và Nhà nước hình thành từ sự thỏa thuận xã hội, góp phần chống lại chế độ quân chủ chuyên chế thần quyền."
+  },
+  {
+    "id": 11,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "C.Mác và Ăngghen đã khái quát hóa quá trình tồn tại, phát triển, thay đổi của xã hội loài người trải qua ... lần phân công lao động?",
+    "options": [
+      "Hai",
+      "Ba",
+      "Bốn",
+      "Năm"
+    ],
+    "answer": 1,
+    "explanation": "C.Mác và Ph.Ăngghen khái quát quá trình tan rã của chế độ cộng sản nguyên thủy và dẫn tới sự ra đời của Nhà nước gắn với ba lần phân công lao động xã hội lớn: chăn nuôi tách khỏi trồng trọt, thủ công nghiệp tách khỏi nông nghiệp, và thương nghiệp ra đời."
+  },
+  {
+    "id": 12,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Đề cập đến quá trình phát triển, thay đổi của xã hội loài người, nhận định nào sau đây là sai?",
+    "options": [
+      "Lần phân công lao động thứ nhất: ngành chăn nuôi ra đời",
+      "Lần phân công lao động thứ hai: ngành trồng trọt và tiểu thủ công nghiệp ra đời",
+      "Lần phân công lao động thứ ba: ngành thương nghiệp ra đời",
+      "Lần phân công lao động thứ ba làm cho những mâu thuẫn trong xã hội ngày càng trở nên gay gắt"
+    ],
+    "answer": 1,
+    "explanation": "Lần phân công lao động xã hội thứ hai là sự tách rời của ngành thủ công nghiệp khỏi nông nghiệp (trồng trọt đã tồn tại từ trước và cùng chăn nuôi tạo thành lần phân công thứ nhất). Do đó, nói lần thứ hai ngành trồng trọt mới ra đời là sai."
+  },
+  {
+    "id": 13,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Đề cập đến quá trình phát triển, thay đổi của xã hội loài người, nhận định nào sau đây là sai?",
+    "options": [
+      "Lần phân công lao động thứ nhất: ngành chăn nuôi ra đời",
+      "Lần phân công lao động thứ hai: ngành tiểu thủ công nghiệp ra đời",
+      "Lần phân công lao động thứ ba: ngành thương nghiệp ra đời",
+      "Lần phân công lao động thứ tư: Nhà nước ra đời"
+    ],
+    "answer": 3,
+    "explanation": "Trong quá trình tan rã của xã hội cộng sản nguyên thủy chỉ có ba lần phân công lao động xã hội lớn, không có lần phân công lao động thứ tư; Nhà nước ra đời là hệ quả sau lần phân công lao động thứ ba."
+  },
+  {
+    "id": 14,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Nhận định nào sau đây là sai?",
+    "options": [
+      "Hội đồng thị tộc là tổ chức quyền lực cao nhất của thị tộc",
+      "Cơ sở kinh tế đặc trưng của xã hội cộng sản nguyên thủy là chế độ sở hữu chung về tư liệu sản xuất và sản phẩm lao động",
+      "Xã hội cộng sản nguyên thủy đã tồn tại quyền lực Nhà nước",
+      "Quyền lực trong xã hội cộng sản nguyên thủy là quyền lực xã hội, chưa mang tính giai cấp"
+    ],
+    "answer": 2,
+    "explanation": "Xã hội cộng sản nguyên thủy chưa có giai cấp và chưa có Nhà nước nên không tồn tại quyền lực Nhà nước. Thời kỳ này chỉ có quyền lực xã hội do toàn cộng đồng lập ra thông qua Hội đồng thị tộc."
+  },
+  {
+    "id": 15,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Quyền lực trong xã hội cộng sản nguyên thủy mới chỉ là quyền lực xã hội vì?",
+    "options": [
+      "Chưa mang tính giai cấp",
+      "Quyền lực gắn liền với xã hội, hòa nhập với xã hội",
+      "Do toàn xã hội tổ chức ra và phục vụ lợi ích cho cả cộng đồng",
+      "Bao gồm các đáp án"
+    ],
+    "answer": 3,
+    "explanation": "Quyền lực trong xã hội cộng sản nguyên thủy là quyền lực xã hội vì chưa mang tính giai cấp, không tách rời mà hòa nhập vào cộng đồng, do toàn xã hội tổ chức và phục vụ lợi ích chung của cả thị tộc."
+  },
+  {
+    "id": 16,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Nhà nước là hiện tượng xã hội mang tính lịch sử, đây là khẳng định về nguồn gốc Nhà nước theo quan điểm của?",
+    "options": [
+      "Aristote",
+      "J.J.Rousseau",
+      "E.Duyring",
+      "Mác-Lênin"
+    ],
+    "answer": 3,
+    "explanation": "Quan điểm Mác-Lênin dựa trên chủ nghĩa duy vật lịch sử khẳng định Nhà nước là hiện tượng xã hội mang tính lịch sử. Ngược lại, Aristote đại diện cho thuyết gia trưởng, J.J. Rousseau cho thuyết khế ước xã hội và E. Dühring cho thuyết bạo lực."
+  },
+  {
+    "id": 17,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Khi nghiên cứu về nguồn gốc Nhà nước, khẳng định nào sau đây là sai?",
+    "options": [
+      "Nhà nước ra đời trong điều kiện xã hội có giai cấp và đấu tranh giai cấp",
+      "Nhà nước chưa xuất hiện trong chế độ cộng sản nguyên thủy",
+      "Nhà nước ra đời, tồn tại cùng với lịch sử xã hội loài người",
+      "Nhà nước là hiện tượng xã hội mang tính lịch sử"
+    ],
+    "answer": 2,
+    "explanation": "Nhà nước không xuất hiện ngay từ đầu cùng với xã hội loài người mà chỉ hình thành ở một giai đoạn phát triển nhất định khi chế độ cộng sản nguyên thủy tan rã và xã hội phân chia giai cấp."
+  },
+  {
+    "id": 18,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Khẳng định nào sau đây đúng khi đề cập về bản chất Nhà nước?",
+    "options": [
+      "Nhà nước nào cũng chỉ mang bản chất xã hội",
+      "Mọi Nhà nước đều là bộ máy dùng để duy trì sự thống trị của giai cấp này đối với giai cấp khác",
+      "Bất cứ Nhà nước nào cũng thể hiện bản chất xã hội rõ nét hơn bản chất giai cấp",
+      "Bất cứ Nhà nước nào cũng đều mang bản chất giai cấp và bản chất xã hội"
+    ],
+    "answer": 3,
+    "explanation": "Bản chất của bất kỳ Nhà nước nào cũng thống nhất giữa hai phương diện là tính giai cấp (bảo vệ lợi ích của giai cấp cầm quyền) và tính xã hội (tổ chức, quản lý và giải quyết các công việc chung của xã hội)."
+  },
+  {
+    "id": 19,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Bản chất giai cấp của Nhà nước được thể hiện?",
+    "options": [
+      "Nhà nước là công cụ bảo vệ lợi ích của nhân dân lao động",
+      "Nhà nước là một bộ máy trấn áp đặc biệt của giai cấp này đối với giai cấp khác",
+      "Nhà nước là công cụ để tổ chức, quản lý xã hội",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 1,
+    "explanation": "Bản chất giai cấp của Nhà nước thể hiện ở chỗ Nhà nước là bộ máy trấn áp đặc biệt, là công cụ sắc bén để giai cấp thống trị duy trì địa vị và bảo vệ lợi ích của mình trước các giai cấp khác."
+  },
+  {
+    "id": 20,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Bản chất xã hội của Nhà nước được thể hiện?",
+    "options": [
+      "Nhà nước là công cụ sắc bén để duy trì sự thống trị giai cấp",
+      "Nhà nước là một bộ máy trấn áp đặc biệt của giai cấp này đối với giai cấp khác",
+      "Nhà nước bảo đảm trật tự an toàn xã hội và giải quyết công việc chung của xã hội",
+      "Nhà nước là một bộ máy cưỡng chế đặc biệt nằm trong tay giai cấp cầm quyền"
+    ],
+    "answer": 2,
+    "explanation": "Bên cạnh tính giai cấp, bản chất xã hội (vai trò xã hội) của Nhà nước thể hiện ở việc Nhà nước đại diện cho xã hội bảo đảm trật tự, an toàn xã hội và giải quyết những công việc chung phục vụ đời sống cộng đồng."
+  },
+  {
+    "id": 21,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Với bản chất là chuyên chính vô sản, “nó” không còn là Nhà nước theo đúng nghĩa nữa mà chỉ còn là “một nửa Nhà nước” - “nó” đó là Nhà nước?",
+    "options": [
+      "Nhà nước chủ nô",
+      "Nhà nước phong kiến",
+      "Nhà nước tư sản",
+      "Nhà nước xã hội chủ nghĩa"
+    ],
+    "answer": 3,
+    "explanation": "V.I. Lênin gọi Nhà nước xã hội chủ nghĩa là “một nửa Nhà nước” hay “Nhà nước không còn nguyên nghĩa” vì đây là Nhà nước của đại đa số nhân dân lao động, vừa thực hiện chuyên chính với thiểu số bóc lột vừa phát huy dân chủ rộng rãi và hướng tới tự tiêu vong."
+  },
+  {
+    "id": 22,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Nhà nước có mấy thuộc tính?",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "Nhà nước có 5 thuộc tính (đặc trưng cơ bản): thiết lập quyền lực công cộng đặc biệt; phân chia dân cư theo đơn vị hành chính lãnh thổ; có chủ quyền quốc gia; ban hành pháp luật và quản lý bằng pháp luật; quy định và thu các loại thuế bắt buộc."
+  },
+  {
+    "id": 23,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Thuộc tính của Nhà nước được thể hiện?",
+    "options": [
+      "Nhà nước thiết lập một quyền lực xã hội",
+      "Nhà nước có quyền ban hành những nội quy, điều lệ",
+      "Nhà nước có lãnh thổ và thực hiện sự phân chia dân cư thành các đơn vị hành chính lãnh thổ",
+      "Nhà nước có quyền quản lý mọi mặt đời sống xã hội"
+    ],
+    "answer": 2,
+    "explanation": "Một trong năm thuộc tính cơ bản của Nhà nước là có lãnh thổ xác định và thực hiện phân chia dân cư theo các đơn vị hành chính lãnh thổ (khác với tổ chức thị tộc phân chia theo huyết thống). Nhà nước thiết lập quyền lực công cộng đặc biệt và ban hành pháp luật chứ không chỉ nội quy, điều lệ."
+  },
+  {
+    "id": 24,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Nhà nước nào cũng có chức năng?",
+    "options": [
+      "Bảo đảm an ninh chính trị",
+      "Phát triển kinh tế",
+      "Đối nội và đối ngoại",
+      "Ký kết điều ước quốc tế"
+    ],
+    "answer": 2,
+    "explanation": "Căn cứ vào phạm vi hoạt động chủ yếu, bất kỳ Nhà nước nào cũng thực hiện hai nhóm chức năng cơ bản là chức năng đối nội (trong phạm vi lãnh thổ quốc gia) và chức năng đối ngoại (trong quan hệ với các quốc gia, tổ chức quốc tế khác)."
+  },
+  {
+    "id": 25,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Đề cập về mối quan hệ giữa các chức năng của Nhà nước, thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Chức năng đối nội và chức năng đối ngoại không liên quan đến nhau",
+      "Chức năng đối nội là cơ sở cho việc thực hiện chức năng đối ngoại",
+      "Kết quả của việc thực hiện chức năng đối ngoại có tác động đến việc thực hiện chức năng đối nội",
+      "Chức năng đối nội có vai trò quan trọng hơn chức năng đối ngoại"
+    ],
+    "answer": 0,
+    "explanation": "Chức năng đối nội và chức năng đối ngoại có mối quan hệ chặt chẽ, tác động qua lại lẫn nhau chứ không tách rời nhau; trong đó chức năng đối nội giữ vai trò chủ yếu, quyết định phương hướng của chức năng đối ngoại."
+  },
+  {
+    "id": 26,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Đối nội và đối ngoại là những mặt hoạt động chủ yếu của Nhà nước, đó chính là?",
+    "options": [
+      "Bản chất Nhà nước",
+      "Đặc trưng cơ bản của Nhà nước",
+      "Cách thức tồn tại của Nhà nước",
+      "Chức năng của Nhà nước"
+    ],
+    "answer": 3,
+    "explanation": "Chức năng của Nhà nước là những phương diện, những mặt hoạt động chủ yếu của Nhà nước nhằm thực hiện các nhiệm vụ đặt ra, được phân chia cơ bản thành chức năng đối nội và chức năng đối ngoại."
+  },
+  {
+    "id": 27,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Việt Nam phối hợp với lực lượng an ninh các quốc gia trong khu vực giải quyết vấn đề tội phạm xuyên quốc gia, đây là hoạt động thể hiện?",
+    "options": [
+      "Chức năng của Nhà nước",
+      "Chức năng đối ngoại của Nhà nước",
+      "Nhiệm vụ của Nhà nước",
+      "Mối quan hệ của Nhà nước Việt Nam"
+    ],
+    "answer": 1,
+    "explanation": "Chức năng đối ngoại thể hiện vai trò của Nhà nước trong quan hệ với các quốc gia và tổ chức quốc tế khác. Việc Việt Nam hợp tác với các nước trong khu vực để phòng, chống tội phạm xuyên quốc gia thuộc chức năng đối ngoại của Nhà nước."
+  },
+  {
+    "id": 28,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Đẩy mạnh cải cách thủ tục hành chính, tăng cường hiệu quả hoạt động của bộ máy Nhà nước, đặc biệt trong giai đoạn hiện nay là nội dung thuộc về?",
+    "options": [
+      "Chức năng đối nội của Nhà nước",
+      "Quyền hạn của Nhà nước",
+      "Chức năng Nhà nước",
+      "Nhiệm vụ của Nhà nước"
+    ],
+    "answer": 0,
+    "explanation": "Chức năng đối nội bao gồm các mặt hoạt động chủ yếu của Nhà nước trong phạm vi nội bộ đất nước như quản lý kinh tế, văn hóa, xã hội, giữ vững an ninh trật tự và cải cách tổ chức, thủ tục hành chính của bộ máy Nhà nước."
+  },
+  {
+    "id": 29,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Nguyên nhân dẫn đến sự thay thế các kiểu Nhà nước trong lịch sử là?",
+    "options": [
+      "Do ý chí của giai cấp thống trị xã hội",
+      "Do sự phát triển tự nhiên của xã hội",
+      "Do mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất trong xã hội",
+      "Do sự vận động, phát triển, thay thế các hình thái kinh tế - xã hội mà nhân tố làm nên sự thay thế đó là các cuộc cách mạng xã hội"
+    ],
+    "answer": 3,
+    "explanation": "Sự thay thế các kiểu Nhà nước trong lịch sử là quy luật khách quan gắn liền với sự vận động, phát triển và thay thế các hình thái kinh tế - xã hội, trong đó nhân tố trực tiếp thực hiện sự thay thế kiểu Nhà nước cũ bằng kiểu Nhà nước mới là các cuộc cách mạng xã hội."
+  },
+  {
+    "id": 30,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Khi nghiên cứu về các kiểu Nhà nước trong lịch sử, khẳng định nào sau đây là sai?",
+    "options": [
+      "Tương ứng với mỗi hình thái kinh tế - xã hội trong lịch sử thì có một kiểu Nhà nước",
+      "Cơ sở để xác định kiểu Nhà nước là các yếu tố kinh tế - xã hội tồn tại trong một giai đoạn lịch sử nhất định",
+      "Nguyên nhân dẫn đến sự thay thế các kiểu Nhà nước trong lịch sử là do sự vận động, thay thế các hình thái kinh tế - xã hội",
+      "Kiểu Nhà nước sau bao giờ cũng tiến bộ hơn kiểu Nhà nước trước"
+    ],
+    "answer": 0,
+    "explanation": "Lịch sử loài người trải qua 5 hình thái kinh tế - xã hội nhưng chỉ có 4 kiểu Nhà nước, vì trong hình thái kinh tế - xã hội Cộng sản nguyên thủy không tồn tại Nhà nước."
+  },
+  {
+    "id": 31,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Kiểu Nhà nước đầu tiên trong lịch sử là?",
+    "options": [
+      "Nhà nước cộng sản nguyên thủy",
+      "Nhà nước chủ nô",
+      "Nhà nước phong kiến",
+      "Nhà nước tư sản"
+    ],
+    "answer": 1,
+    "explanation": "Khi xã hội cộng sản nguyên thủy tan rã và hình thái kinh tế - xã hội chiếm hữu nô lệ xuất hiện, Nhà nước chủ nô ra đời và trở thành kiểu Nhà nước đầu tiên trong lịch sử nhân loại."
+  },
+  {
+    "id": 32,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Hình thức chính thể của Nhà nước bao gồm các loại?",
+    "options": [
+      "Chính thể quân chủ và cộng hòa dân chủ",
+      "Chính thể quân chủ và cộng hòa",
+      "Chính thể cộng hòa tổng thống và cộng hòa đại nghị",
+      "Chính thể quân chủ tuyệt đối và quân chủ tương đối"
+    ],
+    "answer": 1,
+    "explanation": "Hình thức chính thể là cách thức tổ chức và trình tự thành lập các cơ quan quyền lực nhà nước tối cao, gồm hai hình thức cơ bản là chính thể quân chủ và chính thể cộng hòa."
+  },
+  {
+    "id": 33,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Chính thể quân chủ tuyệt đối thường xuất hiện ở chế độ xã hội nào?",
+    "options": [
+      "Cộng sản nguyên thủy",
+      "Phong kiến",
+      "Chiếm hữu nô lệ",
+      "Tư bản chủ nghĩa"
+    ],
+    "answer": 1,
+    "explanation": "Chính thể quân chủ tuyệt đối (quân chủ chuyên chế), nơi toàn bộ quyền lực nhà nước tập trung trong tay nhà vua và truyền ngôi theo huyết thống, tồn tại phổ biến và điển hình nhất trong chế độ phong kiến."
+  },
+  {
+    "id": 34,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Hình thức chính thể nào là phổ biến trên thế giới?",
+    "options": [
+      "Cộng hòa tổng thống",
+      "Quân chủ lập hiến",
+      "Cộng hòa đại nghị",
+      "Cộng hòa dân chủ"
+    ],
+    "answer": 3,
+    "explanation": "Chính thể cộng hòa dân chủ (bao gồm các biến dạng như cộng hòa tổng thống, cộng hòa đại nghị, cộng hòa hỗn hợp và cộng hòa xã hội chủ nghĩa) là hình thức chính thể phổ biến nhất trên thế giới hiện nay, chiếm đa số tuyệt đối các quốc gia."
+  },
+  {
+    "id": 35,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Hình thức Nhà nước được tạo thành từ các yếu tố?",
+    "options": [
+      "Hình thức kinh tế; chế độ kinh tế - chính trị; cấu trúc lãnh thổ",
+      "Chế độ chính trị; chế độ kinh tế; chế độ văn hóa",
+      "Hình thức chính thể; hình thức cấu trúc Nhà nước; chế độ chính trị",
+      "Hình thức cấu trúc; hình thức chính thể; chế độ kinh tế - chính trị"
+    ],
+    "answer": 2,
+    "explanation": "Hình thức Nhà nước là cách thức tổ chức quyền lực nhà nước và phương pháp thực hiện quyền lực đó, được cấu thành từ 3 yếu tố: hình thức chính thể, hình thức cấu trúc Nhà nước và chế độ chính trị."
+  },
+  {
+    "id": 36,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Trong một quốc gia, tổ chức duy nhất được quyền phát hành tiền?",
+    "options": [
+      "Quốc hội",
+      "Chính phủ",
+      "Nhà nước",
+      "Các tổ chức chính trị - xã hội"
+    ],
+    "answer": 2,
+    "explanation": "Phát hành tiền tệ là một trong những đặc quyền gắn liền với chủ quyền quốc gia, nên Nhà nước là tổ chức duy nhất trong quốc gia có quyền này (tại Việt Nam, Ngân hàng Nhà nước Việt Nam thay mặt Nhà nước thực hiện quyền phát hành tiền)."
+  },
+  {
+    "id": 37,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Lịch sử xã hội loài người đã tồn tại ... kiểu Nhà nước, bao gồm các kiểu Nhà nước là?",
+    "options": [
+      "4: Chủ nô - Phong kiến - Tư hữu - XHCN",
+      "4: Chủ nô - Phong kiến - Tư sản - XHCN",
+      "4: Chủ nô - Chiếm hữu nô lệ - Tư bản - XHCN",
+      "4: Địa chủ - Nông nô, phong kiến - Tư bản - XHCN"
+    ],
+    "answer": 1,
+    "explanation": "Tương ứng với 4 hình thái kinh tế - xã hội có giai cấp trong lịch sử, xã hội loài người đã tồn tại 4 kiểu Nhà nước: Nhà nước chủ nô, Nhà nước phong kiến, Nhà nước tư sản và Nhà nước xã hội chủ nghĩa."
+  },
+  {
+    "id": 38,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Hình thức Nhà nước là cách tổ chức bộ máy quyền lực Nhà nước và phương pháp thực hiện quyền lực Nhà nước. Hình thức Nhà nước được thể hiện chủ yếu ở ... khía cạnh; đó là ...?",
+    "options": [
+      "3 - hình thức chính thể, hình thức cấu trúc Nhà nước và chế độ KT - XH",
+      "3 - hình thức chính thể, hình thức cấu trúc Nhà nước và chế độ chính trị",
+      "3 - hình thức chuyên chính, hình thức cấu trúc Nhà nước và chế độ KT - XH",
+      "3 - hình thức chuyên chính, hình thức cấu trúc Nhà nước và chế độ chính trị"
+    ],
+    "answer": 1,
+    "explanation": "Hình thức Nhà nước được xem xét trên 3 khía cạnh cơ bản gồm: hình thức chính thể, hình thức cấu trúc Nhà nước (đơn nhất hay liên bang) và chế độ chính trị (dân chủ hay phản dân chủ)."
+  },
+  {
+    "id": 39,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Chức năng nào dưới đây không phải là chức năng chính của Quốc hội?",
+    "options": [
+      "Chức năng lập pháp",
+      "Chức năng giám sát tối cao",
+      "Chức năng quyết định các vấn đề quan trọng của đất nước",
+      "Chức năng công tố"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 69 Hiến pháp 2013, Quốc hội có 3 chức năng chính là lập hiến - lập pháp, quyết định các vấn đề quan trọng của đất nước và giám sát tối cao. Chức năng thực hành quyền công tố thuộc về Viện kiểm sát nhân dân (Điều 107 Hiến pháp 2013)."
+  },
+  {
+    "id": 40,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Quyền lập pháp được hiểu là?",
+    "options": [
+      "Quyền ban hành và triển khai thực hiện pháp luật",
+      "Thiết lập Hiến pháp",
+      "Soạn thảo và ban hành pháp luật",
+      "Thực hiện pháp luật"
+    ],
+    "answer": 2,
+    "explanation": "Quyền lập pháp là quyền làm luật (soạn thảo, thông qua, ban hành, sửa đổi và bổ sung pháp luật), ở Việt Nam do Quốc hội thực hiện theo Điều 69 Hiến pháp 2013."
+  },
+  {
+    "id": 41,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Quyền hành pháp được hiểu là?",
+    "options": [
+      "Quyền ban hành và triển khai thực hiện pháp luật",
+      "Quyền ban hành pháp luật",
+      "Quyền bảo vệ pháp luật",
+      "Quyền tổ chức thực hiện pháp luật"
+    ],
+    "answer": 3,
+    "explanation": "Quyền hành pháp là quyền tổ chức thi hành (thực hiện) pháp luật và quản lý điều hành các mặt đời sống xã hội; theo Điều 94 Hiến pháp 2013, Chính phủ là cơ quan thực hiện quyền hành pháp."
+  },
+  {
+    "id": 42,
+    "topic": "Chương I: Những vấn đề cơ bản về Nhà nước",
+    "question": "Quyền tư pháp được hiểu là?",
+    "options": [
+      "Quyền xét xử",
+      "Quyền ban hành pháp luật",
+      "Quyền tổ chức thực hiện pháp luật",
+      "Quyền bảo vệ pháp luật"
+    ],
+    "answer": 0,
+    "explanation": "Quyền tư pháp cốt lõi là quyền xét xử, giải quyết các tranh chấp và xử lý vi phạm pháp luật nhằm bảo vệ công lý, quyền con người và quyền công dân; theo Điều 102 Hiến pháp 2013, Tòa án nhân dân là cơ quan xét xử, thực hiện quyền tư pháp."
+  }
+]

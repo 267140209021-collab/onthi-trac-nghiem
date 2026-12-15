@@ -1,0 +1,418 @@
+[
+  {
+    "id": 1,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Những quan hệ nảy sinh trong đời sống xã hội, được các quy phạm pháp luật điều chỉnh trong đó các chủ thể có những quyền và nghĩa vụ pháp lý nhất định, các quan hệ này là?",
+    "options": [
+      "Quan hệ pháp luật",
+      "Quan hệ xã hội",
+      "Vi phạm pháp luật",
+      "Quan hệ kinh tế"
+    ],
+    "answer": 0,
+    "explanation": "Đây là khái niệm cơ bản của quan hệ pháp luật: quan hệ xã hội được quy phạm pháp luật điều chỉnh, trong đó các bên tham gia mang những quyền và nghĩa vụ pháp lý nhất định được Nhà nước bảo đảm thực hiện."
+  },
+  {
+    "id": 2,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Quan hệ pháp luật là?",
+    "options": [
+      "Quan hệ nảy sinh trong xã hội được các quy phạm pháp luật điều chỉnh",
+      "Quan hệ xã hội",
+      "Những quan hệ phát sinh khi có hành vi vi phạm pháp luật xảy ra",
+      "Quan hệ kinh tế, quan hệ chính trị, quan hệ gia đình"
+    ],
+    "answer": 0,
+    "explanation": "Quan hệ pháp luật là những quan hệ xã hội được các quy phạm pháp luật điều chỉnh; không phải mọi quan hệ xã hội đều là quan hệ pháp luật và quan hệ pháp luật cũng phát sinh trong các giao dịch hợp pháp chứ không chỉ khi có vi phạm."
+  },
+  {
+    "id": 3,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Quan hệ pháp luật là hình thức đặc biệt của?",
+    "options": [
+      "Quan hệ lao động",
+      "Quan hệ xã hội",
+      "Quy phạm pháp luật",
+      "Quan hệ chính trị"
+    ],
+    "answer": 1,
+    "explanation": "Quan hệ pháp luật là một hình thức đặc biệt của quan hệ xã hội — đó là những quan hệ xã hội đã được pháp luật tác động, điều chỉnh và bảo vệ bằng quyền lực nhà nước."
+  },
+  {
+    "id": 4,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Quan hệ xã hội và quan hệ pháp luật có điểm giống nhau là?",
+    "options": [
+      "Đều là những quan hệ được pháp luật điều chỉnh",
+      "Đều là những quan hệ nảy sinh trong đời sống xã hội",
+      "Đều là những quan hệ nảy sinh trong lĩnh vực kinh tế, văn hóa",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 1,
+    "explanation": "Quan hệ pháp luật là một bộ phận của quan hệ xã hội nên cả hai đều là những quan hệ giữa người với người nảy sinh trong đời sống xã hội; điểm khác biệt là chỉ quan hệ pháp luật mới chịu sự điều chỉnh của quy phạm pháp luật."
+  },
+  {
+    "id": 5,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Để quan hệ xã hội trở thành quan hệ pháp luật cần phải có?",
+    "options": [
+      "Quy phạm pháp luật và sự kiện pháp lý",
+      "Quyền và nghĩa vụ quy định trong quy phạm pháp luật",
+      "Chủ thể và khách thể quan hệ pháp luật",
+      "Sự điều chỉnh của pháp luật"
+    ],
+    "answer": 0,
+    "explanation": "Một quan hệ xã hội chỉ chuyển hóa thành quan hệ pháp luật cụ thể khi có quy phạm pháp luật tương ứng điều chỉnh và xuất hiện sự kiện pháp lý làm phát sinh quan hệ đó."
+  },
+  {
+    "id": 6,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Quan hệ nào sau đây là quan hệ pháp luật?",
+    "options": [
+      "Quan hệ tình yêu nam nữ",
+      "Quan hệ vợ chồng",
+      "Quan hệ bạn bè",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 1,
+    "explanation": "Quan hệ vợ chồng (hình thành thông qua sự kiện pháp lý là đăng ký kết hôn) được Luật Hôn nhân và gia đình điều chỉnh, làm phát sinh quyền và nghĩa vụ pháp lý; còn tình yêu nam nữ và tình bạn chỉ chịu sự điều chỉnh của đạo đức xã hội."
+  },
+  {
+    "id": 7,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Đặc điểm của quan hệ pháp luật là?",
+    "options": [
+      "Các quan hệ trong cuộc sống",
+      "Quan hệ mang tính ý chí",
+      "Các quan hệ trong sản xuất và kinh doanh",
+      "Quan hệ do Nhà nước quy định"
+    ],
+    "answer": 1,
+    "explanation": "Một trong những đặc điểm cơ bản của quan hệ pháp luật là mang tính ý chí (phản ánh ý chí của Nhà nước thông qua quy phạm pháp luật và ý chí của các chủ thể tham gia quan hệ)."
+  },
+  {
+    "id": 8,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Quan hệ pháp luật là quan hệ xã hội có ý chí, ý chí đó là của?",
+    "options": [
+      "Nhà nước",
+      "Nhà nước và các chủ thể tham gia vào quan hệ pháp luật",
+      "Cá nhân và tổ chức",
+      "Các đáp án đều sai"
+    ],
+    "answer": 1,
+    "explanation": "Tính ý chí của quan hệ pháp luật thể hiện ở hai phương diện: ý chí của Nhà nước (được thể chế hóa trong quy phạm pháp luật) và ý chí của các chủ thể trực tiếp tham gia quan hệ pháp luật trong khuôn khổ pháp luật cho phép."
+  },
+  {
+    "id": 9,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Quan hệ pháp luật là quan hệ xã hội được điều chỉnh bởi?",
+    "options": [
+      "Nhà nước",
+      "Pháp luật",
+      "Quy tắc tôn giáo",
+      "Nghị quyết của Đảng"
+    ],
+    "answer": 1,
+    "explanation": "Quan hệ pháp luật là quan hệ xã hội được pháp luật (các quy phạm pháp luật) điều chỉnh; Nhà nước là chủ thể ban hành pháp luật, còn chính pháp luật trực tiếp điều chỉnh các quan hệ xã hội đó."
+  },
+  {
+    "id": 10,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Quy phạm pháp luật chỉ có thể làm nảy sinh quan hệ pháp luật giữa các chủ thể khi gắn liền với?",
+    "options": [
+      "Nhà nước",
+      "Sự kiện pháp lý",
+      "Nghĩa vụ pháp lý",
+      "Bao gồm các đáp án"
+    ],
+    "answer": 1,
+    "explanation": "Bản thân quy phạm pháp luật chỉ là quy tắc chung mang tính dự liệu; nó chỉ làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật cụ thể khi có sự kiện pháp lý xảy ra trên thực tế."
+  },
+  {
+    "id": 11,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Quan hệ pháp luật phát sinh, thay đổi, chấm dứt dưới tác động của?",
+    "options": [
+      "Quy phạm pháp luật",
+      "Năng lực chủ thể",
+      "Sự kiện pháp lý",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Để một quan hệ pháp luật phát sinh, thay đổi hay chấm dứt cần hội đủ ba yếu tố tiền đề: có quy phạm pháp luật điều chỉnh, có chủ thể mang năng lực chủ thể phù hợp và có sự kiện pháp lý cụ thể xảy ra."
+  },
+  {
+    "id": 12,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Nội dung của quan hệ pháp luật được thể hiện?",
+    "options": [
+      "Chủ thể tham gia thực hiện quyền theo quy định của pháp luật",
+      "Chủ thể tham gia là các cá nhân hoặc tổ chức có đủ tư cách pháp lý",
+      "Chủ thể tham gia có những quyền và nghĩa vụ do pháp luật quy định",
+      "Chủ thể tham gia phải thực hiện nghĩa vụ theo quy định của pháp luật"
+    ],
+    "answer": 2,
+    "explanation": "Nội dung của quan hệ pháp luật bao gồm tổng thể quyền chủ thể và nghĩa vụ pháp lý tương ứng của các bên tham gia do pháp luật quy định."
+  },
+  {
+    "id": 13,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Một cá nhân trở thành chủ thể của quan hệ pháp luật cần phải?",
+    "options": [
+      "Thực hiện nghĩa vụ pháp lý do pháp luật quy định",
+      "Không mắc bệnh tâm thần",
+      "Có năng lực pháp luật và năng lực hành vi",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 2,
+    "explanation": "Điều kiện để một cá nhân trở thành chủ thể của quan hệ pháp luật là phải có năng lực chủ thể, gồm năng lực pháp luật và năng lực hành vi (lưu ý: người mắc bệnh tâm thần vẫn có thể là chủ thể của một số quan hệ pháp luật thông qua người đại diện)."
+  },
+  {
+    "id": 14,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Cấu trúc pháp lý của một quan hệ pháp luật gồm các yếu tố cơ bản như sau?",
+    "options": [
+      "Quyền và nghĩa vụ của các bên",
+      "Chủ thể, khách thể và nội dung",
+      "Năng lực pháp luật và năng lực hành vi",
+      "Bao gồm cả a, b, c"
+    ],
+    "answer": 1,
+    "explanation": "Thành phần (cấu trúc) của một quan hệ pháp luật gồm 3 yếu tố cơ bản: chủ thể (cá nhân, tổ chức tham gia), nội dung (quyền và nghĩa vụ pháp lý) và khách thể (lợi ích mà các bên hướng tới)."
+  },
+  {
+    "id": 15,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Chủ thể của quan hệ pháp luật là?",
+    "options": [
+      "Nhà nước, tất cả mọi cá nhân và tổ chức trong xã hội",
+      "Những tổ chức có tiềm lực kinh tế",
+      "Cá nhân hay tổ chức có năng lực chủ thể tham gia vào quan hệ pháp luật",
+      "Những cá nhân từ đủ 18 tuổi trở lên và có trí óc bình thường"
+    ],
+    "answer": 2,
+    "explanation": "Chủ thể của quan hệ pháp luật là cá nhân hoặc tổ chức đáp ứng được các điều kiện về năng lực chủ thể (năng lực pháp luật và năng lực hành vi) do pháp luật quy định và tham gia vào quan hệ pháp luật đó."
+  },
+  {
+    "id": 16,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Năng lực pháp luật của cá nhân xuất hiện từ khi?",
+    "options": [
+      "Cá nhân đủ 18 tuổi",
+      "Cá nhân sinh ra",
+      "Cá nhân tham gia vào quan hệ pháp luật",
+      "Cá nhân có khả năng nhận thức và điều khiển hành vi của mình"
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 16 Bộ luật Dân sự 2015 và lý luận chung về pháp luật, năng lực pháp luật của cá nhân có từ khi người đó sinh ra và chấm dứt khi người đó chết."
+  },
+  {
+    "id": 17,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Khi nghiên cứu về năng lực chủ thể quan hệ pháp luật, thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Năng lực pháp luật là tiền đề cho năng lực hành vi",
+      "Năng lực pháp luật là khả năng có quyền và nghĩa vụ pháp lý mà Nhà nước quy định cho các tổ chức, cá nhân nhất định",
+      "Năng lực pháp luật của người thành niên thì rộng hơn người chưa thành niên",
+      "Năng lực pháp luật của cá nhân chỉ được quy định trong các văn bản luật"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 16 Bộ luật Dân sự 2015, mọi cá nhân đều có năng lực pháp luật bình đẳng như nhau từ khi sinh ra; sự khác biệt giữa người thành niên và người chưa thành niên nằm ở năng lực hành vi chứ không phải năng lực pháp luật."
+  },
+  {
+    "id": 18,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Khi nghiên cứu về năng lực chủ thể của quan hệ pháp luật, thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Cá nhân có năng lực pháp luật thì cũng có năng lực hành vi",
+      "Cá nhân có năng lực hành vi thì cũng có năng lực pháp luật",
+      "Cá nhân không có năng lực hành vi thì cũng không có năng lực pháp luật",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 1,
+    "explanation": "Năng lực pháp luật là tiền đề của năng lực hành vi: người có năng lực pháp luật chưa chắc đã có năng lực hành vi (như trẻ sơ sinh, người mất năng lực hành vi), nhưng cá nhân đã có năng lực hành vi thì tất yếu phải có năng lực pháp luật."
+  },
+  {
+    "id": 19,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Năng lực hành vi của cá nhân chỉ xuất hiện khi?",
+    "options": [
+      "Cá nhân đủ 18 tuổi, không mắc bệnh tâm thần",
+      "Cá nhân đủ 16 tuổi, có trí óc bình thường",
+      "Cá nhân đã đến độ tuổi nhất định và có những điều kiện nhất định",
+      "Được Nhà nước quy định"
+    ],
+    "answer": 2,
+    "explanation": "Khác với năng lực pháp luật có từ khi sinh ra, năng lực hành vi của cá nhân chỉ xuất hiện khi cá nhân đạt đến độ tuổi nhất định (tùy từng ngành luật, ví dụ từ đủ 6 tuổi trong dân sự) và đáp ứng các điều kiện nhất định về khả năng nhận thức, điều khiển hành vi."
+  },
+  {
+    "id": 20,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Một tổ chức có tư cách pháp nhân khi có điều kiện?",
+    "options": [
+      "Được thành lập hợp pháp, có cơ cấu tổ chức chặt chẽ",
+      "Có tài sản độc lập với cá nhân, tổ chức khác",
+      "Nhân danh mình tham gia các quan hệ pháp luật một cách độc lập",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 74 Bộ luật Dân sự 2015, tổ chức có tư cách pháp nhân khi hội đủ 4 điều kiện: thành lập hợp pháp, cơ cấu tổ chức chặt chẽ, có tài sản độc lập và tự chịu trách nhiệm bằng tài sản đó, và nhân danh mình tham gia quan hệ pháp luật một cách độc lập."
+  },
+  {
+    "id": 21,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Khi nghiên cứu về chủ thể quan hệ pháp luật thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Tất cả mọi cá nhân đều có thể trở thành chủ thể của quan hệ pháp luật",
+      "Tất cả mọi tổ chức đều có thể trở thành chủ thể của quan hệ pháp luật",
+      "Tất cả mọi cá nhân và tổ chức có đủ những điều kiện do pháp luật quy định đều có thể trở thành chủ thể của quan hệ pháp luật",
+      "Tất cả các cơ quan, đơn vị, tổ chức và cá nhân trong xã hội đều có thể trở thành chủ thể của quan hệ pháp luật"
+    ],
+    "answer": 2,
+    "explanation": "Chỉ những cá nhân và tổ chức đáp ứng đủ các điều kiện về năng lực chủ thể do pháp luật quy định mới có thể trở thành chủ thể của một quan hệ pháp luật cụ thể."
+  },
+  {
+    "id": 22,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Khi nghiên cứu về quyền chủ thể trong quan hệ pháp luật, thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Khả năng được lựa chọn những xử sự theo ý muốn chủ quan của mình",
+      "Khả năng yêu cầu các chủ thể khác thực hiện nghĩa vụ để bảo đảm việc thực hiện quyền của mình",
+      "Khả năng yêu cầu cơ quan Nhà nước có thẩm quyền bảo vệ quyền của mình khi bị phía chủ thể bên kia vi phạm",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Quyền chủ thể trong quan hệ pháp luật gồm đủ ba khả năng: tự lựa chọn cách xử sự (trong khuôn khổ pháp luật cho phép), yêu cầu bên có nghĩa vụ thực hiện nghĩa vụ và yêu cầu cơ quan nhà nước có thẩm quyền bảo vệ khi quyền bị xâm phạm."
+  },
+  {
+    "id": 23,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Nghĩa vụ pháp lý của chủ thể gồm có?",
+    "options": [
+      "Chủ thể phải tiến hành một số hành vi nhất định do pháp luật quy định",
+      "Chủ thể phải tự kiềm chế, không được thực hiện một số hành vi nhất định",
+      "Chủ thể phải chịu trách nhiệm pháp lý khi không thực hiện theo cách xử sự bắt buộc mà pháp luật đã quy định",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Nghĩa vụ pháp lý của chủ thể bao gồm cả ba yêu cầu: phải tiến hành một số hành vi nhất định, phải kiềm chế không thực hiện một số hành vi nhất định và phải gánh chịu trách nhiệm pháp lý nếu không thực hiện đúng."
+  },
+  {
+    "id": 24,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Khách thể của quan hệ pháp luật là?",
+    "options": [
+      "Các lợi ích vật chất hoặc tinh thần",
+      "Các quy định của cơ quan Nhà nước",
+      "Lợi ích vật chất mà các chủ thể của quan hệ đó hướng tới khi tham gia quan hệ",
+      "Yếu tố thúc đẩy chủ thể tham gia quan hệ pháp luật"
+    ],
+    "answer": 0,
+    "explanation": "Khách thể của quan hệ pháp luật là những lợi ích vật chất, tinh thần và các giá trị xã hội khác mà các chủ thể mong muốn đạt được khi tham gia quan hệ pháp luật (không chỉ giới hạn ở lợi ích vật chất)."
+  },
+  {
+    "id": 25,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Sự kiện pháp lý là những sự kiện xảy ra?",
+    "options": [
+      "Từ hành vi xử sự của con người",
+      "Từ thực tiễn đời sống xã hội",
+      "Trong thực tiễn đời sống mà sự xuất hiện hay mất đi của nó được pháp luật gắn với việc hình thành, thay đổi hay chấm dứt quan hệ pháp luật",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 2,
+    "explanation": "Không phải mọi sự kiện trong đời sống đều là sự kiện pháp lý (và sự kiện pháp lý gồm cả hành vi lẫn sự biến tự nhiên); chỉ những sự kiện thực tế được pháp luật gắn với việc phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật mới là sự kiện pháp lý."
+  },
+  {
+    "id": 26,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Khi nghiên cứu về chủ thể quan hệ pháp luật thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Mọi cá nhân đều có năng lực hành vi như nhau",
+      "Mọi cá nhân đạt độ tuổi do luật định được tham gia vào tất cả quan hệ pháp luật",
+      "Mọi tổ chức đều được tham gia vào tất cả quan hệ pháp luật",
+      "Mọi chủ thể tham gia vào quan hệ pháp luật đều có quyền và nghĩa vụ nhất định"
+    ],
+    "answer": 3,
+    "explanation": "Khi đã tham gia vào quan hệ pháp luật, mọi chủ thể đều có những quyền chủ thể và nghĩa vụ pháp lý nhất định; các phương án còn lại sai vì năng lực hành vi của cá nhân và phạm vi hoạt động của tổ chức là khác nhau tùy điều kiện luật định."
+  },
+  {
+    "id": 27,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Khi nghiên cứu về đặc điểm của quan hệ pháp luật thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Quan hệ pháp luật là loại quan hệ có ý chí",
+      "Quan hệ pháp luật xuất hiện dựa trên cơ sở quy phạm pháp luật",
+      "Quan hệ pháp luật do Nhà nước quy định",
+      "Quan hệ pháp luật luôn gắn liền với sự kiện pháp lý"
+    ],
+    "answer": 2,
+    "explanation": "Quan hệ pháp luật là quan hệ xã hội nảy sinh trong đời sống được pháp luật điều chỉnh dựa trên quy phạm pháp luật và sự kiện pháp lý, chứ không phải do Nhà nước tự đặt ra hay quy định sẵn mọi quan hệ."
+  },
+  {
+    "id": 28,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Khả năng chủ thể có quyền hoặc có nghĩa vụ pháp lý do Nhà nước quy định, gọi là?",
+    "options": [
+      "Khả năng pháp lý",
+      "Năng lực pháp luật",
+      "Năng lực hành vi",
+      "Bao gồm các đáp án"
+    ],
+    "answer": 1,
+    "explanation": "Năng lực pháp luật là khả năng của chủ thể có được các quyền và nghĩa vụ pháp lý do Nhà nước quy định (phân biệt với năng lực hành vi là khả năng tự mình thực hiện các quyền, nghĩa vụ đó)."
+  },
+  {
+    "id": 29,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Khả năng Nhà nước thừa nhận cho chủ thể bằng hành vi của mình có thể xác lập và thực hiện quyền hoặc nghĩa vụ pháp lý, gọi là?",
+    "options": [
+      "Khả năng hành vi",
+      "Năng lực pháp luật",
+      "Năng lực hành vi",
+      "Năng lực pháp lý"
+    ],
+    "answer": 2,
+    "explanation": "Năng lực hành vi là khả năng được Nhà nước thừa nhận để chủ thể bằng chính hành vi của mình xác lập và thực hiện các quyền, nghĩa vụ pháp lý cũng như tự chịu trách nhiệm về hành vi của mình."
+  },
+  {
+    "id": 30,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Năng lực pháp luật và năng lực hành vi là những thuộc tính không tách rời của mỗi cá nhân, đều do Nhà nước thừa nhận cho họ nên gọi là?",
+    "options": [
+      "Thuộc tính tự nhiên",
+      "Năng lực pháp lý",
+      "Thuộc tính pháp lý",
+      "Bao gồm các đáp án"
+    ],
+    "answer": 2,
+    "explanation": "Năng lực pháp luật và năng lực hành vi không phải là thuộc tính tự nhiên bẩm sinh mà là những thuộc tính pháp lý do Nhà nước quy định và thừa nhận cho chủ thể."
+  },
+  {
+    "id": 31,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Khẳng định nào sau đây là sai?",
+    "options": [
+      "Năng lực pháp luật là tiền đề của năng lực hành vi",
+      "Năng lực hành vi đầy đủ chỉ có ở những chủ thể đáp ứng đầy đủ các điều kiện do pháp luật quy định",
+      "Năng lực pháp luật và năng lực hành vi là những thuộc tính tự nhiên của mỗi cá nhân, có sẵn khi cá nhân sinh ra",
+      "Năng lực chủ thể pháp luật luôn mang tính giai cấp"
+    ],
+    "answer": 2,
+    "explanation": "Năng lực pháp luật và năng lực hành vi là thuộc tính pháp lý do Nhà nước quy định (không phải thuộc tính tự nhiên), và năng lực hành vi không có sẵn khi cá nhân mới sinh ra mà hình thành theo độ tuổi và khả năng nhận thức."
+  },
+  {
+    "id": 32,
+    "topic": "Chương IV: Quan hệ pháp luật",
+    "question": "Chủ thể phổ biến nhất tham gia vào quan hệ pháp luật là?",
+    "options": [
+      "Cá nhân",
+      "Pháp nhân",
+      "Tổ chức",
+      "Hộ gia đình"
+    ],
+    "answer": 0,
+    "explanation": "Cá nhân (gồm công dân Việt Nam, người nước ngoài và người không quốc tịch) là loại chủ thể đông đảo và tham gia phổ biến nhất vào các quan hệ pháp luật trong đời sống hàng ngày."
+  }
+]

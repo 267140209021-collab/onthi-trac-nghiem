@@ -1,0 +1,808 @@
+[
+  {
+    "id": 1,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Quá trình hoạt động có mục đích nhằm đưa pháp luật vào cuộc sống, trở thành hành vi thực tế hợp pháp của các chủ thể pháp luật, gọi là?",
+    "options": [
+      "Áp dụng pháp luật",
+      "Thực thi pháp luật",
+      "Thực hiện pháp luật",
+      "Thi hành pháp luật"
+    ],
+    "answer": 2,
+    "explanation": "Thực hiện pháp luật là quá trình hoạt động có mục đích nhằm đưa các quy định của pháp luật vào đời sống, trở thành hành vi thực tế hợp pháp của các chủ thể pháp luật. Áp dụng pháp luật và thi hành pháp luật chỉ là những hình thức cụ thể trong quá trình thực hiện pháp luật."
+  },
+  {
+    "id": 2,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Hãy xác định khẳng định nào sau đây là sai?",
+    "options": [
+      "Hành vi thực hiện pháp luật của chủ thể rất phong phú, đa dạng",
+      "Chủ thể thực hiện pháp luật biểu hiện bằng hành vi hành động hoặc không hành động",
+      "Việc thực hiện pháp luật biểu hiện bằng hành vi hành động hoặc không hành động, hành vi hợp pháp hoặc không hợp pháp",
+      "Quá trình thực hiện pháp luật thể hiện nhận thức và thái độ của chủ thể trước pháp luật"
+    ],
+    "answer": 2,
+    "explanation": "Thực hiện pháp luật chỉ biểu hiện bằng các hành vi hợp pháp (hành động hoặc không hành động phù hợp với quy định pháp luật). Hành vi không hợp pháp là hành vi trái pháp luật, không phải thực hiện pháp luật."
+  },
+  {
+    "id": 3,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Hoạt động áp dụng pháp luật được tiến hành trong các trường hợp?",
+    "options": [
+      "Khi cần áp dụng các biện pháp cưỡng chế Nhà nước đối với những chủ thể có hành vi vi phạm pháp luật",
+      "Khi cần có sự tham gia của Nhà nước để làm phát sinh quyền và nghĩa vụ pháp lý của các chủ thể pháp luật",
+      "Khi xảy ra tranh chấp về quyền và nghĩa vụ pháp lý giữa các bên tham gia quan hệ pháp luật mà các bên không tự giải quyết được",
+      "Cả A, B, C đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Áp dụng pháp luật được cơ quan nhà nước có thẩm quyền tiến hành khi cần cưỡng chế đối với hành vi vi phạm, khi quyền và nghĩa vụ không thể tự phát sinh nếu thiếu quyết định của Nhà nước, khi xảy ra tranh chấp các bên không tự giải quyết được hoặc khi Nhà nước cần kiểm tra, giám sát, xác nhận sự kiện pháp lý."
+  },
+  {
+    "id": 4,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Có ...... hình thức thực hiện pháp luật, bao gồm?",
+    "options": [
+      "4 - Tuân thủ pháp luật, thực thi pháp luật, thi hành pháp luật, áp dụng pháp luật",
+      "4 - Tuân thủ pháp luật, thực thi pháp luật, sử dụng pháp luật, áp dụng pháp luật",
+      "4 - Tuân thủ pháp luật, thi hành pháp luật, sử dụng pháp luật, áp dụng pháp luật",
+      "4 - Tuân theo pháp luật, thi hành pháp luật, sử dụng pháp luật, áp dụng pháp luật"
+    ],
+    "answer": 2,
+    "explanation": "Theo lý luận chung về Nhà nước và pháp luật, có 4 hình thức thực hiện pháp luật là: tuân thủ pháp luật, thi hành pháp luật, sử dụng pháp luật và áp dụng pháp luật."
+  },
+  {
+    "id": 5,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Các chủ thể pháp luật kiềm chế không tiến hành những hành vi mà pháp luật ngăn cấm, đây là hình thức thực hiện pháp luật nào?",
+    "options": [
+      "Tuân theo pháp luật",
+      "Chấp hành pháp luật",
+      "Tuân thủ pháp luật",
+      "Tuân thủ và chấp hành pháp luật"
+    ],
+    "answer": 2,
+    "explanation": "Tuân thủ pháp luật là hình thức thực hiện pháp luật trong đó các chủ thể pháp luật kiềm chế không tiến hành những hoạt động mà pháp luật ngăn cấm."
+  },
+  {
+    "id": 6,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Loại quy phạm pháp luật nào được thực hiện trong hình thức tuân thủ pháp luật?",
+    "options": [
+      "Cho phép",
+      "Ngăn ngừa",
+      "Cấm đoán",
+      "Bắt buộc"
+    ],
+    "answer": 2,
+    "explanation": "Hình thức tuân thủ pháp luật tương ứng với loại quy phạm pháp luật cấm đoán (ngăn cấm). Trong khi đó, quy phạm bắt buộc tương ứng với thi hành pháp luật và quy phạm cho phép tương ứng với sử dụng pháp luật."
+  },
+  {
+    "id": 7,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Tuân thủ pháp luật là hình thức thực hiện pháp luật mang tính?",
+    "options": [
+      "Chủ động",
+      "Bất động",
+      "Thụ động",
+      "Năng động"
+    ],
+    "answer": 2,
+    "explanation": "Tuân thủ pháp luật được thực hiện dưới dạng hành vi không hành động (kiềm chế, không làm điều pháp luật cấm), do đó mang tính thụ động."
+  },
+  {
+    "id": 8,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "So với tuân thủ pháp luật, thi hành pháp luật là hình thức thực hiện pháp luật mang tính?",
+    "options": [
+      "Biến động",
+      "Bất động",
+      "Chủ động",
+      "Bị động"
+    ],
+    "answer": 2,
+    "explanation": "Khác với tuân thủ pháp luật (không hành động, thụ động), thi hành pháp luật đòi hỏi chủ thể phải thực hiện nghĩa vụ pháp lý của mình bằng những hành động tích cực, nên mang tính chủ động."
+  },
+  {
+    "id": 9,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Khẳng định nào sai khi nghiên cứu về hình thức thi hành pháp luật?",
+    "options": [
+      "Việc thi hành pháp luật phụ thuộc chủ thể muốn hay không mong muốn thực hiện",
+      "Tương ứng với hình thức thi hành pháp luật, có loại quy phạm pháp luật bắt buộc",
+      "Chủ thể thực hiện pháp luật mang tính tích cực, chủ động",
+      "Thi hành pháp luật là chủ thể pháp luật phải thực hiện nghĩa vụ pháp lý của mình bằng hành động tích cực"
+    ],
+    "answer": 0,
+    "explanation": "Thi hành pháp luật là thực hiện nghĩa vụ pháp lý bắt buộc theo quy phạm bắt buộc, không phụ thuộc vào ý chí muốn hay không muốn của chủ thể. Chỉ hình thức sử dụng pháp luật mới tùy thuộc vào việc chủ thể có muốn thực hiện quyền của mình hay không."
+  },
+  {
+    "id": 10,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Khẳng định nào sai khi nghiên cứu về hình thức sử dụng pháp luật?",
+    "options": [
+      "Chủ thể pháp luật có thể thực hiện hoặc không thực hiện quyền pháp luật quy định",
+      "Tương ứng với hình thức sử dụng pháp luật là loại quy phạm pháp luật bắt buộc",
+      "Việc sử dụng pháp luật phụ thuộc rất lớn vào năng lực hành vi của chủ thể",
+      "Chủ thể sử dụng pháp luật để hiện thực hóa các quyền và lợi ích của mình được pháp luật cho phép"
+    ],
+    "answer": 1,
+    "explanation": "Tương ứng với hình thức sử dụng pháp luật là loại quy phạm pháp luật cho phép (trao quyền), không phải quy phạm pháp luật bắt buộc."
+  },
+  {
+    "id": 11,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Hoạt động áp dụng pháp luật được tiến hành bởi?",
+    "options": [
+      "Tất cả các chủ thể",
+      "Các cơ quan Nhà nước có thẩm quyền",
+      "Công dân, người nước ngoài",
+      "Các tổ chức tôn giáo"
+    ],
+    "answer": 1,
+    "explanation": "Áp dụng pháp luật là hoạt động mang tính quyền lực nhà nước, chỉ do các cơ quan nhà nước, người có thẩm quyền (hoặc tổ chức xã hội được Nhà nước trao quyền) tiến hành."
+  },
+  {
+    "id": 12,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Quyết định áp dụng pháp luật?",
+    "options": [
+      "Nội dung phải đúng thẩm quyền cơ quan và người ký (ban hành) phải là người có thẩm quyền ký",
+      "Phải phù hợp với văn bản của cấp trên",
+      "Phải phù hợp với lợi ích của Nhà nước và lợi ích hợp pháp của công dân",
+      "Tất cả các phương án đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Một quyết định áp dụng pháp luật hợp pháp và hợp lý phải được ban hành đúng thẩm quyền, đúng nội dung, phù hợp với văn bản quy phạm pháp luật cấp trên và bảo đảm hài hòa lợi ích của Nhà nước với quyền, lợi ích hợp pháp của công dân."
+  },
+  {
+    "id": 13,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Hoạt động áp dụng pháp luật?",
+    "options": [
+      "Là hoạt động mang tính cá biệt - cụ thể và không thể hiện quyền lực Nhà nước",
+      "Là hoạt động không mang tính cá biệt - cụ thể nhưng thể hiện quyền lực Nhà nước",
+      "Là hoạt động vừa mang tính cá biệt - cụ thể, vừa thể hiện quyền lực Nhà nước",
+      "Tất cả các phương án đều đúng"
+    ],
+    "answer": 2,
+    "explanation": "Áp dụng pháp luật có các đặc điểm cơ bản là mang tính quyền lực nhà nước, có tính tổ chức, tuân theo trình tự thủ tục chặt chẽ và mang tính cá biệt - cụ thể đối với từng vụ việc, đối tượng xác định."
+  },
+  {
+    "id": 14,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Văn bản áp dụng pháp luật được ban hành trong hoạt động?",
+    "options": [
+      "Thi hành pháp luật",
+      "Áp dụng pháp luật",
+      "Tuân thủ pháp luật",
+      "Sử dụng pháp luật"
+    ],
+    "answer": 1,
+    "explanation": "Văn bản áp dụng pháp luật (như bản án, quyết định xử phạt vi phạm hành chính, quyết định bổ nhiệm...) là kết quả pháp lý được ban hành trong hoạt động áp dụng pháp luật của cơ quan, người có thẩm quyền."
+  },
+  {
+    "id": 15,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Khẳng định nào sai khi nghiên cứu về hình thức áp dụng pháp luật?",
+    "options": [
+      "Áp dụng pháp luật là hình thức thực hiện pháp luật đồng thời còn là hoạt động của cơ quan Nhà nước",
+      "Trong hình thức áp dụng pháp luật, các chủ thể pháp luật tự mình thực hiện quyền và nghĩa vụ pháp lý do pháp luật quy định",
+      "Hoạt động áp dụng pháp luật luôn mang tính quyền lực Nhà nước",
+      "Văn bản áp dụng pháp luật có tính chất cá biệt, áp dụng một lần đối với cá nhân, tổ chức cụ thể trong những trường hợp cụ thể"
+    ],
+    "answer": 1,
+    "explanation": "Áp dụng pháp luật luôn đòi hỏi sự tham gia, tổ chức thực hiện của cơ quan nhà nước hoặc nhà chức trách có thẩm quyền, chứ các chủ thể không tự mình thực hiện được như ở ba hình thức tuân thủ, thi hành và sử dụng pháp luật."
+  },
+  {
+    "id": 16,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Tìm đáp án đúng điền vào chỗ trống trong câu sau: ..... là hành vi trái pháp luật, có lỗi, do chủ thể có năng lực trách nhiệm pháp lý thực hiện, xâm hại đến các quan hệ xã hội được pháp luật bảo vệ?",
+    "options": [
+      "Quy phạm pháp luật",
+      "Hành vi bất hợp pháp",
+      "Tội phạm",
+      "Vi phạm pháp luật"
+    ],
+    "answer": 3,
+    "explanation": "Đây là định nghĩa chuẩn của vi phạm pháp luật, hội tụ đủ 4 dấu hiệu cơ bản: hành vi xác định của con người, tính trái pháp luật và xâm hại quan hệ xã hội được pháp luật bảo vệ, có lỗi, và do chủ thể có năng lực trách nhiệm pháp lý thực hiện."
+  },
+  {
+    "id": 17,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Hành vi nào sau đây là hành vi trái pháp luật?",
+    "options": [
+      "Hành vi vi phạm Nghị quyết Đảng",
+      "Hành vi vi phạm Điều lệ Hội Phụ nữ",
+      "Sao chép bài của người khác trong giờ thi học kỳ",
+      "Cả A, B, C đều đúng"
+    ],
+    "answer": 2,
+    "explanation": "Nghị quyết Đảng và Điều lệ Hội Phụ nữ là quy định nội bộ của tổ chức chính trị, tổ chức chính trị - xã hội chứ không phải văn bản quy phạm pháp luật. Hành vi sao chép bài trong giờ thi vi phạm điều cấm gian lận trong kiểm tra, thi tại khoản 3 Điều 82 Luật Giáo dục 2019 và Quy chế đào tạo do Bộ Giáo dục và Đào tạo ban hành."
+  },
+  {
+    "id": 18,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Vi phạm pháp luật là?",
+    "options": [
+      "Tàn dư của xã hội cũ",
+      "Hiện tượng xã hội",
+      "Hiện tượng chủ quan",
+      "Hiện tượng nhất thời"
+    ],
+    "answer": 1,
+    "explanation": "Vi phạm pháp luật là một hiện tượng xã hội tồn tại khách quan trong xã hội có pháp luật, phát sinh do sự tác động tổng hợp của nhiều nguyên nhân kinh tế, xã hội, văn hóa và ý thức pháp luật."
+  },
+  {
+    "id": 19,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Hành vi trái pháp luật nào sau đây là dạng hành vi không hành động?",
+    "options": [
+      "Giúp người khác tự sát",
+      "Tàng trữ vũ khí",
+      "Không tố giác người phạm tội",
+      "Môi giới mại dâm"
+    ],
+    "answer": 2,
+    "explanation": "Hành vi không hành động là việc chủ thể không thực hiện nghĩa vụ mà pháp luật bắt buộc phải làm dù có đủ điều kiện, như không tố giác tội phạm. Các hành vi còn lại đều được thực hiện dưới dạng hành động."
+  },
+  {
+    "id": 20,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Ông A vận chuyển gia cầm bị bệnh, bị cơ quan có thẩm quyền phát hiện và buộc phải tiêu hủy hết số gia cầm bị bệnh này. Đây là biện pháp chế tài?",
+    "options": [
+      "Dân sự",
+      "Hình sự",
+      "Hành chính",
+      "Kỷ luật"
+    ],
+    "answer": 2,
+    "explanation": "Vận chuyển gia cầm bị bệnh là hành vi xâm phạm quy tắc quản lý nhà nước về thú y và phòng chống dịch bệnh; biện pháp buộc tiêu hủy là biện pháp khắc phục hậu quả thuộc chế tài hành chính theo Luật Xử lý vi phạm hành chính."
+  },
+  {
+    "id": 21,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Hãy xác định câu sai?",
+    "options": [
+      "Vi phạm pháp luật là hành vi xác định của con người, hành vi đó đã thể hiện ra thực tế khách quan",
+      "Chủ thể thực hiện hành vi trái pháp luật phải có năng lực pháp luật",
+      "Vi phạm pháp luật là hành vi trái pháp luật, xâm hại các quan hệ xã hội được pháp luật xác lập và bảo vệ",
+      "Chủ thể thực hiện hành vi trái pháp luật phải có lỗi"
+    ],
+    "answer": 1,
+    "explanation": "Để cấu thành vi phạm pháp luật, chủ thể phải có năng lực trách nhiệm pháp lý (đạt độ tuổi luật định và có khả năng nhận thức, điều khiển hành vi), chứ không chỉ có năng lực pháp luật. Trẻ sơ sinh hoặc người mất năng lực hành vi vẫn có năng lực pháp luật nhưng không có năng lực trách nhiệm pháp lý."
+  },
+  {
+    "id": 22,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Hãy xác định câu sai?",
+    "options": [
+      "Quy phạm pháp luật là hành vi xác định của con người, hành vi đó đã thể hiện ra thực tế khách quan",
+      "Chủ thể thực hiện hành vi trái pháp luật phải có năng lực trách nhiệm pháp lý",
+      "Vi phạm pháp luật là hành vi trái pháp luật, xâm hại các quan hệ xã hội được pháp luật xác lập và bảo vệ",
+      "Chủ thể thực hiện hành vi trái pháp luật phải có lỗi"
+    ],
+    "answer": 0,
+    "explanation": "Quy phạm pháp luật là quy tắc xử sự chung do Nhà nước ban hành và bảo đảm thực hiện, không phải là hành vi xác định của con người; dấu hiệu đó thuộc về khái niệm vi phạm pháp luật."
+  },
+  {
+    "id": 23,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Chủ thể có năng lực trách nhiệm pháp lý khi có đủ điều kiện sau?",
+    "options": [
+      "Đạt độ tuổi do pháp luật quy định, có khả năng nhận thức và điều khiển hành vi",
+      "Đạt độ tuổi do pháp luật quy định, có năng lực pháp luật",
+      "Có năng lực pháp luật và năng lực hành vi",
+      "Từ 18 tuổi trở lên và có trí óc bình thường"
+    ],
+    "answer": 0,
+    "explanation": "Cá nhân có năng lực trách nhiệm pháp lý khi đạt độ tuổi luật định (tùy từng lĩnh vực pháp luật, không phải mọi trường hợp đều là 18 tuổi) đồng thời có khả năng nhận thức và điều khiển hành vi của mình."
+  },
+  {
+    "id": 24,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Các hành vi sau đều trái pháp luật, ngoại trừ?",
+    "options": [
+      "Tổ chức đánh bạc",
+      "Đổ rác thải xuống kênh rạch",
+      "Không thực hiện nghĩa vụ quân sự",
+      "Không cho bạn mượn xe đạp"
+    ],
+    "answer": 3,
+    "explanation": "Không cho bạn mượn xe đạp là việc chủ sở hữu thực hiện quyền định đoạt hợp pháp đối với tài sản của mình, không vi phạm quy định pháp luật. Ba hành vi còn lại đều trái pháp luật hình sự hoặc hành chính."
+  },
+  {
+    "id": 25,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Hãy xác định câu sai?",
+    "options": [
+      "Vi phạm pháp luật là hành vi xác định của con người, hành vi đó đã thể hiện ra thực tế khách quan",
+      "Chủ thể thực hiện hành vi trái pháp luật phải có năng lực trách nhiệm pháp lý",
+      "Vi phạm pháp luật là hành vi trái pháp luật, xâm hại các quan hệ xã hội được pháp luật xác lập và bảo vệ",
+      "Chủ thể thực hiện hành vi trái pháp luật không cần phải có lỗi"
+    ],
+    "answer": 3,
+    "explanation": "Lỗi (cố ý hoặc vô ý) là một trong bốn dấu hiệu bắt buộc để một hành vi trái pháp luật trở thành vi phạm pháp luật. Nếu chủ thể không có lỗi (như sự kiện bất ngờ) thì hành vi đó không cấu thành vi phạm pháp luật."
+  },
+  {
+    "id": 26,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Hành vi nào sau đây không là hành vi vi phạm pháp luật?",
+    "options": [
+      "Anh A chia tay người yêu",
+      "A ngược đãi cha mẹ",
+      "A ép buộc con gái kết hôn",
+      "A hành hung vợ"
+    ],
+    "answer": 0,
+    "explanation": "Chia tay người yêu thuộc quan hệ tình cảm cá nhân, không bị pháp luật cấm đoán. Ngược đãi cha mẹ, ép buộc kết hôn và hành hung vợ đều là hành vi vi phạm Luật Hôn nhân và gia đình, Luật Phòng, chống bạo lực gia đình và có thể bị xử lý hành chính hoặc hình sự."
+  },
+  {
+    "id": 27,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Những biểu hiện ra bên ngoài của vi phạm pháp luật gọi là?",
+    "options": [
+      "Mặt khách quan của vi phạm pháp luật",
+      "Dấu hiệu của vi phạm pháp luật",
+      "Hành vi vi phạm pháp luật",
+      "Hậu quả của hành vi vi phạm pháp luật"
+    ],
+    "answer": 0,
+    "explanation": "Mặt khách quan của vi phạm pháp luật là toàn bộ những biểu hiện ra bên ngoài thế giới khách quan của hành vi vi phạm, gồm hành vi trái pháp luật, hậu quả thiệt hại, mối quan hệ nhân quả, thời gian, địa điểm và công cụ, phương tiện thực hiện."
+  },
+  {
+    "id": 28,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Các yếu tố cấu thành vi phạm pháp luật bao gồm?",
+    "options": [
+      "Chủ thể, mặt khách thể, mặt khách quan, chủ quan",
+      "Chủ thể, khách thể, mặt khách quan, mặt chủ quan",
+      "Chủ thể, chủ quan, khách thể, khách quan",
+      "Chủ thể, mặt chủ quan, khách thể, khách quan"
+    ],
+    "answer": 1,
+    "explanation": "Cấu thành của một vi phạm pháp luật luôn gồm 4 yếu tố với tên gọi chuẩn xác là: chủ thể, khách thể, mặt khách quan và mặt chủ quan."
+  },
+  {
+    "id": 29,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Mặt khách quan của hành vi vi phạm pháp luật bao gồm?",
+    "options": [
+      "Hành vi trái pháp luật và hậu quả do hành vi trái pháp luật gây ra",
+      "Mối quan hệ nhân quả giữa hành vi trái pháp luật và thiệt hại gây ra cho xã hội",
+      "Thời gian, địa điểm, công cụ, phương tiện thực hiện hành vi vi phạm pháp luật",
+      "Bao gồm tất cả các đáp án trên"
+    ],
+    "answer": 3,
+    "explanation": "Mặt khách quan của vi phạm pháp luật bao gồm hành vi trái pháp luật, hậu quả gây thiệt hại cho xã hội, mối quan hệ nhân quả giữa hành vi và hậu quả, cùng các yếu tố liên quan như thời gian, địa điểm, công cụ, phương tiện vi phạm."
+  },
+  {
+    "id": 30,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Những biểu hiện, diễn biến tâm lý bên trong của chủ thể vi phạm pháp luật gọi là?",
+    "options": [
+      "Mặt chủ quan của vi phạm pháp luật",
+      "Nhận thức, thái độ của chủ thể",
+      "Chủ thể vi phạm pháp luật",
+      "Bao gồm tất cả các đáp án trên"
+    ],
+    "answer": 0,
+    "explanation": "Mặt chủ quan của vi phạm pháp luật là toàn bộ những biểu hiện, diễn biến tâm lý bên trong của chủ thể khi thực hiện hành vi trái pháp luật, bao gồm lỗi, động cơ và mục đích."
+  },
+  {
+    "id": 31,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Các yếu tố thuộc mặt chủ quan của vi phạm pháp luật bao gồm?",
+    "options": [
+      "Lỗi, động cơ, mục đích",
+      "Lỗi, động cơ, kết quả",
+      "Lỗi, động cơ, mục tiêu",
+      "Các đáp án đều sai"
+    ],
+    "answer": 0,
+    "explanation": "Mặt chủ quan của vi phạm pháp luật gồm 3 yếu tố: lỗi (yếu tố bắt buộc trong mọi cấu thành), động cơ và mục đích vi phạm pháp luật."
+  },
+  {
+    "id": 32,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Khẳng định nào sai khi nghiên cứu về mặt chủ quan của vi phạm pháp luật?",
+    "options": [
+      "Chỉ khi nào hành vi trái pháp luật được chủ thể thực hiện một cách cố ý thì mới có thể là hành vi vi phạm pháp luật",
+      "Lỗi là một trong những căn cứ để xác định mức độ trách nhiệm pháp lý đối với chủ thể vi phạm pháp luật",
+      "Lỗi là thái độ tâm lý của chủ thể đối với hành vi trái pháp luật mà mình đã thực hiện và hậu quả do hành vi gây ra",
+      "Động cơ là cái thúc đẩy chủ thể thực hiện hành vi vi phạm pháp luật"
+    ],
+    "answer": 0,
+    "explanation": "Lỗi của vi phạm pháp luật bao gồm cả lỗi cố ý (trực tiếp, gián tiếp) và lỗi vô ý (do quá tự tin, do cẩu thả). Do đó, hành vi trái pháp luật thực hiện với lỗi vô ý vẫn cấu thành vi phạm pháp luật."
+  },
+  {
+    "id": 33,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Khẳng định nào đúng khi nghiên cứu về mặt chủ quan của vi phạm pháp luật?",
+    "options": [
+      "Tùy thuộc vào trách nhiệm pháp lý áp dụng đối với chủ thể để xác định lỗi của chủ thể vi phạm pháp luật",
+      "Mục đích của hành vi vi phạm pháp luật là yếu tố bắt buộc trong mọi cấu thành vi phạm pháp luật",
+      "Mục đích là cái mốc đạt đến của chủ thể thực hiện hành vi vi phạm pháp luật",
+      "Lỗi là thái độ tâm lý của chủ thể đối với hành vi trái pháp luật mà mình đã thực hiện"
+    ],
+    "answer": 2,
+    "explanation": "Mục đích là kết quả cuối cùng (cái mốc) mà chủ thể mong muốn đạt đến khi thực hiện hành vi vi phạm pháp luật. Phương án D thiếu vế thái độ đối với hậu quả do hành vi gây ra, còn A và B đều sai về lý luận."
+  },
+  {
+    "id": 34,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Chọn đáp án phù hợp: Chủ thể vi phạm pháp luật là cá nhân hoặc tổ chức có ...... đã thực hiện hành vi vi phạm pháp luật?",
+    "options": [
+      "Khả năng",
+      "Năng lực pháp luật",
+      "Năng lực trách nhiệm pháp lý",
+      "Năng lực hành vi"
+    ],
+    "answer": 2,
+    "explanation": "Chủ thể vi phạm pháp luật là cá nhân hoặc tổ chức có năng lực trách nhiệm pháp lý đã thực hiện hành vi vi phạm pháp luật."
+  },
+  {
+    "id": 35,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Chọn đáp án phù hợp: Khách thể của vi phạm pháp luật là những ...... được pháp luật xác lập, bảo vệ nhưng đã bị xâm hại bởi hành vi vi phạm pháp luật?",
+    "options": [
+      "Quan hệ pháp luật",
+      "Quan hệ tài sản",
+      "Quan hệ xã hội",
+      "Đối tượng"
+    ],
+    "answer": 2,
+    "explanation": "Khách thể của vi phạm pháp luật là những quan hệ xã hội được pháp luật bảo vệ nhưng bị hành vi vi phạm pháp luật xâm hại hoặc đe dọa xâm hại."
+  },
+  {
+    "id": 36,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Xác định đáp án sai trong các khẳng định sau?",
+    "options": [
+      "Khách thể của vi phạm pháp luật là những quan hệ xã hội được pháp luật xác lập, bảo vệ nhưng đã bị xâm hại bởi hành vi vi phạm pháp luật",
+      "Cá nhân không có năng lực trách nhiệm pháp lý thì không trở thành chủ thể của vi phạm pháp luật",
+      "Tính chất và tầm quan trọng của khách thể bị xâm hại không liên quan đến việc xác định trách nhiệm pháp lý của chủ thể đã vi phạm pháp luật",
+      "Khách thể của vi phạm pháp luật là yếu tố bắt buộc trong mọi cấu thành vi phạm pháp luật"
+    ],
+    "answer": 2,
+    "explanation": "Tính chất và tầm quan trọng của khách thể bị xâm hại (như tính mạng, sức khỏe, an ninh quốc gia so với tài sản nhỏ) là căn cứ trực tiếp để đánh giá mức độ nguy hiểm của hành vi và xác định loại, mức trách nhiệm pháp lý."
+  },
+  {
+    "id": 37,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Nguyên nhân của vi phạm pháp luật?",
+    "options": [
+      "Mâu thuẫn giữa quan hệ sản xuất và lực lượng sản xuất",
+      "Tàn dư, tập tục đã lỗi thời của xã hội cũ còn rơi rớt lại",
+      "Trình độ dân trí và ý thức pháp luật thấp của nhiều tầng lớp dân cư",
+      "Tất cả các phương án đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Theo lý luận chung về Nhà nước và pháp luật, vi phạm pháp luật bắt nguồn từ tổng hợp các nguyên nhân kinh tế - xã hội (mâu thuẫn giữa quan hệ sản xuất và lực lượng sản xuất), văn hóa - lịch sử (tàn dư, hủ tục cũ) và nhận thức (dân trí, ý thức pháp luật còn hạn chế)."
+  },
+  {
+    "id": 38,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Khẳng định nào sau đây là đúng?",
+    "options": [
+      "Trách nhiệm hình sự là trách nhiệm thuộc về cá nhân người phạm tội, phải do chính họ gánh chịu một cách trực tiếp, chứ không thể chuyển hay ủy thác cho người khác",
+      "Trách nhiệm hình sự là trách nhiệm thuộc về cá nhân người phạm tội, họ có thể chuyển hay ủy thác cho người khác thực hiện",
+      "Trách nhiệm hình sự là trách nhiệm thuộc về cá nhân người phạm tội, họ có thể chuyển hay ủy thác cho người khác thực hiện khi được Tòa án cho phép",
+      "Tất cả các phương án đều sai"
+    ],
+    "answer": 0,
+    "explanation": "Đối với người phạm tội, trách nhiệm hình sự mang tính cá nhân trực tiếp: chính người thực hiện tội phạm phải tự mình gánh chịu hình phạt và hậu quả pháp lý, tuyệt đối không thể chuyển giao hay ủy thác cho người khác chịu thay."
+  },
+  {
+    "id": 39,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Khẳng định nào sau đây là đúng?",
+    "options": [
+      "Chỉ có vi phạm pháp luật mới phải chịu trách nhiệm pháp lý",
+      "Các vi phạm pháp luật, vi phạm đạo đức, vi phạm quy tắc tôn giáo, vi phạm tập quán... đều phải chịu trách nhiệm pháp lý",
+      "Cả A và B đều đúng",
+      "Cả A và B đều sai"
+    ],
+    "answer": 0,
+    "explanation": "Cơ sở thực tế duy nhất làm phát sinh trách nhiệm pháp lý là hành vi vi phạm pháp luật. Hành vi chỉ vi phạm đạo đức, tập quán hay quy tắc tôn giáo mà không trái pháp luật thì không phải chịu trách nhiệm pháp lý."
+  },
+  {
+    "id": 40,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Khẳng định nào sau đây là đúng?",
+    "options": [
+      "Trách nhiệm hình sự chỉ áp dụng đối với cá nhân thực hiện hành vi phạm tội",
+      "Trách nhiệm hình sự chỉ áp dụng đối với tổ chức thực hiện hành vi phạm tội",
+      "Trách nhiệm hình sự vừa áp dụng đối với cá nhân, vừa áp dụng đối với tổ chức có hành vi phạm tội",
+      "Tất cả các phương án đều sai"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 2 Bộ luật Hình sự 2015 (sửa đổi, bổ sung 2017), trách nhiệm hình sự áp dụng đối với cá nhân và pháp nhân thương mại phạm tội (không phải chỉ cá nhân, cũng không phải mọi tổ chức nói chung như pháp nhân phi thương mại hay tổ chức không có tư cách pháp nhân). Do đó, cả ba phương án A, B, C đều không chính xác."
+  },
+  {
+    "id": 41,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Vi phạm pháp luật hình sự là hành vi vi phạm nguy hiểm cho xã hội được quy định trong?",
+    "options": [
+      "Pháp luật của Nhà nước",
+      "Văn bản quy phạm pháp luật",
+      "Bộ luật Hình sự",
+      "Quy phạm pháp luật"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 8 Bộ luật Hình sự 2015, tội phạm (vi phạm pháp luật hình sự) là hành vi nguy hiểm cho xã hội được quy định trong Bộ luật Hình sự."
+  },
+  {
+    "id": 42,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Vi phạm pháp luật hình sự còn được gọi là?",
+    "options": [
+      "Tội trạng",
+      "Tội danh",
+      "Tội phạm",
+      "Các đáp án đều đúng"
+    ],
+    "answer": 2,
+    "explanation": "Vi phạm pháp luật hình sự là loại vi phạm có mức độ nguy hiểm cho xã hội cao nhất và còn được gọi là tội phạm."
+  },
+  {
+    "id": 43,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Vi phạm pháp luật hành chính là hành vi do cá nhân, tổ chức thực hiện một cách cố ý hoặc vô ý, xâm phạm đến các?",
+    "options": [
+      "Quy tắc xử sự",
+      "Quy phạm pháp luật",
+      "Quy tắc quản lý Nhà nước",
+      "Quy định pháp luật"
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 2 Luật Xử lý vi phạm hành chính, vi phạm hành chính là hành vi có lỗi do cá nhân, tổ chức thực hiện, vi phạm quy định của pháp luật về quản lý nhà nước (quy tắc quản lý Nhà nước) mà không phải là tội phạm."
+  },
+  {
+    "id": 44,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Chọn đáp án phù hợp: Vi phạm pháp luật dân sự là hành vi trái pháp luật, có lỗi, do cá nhân, tổ chức thực hiện, xâm phạm đến các ...... được pháp luật ...... điều chỉnh?",
+    "options": [
+      "Quan hệ xã hội - pháp luật",
+      "Quan hệ pháp luật - tác động",
+      "Quan hệ tài sản và quan hệ nhân thân - dân sự",
+      "Quan hệ tài sản và quan hệ thân nhân - dân sự"
+    ],
+    "answer": 2,
+    "explanation": "Vi phạm pháp luật dân sự là hành vi trái pháp luật, có lỗi, xâm phạm đến các quan hệ tài sản và quan hệ nhân thân (lưu ý không dùng từ \"thân nhân\") được pháp luật dân sự điều chỉnh."
+  },
+  {
+    "id": 45,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Yếu tố không thuộc mặt chủ quan của vi phạm pháp luật?",
+    "options": [
+      "Đối tượng của hành vi vi phạm pháp luật",
+      "Lỗi",
+      "Động cơ",
+      "Mục đích"
+    ],
+    "answer": 0,
+    "explanation": "Mặt chủ quan của vi phạm pháp luật chỉ gồm lỗi, động cơ và mục đích. Đối tượng của hành vi vi phạm pháp luật không thuộc mặt chủ quan."
+  },
+  {
+    "id": 46,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Chọn đáp án đúng: ..... là loại trách nhiệm pháp lý nghiêm khắc nhất, do ..... áp dụng cho chủ thể đã thực hiện hành vi phạm tội?",
+    "options": [
+      "Trách nhiệm pháp lý hình sự - Tòa án",
+      "Trách nhiệm pháp lý hình sự - Viện Kiểm sát",
+      "Trách nhiệm pháp lý hình sự - Công an",
+      "Trách nhiệm pháp lý hình sự - Cơ quan Nhà nước có thẩm quyền"
+    ],
+    "answer": 0,
+    "explanation": "Trách nhiệm pháp lý hình sự là loại trách nhiệm nghiêm khắc nhất (có thể tước quyền tự do, thậm chí tước quyền sống) và chỉ do Tòa án áp dụng bằng bản án kết tội có hiệu lực pháp luật."
+  },
+  {
+    "id": 47,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Chọn đáp án đúng cho chỗ trống trong câu sau: ..... do ..... áp dụng đối với cá nhân, tổ chức đã vi phạm pháp luật dân sự?",
+    "options": [
+      "Trách nhiệm pháp lý dân sự - Tòa án",
+      "Trách nhiệm pháp lý hình sự - Viện Kiểm sát",
+      "Trách nhiệm pháp lý dân sự - Công an",
+      "Trách nhiệm pháp lý dân sự - Cơ quan Nhà nước có thẩm quyền"
+    ],
+    "answer": 0,
+    "explanation": "Khi phát sinh tranh chấp từ hành vi vi phạm pháp luật dân sự mà các bên không tự thỏa thuận giải quyết được, Tòa án là cơ quan tư pháp có thẩm quyền xét xử và áp dụng trách nhiệm pháp lý dân sự."
+  },
+  {
+    "id": 48,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Chọn đáp án đúng cho chỗ trống trong câu sau: ..... do ..... áp dụng đối với cá nhân, tổ chức đã vi phạm pháp luật hành chính?",
+    "options": [
+      "Trách nhiệm pháp lý hành chính - Tòa án",
+      "Trách nhiệm pháp lý hành chính - Viện Kiểm sát",
+      "Trách nhiệm pháp lý dân sự - Công an",
+      "Trách nhiệm pháp lý hành chính - Cơ quan quản lý Nhà nước có thẩm quyền"
+    ],
+    "answer": 3,
+    "explanation": "Trách nhiệm pháp lý hành chính chủ yếu do các cơ quan quản lý nhà nước và người có thẩm quyền trong bộ máy hành chính áp dụng đối với cá nhân, tổ chức vi phạm hành chính."
+  },
+  {
+    "id": 49,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Chọn đáp án đúng cho chỗ trống trong câu sau: ..... do ..... áp dụng đối với học sinh, sinh viên, cán bộ của nhà trường đã vi phạm nội quy, quy chế của nhà trường?",
+    "options": [
+      "Trách nhiệm kỷ luật - Bộ trưởng",
+      "Trách nhiệm kỷ luật - Hiệu trưởng",
+      "Trách nhiệm kỷ luật - Trưởng phòng",
+      "Trách nhiệm kỷ luật - Giám đốc xí nghiệp"
+    ],
+    "answer": 1,
+    "explanation": "Trách nhiệm kỷ luật do người đứng đầu cơ quan, đơn vị, tổ chức áp dụng đối với thành viên thuộc quyền quản lý; trong phạm vi nhà trường, người có thẩm quyền đó là Hiệu trưởng."
+  },
+  {
+    "id": 50,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Hành vi vi phạm pháp luật?",
+    "options": [
+      "Không bao giờ vi phạm đạo đức",
+      "Có thể đồng thời là vi phạm đạo đức",
+      "Cả A và B đều đúng",
+      "Cả A và B đều sai"
+    ],
+    "answer": 1,
+    "explanation": "Pháp luật và đạo đức có mối liên hệ chặt chẽ, nhiều quy phạm pháp luật thể chế hóa chuẩn mực đạo đức nên một hành vi vi phạm pháp luật (như trộm cắp, bạo hành gia đình...) có thể đồng thời vi phạm đạo đức."
+  },
+  {
+    "id": 51,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Chủ thể phải chịu trách nhiệm pháp lý về hành vi vi phạm pháp luật của mình khi?",
+    "options": [
+      "Chủ thể đó đủ 18 tuổi và không mắc bệnh tâm thần",
+      "Chủ thể đó đủ 16 tuổi và có trí óc bình thường",
+      "Chủ thể đó đã đạt đến độ tuổi nhất định và có khả năng nhận thức và điều khiển hành vi của mình",
+      "Thông thường là 18 tuổi và không mắc bệnh tâm thần"
+    ],
+    "answer": 2,
+    "explanation": "Độ tuổi chịu trách nhiệm pháp lý được quy định khác nhau tùy theo ngành luật và tính chất hành vi (ví dụ từ đủ 14 tuổi hoặc đủ 16 tuổi), kết hợp với điều kiện chủ thể có khả năng nhận thức và điều khiển hành vi của mình."
+  },
+  {
+    "id": 52,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Khi nghiên cứu về đặc điểm của trách nhiệm pháp lý thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Cơ sở của trách nhiệm pháp lý là vi phạm pháp luật",
+      "Trong mọi trường hợp, trách nhiệm pháp lý luôn gắn liền với những biện pháp cưỡng chế Nhà nước đối với chủ thể đã vi phạm pháp luật",
+      "Việc truy cứu trách nhiệm pháp lý chỉ do các cơ quan Nhà nước hay nhà chức trách có thẩm quyền tiến hành đối với chủ thể vi phạm pháp luật",
+      "Truy cứu trách nhiệm pháp lý là một quá trình hoạt động phức tạp của các cơ quan Nhà nước, nhà chức trách có thẩm quyền"
+    ],
+    "answer": 1,
+    "explanation": "Không phải trong mọi trường hợp trách nhiệm pháp lý đều gắn với biện pháp cưỡng chế nhà nước; chẳng hạn trong quan hệ dân sự, bên vi phạm có thể tự nguyện bồi thường thiệt hại, khắc phục hậu quả mà không cần Nhà nước cưỡng chế."
+  },
+  {
+    "id": 53,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Mặt chủ quan của vi phạm pháp luật gồm?",
+    "options": [
+      "Lỗi cố ý và lỗi vô ý",
+      "Cố ý trực tiếp và cố ý gián tiếp; vô ý vì quá tự tin và vô ý vì quá cẩu thả",
+      "Lỗi; động cơ; mục đích",
+      "Hành vi trái pháp luật và hậu quả nguy hiểm cho xã hội"
+    ],
+    "answer": 2,
+    "explanation": "Mặt chủ quan của vi phạm pháp luật gồm 3 yếu tố: lỗi, động cơ và mục đích. Các phương án A, B chỉ nêu các hình thức của lỗi, còn phương án D thuộc mặt khách quan."
+  },
+  {
+    "id": 54,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Chủ thể thực hiện hành vi trái pháp luật bị coi là có lỗi khi?",
+    "options": [
+      "Nhận thức rất rõ về hành vi mình thực hiện là trái pháp luật và có thể gây ra hậu quả nghiêm trọng cho xã hội",
+      "Có khả năng nhận thức về hành vi mình thực hiện là trái pháp luật và có thể gây ra hậu quả nguy hiểm cho xã hội",
+      "Do vô ý nên không có khả năng nhận thức về hành vi mình đã thực hiện là trái pháp luật và có thể gây ra hậu quả nguy hiểm cho xã hội",
+      "Cố ý thực hiện hành vi trái pháp luật"
+    ],
+    "answer": 1,
+    "explanation": "Chủ thể bị coi là có lỗi (bao gồm cả lỗi cố ý và lỗi vô ý do quá tự tin hoặc do cẩu thả) khi có khả năng nhận thức được hành vi của mình là trái pháp luật và có thể gây ra hậu quả nguy hiểm cho xã hội nhưng vẫn thực hiện."
+  },
+  {
+    "id": 55,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Hành vi nào sau đây là vi phạm pháp luật hành chính?",
+    "options": [
+      "Vượt đèn đỏ gây chết người",
+      "Cướp tài sản",
+      "Buôn bán gia cầm nhiễm cúm",
+      "Sử dụng tài liệu khi làm bài thi"
+    ],
+    "answer": 2,
+    "explanation": "Buôn bán gia cầm nhiễm cúm xâm phạm quy tắc quản lý nhà nước về thú y và an toàn dịch bệnh (khi chưa đến mức truy cứu hình sự) là vi phạm hành chính. Vượt đèn đỏ gây chết người và cướp tài sản là tội phạm hình sự; sử dụng tài liệu khi thi là vi phạm kỷ luật."
+  },
+  {
+    "id": 56,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Hành vi nào sau đây là vi phạm pháp luật hình sự?",
+    "options": [
+      "Điều khiển xe máy chạy lấn tuyến",
+      "Bán hàng lấn chiếm lòng, lề đường",
+      "Chứa chấp hoạt động mại dâm",
+      "Điều khiển xe gắn máy không có bằng lái xe"
+    ],
+    "answer": 2,
+    "explanation": "Chứa chấp hoạt động mại dâm là tội phạm được quy định tại Điều 327 Bộ luật Hình sự 2015 (Tội chứa mại dâm). Các hành vi còn lại là vi phạm hành chính về giao thông đường bộ và trật tự đô thị."
+  },
+  {
+    "id": 57,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Hành vi nào sau đây là vi phạm pháp luật dân sự?",
+    "options": [
+      "Kinh doanh sai ngành nghề đã đăng ký",
+      "Buôn bán phụ nữ",
+      "Tuyên truyền văn hóa phẩm đồi trụy",
+      "Không trả tiền thuê nhà"
+    ],
+    "answer": 3,
+    "explanation": "Không trả tiền thuê nhà là hành vi vi phạm nghĩa vụ trong hợp đồng thuê tài sản thuộc phạm vi điều chỉnh của Bộ luật Dân sự. Kinh doanh sai ngành nghề là vi phạm hành chính, còn buôn bán phụ nữ và truyền bá văn hóa phẩm đồi trụy là vi phạm hình sự."
+  },
+  {
+    "id": 58,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Để truy cứu trách nhiệm pháp lý cần xác định?",
+    "options": [
+      "Có hành vi vi phạm pháp luật xảy ra, còn thời hiệu truy cứu trách nhiệm pháp lý",
+      "Lỗi của chủ thể vi phạm pháp luật",
+      "Hành vi trái pháp luật của chủ thể",
+      "Hậu quả gây thiệt hại cho xã hội"
+    ],
+    "answer": 0,
+    "explanation": "Điều kiện để truy cứu trách nhiệm pháp lý là phải xác định có hành vi vi phạm pháp luật xảy ra (đã bao hàm đủ các yếu tố cấu thành) và đang trong thời hiệu truy cứu trách nhiệm pháp lý theo quy định."
+  },
+  {
+    "id": 59,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Nguyên tắc truy cứu trách nhiệm pháp lý là?",
+    "options": [
+      "Việc truy cứu trách nhiệm pháp lý luôn cần phải áp dụng biện pháp cưỡng chế Nhà nước",
+      "Việc truy cứu trách nhiệm pháp lý phải được tiến hành trên cơ sở quy định của pháp luật",
+      "Việc truy cứu trách nhiệm pháp lý chỉ được áp dụng đối với cá nhân vi phạm pháp luật",
+      "Việc truy cứu trách nhiệm pháp lý chỉ được áp dụng đối với tổ chức vi phạm pháp luật"
+    ],
+    "answer": 1,
+    "explanation": "Một trong những nguyên tắc cơ bản nhất khi truy cứu trách nhiệm pháp lý là nguyên tắc pháp chế: mọi hoạt động truy cứu phải dựa trên cơ sở, thẩm quyền, trình tự và thủ tục do pháp luật quy định."
+  },
+  {
+    "id": 60,
+    "topic": "Chương V: Thực hiện pháp luật, vi phạm pháp luật và trách nhiệm pháp lý",
+    "question": "Đối với các trường hợp áp dụng thời hiệu truy cứu trách nhiệm pháp lý, thời hiệu đó được tính từ thời điểm nào sau đây?",
+    "options": [
+      "Thời điểm cơ quan Nhà nước có thẩm quyền phát hiện hành vi vi phạm",
+      "Thời điểm chủ thể người phạm tội ra đầu thú",
+      "Thời điểm vi phạm pháp luật được thực hiện",
+      "Các đáp án đều sai"
+    ],
+    "answer": 2,
+    "explanation": "Theo quy định chung của pháp luật (như Điều 27 Bộ luật Hình sự 2015), thời hiệu truy cứu trách nhiệm pháp lý được tính từ thời điểm (ngày) hành vi vi phạm pháp luật được thực hiện."
+  },
+  {
+    "id": 61,
+    "topic": "Chương VI: Pháp chế XHCN và Nhà nước pháp quyền",
+    "question": "Tìm đáp án sai trong các nhận định sau?",
+    "options": [
+      "Pháp luật và pháp chế có mối quan hệ mật thiết với nhau",
+      "Trong mối quan hệ giữa pháp luật với pháp chế thì pháp luật là yếu tố tiền đề",
+      "Pháp chế đồng nghĩa với cưỡng chế",
+      "Tôn trọng tính tối cao của Hiến pháp và pháp luật là một trong những yêu cầu của pháp chế XHCN"
+    ],
+    "answer": 2,
+    "explanation": "Pháp chế là chế độ bảo đảm sự tôn trọng, tuân thủ và chấp hành nghiêm chỉnh, thống nhất Hiến pháp và pháp luật của mọi chủ thể, kết hợp giữa tuyên truyền, giáo dục tự giác và xử lý vi phạm; pháp chế không đồng nghĩa với cưỡng chế."
+  },
+  {
+    "id": 62,
+    "topic": "Chương VI: Pháp chế XHCN và Nhà nước pháp quyền",
+    "question": "“Quyền lực Nhà nước là thống nhất, có sự phân công và phối hợp chặt chẽ giữa các cơ quan Nhà nước trong việc thực hiện các quyền lập pháp, hành pháp và tư pháp” là một trong những đặc trưng của?",
+    "options": [
+      "Nhà nước pháp quyền TBCN",
+      "Nhà nước dân chủ",
+      "Nhà nước pháp quyền XHCN Việt Nam",
+      "Cả 3 Nhà nước trên"
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 3 Điều 2 Hiến pháp năm 2013, quyền lực nhà nước là thống nhất, có sự phân công, phối hợp, kiểm soát giữa các cơ quan nhà nước trong việc thực hiện các quyền lập pháp, hành pháp, tư pháp là đặc trưng cơ bản của Nhà nước pháp quyền XHCN Việt Nam, khác với cơ chế tam quyền phân lập của Nhà nước pháp quyền tư sản."
+  }
+]

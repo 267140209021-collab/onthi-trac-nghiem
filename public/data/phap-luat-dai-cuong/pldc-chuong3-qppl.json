@@ -1,0 +1,548 @@
+[
+  {
+    "id": 1,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Các đáp án sau đều là quy phạm pháp luật, ngoại trừ?",
+    "options": [
+      "Nghị quyết của Quốc hội",
+      "Quyết định của Chủ tịch nước",
+      "Điều lệ Đoàn Thanh niên Cộng sản Hồ Chí Minh",
+      "Nghị quyết của Hội đồng nhân dân"
+    ],
+    "answer": 2,
+    "explanation": "Quy phạm pháp luật phải do cơ quan nhà nước có thẩm quyền ban hành và bảo đảm thực hiện. Điều lệ Đoàn Thanh niên Cộng sản Hồ Chí Minh là quy phạm của tổ chức chính trị - xã hội nên không phải là quy phạm pháp luật."
+  },
+  {
+    "id": 2,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Các đáp án sau đều là quy phạm pháp luật, ngoại trừ?",
+    "options": [
+      "Quyết định của Thủ tướng Chính phủ",
+      "Thông tư của Bộ trưởng Bộ Tài chính",
+      "Điều lệ Hội Cựu chiến binh",
+      "Nghị quyết Ủy ban Thường vụ Quốc hội"
+    ],
+    "answer": 2,
+    "explanation": "Điều lệ Hội Cựu chiến binh là quy phạm xã hội của tổ chức chính trị - xã hội, chỉ có hiệu lực nội bộ đối với hội viên. Các văn bản còn lại đều là văn bản quy phạm pháp luật do cơ quan, người có thẩm quyền của Nhà nước ban hành."
+  },
+  {
+    "id": 3,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Các đáp án sau đều là quy phạm pháp luật, ngoại trừ?",
+    "options": [
+      "Nghị quyết của Hội đồng Thẩm phán Tòa án nhân dân tối cao",
+      "Nghị quyết của Hội đồng nhân dân Tp. Hồ Chí Minh",
+      "Nghị quyết của Đảng Cộng sản",
+      "Nghị quyết Ủy ban Thường vụ Quốc hội"
+    ],
+    "answer": 2,
+    "explanation": "Nghị quyết của Đảng Cộng sản là văn bản của tổ chức chính trị, không phải văn bản quy phạm pháp luật do cơ quan nhà nước có thẩm quyền ban hành. Các nghị quyết còn lại đều nằm trong hệ thống văn bản quy phạm pháp luật theo Luật Ban hành văn bản quy phạm pháp luật."
+  },
+  {
+    "id": 4,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Quy phạm pháp luật là quy tắc xử sự mang tính ..... do ..... ban hành và bảo đảm thực hiện, thể hiện ý chí và bảo vệ lợi ích của giai cấp thống trị để điều chỉnh các .....?",
+    "options": [
+      "Bắt buộc chung - Nhà nước - quan hệ pháp luật",
+      "Bắt buộc - Nhà nước - quan hệ xã hội",
+      "Bắt buộc chung - Quốc hội - quan hệ xã hội",
+      "Bắt buộc chung - Nhà nước - quan hệ xã hội"
+    ],
+    "answer": 3,
+    "explanation": "Quy phạm pháp luật là quy tắc xử sự mang tính bắt buộc chung, do Nhà nước ban hành và bảo đảm thực hiện nhằm điều chỉnh các quan hệ xã hội (qua đó biến các quan hệ xã hội đó thành quan hệ pháp luật)."
+  },
+  {
+    "id": 5,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Những quy tắc xử sự chung do Nhà nước ban hành và bảo đảm thực hiện để điều chỉnh các quan hệ xã hội theo định hướng và nhằm đạt được những mục đích nhất định, các quy tắc đó gọi là?",
+    "options": [
+      "Quy phạm luật pháp",
+      "Vi phạm pháp luật",
+      "Quy phạm pháp luật",
+      "Văn bản pháp luật"
+    ],
+    "answer": 2,
+    "explanation": "Đây là định nghĩa chuẩn của quy phạm pháp luật trong lý luận chung về Nhà nước và pháp luật: quy tắc xử sự chung có tính bắt buộc do Nhà nước ban hành và bảo đảm thực hiện để điều chỉnh các quan hệ xã hội."
+  },
+  {
+    "id": 6,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Quy phạm pháp luật tồn tại trong xã hội nào?",
+    "options": [
+      "Xã hội có giai cấp",
+      "Xã hội có Nhà nước",
+      "Các đáp án đều đúng",
+      "Xã hội có tư hữu"
+    ],
+    "answer": 2,
+    "explanation": "Theo quan điểm của chủ nghĩa Mác - Lênin, pháp luật và quy phạm pháp luật ra đời đồng thời với Nhà nước trên cơ sở sự xuất hiện chế độ tư hữu và sự phân hóa giai cấp. Do đó, quy phạm pháp luật gắn liền với xã hội có tư hữu, có giai cấp và có Nhà nước."
+  },
+  {
+    "id": 7,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Quy phạm pháp luật là?",
+    "options": [
+      "Quy tắc xử sự chung tồn tại từ xã hội nguyên thủy đến nay để điều chỉnh các quan hệ xã hội",
+      "Các quy phạm xã hội được lưu truyền từ xưa đến nay để điều chỉnh các quan hệ xã hội",
+      "Quy tắc được hình thành dựa trên nhận thức về các quy luật tự nhiên, điều chỉnh mối quan hệ giữa người và máy móc",
+      "Những quy tắc xử sự chung do Nhà nước ban hành và bảo đảm thực hiện để điều chỉnh các quan hệ xã hội theo định hướng và nhằm đạt được những mục đích nhất định"
+    ],
+    "answer": 3,
+    "explanation": "Quy phạm pháp luật chỉ xuất hiện khi có Nhà nước (không có trong xã hội nguyên thủy) và khác với quy phạm kỹ thuật hay tập quán ở chỗ do Nhà nước ban hành và bảo đảm thực hiện để điều chỉnh quan hệ xã hội."
+  },
+  {
+    "id": 8,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Quy phạm pháp luật và quy phạm xã hội?",
+    "options": [
+      "Là hai khái niệm đồng nhất",
+      "Hoàn toàn giống nhau",
+      "Hoàn toàn khác nhau",
+      "Vừa có điểm giống nhau, vừa có điểm khác nhau"
+    ],
+    "answer": 3,
+    "explanation": "Quy phạm pháp luật là một loại quy phạm xã hội nên giống nhau ở chỗ đều là quy tắc xử sự chung điều chỉnh hành vi con người. Tuy nhiên, quy phạm pháp luật khác các quy phạm xã hội khác (đạo đức, tập quán, tôn giáo) ở tính quyền lực nhà nước và tính bắt buộc chung."
+  },
+  {
+    "id": 9,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Trong xã hội có giai cấp, quy phạm nào sau đây có vai trò quan trọng nhất đối với việc duy trì trật tự xã hội?",
+    "options": [
+      "Quy phạm tập quán",
+      "Quy phạm tôn giáo",
+      "Quy phạm pháp luật",
+      "Quy phạm đạo đức"
+    ],
+    "answer": 2,
+    "explanation": "Quy phạm pháp luật có tính bắt buộc chung trên toàn lãnh thổ và được bảo đảm thực hiện bằng sức mạnh cưỡng chế của Nhà nước nên giữ vai trò quan trọng nhất trong việc thiết lập và duy trì trật tự xã hội."
+  },
+  {
+    "id": 10,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Đặc điểm khác biệt nhất của quy phạm pháp luật so với các quy phạm xã hội khác là?",
+    "options": [
+      "Quy phạm pháp luật là quy tắc xử sự chung",
+      "Quy phạm pháp luật có tính hệ thống",
+      "Quy phạm pháp luật do các cơ quan Nhà nước có thẩm quyền ban hành và bảo đảm thực hiện",
+      "Nội dung của quy phạm pháp luật quy định quyền và nghĩa vụ pháp lý của các bên tham gia quan hệ xã hội mà nó điều chỉnh"
+    ],
+    "answer": 2,
+    "explanation": "Các quy phạm xã hội khác cũng là quy tắc xử sự chung, nhưng chỉ quy phạm pháp luật mới mang tính quyền lực nhà nước: do cơ quan nhà nước có thẩm quyền ban hành và bảo đảm thực hiện bằng biện pháp cưỡng chế nhà nước."
+  },
+  {
+    "id": 11,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Cấu trúc pháp lý của một quy phạm pháp luật thông thường gồm có các bộ phận?",
+    "options": [
+      "Giả định",
+      "Quy định",
+      "Chế tài",
+      "Bao gồm các đáp án"
+    ],
+    "answer": 3,
+    "explanation": "Cấu trúc pháp lý đầy đủ của một quy phạm pháp luật thông thường gồm 3 bộ phận hợp thành là giả định, quy định và chế tài."
+  },
+  {
+    "id": 12,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: ..... của quy phạm pháp luật chứa đựng mệnh lệnh của Nhà nước?",
+    "options": [
+      "Bộ phận giả định",
+      "Bộ phận quy định",
+      "Bộ phận chế tài",
+      "Bộ phận quy định và bộ phận chế tài"
+    ],
+    "answer": 1,
+    "explanation": "Bộ phận quy định là trung tâm của quy phạm pháp luật, trực tiếp chứa đựng mệnh lệnh của Nhà nước (nêu rõ chủ thể được làm gì, không được làm gì hoặc phải làm gì khi ở vào hoàn cảnh nêu ở giả định)."
+  },
+  {
+    "id": 13,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Những điều kiện, hoàn cảnh có thể xảy ra trong thực tế cuộc sống mà Nhà nước dự liệu và dùng pháp luật tác động, được ghi nhận tại bộ phận ..... của quy phạm pháp luật?",
+    "options": [
+      "Giả định",
+      "Giả thuyết",
+      "Quy định",
+      "Giả định và quy định"
+    ],
+    "answer": 0,
+    "explanation": "Bộ phận giả định xác định rõ chủ thể (ai?) và những điều kiện, hoàn cảnh, tình huống thực tế (khi nào? ở đâu? trong trường hợp nào?) chịu sự tác động của quy phạm pháp luật."
+  },
+  {
+    "id": 14,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Bộ phận nào sau đây không thể thiếu trong một quy phạm pháp luật?",
+    "options": [
+      "Bộ phận giả định và bộ phận chế tài",
+      "Bộ phận giả định",
+      "Bộ phận quy định",
+      "Bộ phận chế tài"
+    ],
+    "answer": 2,
+    "explanation": "Bản chất của quy phạm pháp luật là quy tắc xử sự, mà quy tắc xử sự nằm ở bộ phận quy định (dù có thể thể hiện trực tiếp hoặc ẩn trong điều luật). Do đó, bộ phận quy định không thể thiếu trong một quy phạm pháp luật."
+  },
+  {
+    "id": 15,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Trong một quy phạm pháp luật, bộ phận quan trọng nhất là?",
+    "options": [
+      "Bộ phận quy định và bộ phận chế tài",
+      "Bộ phận giả định",
+      "Bộ phận quy định",
+      "Bộ phận chế tài"
+    ],
+    "answer": 2,
+    "explanation": "Bộ phận quy định là bộ phận trung tâm và quan trọng nhất của quy phạm pháp luật vì nó chứa đựng trực tiếp ý chí, mệnh lệnh của Nhà nước và xác lập quyền, nghĩa vụ của các chủ thể."
+  },
+  {
+    "id": 16,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Bộ phận nào của quy phạm pháp luật nhằm bảo đảm cho pháp luật được thực hiện nghiêm chỉnh?",
+    "options": [
+      "Giả định",
+      "Quy định",
+      "Chế tài",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 2,
+    "explanation": "Bộ phận chế tài dự kiến các biện pháp tác động, cưỡng chế nhà nước áp dụng đối với chủ thể không thực hiện hoặc thực hiện không đúng phần quy định, nhằm bảo đảm pháp luật được chấp hành nghiêm chỉnh."
+  },
+  {
+    "id": 17,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Giới hạn Nhà nước đưa ra cho phép, cấm đoán, bắt buộc các chủ thể thực hiện hành vi hoặc tiến hành một công việc nhất định được ghi nhận tại bộ phận ..... của quy phạm pháp luật?",
+    "options": [
+      "Giả định",
+      "Chế định",
+      "Quy định",
+      "Chế tài"
+    ],
+    "answer": 2,
+    "explanation": "Bộ phận quy định nêu lên mô hình xử sự và giới hạn mà Nhà nước cho phép, cấm đoán hoặc bắt buộc chủ thể thực hiện khi rơi vào điều kiện của phần giả định."
+  },
+  {
+    "id": 18,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Giả định nêu lên nhiều điều kiện, hoàn cảnh và giữa chúng có mối liên hệ với nhau, gọi là?",
+    "options": [
+      "Giả định đơn giản",
+      "Giả định phức hợp",
+      "Giả định phức tạp",
+      "Giả thuyết phức tạp"
+    ],
+    "answer": 2,
+    "explanation": "Căn cứ vào số lượng hoàn cảnh, điều kiện, bộ phận giả định được chia thành giả định đơn giản (nêu một điều kiện, hoàn cảnh) và giả định phức tạp (nêu nhiều điều kiện, hoàn cảnh có mối liên hệ với nhau)."
+  },
+  {
+    "id": 19,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Những biện pháp cưỡng chế Nhà nước dự liệu áp dụng đối với chủ thể không thực hiện đúng pháp luật được ghi nhận tại bộ phận ..... của quy phạm pháp luật?",
+    "options": [
+      "Giả định",
+      "Quy định",
+      "Chế định",
+      "Chế tài"
+    ],
+    "answer": 3,
+    "explanation": "Bộ phận chế tài quy định các biện pháp cưỡng chế nhà nước (hình sự, hành chính, dân sự, kỷ luật) dự kiến áp dụng đối với chủ thể vi phạm phần quy định của quy phạm pháp luật."
+  },
+  {
+    "id": 20,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Một quy phạm pháp luật thông thường cấu trúc gồm có các bộ phận?",
+    "options": [
+      "Giả định, chế định, chế tài",
+      "Giả thuyết, quy định, chế tài",
+      "Giả định, chế tài",
+      "Giả định, quy định, chế tài"
+    ],
+    "answer": 3,
+    "explanation": "Một quy phạm pháp luật thông thường có cấu trúc gồm 3 bộ phận: giả định, quy định và chế tài."
+  },
+  {
+    "id": 21,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: ..... là tổng thể các quy phạm pháp luật có mối liên hệ nội tại thống nhất với nhau, được phân thành các chế định pháp luật, các ngành luật và được thể hiện trong các văn bản quy phạm pháp luật do Nhà nước ban hành?",
+    "options": [
+      "Quan hệ pháp luật",
+      "Hệ thống pháp luật",
+      "Quy phạm pháp luật",
+      "Ngành luật"
+    ],
+    "answer": 1,
+    "explanation": "Đây là định nghĩa đầy đủ về hệ thống pháp luật, bao hàm cả cấu trúc bên trong (quy phạm pháp luật, chế định pháp luật, ngành luật) và hình thức biểu hiện bên ngoài (hệ thống văn bản quy phạm pháp luật)."
+  },
+  {
+    "id": 22,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Cấu trúc của hệ thống pháp luật được thể hiện?",
+    "options": [
+      "Cấu trúc bên trong gồm: quy phạm pháp luật, chế định pháp luật và ngành luật",
+      "Cấu trúc bên trong và hình thức biểu hiện bên ngoài",
+      "Hệ thống các văn bản do cơ quan nhà nước có thẩm quyền ban hành",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Hệ thống pháp luật gồm hai mặt thống nhất là cấu trúc bên trong (quy phạm pháp luật, chế định pháp luật, ngành luật) và hình thức biểu hiện bên ngoài (hệ thống văn bản quy phạm pháp luật do cơ quan nhà nước có thẩm quyền ban hành)."
+  },
+  {
+    "id": 23,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Cấu trúc bên trong của hệ thống pháp luật được hợp thành từ những yếu tố nào?",
+    "options": [
+      "Quy phạm pháp luật",
+      "Chế định pháp luật",
+      "Ngành luật",
+      "Bao gồm cả a, b, c"
+    ],
+    "answer": 3,
+    "explanation": "Cấu trúc bên trong của hệ thống pháp luật gồm ba cấp độ cơ bản từ nhỏ đến lớn: quy phạm pháp luật, chế định pháp luật và ngành luật."
+  },
+  {
+    "id": 24,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Hình thức biểu hiện bên ngoài của hệ thống pháp luật là?",
+    "options": [
+      "Các quy phạm pháp luật",
+      "Các loại văn bản luật",
+      "Các văn bản quy phạm pháp luật",
+      "Các ngành luật"
+    ],
+    "answer": 2,
+    "explanation": "Hệ thống các văn bản quy phạm pháp luật (gồm văn bản luật và văn bản dưới luật) là hình thức biểu hiện bên ngoài của hệ thống pháp luật."
+  },
+  {
+    "id": 25,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: ..... là đơn vị nhỏ nhất cấu thành nên hệ thống pháp luật?",
+    "options": [
+      "Ngành luật",
+      "Văn bản pháp luật",
+      "Chế định pháp luật",
+      "Quy phạm pháp luật"
+    ],
+    "answer": 3,
+    "explanation": "Quy phạm pháp luật là tế bào, đơn vị nhỏ nhất cấu thành nên chế định pháp luật, ngành luật và toàn bộ hệ thống pháp luật."
+  },
+  {
+    "id": 26,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: ..... là một nhóm các quy phạm pháp luật có đặc điểm chung, cùng điều chỉnh một nhóm quan hệ xã hội có cùng tính chất?",
+    "options": [
+      "Ngành luật",
+      "Chế định pháp luật",
+      "Quan hệ pháp luật",
+      "Quy phạm pháp luật"
+    ],
+    "answer": 1,
+    "explanation": "Chế định pháp luật là tập hợp một nhóm quy phạm pháp luật có đặc điểm giống nhau nhằm điều chỉnh một nhóm quan hệ xã hội tương ứng có cùng tính chất trong một ngành luật."
+  },
+  {
+    "id": 27,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Chọn phương án đúng nhất điền vào chỗ trống: ..... là hệ thống các quy phạm pháp luật điều chỉnh các quan hệ cùng loại trong một lĩnh vực nhất định của đời sống xã hội?",
+    "options": [
+      "Hệ thống pháp luật",
+      "Quan hệ pháp luật",
+      "Pháp luật",
+      "Ngành luật"
+    ],
+    "answer": 3,
+    "explanation": "Ngành luật là tổng thể các quy phạm pháp luật có đặc tính chung để điều chỉnh các quan hệ xã hội cùng loại trong một lĩnh vực nhất định của đời sống xã hội bằng phương pháp điều chỉnh đặc thù."
+  },
+  {
+    "id": 28,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Văn bản quy phạm pháp luật là văn bản do?",
+    "options": [
+      "Quốc hội ban hành",
+      "Chủ tịch nước ban hành",
+      "Chính phủ ban hành",
+      "Cơ quan Nhà nước có thẩm quyền ban hành"
+    ],
+    "answer": 3,
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, văn bản quy phạm pháp luật không chỉ do một cơ quan duy nhất mà do các cơ quan nhà nước (và người) có thẩm quyền ban hành theo đúng trình tự, thủ tục luật định."
+  },
+  {
+    "id": 29,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Tính thứ bậc của các loại văn bản pháp luật được xác định theo thứ tự?",
+    "options": [
+      "Hiến pháp - Pháp lệnh - Các bộ luật, đạo luật - Các văn bản dưới luật",
+      "Hiến pháp - Các bộ luật, đạo luật - Các văn bản dưới luật",
+      "Các bộ luật, đạo luật - Hiến pháp - Pháp lệnh - Các văn bản dưới luật",
+      "Pháp lệnh - Hiến pháp - Các bộ luật, đạo luật - Các văn bản dưới luật"
+    ],
+    "answer": 1,
+    "explanation": "Hiến pháp là đạo luật cơ bản có hiệu lực pháp lý cao nhất, tiếp đến là các bộ luật, đạo luật (do Quốc hội ban hành), và cuối cùng là các văn bản dưới luật (bao gồm cả Pháp lệnh của Ủy ban Thường vụ Quốc hội)."
+  },
+  {
+    "id": 30,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Tiêu chuẩn xác định một hệ thống pháp luật hoàn thiện là?",
+    "options": [
+      "Tính toàn diện, tính đồng bộ",
+      "Tính phù hợp",
+      "Trình độ kỹ thuật pháp lý cao",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Một hệ thống pháp luật hoàn thiện được đánh giá dựa trên 4 tiêu chuẩn cơ bản: tính toàn diện, tính đồng bộ, tính phù hợp với thực tiễn kinh tế - xã hội và trình độ kỹ thuật pháp lý cao."
+  },
+  {
+    "id": 31,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Trình tự trình bày các bộ phận giả định, quy định, chế tài của quy phạm pháp luật là?",
+    "options": [
+      "Giả định - Quy định - Chế tài",
+      "Quy định - Chế tài - Giả định",
+      "Giả định - Chế tài - Quy định",
+      "Không nhất thiết phải như a, b, c"
+    ],
+    "answer": 3,
+    "explanation": "Trong thực tế lập pháp, trật tự sắp xếp các bộ phận của quy phạm pháp luật trong điều luật rất linh hoạt và không nhất thiết cố định theo một thứ tự duy nhất (thậm chí một điều luật có thể không thể hiện đủ cả ba bộ phận)."
+  },
+  {
+    "id": 32,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Các cơ quan được phép ban hành Nghị quyết?",
+    "options": [
+      "Quốc hội; Ủy ban Thường vụ Quốc hội",
+      "Chính phủ, Quốc hội",
+      "Quốc hội; Hội đồng nhân dân",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Quốc hội, Ủy ban Thường vụ Quốc hội, Chính phủ và Hội đồng nhân dân đều là các cơ quan hoạt động theo chế độ tập thể và đều có thẩm quyền ban hành Nghị quyết theo quy định của pháp luật."
+  },
+  {
+    "id": 33,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Chủ tịch nước được quyền ban hành?",
+    "options": [
+      "Lệnh, Quyết định",
+      "Lệnh; Nghị quyết",
+      "Nghị quyết; Nghị định",
+      "Quyết định; Chỉ thị; Thông tư"
+    ],
+    "answer": 0,
+    "explanation": "Theo Hiến pháp và Luật Ban hành văn bản quy phạm pháp luật, Chủ tịch nước có thẩm quyền ban hành hai loại văn bản quy phạm pháp luật là Lệnh và Quyết định."
+  },
+  {
+    "id": 34,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Bộ trưởng có quyền ban hành?",
+    "options": [
+      "Quyết định; Nghị quyết; Chỉ thị",
+      "Quyết định; Chỉ thị; Lệnh",
+      "Quyết định; Chỉ thị; Thông tư",
+      "Thông tư"
+    ],
+    "answer": 3,
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, văn bản quy phạm pháp luật do Bộ trưởng, Thủ trưởng cơ quan ngang bộ ban hành là Thông tư."
+  },
+  {
+    "id": 35,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Văn bản quy phạm pháp luật do Hội đồng nhân dân ban hành?",
+    "options": [
+      "Quyết định; Nghị quyết",
+      "Quyết định; Chỉ thị",
+      "Nghị quyết",
+      "Quyết định; Thông tư"
+    ],
+    "answer": 2,
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, Hội đồng nhân dân các cấp chỉ ban hành một hình thức văn bản quy phạm pháp luật là Nghị quyết (còn Ủy ban nhân dân ban hành Quyết định)."
+  },
+  {
+    "id": 36,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Viện trưởng Viện Kiểm sát nhân dân tối cao không có quyền ban hành?",
+    "options": [
+      "Nghị quyết",
+      "Quyết định; Chỉ thị; Thông tư",
+      "Thông tư",
+      "Nghị quyết; Thông tư"
+    ],
+    "answer": 0,
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, Viện trưởng Viện kiểm sát nhân dân tối cao có thẩm quyền ban hành Thông tư (nên các phương án chứa Thông tư đều sai), và không có quyền ban hành Nghị quyết."
+  },
+  {
+    "id": 37,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Thủ tướng Chính phủ không có quyền ban hành?",
+    "options": [
+      "Nghị quyết; Quyết định; Chỉ thị",
+      "Quyết định",
+      "Quyết định; Chỉ thị",
+      "Cả a, b, c đều sai"
+    ],
+    "answer": 3,
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật và Luật Tổ chức Chính phủ, Thủ tướng Chính phủ có quyền ban hành Quyết định (văn bản QPPL) và Chỉ thị cá biệt. Vì cả ba phương án A, B, C đều chứa loại văn bản 'Quyết định' thuộc thẩm quyền của Thủ tướng nên cả a, b, c đều sai."
+  },
+  {
+    "id": 38,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Theo quy định pháp luật, văn bản quy phạm pháp luật chỉ có hiệu lực thi hành khi?",
+    "options": [
+      "Văn bản quy phạm pháp luật đã được đăng công báo, trừ một số trường hợp đặc biệt được pháp luật quy định",
+      "Sau khi văn bản quy phạm pháp luật được công bố",
+      "Sau khi văn bản quy phạm pháp luật được ban hành",
+      "Sau khi văn bản quy phạm pháp luật được thông qua"
+    ],
+    "answer": 0,
+    "explanation": "Theo quy định của Luật Ban hành văn bản quy phạm pháp luật, văn bản quy phạm pháp luật phải được đăng Công báo (để bảo đảm tính công khai, minh bạch) thì mới có hiệu lực thi hành, trừ các trường hợp đặc biệt theo luật định (như văn bản thuộc bí mật nhà nước hoặc thủ tục rút gọn)."
+  },
+  {
+    "id": 39,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Thời điểm có hiệu lực của văn bản quy phạm pháp luật?",
+    "options": [
+      "Được quy định trong văn bản quy phạm pháp luật",
+      "Được quy định trong văn bản quy phạm pháp luật nhưng không sớm hơn bốn mươi lăm ngày, kể từ ngày công bố hoặc ký ban hành",
+      "Kể từ ngày công bố văn bản quy phạm pháp luật",
+      "Kể từ ngày ký ban hành văn bản quy phạm pháp luật"
+    ],
+    "answer": 1,
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, thời điểm có hiệu lực của văn bản quy phạm pháp luật của cơ quan nhà nước ở trung ương được quy định trong văn bản nhưng không sớm hơn 45 ngày kể từ ngày thông qua/công bố hoặc ký ban hành (trừ trường hợp ban hành theo trình tự, thủ tục rút gọn)."
+  },
+  {
+    "id": 40,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Trường hợp Chính phủ ban hành một Nghị định mới thay thế cho một Nghị định đã được ban hành trước đó thì Nghị định đã ban hành trước đây sẽ?",
+    "options": [
+      "Phát sinh hiệu lực",
+      "Tiếp tục có hiệu lực",
+      "Chấm dứt hiệu lực",
+      "Ngưng hiệu lực"
+    ],
+    "answer": 2,
+    "explanation": "Theo Luật Ban hành văn bản quy phạm pháp luật, văn bản quy phạm pháp luật hết hiệu lực toàn bộ hoặc một phần khi bị sửa đổi, bổ sung hoặc thay thế bằng văn bản quy phạm pháp luật mới của chính cơ quan nhà nước đã ban hành văn bản đó."
+  },
+  {
+    "id": 41,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Khẳng định nào sau đây là đúng?",
+    "options": [
+      "Hiệu lực hồi tố của văn bản quy phạm pháp luật được Nhà nước thừa nhận và áp dụng phổ biến",
+      "Hiệu lực hồi tố của văn bản quy phạm pháp luật cho phép quy định trách nhiệm pháp lý mới đối với hành vi mà vào thời điểm thực hiện hành vi đó pháp luật không quy định trách nhiệm pháp lý",
+      "Trong mọi trường hợp đều không áp dụng hiệu lực hồi tố của văn bản quy phạm pháp luật",
+      "Trong những trường hợp thật cần thiết, phù hợp với nguyên tắc nhân đạo XHCN, Nhà nước cho phép sử dụng hiệu lực hồi tố trong một số quy phạm cụ thể"
+    ],
+    "answer": 3,
+    "explanation": "Về nguyên tắc pháp luật không áp dụng hồi tố, nhưng trong trường hợp thật cần thiết để bảo đảm lợi ích chung hoặc theo nguyên tắc nhân đạo (có lợi cho người phạm tội, giảm nhẹ hoặc miễn trách nhiệm pháp lý), Nhà nước cho phép quy định hiệu lực trở về trước; tuyệt đối không hồi tố để đặt ra trách nhiệm pháp lý mới hoặc nặng hơn."
+  },
+  {
+    "id": 42,
+    "topic": "Chương III: Quy phạm pháp luật và hệ thống pháp luật",
+    "question": "Một hệ thống pháp luật hoàn thiện được xác định dựa trên các tiêu chí nào?",
+    "options": [
+      "Tính thống nhất, tính toàn diện, tính phù hợp",
+      "Tính toàn diện, tính đồng bộ, tính phù hợp, trình độ kỹ thuật pháp lý cao",
+      "Tính đầy đủ, tính hợp lý, tính thống nhất, trình độ kỹ thuật pháp lý cao",
+      "Cả a, c đều đúng"
+    ],
+    "answer": 1,
+    "explanation": "Trong lý luận chung về Nhà nước và pháp luật, 4 tiêu chí chuẩn để đánh giá mức độ hoàn thiện của một hệ thống pháp luật là: tính toàn diện, tính đồng bộ, tính phù hợp và trình độ kỹ thuật pháp lý cao."
+  }
+]

@@ -1,0 +1,509 @@
+[
+  {
+    "id": 1,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Theo quan điểm của chủ nghĩa Mác-Lênin thì nguyên nhân pháp luật ra đời là?",
+    "options": [
+      "Do có sự chia rẽ trong xã hội",
+      "Do có sự phân hóa giai cấp và đấu tranh giai cấp trong xã hội",
+      "Do thượng đế tạo ra",
+      "Do các thành viên trong xã hội ban hành"
+    ],
+    "answer": 1,
+    "explanation": "Theo chủ nghĩa Mác-Lênin, nguyên nhân ra đời của pháp luật cũng chính là nguyên nhân ra đời của Nhà nước: sự xuất hiện chế độ tư hữu dẫn đến phân hóa giai cấp và đấu tranh giai cấp không thể điều hòa trong xã hội."
+  },
+  {
+    "id": 2,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Pháp luật chưa tồn tại trong xã hội nào?",
+    "options": [
+      "Xã hội Phong kiến",
+      "Xã hội Cộng sản nguyên thủy",
+      "Xã hội Tư bản chủ nghĩa",
+      "Xã hội Chiếm hữu nô lệ"
+    ],
+    "answer": 1,
+    "explanation": "Xã hội Cộng sản nguyên thủy chưa có tư hữu, giai cấp và Nhà nước nên chưa tồn tại pháp luật. Pháp luật chỉ bắt đầu xuất hiện từ xã hội Chiếm hữu nô lệ (với kiểu pháp luật chủ nô)."
+  },
+  {
+    "id": 3,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Mối quan hệ giữa cộng đồng trong xã hội nguyên thủy được điều chỉnh bởi?",
+    "options": [
+      "Tập quán",
+      "Tín điều tôn giáo",
+      "Pháp luật",
+      "Quy phạm xã hội"
+    ],
+    "answer": 3,
+    "explanation": "Trong xã hội cộng sản nguyên thủy chưa có pháp luật, các mối quan hệ cộng đồng được điều chỉnh bởi hệ thống các quy phạm xã hội nói chung, bao gồm đạo đức, tập quán và tín điều tôn giáo."
+  },
+  {
+    "id": 4,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Nhận định nào sau đây đúng khi nghiên cứu về sự ra đời của pháp luật?",
+    "options": [
+      "Pháp luật là những quy tắc xã hội được lưu truyền qua nhiều thế hệ",
+      "Nhà nước đã nâng tập quán từng tồn tại trở thành pháp luật",
+      "Giai cấp thống trị đã chọn lọc những quy phạm xã hội còn phù hợp và ban hành các quy định mới để trở thành pháp luật",
+      "Pháp luật ra đời là kết quả của cuộc tranh giành giữa các giai cấp"
+    ],
+    "answer": 2,
+    "explanation": "Pháp luật hình thành bằng hai con đường chủ yếu: Nhà nước (đại diện cho giai cấp thống trị) chọn lọc, thừa nhận những quy phạm xã hội còn phù hợp nâng lên thành pháp luật và đặt ra các quy định pháp luật mới để điều chỉnh các quan hệ xã hội mới phát sinh."
+  },
+  {
+    "id": 5,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Pháp luật là sản phẩm của?",
+    "options": [
+      "Tôn giáo",
+      "Đảng phái chính trị",
+      "Đạo đức",
+      "Nhà nước"
+    ],
+    "answer": 3,
+    "explanation": "Pháp luật là hệ thống các quy tắc xử sự chung do Nhà nước ban hành hoặc thừa nhận và bảo đảm thực hiện, do đó pháp luật là sản phẩm gắn liền với sự ra đời và tồn tại của Nhà nước."
+  },
+  {
+    "id": 6,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Nhận định nào sau đây đúng khi bàn về sự ra đời của pháp luật?",
+    "options": [
+      "Pháp luật ra đời do nhu cầu khách quan của xã hội mà không cần đến vai trò của Nhà nước",
+      "Pháp luật là sản phẩm của xã hội có giai cấp và đấu tranh giai cấp",
+      "Ý chí chủ quan của Nhà nước được nâng thành pháp luật",
+      "Pháp luật là sự thỏa hiệp về ý chí của mọi người trong xã hội"
+    ],
+    "answer": 1,
+    "explanation": "Pháp luật không tồn tại tách rời Nhà nước và cũng không phải ý chí chủ quan tùy tiện hay sự thỏa hiệp của mọi người; nó là sản phẩm tất yếu của xã hội có giai cấp và đấu tranh giai cấp."
+  },
+  {
+    "id": 7,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Pháp luật là phương tiện để khẳng định vai trò của giai cấp thống trị đối với toàn xã hội, đây là nội dung thể hiện?",
+    "options": [
+      "Thuộc tính của pháp luật",
+      "Bản chất giai cấp của pháp luật",
+      "Bản chất của pháp luật",
+      "Bản chất xã hội của pháp luật"
+    ],
+    "answer": 1,
+    "explanation": "Bản chất giai cấp của pháp luật thể hiện ở chỗ pháp luật phản ánh ý chí của giai cấp thống trị, bảo vệ lợi ích và củng cố địa vị thống trị của giai cấp đó đối với toàn xã hội."
+  },
+  {
+    "id": 8,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Nhận định nào sau đây đúng khi bàn về bản chất của pháp luật?",
+    "options": [
+      "Pháp luật mang bản chất giai cấp và bản chất xã hội",
+      "Pháp luật luôn chỉ phản ánh ý chí của giai cấp thống trị",
+      "Trong mọi chế độ xã hội, pháp luật là công cụ bảo vệ lợi ích của nhân dân",
+      "Bản chất giai cấp của pháp luật quan trọng hơn bản chất xã hội"
+    ],
+    "answer": 0,
+    "explanation": "Cũng như Nhà nước, bản chất của pháp luật luôn có sự thống nhất biện chứng giữa hai thuộc tính cơ bản là bản chất giai cấp và bản chất xã hội."
+  },
+  {
+    "id": 9,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Nhận định nào sau đây sai khi bàn về bản chất của pháp luật?",
+    "options": [
+      "Pháp luật mang bản chất giai cấp và bản chất xã hội",
+      "Pháp luật phản ánh ý chí của giai cấp thống trị, bảo vệ lợi ích của Nhà nước",
+      "Trong mọi chế độ xã hội, pháp luật là công cụ bảo vệ lợi ích của nhân dân",
+      "Tùy vào mỗi kiểu pháp luật khác nhau, bản chất giai cấp hay bản chất xã hội sẽ thể hiện rõ nét hơn"
+    ],
+    "answer": 2,
+    "explanation": "Trong các chế độ bóc lột (chủ nô, phong kiến, tư sản), pháp luật trước hết là công cụ bảo vệ lợi ích của thiểu số giai cấp thống trị; chỉ trong chế độ xã hội chủ nghĩa, pháp luật mới thực sự bảo vệ lợi ích của đông đảo nhân dân lao động."
+  },
+  {
+    "id": 10,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Nhà nước ban hành pháp luật để điều chỉnh các quan hệ xã hội?",
+    "options": [
+      "Chủ yếu, quan trọng",
+      "Điển hình, quan trọng",
+      "Phổ biến, điển hình",
+      "Tất cả các quan hệ xã hội"
+    ],
+    "answer": 2,
+    "explanation": "Pháp luật không điều chỉnh tất cả các quan hệ xã hội (như tình bạn, tình yêu thuần túy) mà chỉ tác động điều chỉnh những quan hệ xã hội phổ biến, điển hình, lặp đi lặp lại trong đời sống xã hội."
+  },
+  {
+    "id": 11,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Tính quy phạm của pháp luật thể hiện giới hạn cần thiết để các chủ thể pháp luật tự do xử sự trong khuôn khổ Nhà nước quy định, giới hạn đó xác định ở các khía cạnh sau?",
+    "options": [
+      "Cho phép thực hiện",
+      "Cấm đoán thực hiện",
+      "Bắt buộc thực hiện",
+      "Bao gồm các đáp án"
+    ],
+    "answer": 3,
+    "explanation": "Tính quy phạm của pháp luật xác định khuôn mẫu xử sự chung cho các chủ thể thông qua cả ba phương thức điều chỉnh: cho phép thực hiện, cấm đoán thực hiện và bắt buộc thực hiện."
+  },
+  {
+    "id": 12,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Nội dung nào sau đây phù hợp với tính quy phạm và phổ biến của pháp luật?",
+    "options": [
+      "Phạm vi tác động của quy phạm xã hội rộng hơn so với pháp luật",
+      "Ai cũng cần phải thực hiện theo các tín điều tôn giáo được ban hành",
+      "Cơ quan có quyền ban hành pháp luật thì cũng có quyền không thực hiện pháp luật",
+      "Phạm vi tác động của pháp luật rộng lớn cả về không gian, thời gian và đối tượng áp dụng"
+    ],
+    "answer": 3,
+    "explanation": "Tính quy phạm phổ biến của pháp luật thể hiện ở việc pháp luật là khuôn mẫu xử sự chung, có phạm vi tác động rộng lớn về không gian, thời gian và áp dụng bắt buộc đối với mọi chủ thể (kể cả cơ quan Nhà nước)."
+  },
+  {
+    "id": 13,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Ưu thế vượt trội của pháp luật so với các quy phạm xã hội khác là?",
+    "options": [
+      "Tính cưỡng chế",
+      "Tính rộng rãi",
+      "Tính xã hội",
+      "Tồn tại trong thời gian dài"
+    ],
+    "answer": 0,
+    "explanation": "Khác với đạo đức, tập quán hay tín điều tôn giáo chủ yếu dựa vào tự giác và dư luận xã hội, pháp luật có ưu thế vượt trội là tính quyền lực bắt buộc chung và được bảo đảm thực hiện bằng biện pháp cưỡng chế của Nhà nước."
+  },
+  {
+    "id": 14,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Pháp luật ghi nhận các quan hệ xã hội chủ yếu và xác định quyền, nghĩa vụ pháp lý của các chủ thể trong quan hệ đó, thể hiện?",
+    "options": [
+      "Chức năng điều chỉnh các quan hệ xã hội của pháp luật",
+      "Chức năng của pháp luật",
+      "Chức năng giáo dục của pháp luật",
+      "Nhiệm vụ của pháp luật"
+    ],
+    "answer": 0,
+    "explanation": "Pháp luật có ba chức năng cơ bản: điều chỉnh, bảo vệ và giáo dục. Việc ghi nhận các quan hệ xã hội chủ yếu và quy định quyền, nghĩa vụ pháp lý của các bên tham gia chính là chức năng điều chỉnh các quan hệ xã hội của pháp luật."
+  },
+  {
+    "id": 15,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Nhận định nào sau đây sai khi đề cập đến chức năng của pháp luật?",
+    "options": [
+      "Pháp luật bảo vệ tất cả các quan hệ xã hội",
+      "Pháp luật tác động đến các quan hệ xã hội chủ yếu, tạo hành lang pháp lý an toàn cho quan hệ xã hội đó tồn tại, phát triển",
+      "Chức năng giáo dục của pháp luật thể hiện tính răn đe đối với hành vi vi phạm pháp luật và phòng ngừa chung cho toàn xã hội",
+      "Không đáp án nào sai"
+    ],
+    "answer": 0,
+    "explanation": "Pháp luật không bảo vệ tất cả các quan hệ xã hội mà chỉ bảo vệ những quan hệ xã hội tích cực, hợp pháp nằm trong phạm vi điều chỉnh của pháp luật và phù hợp với lợi ích của Nhà nước, xã hội."
+  },
+  {
+    "id": 16,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Người lao động đình công theo quy định pháp luật đòi tăng lương, giảm giờ làm, thể hiện vai trò nào sau đây của pháp luật?",
+    "options": [
+      "Pháp luật làm ổn định những quan hệ mới",
+      "Pháp luật là phương tiện để Nhà nước quản lý mọi mặt đời sống xã hội",
+      "Pháp luật là phương tiện để bảo vệ các quyền, lợi ích hợp pháp của công dân",
+      "Pháp luật là cơ sở để tạo lập mối quan hệ đối ngoại"
+    ],
+    "answer": 2,
+    "explanation": "Đình công hợp pháp theo quy định của Bộ luật Lao động là biện pháp pháp lý giúp người lao động bảo vệ quyền và lợi ích chính đáng của mình, qua đó thể hiện vai trò bảo vệ quyền, lợi ích hợp pháp của công dân."
+  },
+  {
+    "id": 17,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Đề cập về mối quan hệ giữa pháp luật và Nhà nước, khẳng định nào sau đây là sai?",
+    "options": [
+      "Pháp luật và Nhà nước đều là hai yếu tố thuộc kiến trúc thượng tầng",
+      "Nhà nước và pháp luật có mối quan hệ tác động qua lại lẫn nhau",
+      "Nhà nước đứng trên pháp luật vì Nhà nước ban hành ra pháp luật",
+      "Pháp luật là phương tiện để tổ chức và thực hiện quyền lực Nhà nước"
+    ],
+    "answer": 2,
+    "explanation": "Tuy Nhà nước ban hành pháp luật nhưng trong Nhà nước pháp quyền, Nhà nước và mọi cơ quan Nhà nước đều phải tổ chức, hoạt động trong khuôn khổ Hiến pháp và pháp luật (Điều 8 Hiến pháp 2013), không được đứng trên pháp luật."
+  },
+  {
+    "id": 18,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Đề cập về mối quan hệ giữa pháp luật và Nhà nước, khẳng định nào sau đây là sai?",
+    "options": [
+      "Pháp luật và Nhà nước có chung điều kiện ra đời, tồn tại, thay đổi và tiêu vong",
+      "Nhà nước và pháp luật có mối quan hệ tác động qua lại lẫn nhau theo hướng tích cực hoặc tiêu cực",
+      "Pháp luật đứng trên Nhà nước vì nó là cơ sở pháp lý thừa nhận sự tồn tại của Nhà nước",
+      "Tương ứng với mỗi kiểu Nhà nước thì có một kiểu pháp luật"
+    ],
+    "answer": 2,
+    "explanation": "Pháp luật và Nhà nước có mối quan hệ biện chứng, tác động qua lại lẫn nhau; pháp luật do Nhà nước ban hành và bảo đảm thực hiện chứ không tồn tại trước hay đứng trên Nhà nước để thừa nhận sự ra đời của Nhà nước."
+  },
+  {
+    "id": 19,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Pháp luật là công cụ bảo vệ lợi ích của?",
+    "options": [
+      "Tổ chức tôn giáo",
+      "Giai cấp thống trị",
+      "Nhà nước và xã hội",
+      "Nhân dân"
+    ],
+    "answer": 1,
+    "explanation": "Về bản chất giai cấp, trong mọi xã hội có giai cấp, pháp luật thể hiện ý chí của giai cấp thống trị và trước hết là công cụ bảo vệ lợi ích của giai cấp thống trị."
+  },
+  {
+    "id": 20,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Đề cập về mối quan hệ giữa pháp luật và kinh tế, khẳng định nào sau đây là sai?",
+    "options": [
+      "Đó là mối quan hệ giữa cơ sở thượng tầng và hạ tầng kiến trúc",
+      "Pháp luật tác động đến kinh tế theo hướng tích cực hoặc tiêu cực",
+      "Kinh tế giữ vai trò quyết định đối với pháp luật",
+      "Pháp luật có tính độc lập tương đối và tác động mạnh mẽ đến kinh tế"
+    ],
+    "answer": 0,
+    "explanation": "Mối quan hệ giữa pháp luật và kinh tế là mối quan hệ giữa kiến trúc thượng tầng (pháp luật) và cơ sở hạ tầng (kinh tế), không phải “cơ sở thượng tầng và hạ tầng kiến trúc”."
+  },
+  {
+    "id": 21,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Pháp luật công khai quy định về chế độ bóc lột nô lệ, thể hiện sự bất bình đẳng giữa chủ nô và nô lệ, đây là đặc điểm của kiểu pháp luật nào?",
+    "options": [
+      "Pháp luật chủ nô",
+      "Pháp luật phong kiến",
+      "Pháp luật tư sản",
+      "Bao gồm các đáp án"
+    ],
+    "answer": 0,
+    "explanation": "Pháp luật chủ nô bảo vệ quyền tư hữu tuyệt đối của chủ nô đối với tư liệu sản xuất và nô lệ, công khai quy định tình trạng bất bình đẳng và coi nô lệ như tài sản của chủ nô."
+  },
+  {
+    "id": 22,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Pháp luật quy định và bảo đảm thực hiện trên thực tế quyền tự do dân chủ của nhân dân; hạn chế sự bóc lột, bảo vệ quyền lợi của nhân dân. Đây là đặc điểm của kiểu pháp luật nào?",
+    "options": [
+      "Pháp luật chủ nô",
+      "Pháp luật phong kiến",
+      "Pháp luật tư sản",
+      "Các đáp án đều sai"
+    ],
+    "answer": 3,
+    "explanation": "Các đặc điểm nêu trên là bản chất đặc trưng của kiểu pháp luật xã hội chủ nghĩa, không thuộc kiểu pháp luật chủ nô, phong kiến hay tư sản nên các đáp án đầu đều sai."
+  },
+  {
+    "id": 23,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Pháp luật quy định đẳng cấp trong xã hội và đặc quyền, đặc lợi của địa chủ, phong kiến. Đây là đặc trưng của kiểu pháp luật nào?",
+    "options": [
+      "Pháp luật chủ nô",
+      "Pháp luật phong kiến",
+      "Pháp luật tư sản",
+      "Pháp luật XHCN"
+    ],
+    "answer": 1,
+    "explanation": "Pháp luật phong kiến mang đậm tính đẳng cấp (vua, quý tộc, địa chủ, nông dân...), công khai bảo vệ chế độ sở hữu ruộng đất và các đặc quyền, đặc lợi của giai cấp địa chủ phong kiến."
+  },
+  {
+    "id": 24,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Chọn phương án đúng điền vào chỗ trống: ... là cách thức mà giai cấp thống trị sử dụng để nâng ý chí của giai cấp mình lên thành pháp luật?",
+    "options": [
+      "Kiểu pháp luật",
+      "Hình thức pháp luật",
+      "Hình thức Nhà nước",
+      "Hình thức văn bản"
+    ],
+    "answer": 1,
+    "explanation": "Hình thức pháp luật (hình thức bên ngoài hay nguồn của pháp luật) là cách thức mà giai cấp thống trị sử dụng để thể hiện và nâng ý chí của mình lên thành các quy tắc pháp luật mang tính bắt buộc chung."
+  },
+  {
+    "id": 25,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Kiểu pháp luật và hình thức pháp luật là hai khái niệm?",
+    "options": [
+      "Giống nhau",
+      "Khác nhau",
+      "Đối lập nhau",
+      "Tương tự nhau"
+    ],
+    "answer": 1,
+    "explanation": "Kiểu pháp luật và hình thức pháp luật là hai khái niệm khác nhau: kiểu pháp luật phản ánh bản chất giai cấp và cơ sở kinh tế - xã hội của pháp luật trong một hình thái kinh tế - xã hội, còn hình thức pháp luật là phương thức tồn tại và biểu hiện ra bên ngoài của pháp luật."
+  },
+  {
+    "id": 26,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Hiện nay Việt Nam áp dụng hình thức pháp luật nào?",
+    "options": [
+      "Tập quán pháp",
+      "Văn bản luật",
+      "Văn bản quy phạm pháp luật",
+      "Án lệ pháp"
+    ],
+    "answer": 2,
+    "explanation": "Ở Việt Nam hiện nay, văn bản quy phạm pháp luật (gồm văn bản luật và văn bản dưới luật do cơ quan có thẩm quyền ban hành) là hình thức pháp luật chủ yếu và giữ vai trò trung tâm trong hệ thống pháp luật."
+  },
+  {
+    "id": 27,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Việc phân định kiểu pháp luật là dựa trên cơ sở?",
+    "options": [
+      "Hình thái kinh tế - xã hội và bản chất Nhà nước",
+      "Hình thái kinh tế - xã hội",
+      "Kiểu Nhà nước",
+      "Hình thức Nhà nước"
+    ],
+    "answer": 2,
+    "explanation": "Pháp luật luôn gắn liền với Nhà nước nên việc phân định kiểu pháp luật tương ứng trực tiếp với kiểu Nhà nước: có 4 kiểu Nhà nước (chủ nô, phong kiến, tư sản, xã hội chủ nghĩa) tương ứng với 4 kiểu pháp luật."
+  },
+  {
+    "id": 28,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Kiểu pháp luật ... thể hiện rõ sự bất bình đẳng giữa hai giai cấp đối kháng trong xã hội, công khai thừa nhận nô lệ không phải là công dân, họ là tài sản của ...?",
+    "options": [
+      "Phong kiến - giai cấp địa chủ",
+      "Tư sản - giai cấp thống trị",
+      "Chủ nô - giai cấp phong kiến",
+      "Chủ nô - giai cấp chủ nô"
+    ],
+    "answer": 3,
+    "explanation": "Kiểu pháp luật chủ nô công khai hợp pháp hóa sự bất bình đẳng giữa hai giai cấp đối kháng là chủ nô và nô lệ, coi nô lệ chỉ là “công cụ biết nói” thuộc quyền sở hữu của giai cấp chủ nô."
+  },
+  {
+    "id": 29,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Trong lịch sử xã hội đã tồn tại các hình thức pháp luật sau?",
+    "options": [
+      "Tập quán pháp",
+      "Án lệ pháp",
+      "Tiền lệ pháp",
+      "Các đáp án đều sai"
+    ],
+    "answer": 3,
+    "explanation": "Trong lịch sử đã tồn tại ba hình thức pháp luật cơ bản là tập quán pháp, tiền lệ pháp (còn gọi là án lệ pháp) và văn bản quy phạm pháp luật. Mỗi phương án riêng lẻ trên đều không đầy đủ (thiếu văn bản quy phạm pháp luật và lặp lại tiền lệ pháp/án lệ pháp) nên chọn các đáp án đều sai."
+  },
+  {
+    "id": 30,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Trong lịch sử xã hội đã tồn tại các hình thức pháp luật sau?",
+    "options": [
+      "Tập quán pháp",
+      "Văn bản quy phạm pháp luật",
+      "Tiền lệ pháp",
+      "Bao gồm các đáp án"
+    ],
+    "answer": 3,
+    "explanation": "Lịch sử Nhà nước và pháp luật ghi nhận ba hình thức pháp luật cơ bản là: tập quán pháp, tiền lệ pháp (án lệ) và văn bản quy phạm pháp luật."
+  },
+  {
+    "id": 31,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Hình thức Nhà nước thừa nhận một số tập quán lưu truyền trong xã hội và quy định thành cách xử sự chung là hình thức pháp luật nào sau đây?",
+    "options": [
+      "Tập quán pháp",
+      "Văn bản quy phạm pháp luật",
+      "Tiền lệ pháp",
+      "Tiền lệ pháp và tập quán pháp"
+    ],
+    "answer": 0,
+    "explanation": "Tập quán pháp là hình thức Nhà nước thừa nhận một số tập quán đã lưu truyền trong xã hội, phù hợp với lợi ích giai cấp thống trị và nâng lên thành quy tắc xử sự chung được Nhà nước bảo đảm thực hiện."
+  },
+  {
+    "id": 32,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Nhận định nào sau đây là sai khi đề cập về tập quán pháp?",
+    "options": [
+      "Tập quán pháp là hình thức Nhà nước thừa nhận một số tập quán lưu truyền trong xã hội và quy định thành cách xử sự chung, được Nhà nước bảo đảm thực hiện",
+      "Hình thức pháp luật xuất hiện sớm nhất là tập quán pháp",
+      "Tất cả các tập quán đều trở thành pháp luật",
+      "Hiện nay hình thức tập quán pháp được sử dụng hạn chế tại một số nước"
+    ],
+    "answer": 2,
+    "explanation": "Không phải mọi tập quán đều trở thành pháp luật; Nhà nước chỉ chọn lọc và thừa nhận những tập quán phù hợp với lợi ích của giai cấp cầm quyền và chuẩn mực xã hội tiến bộ."
+  },
+  {
+    "id": 33,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Nhận định nào sau đây là sai?",
+    "options": [
+      "Tập quán pháp là hình thức Nhà nước thừa nhận một số tập quán lưu truyền trong xã hội và quy định thành cách xử sự chung, được Nhà nước bảo đảm thực hiện",
+      "Hình thức tập quán pháp được sử dụng nhiều trong Nhà nước xã hội chủ nghĩa",
+      "Văn bản quy phạm pháp luật là hình thức pháp luật tiến bộ nhất",
+      "Hình thức tiền lệ pháp còn gọi là án lệ pháp"
+    ],
+    "answer": 1,
+    "explanation": "Trong Nhà nước xã hội chủ nghĩa, văn bản quy phạm pháp luật mới là hình thức pháp luật chủ yếu; tập quán pháp chủ yếu được sử dụng phổ biến trong các Nhà nước chủ nô và phong kiến."
+  },
+  {
+    "id": 34,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Việc Nhà nước thừa nhận một số quyết định của cơ quan hành chính và cơ quan xét xử trước đây làm mẫu để giải quyết các vụ việc tương tự xảy ra về sau gọi là hình thức pháp luật nào?",
+    "options": [
+      "Luật lệ pháp",
+      "Tiền lệ pháp",
+      "Văn bản quy phạm pháp luật",
+      "Tương tự pháp"
+    ],
+    "answer": 1,
+    "explanation": "Tiền lệ pháp (án lệ) là hình thức Nhà nước thừa nhận các bản án, quyết định giải quyết vụ việc cụ thể của cơ quan hành chính hoặc cơ quan xét xử làm khuôn mẫu để áp dụng cho các vụ việc tương tự về sau."
+  },
+  {
+    "id": 35,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Khẳng định nào sau đây sai khi đề cập về hình thức tiền lệ pháp?",
+    "options": [
+      "Tiền lệ pháp là hình thức Nhà nước thừa nhận một số quyết định của cơ quan hành chính và cơ quan xét xử trước đây làm mẫu để giải quyết các vụ việc tương tự xảy ra về sau",
+      "Hiện nay hình thức tiền lệ pháp được áp dụng phổ biến ở một số nước như Anh, Mỹ, Việt Nam",
+      "Hạn chế của hình thức tiền lệ pháp là dễ tạo ra sự tùy tiện khi xử lý vi phạm",
+      "Việc áp dụng án lệ pháp phải tuân theo trình tự, thủ tục chặt chẽ"
+    ],
+    "answer": 1,
+    "explanation": "Tiền lệ pháp được áp dụng phổ biến ở các quốc gia theo truyền thống thông luật (Common Law) như Anh, Mỹ, Úc; còn tại Việt Nam, văn bản quy phạm pháp luật là hình thức chủ yếu (án lệ chỉ đóng vai trò nguồn bổ trợ)."
+  },
+  {
+    "id": 36,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Hình thức pháp luật này ngày càng được sử dụng rộng rãi ở các quốc gia vì nó khắc phục được những hạn chế của các hình thức pháp luật khác và có tính rõ ràng, cụ thể, được ban hành theo trình tự, thủ tục nhất định, đó là?",
+    "options": [
+      "Tiền lệ pháp",
+      "Văn bản quy phạm pháp luật",
+      "Văn bản luật",
+      "Tập quán pháp"
+    ],
+    "answer": 1,
+    "explanation": "Văn bản quy phạm pháp luật là hình thức pháp luật tiến bộ nhất hiện nay vì có tính rõ ràng, chính xác, thống nhất cao, được ban hành theo trình tự, thủ tục luật định và dễ phổ biến, áp dụng rộng rãi."
+  },
+  {
+    "id": 37,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Đáp án nào sau đây không thuộc kiểu pháp luật chủ nô?",
+    "options": [
+      "Bộ luật Hammurabi",
+      "Quốc triều hình luật",
+      "Bộ luật Manu",
+      "Luật Đôracông"
+    ],
+    "answer": 1,
+    "explanation": "Quốc triều hình luật (Luật Hồng Đức) là bộ luật tiêu biểu của Nhà nước phong kiến Việt Nam thời nhà Lê sơ, thuộc kiểu pháp luật phong kiến; còn Hammurabi (Babylon), Manu (Ấn Độ) và Dracon (Hy Lạp) đều thuộc kiểu pháp luật chủ nô."
+  },
+  {
+    "id": 38,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Trong các bộ luật nổi tiếng sau thuộc kiểu pháp luật chủ nô, bộ luật nào hoàn thiện nhất?",
+    "options": [
+      "Bộ luật Hammurabi của Nhà nước CHNL Babilon",
+      "Bộ luật Manu của Nhà nước CHNL Ấn Độ",
+      "Luật mười hai bảng của Nhà nước CHNL La Mã",
+      "Luật Đôracông của Nhà nước CHNL Hy Lạp"
+    ],
+    "answer": 0,
+    "explanation": "Bộ luật Hammurabi của Nhà nước chiếm hữu nô lệ Babylon cổ đại (gồm 282 điều luật) được đánh giá là bộ luật thành văn cổ đại hoàn thiện và tiêu biểu nhất của kiểu pháp luật chủ nô, điều chỉnh khá toàn diện nhiều lĩnh vực đời sống."
+  },
+  {
+    "id": 39,
+    "topic": "Chương II: Những vấn đề cơ bản về pháp luật",
+    "question": "Để bảo đảm cho pháp luật được tôn trọng và thực hiện, Nhà nước có những biện pháp nào?",
+    "options": [
+      "Biện pháp về mặt kinh tế",
+      "Biện pháp về mặt tổ chức",
+      "Biện pháp cưỡng chế Nhà nước",
+      "Bao gồm các đáp án"
+    ],
+    "answer": 3,
+    "explanation": "Nhà nước bảo đảm cho pháp luật được tôn trọng và thi hành nghiêm chỉnh bằng hệ thống đồng bộ các biện pháp về kinh tế, tư tưởng - tuyên truyền, tổ chức bộ máy và biện pháp cưỡng chế Nhà nước."
+  }
+]

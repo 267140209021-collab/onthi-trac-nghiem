@@ -1,0 +1,1536 @@
+[
+  {
+    "id": 1,
+    "topic": "Luật Hiến pháp",
+    "question": "Luật Hiến pháp là một ngành luật chủ đạo trong hệ thống pháp luật Việt Nam vì?",
+    "options": [
+      "Do Quốc hội - cơ quan quyền lực Nhà nước cao nhất ban hành",
+      "Quy định về những vấn đề cơ bản nhất, quan trọng nhất của Nhà nước",
+      "Có giá trị pháp lý cao nhất",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Luật Hiến pháp giữ vai trò ngành luật chủ đạo vì nguồn cơ bản của nó là Hiến pháp do Quốc hội ban hành, có hiệu lực pháp lý cao nhất và điều chỉnh những quan hệ xã hội cơ bản, nền tảng nhất của Nhà nước và xã hội."
+  },
+  {
+    "id": 2,
+    "topic": "Luật Hiến pháp",
+    "question": "Độ tuổi được ứng cử vào Quốc hội và Hội đồng nhân dân các cấp theo quy định của pháp luật ở nước ta là?",
+    "options": [
+      "Đủ 18 tuổi trở lên",
+      "Đủ 19 tuổi trở lên",
+      "Đủ 20 tuổi trở lên",
+      "Đủ 21 tuổi trở lên"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 27 Hiến pháp năm 2013, công dân đủ 18 tuổi trở lên có quyền bầu cử và đủ 21 tuổi trở lên có quyền ứng cử vào Quốc hội, Hội đồng nhân dân."
+  },
+  {
+    "id": 3,
+    "topic": "Luật Hiến pháp",
+    "question": "Hiến pháp có những đặc trưng, khác với các văn bản pháp luật khác ở chỗ?",
+    "options": [
+      "Hiến pháp chỉ quy định những vấn đề cơ bản nhất, quan trọng nhất của một Nhà nước, một xã hội làm cơ sở nền tảng cho hệ thống pháp luật",
+      "Hiến pháp có một phạm vi điều chỉnh rất rộng, trên tất cả các lĩnh vực, các văn bản pháp luật khác có phạm vi điều chỉnh hẹp hơn",
+      "Hiến pháp có hiệu lực pháp lý cao nhất và có thủ tục làm mới và sửa đổi đặc biệt là thủ tục lập hiến",
+      "Bao gồm cả a, b, c"
+    ],
+    "answer": 3,
+    "explanation": "Hiến pháp là đạo luật gốc của quốc gia, khác với các văn bản pháp luật khác ở cả ba đặc trưng: nội dung quy định những vấn đề nền tảng nhất, phạm vi điều chỉnh bao quát mọi lĩnh vực, có hiệu lực pháp lý tối cao và trình tự lập hiến, sửa đổi đặc biệt."
+  },
+  {
+    "id": 4,
+    "topic": "Luật Hiến pháp",
+    "question": "Pháp luật nước ta quy định người nào có quyền bầu cử ra cơ quan Quốc hội và Hội đồng nhân dân các cấp?",
+    "options": [
+      "Tất cả công dân Việt Nam",
+      "Công dân Việt Nam từ 18 tuổi trở lên",
+      "Công dân Việt Nam từ 16 tuổi trở lên",
+      "Công dân Việt Nam từ 21 tuổi trở lên"
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 27 Hiến pháp năm 2013 và Luật Bầu cử đại biểu Quốc hội và đại biểu Hội đồng nhân dân, công dân Việt Nam từ đủ 18 tuổi trở lên có quyền bầu cử (trừ các trường hợp không được ghi tên vào danh sách cử tri theo luật định)."
+  },
+  {
+    "id": 5,
+    "topic": "Luật Hiến pháp",
+    "question": "Văn bản pháp luật nào quy định về quyền và nghĩa vụ cơ bản của công dân?",
+    "options": [
+      "Luật Hành chính",
+      "Luật Dân sự",
+      "Luật Lao động",
+      "Luật Hiến pháp"
+    ],
+    "answer": 3,
+    "explanation": "Quyền con người, quyền và nghĩa vụ cơ bản của công dân là một trong những chế định trung tâm được quy định tại Chương II Hiến pháp năm 2013 (ngành Luật Hiến pháp)."
+  },
+  {
+    "id": 6,
+    "topic": "Luật Hiến pháp",
+    "question": "Những quyền và nghĩa vụ của công dân được quy định trong?",
+    "options": [
+      "Rất nhiều văn bản pháp luật khác nhau",
+      "Luật Dân sự",
+      "Luật Lao động",
+      "Hiến pháp"
+    ],
+    "answer": 0,
+    "explanation": "Hiến pháp chỉ quy định các quyền và nghĩa vụ cơ bản nhất của công dân, còn toàn bộ các quyền và nghĩa vụ cụ thể của công dân trên từng lĩnh vực được quy định trong rất nhiều văn bản pháp luật khác nhau (dân sự, lao động, hành chính, hôn nhân và gia đình...)."
+  },
+  {
+    "id": 7,
+    "topic": "Luật Hiến pháp",
+    "question": "Hiến pháp Nhà nước ta quy định: Công dân đủ 21 tuổi trở lên có quyền ứng cử vào cơ quan nào sau đây?",
+    "options": [
+      "Chính phủ",
+      "Quốc hội và Hội đồng nhân dân các cấp",
+      "Ủy ban nhân dân các cấp",
+      "Ủy ban nhân dân cấp tỉnh và tương đương"
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 27 Hiến pháp năm 2013, công dân đủ 21 tuổi trở lên có quyền ứng cử vào các cơ quan đại biểu dân cử là Quốc hội và Hội đồng nhân dân các cấp."
+  },
+  {
+    "id": 8,
+    "topic": "Luật Hiến pháp",
+    "question": "Lịch sử lập hiến Việt Nam đã có những bản Hiến pháp nào?",
+    "options": [
+      "Hiến pháp 1946 - Hiến pháp 1959 - Hiến pháp 1980 - Hiến pháp 1992 – Hiến pháp 2013",
+      "Hiến pháp 1959 - Hiến pháp 1980 - Hiến pháp 1992",
+      "Hiến pháp 1946 - Hiến pháp 1959 - Hiến pháp 1980 - Hiến pháp 1992",
+      "Hiến pháp 1946 - Hiến pháp 1980 - Hiến pháp 1992"
+    ],
+    "answer": 0,
+    "explanation": "Từ năm 1945 đến nay, lịch sử lập hiến Việt Nam đã ban hành 5 bản Hiến pháp: Hiến pháp năm 1946, Hiến pháp năm 1959, Hiến pháp năm 1980, Hiến pháp năm 1992 và Hiến pháp năm 2013."
+  },
+  {
+    "id": 9,
+    "topic": "Luật Hiến pháp",
+    "question": "Hiến pháp đang có hiệu lực thi hành ở Việt Nam hiện nay được ban hành năm nào?",
+    "options": [
+      "Năm 1980",
+      "Năm 1959",
+      "Năm 1992",
+      "Năm 2013"
+    ],
+    "answer": 3,
+    "explanation": "Hiến pháp đang có hiệu lực thi hành ở Việt Nam là Hiến pháp năm 2013 (được Quốc hội khóa XIII thông qua ngày 28/11/2013, có hiệu lực từ ngày 01/01/2014)."
+  },
+  {
+    "id": 10,
+    "topic": "Luật Hiến pháp",
+    "question": "Các quan hệ xã hội cơ bản được Luật Hiến pháp điều chỉnh là?",
+    "options": [
+      "Chế độ chính trị",
+      "Chế độ kinh tế, văn hóa, xã hội, giáo dục, khoa học, công nghệ...",
+      "Quyền và nghĩa vụ cơ bản của công dân, tổ chức và hoạt động của bộ máy Nhà nước",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Đối tượng điều chỉnh của Luật Hiến pháp là các quan hệ xã hội cơ bản và quan trọng nhất gắn với chế độ chính trị, kinh tế, văn hóa, xã hội, quyền và nghĩa vụ cơ bản của công dân cùng tổ chức, hoạt động của bộ máy Nhà nước."
+  },
+  {
+    "id": 11,
+    "topic": "Luật Hiến pháp",
+    "question": "Hiến pháp 1992 đã được thay thế bằng Hiến pháp năm nào?",
+    "options": [
+      "Năm 1996",
+      "Năm 1998",
+      "Năm 2001",
+      "Năm 2013"
+    ],
+    "answer": 3,
+    "explanation": "Hiến pháp năm 1992 (được sửa đổi, bổ sung năm 2001) đã được Quốc hội thay thế bằng Hiến pháp năm 2013."
+  },
+  {
+    "id": 12,
+    "topic": "Luật Hiến pháp",
+    "question": "Hiến pháp được thông qua khi ít nhất có?",
+    "options": [
+      "Một phần hai tổng số đại biểu Quốc hội biểu quyết tán thành",
+      "Hai phần ba tổng số đại biểu Quốc hội biểu quyết tán thành",
+      "Ba phần tư tổng số đại biểu Quốc hội biểu quyết tán thành",
+      "Một trăm phần trăm tổng số đại biểu Quốc hội biểu quyết tán thành"
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 4 Điều 120 Hiến pháp năm 2013, Hiến pháp được thông qua khi có ít nhất hai phần ba (2/3) tổng số đại biểu Quốc hội biểu quyết tán thành."
+  },
+  {
+    "id": 13,
+    "topic": "Luật Hiến pháp",
+    "question": "Những chức danh nào sau đây bắt buộc phải là đại biểu Quốc hội?",
+    "options": [
+      "Phó Thủ tướng Chính phủ",
+      "Thủ tướng Chính phủ",
+      "Bộ trưởng",
+      "Chủ tịch UBND tỉnh, thành phố trực thuộc Trung ương"
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 98 Hiến pháp năm 2013, Thủ tướng Chính phủ do Quốc hội bầu trong số đại biểu Quốc hội, do đó bắt buộc phải là đại biểu Quốc hội; còn Phó Thủ tướng và Bộ trưởng không nhất thiết phải là đại biểu Quốc hội."
+  },
+  {
+    "id": 14,
+    "topic": "Luật Hiến pháp",
+    "question": "Cơ cấu bộ máy Nhà nước Cộng hòa XHCN Việt Nam bao gồm?",
+    "options": [
+      "Quốc hội, Chính phủ, Ủy ban nhân dân các cấp",
+      "Quốc hội, Viện Kiểm sát nhân dân, Tòa án nhân dân các cấp",
+      "Hệ thống cơ quan quyền lực, hệ thống cơ quan quản lý Nhà nước, hệ thống cơ quan kiểm sát, hệ thống cơ quan xét xử",
+      "Cả a, b, c đều sai"
+    ],
+    "answer": 2,
+    "explanation": "Theo tổ chức bộ máy Nhà nước CHXHCN Việt Nam, bên cạnh chế định Chủ tịch nước, bộ máy Nhà nước gồm 4 hệ thống cơ quan: cơ quan quyền lực Nhà nước, cơ quan hành chính (quản lý) Nhà nước, cơ quan xét xử và cơ quan kiểm sát."
+  },
+  {
+    "id": 15,
+    "topic": "Luật Hiến pháp",
+    "question": "Hệ thống cơ quan quyền lực Nhà nước bao gồm?",
+    "options": [
+      "Quốc hội, Chính phủ",
+      "Quốc hội, Ủy ban nhân dân các cấp",
+      "Chính phủ, Ủy ban nhân dân các cấp",
+      "Quốc hội, Hội đồng nhân dân các cấp"
+    ],
+    "answer": 3,
+    "explanation": "Hệ thống cơ quan quyền lực Nhà nước (cơ quan dân cử) gồm Quốc hội là cơ quan quyền lực Nhà nước cao nhất ở Trung ương và Hội đồng nhân dân các cấp là cơ quan quyền lực Nhà nước ở địa phương."
+  },
+  {
+    "id": 16,
+    "topic": "Luật Hiến pháp",
+    "question": "Vị trí của Chủ tịch nước Cộng hòa XHCN Việt Nam?",
+    "options": [
+      "Là nguyên thủ quốc gia, có quyền quyết định những vấn đề quan trọng nhất của đất nước",
+      "Là người đứng đầu Nhà nước",
+      "Thay mặt Nhà nước về đối nội và đối ngoại",
+      "Cả b và c"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 86 Hiến pháp năm 2013, Chủ tịch nước là người đứng đầu Nhà nước, thay mặt nước Cộng hòa XHCN Việt Nam về đối nội và đối ngoại (quyền quyết định những vấn đề quan trọng của đất nước thuộc về Quốc hội)."
+  },
+  {
+    "id": 17,
+    "topic": "Luật Hiến pháp",
+    "question": "Chính phủ nước Cộng hòa XHCN Việt Nam?",
+    "options": [
+      "Là cơ quan trung tâm của Nhà nước, có thẩm quyền trong cả 3 lĩnh vực lập pháp, hành pháp, tư pháp",
+      "Là cơ quan Hành chính Nhà nước cao nhất, thực hiện quyền hành pháp, tư pháp",
+      "Là cơ quan chấp hành của Quốc hội, cơ quan Hành chính Nhà nước cao nhất, thực hiện quyền hành pháp",
+      "Cả a, b, c đều sai"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 94 Hiến pháp năm 2013, Chính phủ là cơ quan hành chính nhà nước cao nhất của nước Cộng hòa XHCN Việt Nam, thực hiện quyền hành pháp và là cơ quan chấp hành của Quốc hội."
+  },
+  {
+    "id": 18,
+    "topic": "Luật Hiến pháp",
+    "question": "Chức năng của Viện Kiểm sát nhân dân các cấp?",
+    "options": [
+      "Kiểm sát hoạt động của tất cả các cơ quan Nhà nước",
+      "Kiểm sát hoạt động tư pháp",
+      "Thực hành quyền công tố theo quy định của pháp luật",
+      "Gồm b và c"
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 107 Hiến pháp năm 2013, Viện Kiểm sát nhân dân có hai chức năng hiến định là thực hành quyền công tố và kiểm sát hoạt động tư pháp."
+  },
+  {
+    "id": 19,
+    "topic": "Luật Hành chính",
+    "question": "Tìm đáp án sai trong nhận định sau: Quan hệ xã hội mà Luật Hành chính điều chỉnh có đặc trưng?",
+    "options": [
+      "Quyền lực phục tùng",
+      "Các bên tham gia quan hệ pháp luật hành chính có địa vị pháp lý ngang nhau",
+      "Không có sự bình đẳng về mặt ý chí giữa các bên tham gia quan hệ",
+      "Một bên có quyền nhân danh Nhà nước đơn phương đưa ra quyết định quản lý và phía bên kia có nghĩa vụ chấp hành các quyết định đơn phương đó"
+    ],
+    "answer": 1,
+    "explanation": "Quan hệ pháp luật hành chính có đặc trưng bất bình đẳng về ý chí (quyền lực – phục tùng), không phải các bên có địa vị pháp lý ngang nhau (địa vị ngang nhau là đặc trưng của Luật Dân sự)."
+  },
+  {
+    "id": 20,
+    "topic": "Luật Hành chính",
+    "question": "Phương pháp điều chỉnh của Luật Hành chính là?",
+    "options": [
+      "Phương pháp bình đẳng, thỏa thuận",
+      "Phương pháp độc lập, tự định đoạt",
+      "Phương pháp mệnh lệnh đơn phương",
+      "Phương pháp quyền uy và phương pháp thông qua hoạt động của tổ chức công đoàn"
+    ],
+    "answer": 2,
+    "explanation": "Phương pháp điều chỉnh đặc trưng của Luật Hành chính là phương pháp mệnh lệnh – đơn phương (quyền uy – phục tùng), thể hiện tính chấp hành và điều hành trong quản lý hành chính nhà nước."
+  },
+  {
+    "id": 21,
+    "topic": "Luật Hành chính",
+    "question": "Tìm đáp án sai trong nhận định sau: Các cơ quan Hành chính Nhà nước ở Trung ương bao gồm?",
+    "options": [
+      "Chính phủ",
+      "Cơ quan thuộc Chính phủ",
+      "Cơ quan ngang Bộ",
+      "Bộ"
+    ],
+    "answer": 1,
+    "explanation": "Theo Hiến pháp 2013 và Luật Tổ chức Chính phủ, các cơ quan hành chính nhà nước có chức năng quản lý nhà nước ở Trung ương gồm Chính phủ, các Bộ và Cơ quan ngang Bộ; còn Cơ quan thuộc Chính phủ không thuộc cơ cấu Chính phủ và không có chức năng ban hành văn bản quy phạm pháp luật quản lý hành chính nhà nước."
+  },
+  {
+    "id": 22,
+    "topic": "Luật Hành chính",
+    "question": "Cơ quan Hành chính Nhà nước cấp tỉnh bao gồm?",
+    "options": [
+      "Ủy ban nhân dân tỉnh, các Sở, phòng, ban thuộc Ủy ban nhân dân tỉnh",
+      "Ủy ban nhân dân tỉnh, Hội đồng nhân dân tỉnh",
+      "Hội đồng nhân dân, Ủy ban nhân dân, các Sở, phòng, ban cấp tỉnh",
+      "Ủy ban nhân dân, Hội đồng nhân dân, các tổ chức Đảng, đoàn thể cấp tỉnh"
+    ],
+    "answer": 0,
+    "explanation": "Ở địa phương cấp tỉnh, cơ quan hành chính nhà nước là Ủy ban nhân dân tỉnh và các cơ quan chuyên môn trực thuộc (các Sở, ban, ngành); Hội đồng nhân dân là cơ quan quyền lực nhà nước, còn tổ chức Đảng và đoàn thể không phải cơ quan nhà nước."
+  },
+  {
+    "id": 23,
+    "topic": "Luật Hành chính",
+    "question": "Đảng lãnh đạo cơ quan Hành chính Nhà nước bằng phương pháp?",
+    "options": [
+      "Thuyết phục",
+      "Cưỡng chế",
+      "Thuyết phục và cưỡng chế",
+      "Tất cả đều sai"
+    ],
+    "answer": 0,
+    "explanation": "Đảng Cộng sản Việt Nam là tổ chức chính trị, lãnh đạo Nhà nước và các cơ quan hành chính nhà nước thông qua đường lối, chủ trương, tổ chức cán bộ bằng phương pháp dân chủ, giáo dục, thuyết phục, nêu gương chứ không dùng cưỡng chế nhà nước."
+  },
+  {
+    "id": 24,
+    "topic": "Luật Hành chính",
+    "question": "Tìm đáp án đúng trong nhận định sau: Một trong những đặc trưng cơ bản của quan hệ pháp luật hành chính?",
+    "options": [
+      "Các bên tham gia quan hệ pháp luật hành chính luôn luôn lệ thuộc nhau về mặt tổ chức",
+      "Các bên tham gia quan hệ pháp luật hành chính đều là chủ thể được sử dụng quyền lực Nhà nước",
+      "Một bên tham gia quan hệ pháp luật hành chính phải là chủ thể được sử dụng quyền lực Nhà nước",
+      "Các bên tham gia quan hệ pháp luật hành chính không bắt buộc phải là chủ thể được sử dụng quyền lực Nhà nước"
+    ],
+    "answer": 2,
+    "explanation": "Đặc trưng bắt buộc của quan hệ pháp luật hành chính là luôn phải có ít nhất một bên (chủ thể quản lý) được nhân danh và sử dụng quyền lực Nhà nước để thực hiện hoạt động quản lý hành chính."
+  },
+  {
+    "id": 25,
+    "topic": "Luật Hành chính",
+    "question": "Đặc điểm cơ bản của vi phạm hành chính?",
+    "options": [
+      "Hành vi trái pháp luật xâm phạm các quy tắc quản lý Nhà nước",
+      "Hành vi có lỗi do cá nhân, tổ chức thực hiện",
+      "Hành vi đó không phải là tội phạm và theo quy định của pháp luật phải bị xử lý hành chính",
+      "Cả a, b, c"
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 2 Luật Xử lý vi phạm hành chính năm 2012 (sửa đổi, bổ sung năm 2020), vi phạm hành chính là hành vi có lỗi do cá nhân, tổ chức thực hiện, vi phạm quy định của pháp luật về quản lý nhà nước mà không phải là tội phạm và theo quy định của pháp luật phải bị xử phạt vi phạm hành chính."
+  },
+  {
+    "id": 26,
+    "topic": "Luật Hành chính",
+    "question": "Trường hợp nào sau đây không bị xử lý vi phạm hành chính?",
+    "options": [
+      "Phòng vệ chính đáng, tình thế cấp thiết",
+      "Vi phạm khi đang mắc các chứng bệnh làm mất khả năng nhận thức cũng như khả năng điều khiển hành vi",
+      "Sự kiện bất ngờ",
+      "Cả a, b, c"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 11 Luật Xử lý vi phạm hành chính năm 2012, không xử phạt vi phạm hành chính đối với hành vi thực hiện trong tình thế cấp thiết, phòng vệ chính đáng, sự kiện bất ngờ, sự kiện bất khả kháng hoặc người thực hiện không có năng lực trách nhiệm hành chính."
+  },
+  {
+    "id": 27,
+    "topic": "Luật Hành chính",
+    "question": "Tìm đáp án đúng trong nhận định sau: Hình thức xử phạt chính vi phạm hành chính là?",
+    "options": [
+      "Khiển trách",
+      "Phạt tiền",
+      "Cảnh cáo",
+      "Cảnh cáo và phạt tiền"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 21 Luật Xử lý vi phạm hành chính năm 2012, cảnh cáo và phạt tiền luôn chỉ được quy định là hình thức xử phạt chính (còn khiển trách là hình thức kỷ luật, không phải hình thức xử phạt vi phạm hành chính)."
+  },
+  {
+    "id": 28,
+    "topic": "Luật Hành chính",
+    "question": "Độ tuổi bắt đầu chịu trách nhiệm hành chính?",
+    "options": [
+      "14 tuổi",
+      "15 tuổi",
+      "16 tuổi",
+      "18 tuổi"
+    ],
+    "answer": 0,
+    "explanation": "Theo điểm a khoản 1 Điều 5 Luật Xử lý vi phạm hành chính năm 2012, người từ đủ 14 tuổi đến dưới 16 tuổi bắt đầu bị xử phạt vi phạm hành chính đối với vi phạm hành chính do cố ý."
+  },
+  {
+    "id": 29,
+    "topic": "Luật Hành chính",
+    "question": "A 15 tuổi thực hiện hành vi vi phạm hành chính với lỗi cố ý. Trách nhiệm hành chính đối với A như thế nào?",
+    "options": [
+      "Có thể phạt cảnh cáo hoặc phạt tiền theo quy định của pháp luật",
+      "Chỉ có thể phạt cảnh cáo theo quy định của pháp luật",
+      "Cha mẹ hoặc người giám hộ của A phải chịu trách nhiệm thay vì A chưa thành niên",
+      "A dưới 16 tuổi nên chưa phải chịu trách nhiệm hành chính"
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 5 và điểm a khoản 3 Điều 134 Luật Xử lý vi phạm hành chính năm 2012, người từ đủ 14 tuổi đến dưới 16 tuổi vi phạm hành chính do cố ý chỉ bị áp dụng hình thức xử phạt cảnh cáo, không áp dụng hình thức phạt tiền."
+  },
+  {
+    "id": 30,
+    "topic": "Luật Hành chính",
+    "question": "Tìm đáp án đúng trong nhận định sau: C là người chưa thành niên thực hiện hành vi vi phạm hành chính?",
+    "options": [
+      "C sẽ phải chịu trách nhiệm hành chính do lỗi cố ý nếu tuổi C từ đủ 14 đến dưới 16. Nếu C từ đủ 16 tuổi trở lên, có thể phải chịu trách nhiệm hành chính trong mọi trường hợp vi phạm",
+      "C không phải chịu trách nhiệm hành chính",
+      "C phải chịu trách nhiệm hành chính trong mọi trường hợp vi phạm",
+      "C chỉ phải chịu trách nhiệm hành chính khi C đủ 16 tuổi trở lên"
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 5 Luật Xử lý vi phạm hành chính năm 2012, người từ đủ 14 đến dưới 16 tuổi bị xử phạt về vi phạm hành chính do cố ý; người từ đủ 16 tuổi trở lên bị xử phạt về mọi vi phạm hành chính (kể cả cố ý và vô ý)."
+  },
+  {
+    "id": 31,
+    "topic": "Luật Hành chính",
+    "question": "Tìm đáp án đúng trong nhận định sau: T 17 tuổi thực hiện hành vi vi phạm hành chính và bị xử phạt tiền?",
+    "options": [
+      "Mức tiền phạt đối với T giống như mức phạt đối với người thành niên",
+      "Mức tiền phạt đối với T không được quá 1/2 mức phạt đối với người thành niên. Trường hợp T không có tiền nộp phạt thì cha mẹ hoặc người giám hộ T phải nộp phạt thay",
+      "Trong mọi trường hợp, cha mẹ hoặc người giám hộ T phải nộp thay",
+      "Trường hợp T không có tiền nộp phạt thì áp dụng hình thức phạt cảnh cáo với T"
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 3 Điều 134 Luật Xử lý vi phạm hành chính năm 2012 (sửa đổi, bổ sung năm 2020), người từ đủ 16 đến dưới 18 tuổi bị phạt tiền thì mức tiền phạt không quá 1/2 mức tiền phạt áp dụng với người thành niên; nếu không có tiền nộp phạt thì cha mẹ hoặc người giám hộ phải thực hiện thay."
+  },
+  {
+    "id": 32,
+    "topic": "Luật Lao động",
+    "question": "Đối tượng điều chỉnh của Luật Lao động?",
+    "options": [
+      "Quan hệ lao động",
+      "Quan hệ việc làm",
+      "Các quan hệ liên quan đến quan hệ lao động",
+      "Cả a và c"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 1 Bộ luật Lao động năm 2019, đối tượng điều chỉnh của Luật Lao động gồm hai nhóm lớn: quan hệ lao động và các quan hệ khác liên quan trực tiếp đến quan hệ lao động (trong đó có quan hệ việc làm)."
+  },
+  {
+    "id": 33,
+    "topic": "Luật Lao động",
+    "question": "Quan hệ học nghề là?",
+    "options": [
+      "Quan hệ lao động",
+      "Quan hệ về quản lý lao động",
+      "Quan hệ liên quan đến quan hệ lao động",
+      "Cả a, b, c đều sai"
+    ],
+    "answer": 2,
+    "explanation": "Quan hệ học nghề, tập nghề là quan hệ tiền đề để hình thành quan hệ lao động, thuộc nhóm các quan hệ xã hội liên quan trực tiếp đến quan hệ lao động."
+  },
+  {
+    "id": 34,
+    "topic": "Luật Lao động",
+    "question": "Việc làm là?",
+    "options": [
+      "Mọi hoạt động lao động trong cơ quan Nhà nước",
+      "Mọi hoạt động lao động tạo ra thu nhập",
+      "Mọi hoạt động lao động tạo ra nguồn thu nhập không bị pháp luật cấm",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 9 Bộ luật Lao động năm 2019, việc làm là hoạt động lao động tạo ra thu nhập mà pháp luật không cấm."
+  },
+  {
+    "id": 35,
+    "topic": "Luật Lao động",
+    "question": "Các chế định của Bộ luật Lao động điều chỉnh?",
+    "options": [
+      "Quan hệ lao động giữa người làm công ăn lương với người sử dụng lao động",
+      "Các quan hệ liên quan đến lao động",
+      "Cả a và b đều đúng",
+      "Cả a và b đều sai"
+    ],
+    "answer": 2,
+    "explanation": "Các chế định của Bộ luật Lao động điều chỉnh toàn diện cả quan hệ lao động giữa người lao động làm công ăn lương với người sử dụng lao động và các quan hệ khác liên quan trực tiếp đến quan hệ lao động."
+  },
+  {
+    "id": 36,
+    "topic": "Luật Lao động",
+    "question": "Tiền lương là một chế định của ngành luật?",
+    "options": [
+      "Dân sự",
+      "Hành chính",
+      "Bảo hiểm xã hội",
+      "Lao động"
+    ],
+    "answer": 3,
+    "explanation": "Tiền lương là một trong những chế định cơ bản và quan trọng của ngành Luật Lao động, được quy định trực tiếp tại Chương VI Bộ luật Lao động năm 2019."
+  },
+  {
+    "id": 37,
+    "topic": "Luật Lao động",
+    "question": "Hợp đồng lao động phải có nội dung chủ yếu nào sau đây?",
+    "options": [
+      "Công việc phải làm, thời giờ làm việc, nghỉ ngơi",
+      "Tiền lương, địa điểm làm việc, thời hạn hợp đồng",
+      "Điều kiện về an toàn lao động, vệ sinh lao động và bảo hiểm xã hội đối với người lao động",
+      "Cả a, b, c"
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 21 Bộ luật Lao động năm 2019, hợp đồng lao động phải có đầy đủ các nội dung chủ yếu như công việc, địa điểm làm việc, thời hạn hợp đồng, tiền lương, thời giờ làm việc – nghỉ ngơi, an toàn vệ sinh lao động và bảo hiểm xã hội."
+  },
+  {
+    "id": 38,
+    "topic": "Luật Lao động",
+    "question": "Có mấy loại hợp đồng lao động?",
+    "options": [
+      "Hai loại",
+      "Ba loại",
+      "Bốn loại",
+      "Năm loại"
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 20 Bộ luật Lao động năm 2019 hiện hành, hợp đồng lao động gồm 2 loại: hợp đồng lao động không xác định thời hạn và hợp đồng lao động xác định thời hạn không quá 36 tháng (lưu ý: theo Bộ luật Lao động 1994/2012 cũ trước đây có 3 loại, gồm thêm hợp đồng theo mùa vụ dưới 12 tháng)."
+  },
+  {
+    "id": 39,
+    "topic": "Luật Lao động",
+    "question": "Hợp đồng lao động loại nào có lợi nhất cho người lao động?",
+    "options": [
+      "Hợp đồng có xác định thời hạn",
+      "Hợp đồng không xác định thời hạn",
+      "Hợp đồng theo mùa vụ",
+      "Các hợp đồng đều như nhau"
+    ],
+    "answer": 1,
+    "explanation": "Hợp đồng lao động không xác định thời hạn giúp người lao động ổn định việc làm lâu dài, hưởng đầy đủ chế độ bảo hiểm và quyền lợi pháp lý cao nhất (lưu ý: Bộ luật Lao động 2019 đã bỏ loại hợp đồng theo mùa vụ)."
+  },
+  {
+    "id": 40,
+    "topic": "Luật Lao động",
+    "question": "Có mấy hình thức giao kết hợp đồng lao động?",
+    "options": [
+      "Một",
+      "Hai",
+      "Ba",
+      "Bốn"
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 14 Bộ luật Lao động năm 2019 (kế thừa BLLĐ 1994, 2012), hợp đồng lao động được giao kết theo 2 hình thức cơ bản là bằng văn bản (bao gồm giao kết qua phương tiện điện tử có giá trị như văn bản) và bằng lời nói (đối với hợp đồng dưới 01 tháng, trừ một số trường hợp luật định)."
+  },
+  {
+    "id": 41,
+    "topic": "Luật Lao động",
+    "question": "Thời giờ làm việc theo quy định của Bộ luật Lao động là?",
+    "options": [
+      "Không quá 10 giờ trong một ngày",
+      "Từ 8 đến 10 giờ trong một ngày",
+      "Tùy thỏa thuận giữa người lao động và người sử dụng lao động",
+      "Không quá 8 giờ trong một ngày hoặc 48 giờ trong một tuần"
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 105 Bộ luật Lao động năm 2019, thời giờ làm việc bình thường không quá 08 giờ trong 01 ngày và không quá 48 giờ trong 01 tuần."
+  },
+  {
+    "id": 42,
+    "topic": "Luật Lao động",
+    "question": "Thời giờ làm việc ban đêm theo quy định của Bộ luật Lao động được tính từ?",
+    "options": [
+      "21 giờ đến 4 giờ sáng",
+      "22 giờ đến 5 giờ sáng",
+      "22 giờ đến 6 giờ sáng hoặc từ 21 giờ đến 5 giờ sáng tùy theo vùng khí hậu",
+      "Tùy sự thỏa thuận giữa người lao động và người sử dụng lao động"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 70 Bộ luật Lao động 1994 (thời điểm biên soạn câu hỏi), giờ làm việc ban đêm tính từ 22 giờ đến 6 giờ hoặc 21 giờ đến 5 giờ tùy vùng khí hậu (cập nhật: Điều 106 Bộ luật Lao động 2019 quy định thống nhất từ 22 giờ đến 06 giờ sáng ngày hôm sau)."
+  },
+  {
+    "id": 43,
+    "topic": "Luật Lao động",
+    "question": "Bảo hiểm tự nguyện có mấy chế độ?",
+    "options": [
+      "Ba",
+      "Bốn",
+      "Hai",
+      "Sáu"
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 2 Điều 4 Luật Bảo hiểm xã hội năm 2014 (và Luật BHXH 2006), bảo hiểm xã hội tự nguyện gồm 2 chế độ là hưu trí và tử tuất (lưu ý cập nhật: Luật BHXH năm 2024 có hiệu lực từ 01/7/2025 bổ sung thêm chế độ trợ cấp thai sản và bảo hiểm tai nạn lao động theo Luật ATVSLĐ)."
+  },
+  {
+    "id": 44,
+    "topic": "Luật Lao động",
+    "question": "Nguyên tắc giao kết hợp đồng lao động là?",
+    "options": [
+      "Tự nguyện",
+      "Thỏa thuận",
+      "Bình đẳng",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 15 Bộ luật Lao động năm 2019, việc giao kết hợp đồng lao động phải tuân theo các nguyên tắc tự nguyện, bình đẳng, thiện chí, hợp tác, trung thực và tự do thỏa thuận không trái pháp luật."
+  },
+  {
+    "id": 45,
+    "topic": "Luật Lao động",
+    "question": "Văn bản pháp luật nào quy định về hợp đồng lao động?",
+    "options": [
+      "Luật Dân sự",
+      "Luật Lao động",
+      "Luật Doanh nghiệp",
+      "Luật Thương mại"
+    ],
+    "answer": 1,
+    "explanation": "Hợp đồng lao động là chế định trọng tâm do ngành Luật Lao động điều chỉnh, được quy định cụ thể tại Chương III Bộ luật Lao động năm 2019."
+  },
+  {
+    "id": 46,
+    "topic": "Luật Lao động",
+    "question": "Luật Lao động quy định: Tiền lương của người lao động trong thời gian thử việc là?",
+    "options": [
+      "Ít nhất phải bằng 70% mức lương cấp bậc của công việc đó",
+      "Ít nhất phải bằng 50% mức lương cấp bậc của công việc đó",
+      "Ít nhất phải bằng 60% mức lương cấp bậc của công việc đó",
+      "Ít nhất phải bằng 40% mức lương cấp bậc của công việc đó"
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 32 Bộ luật Lao động 1994 (nguồn của câu hỏi), tiền lương thử việc ít nhất bằng 70% mức lương cấp bậc của công việc đó (cập nhật: theo Điều 26 Bộ luật Lao động 2019 hiện hành, mức này đã nâng lên ít nhất 85% mức lương của công việc đó)."
+  },
+  {
+    "id": 47,
+    "topic": "Luật Lao động",
+    "question": "Điền vào chỗ trống trong câu sau: Bộ luật Lao động quy định: “Tiền lương của người lao động..... được trả theo năng suất lao động, chất lượng và hiệu quả công việc. Mức lương của người lao động..... do Nhà nước quy định.”",
+    "options": [
+      "Do Nhà nước quy định và - có thể thấp hoặc cao hơn mức lương tối thiểu",
+      "Sẽ - có thể thấp hoặc cao hơn mức lương tối thiểu",
+      "Do hai bên thỏa thuận trong hợp đồng lao động và - không được thấp hơn mức lương tối thiểu",
+      "Phải - phải bằng mức lương tối thiểu"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 55 Bộ luật Lao động 1994 (kế thừa tinh thần tại Điều 90, 91 Bộ luật Lao động 2019), tiền lương do hai bên thỏa thuận trong hợp đồng lao động trả theo năng suất, chất lượng, hiệu quả công việc và không được thấp hơn mức lương tối thiểu do Nhà nước quy định."
+  },
+  {
+    "id": 48,
+    "topic": "Luật Lao động",
+    "question": "Luật Lao động quy định: Thời gian thử việc là?",
+    "options": [
+      "Không được quá 90 ngày đối với lao động chuyên môn kỹ thuật cao",
+      "Không được quá 60 ngày đối với lao động chuyên môn kỹ thuật cao",
+      "Không được quá 60 ngày đối với lao động khác",
+      "Không được quá 40 ngày đối với lao động khác"
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 25 Bộ luật Lao động năm 2019 (tương tự BLLĐ 1994, 2012), thời gian thử việc không quá 60 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên (và không quá 30 ngày hoặc 6 ngày làm việc đối với công việc khác; riêng quản lý doanh nghiệp theo BLLĐ 2019 là không quá 180 ngày)."
+  },
+  {
+    "id": 49,
+    "topic": "Luật Lao động",
+    "question": "Luật Lao động quy định: Đối với hợp đồng lao động không xác định thời hạn, người lao động có quyền đơn phương chấm dứt hợp đồng khi?",
+    "options": [
+      "Báo cho người sử dụng lao động biết trước ít nhất 45 ngày",
+      "Do ốm đau, đã điều trị 6 tháng nhưng chưa khỏi",
+      "Do tai nạn, đã điều trị 6 tháng nhưng chưa khỏi",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 0,
+    "explanation": "Theo điểm a khoản 1 Điều 35 Bộ luật Lao động năm 2019 (và khoản 3 Điều 37 BLLĐ 2012), người lao động làm việc theo hợp đồng lao động không xác định thời hạn có quyền đơn phương chấm dứt hợp đồng không cần lý do nhưng phải báo trước cho người sử dụng lao động ít nhất 45 ngày."
+  },
+  {
+    "id": 50,
+    "topic": "Luật Lao động",
+    "question": "Theo quy định của Luật Lao động thì người lao động được nghỉ bao nhiêu ngày lễ, Tết trong năm?",
+    "options": [
+      "Tám ngày",
+      "Chín ngày",
+      "Mười ngày",
+      "Nhà nước sẽ quy định số ngày nghỉ cho năm đó"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 115 Bộ luật Lao động 2012 (thời điểm biên soạn bộ câu hỏi), người lao động được nghỉ 10 ngày lễ, Tết hưởng nguyên lương (cập nhật: theo Điều 112 Bộ luật Lao động 2019 hiện hành, tổng số ngày nghỉ lễ, Tết đã tăng lên 11 ngày do bổ sung thêm 01 ngày dịp Quốc khánh 2/9)."
+  },
+  {
+    "id": 51,
+    "topic": "Luật Lao động",
+    "question": "Luật Lao động quy định: Tranh chấp lao động là tranh chấp về quyền và lợi ích phát sinh trong quan hệ lao động giữa?",
+    "options": [
+      "Người lao động với tập thể lao động",
+      "Tổ chức Công đoàn với người sử dụng lao động",
+      "Người lao động, tập thể lao động với người sử dụng lao động",
+      "Người lao động, tập thể lao động với tổ chức Công đoàn"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 179 Bộ luật Lao động năm 2019, tranh chấp lao động là tranh chấp về quyền, nghĩa vụ và lợi ích phát sinh trong quá trình xác lập, thực hiện hoặc chấm dứt quan hệ lao động giữa người lao động hoặc tập thể (tổ chức đại diện) người lao động với người sử dụng lao động."
+  },
+  {
+    "id": 52,
+    "topic": "Luật Lao động",
+    "question": "Khi nghiên cứu về quyền của người sử dụng lao động thì khẳng định nào sau đây là sai?",
+    "options": [
+      "Được tuyển chọn người lao động, bố trí công việc theo quy định của pháp luật",
+      "Được khen thưởng, xử lý người lao động vi phạm kỷ luật theo quy định của pháp luật",
+      "Được đơn phương chấm dứt hợp đồng lao động trong mọi trường hợp",
+      "Được cử đại diện để ký kết thỏa ước lao động tập thể"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 36 và Điều 37 Bộ luật Lao động năm 2019, người sử dụng lao động chỉ được đơn phương chấm dứt hợp đồng lao động khi có căn cứ luật định và bị cấm đơn phương chấm dứt trong một số trường hợp (như lao động nữ mang thai, nghỉ thai sản...), không phải trong mọi trường hợp."
+  },
+  {
+    "id": 53,
+    "topic": "Luật Lao động",
+    "question": "Người lao động có nghĩa vụ?",
+    "options": [
+      "Chấp hành đúng quy định về an toàn lao động",
+      "Hoàn thành những công việc được giao trong mọi trường hợp",
+      "Tuân theo sự điều động của người sử dụng lao động trong mọi trường hợp",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 2 Điều 5 Bộ luật Lao động năm 2019, người lao động có nghĩa vụ chấp hành quy định về an toàn, vệ sinh lao động; người lao động chỉ phải tuân theo sự điều hành hợp pháp và có quyền từ chối làm việc nếu có nguy cơ rõ ràng đe dọa trực tiếp đến tính mạng, sức khỏe (nên b và c sai)."
+  },
+  {
+    "id": 54,
+    "topic": "Luật Lao động",
+    "question": "Người sử dụng lao động có nghĩa vụ?",
+    "options": [
+      "Thực hiện đúng hợp đồng lao động",
+      "Bảo đảm an toàn lao động cho người lao động",
+      "Tôn trọng nhân phẩm của người lao động",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 2 Điều 6 Bộ luật Lao động năm 2019, người sử dụng lao động có nghĩa vụ thực hiện đúng hợp đồng lao động, tôn trọng danh dự, nhân phẩm của người lao động và bảo đảm an toàn, vệ sinh lao động."
+  },
+  {
+    "id": 55,
+    "topic": "Luật Dân sự",
+    "question": "Sự thỏa thuận nào làm phát sinh hợp đồng dân sự?",
+    "options": [
+      "Mọi sự thỏa thuận",
+      "Mọi sự thỏa thuận được lập thành văn bản",
+      "Mọi sự thỏa thuận nhằm làm phát sinh, thay đổi, chấm dứt quyền và nghĩa vụ dân sự",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 385 Bộ luật Dân sự năm 2015, hợp đồng là sự thỏa thuận giữa các bên về việc xác lập, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự."
+  },
+  {
+    "id": 56,
+    "topic": "Luật Dân sự",
+    "question": "Chọn đáp án đúng: Chủ thể của pháp luật dân sự là cá nhân, có thể là?",
+    "options": [
+      "Công dân Việt Nam",
+      "Người nước ngoài",
+      "Người không quốc tịch",
+      "Cả a, b, c"
+    ],
+    "answer": 3,
+    "explanation": "Chủ thể cá nhân tham gia quan hệ pháp luật dân sự tại Việt Nam bao gồm công dân Việt Nam, người nước ngoài và người không quốc tịch."
+  },
+  {
+    "id": 57,
+    "topic": "Luật Dân sự",
+    "question": "Hình thức giao dịch dân sự nào có giá trị pháp lý cao nhất?",
+    "options": [
+      "Hình thức giao dịch bằng hợp đồng miệng",
+      "Hình thức giao dịch bằng văn bản",
+      "Hình thức giao dịch bằng văn bản có công chứng, chứng thực",
+      "Cả a, b, c đều sai"
+    ],
+    "answer": 2,
+    "explanation": "Văn bản có công chứng, chứng thực được cơ quan hoặc tổ chức có thẩm quyền kiểm tra tính hợp pháp, tự nguyện và có giá trị chứng cứ cao nhất theo Luật Công chứng (các tình tiết, sự kiện trong văn bản công chứng không phải chứng minh, trừ khi bị Tòa án tuyên vô hiệu)."
+  },
+  {
+    "id": 58,
+    "topic": "Luật Dân sự",
+    "question": "Tìm đáp án sai trong nhận định sau: Người có quyền chiếm hữu hợp pháp đối với tài sản là?",
+    "options": [
+      "Chủ sở hữu đối với tài sản đó",
+      "Chỉ có thể là chủ sở hữu đối với tài sản đó",
+      "Người được ủy quyền hợp pháp",
+      "Cả a và c"
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 165 Bộ luật Dân sự năm 2015, ngoài chủ sở hữu thì người được chủ sở hữu ủy quyền quản lý tài sản, người được chuyển giao quyền chiếm hữu qua giao dịch dân sự hợp pháp... cũng là người chiếm hữu có căn cứ pháp luật, nên khẳng định 'chỉ có thể là chủ sở hữu' là sai."
+  },
+  {
+    "id": 59,
+    "topic": "Luật Dân sự",
+    "question": "Quyền sử dụng đối với tài sản là một loại quyền năng của?",
+    "options": [
+      "Quyền chiếm hữu",
+      "Quyền định đoạt",
+      "Quyền sở hữu",
+      "Quyền khai thác lợi ích tài sản"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 158 Bộ luật Dân sự năm 2015, quyền sở hữu bao gồm ba quyền năng là quyền chiếm hữu, quyền sử dụng và quyền định đoạt; do đó quyền sử dụng là một quyền năng của quyền sở hữu."
+  },
+  {
+    "id": 60,
+    "topic": "Luật Dân sự",
+    "question": "Quyền sở hữu đối với tài sản bao gồm?",
+    "options": [
+      "Quyền quyết định số phận của tài sản",
+      "Quyền nắm giữ, quản lý tài sản",
+      "Quyền khai thác lợi ích tài sản",
+      "Cả a, b, c"
+    ],
+    "answer": 3,
+    "explanation": "Quyền sở hữu gồm đủ ba quyền năng theo Điều 158 Bộ luật Dân sự năm 2015: quyền định đoạt (quyết định số phận tài sản), quyền chiếm hữu (nắm giữ, chi phối tài sản) và quyền sử dụng (khai thác công dụng, hưởng hoa lợi, lợi tức)."
+  },
+  {
+    "id": 61,
+    "topic": "Luật Dân sự",
+    "question": "Tìm đáp án đúng trong tình huống sau: A mua của B một máy vi tính xách tay và không biết đó là đồ do B trộm cắp mà có?",
+    "options": [
+      "A là người chiếm hữu hợp pháp",
+      "A là người chiếm hữu bất hợp pháp ngay tình",
+      "A là người chiếm hữu bất hợp pháp không ngay tình",
+      "Cả a, b, c đều sai"
+    ],
+    "answer": 1,
+    "explanation": "Do máy tính là tài sản trộm cắp nên việc chiếm hữu của A không có căn cứ pháp luật (bất hợp pháp), nhưng máy tính là động sản không phải đăng ký quyền sở hữu và A không biết, không thể biết nguồn gốc trộm cắp nên là chiếm hữu bất hợp pháp ngay tình (Điều 180 BLDS 2015)."
+  },
+  {
+    "id": 62,
+    "topic": "Luật Dân sự",
+    "question": "Việc chiếm hữu của một người đối với một tài sản nhưng không biết đó là chiếm hữu bất hợp pháp thì?",
+    "options": [
+      "Đều là chiếm hữu hợp pháp",
+      "Có thể là chiếm hữu bất hợp pháp ngay tình hoặc chiếm hữu bất hợp pháp không ngay tình",
+      "Đều là chiếm hữu bất hợp pháp ngay tình",
+      "Đều là chiếm hữu bất hợp pháp không ngay tình"
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 180 và Điều 181 Bộ luật Dân sự năm 2015, nếu người chiếm hữu không biết và không thể biết mình không có quyền thì là chiếm hữu ngay tình; còn nếu tuy không biết nhưng lẽ ra phải biết (ví dụ mua tài sản phải đăng ký mà không có giấy tờ hợp lệ) thì vẫn là chiếm hữu bất hợp pháp không ngay tình."
+  },
+  {
+    "id": 63,
+    "topic": "Luật Dân sự",
+    "question": "Quyền nào sau đây không phải là quyền nhân thân quy định trong Luật Dân sự năm 2015?",
+    "options": [
+      "Quyền được thông tin",
+      "Quyền xác định lại giới tính",
+      "Quyền được bảo vệ danh dự, nhân phẩm",
+      "Quyền được khai sinh"
+    ],
+    "answer": 0,
+    "explanation": "Bộ luật Dân sự năm 2015 (từ Điều 26 đến Điều 39) quy định quyền được khai sinh, quyền được bảo vệ danh dự, nhân phẩm, uy tín và quyền xác định lại giới tính; còn 'quyền được thông tin' (tiếp cận thông tin) là quyền công dân quy định tại Hiến pháp và Luật Tiếp cận thông tin, không phải quyền nhân thân trong BLDS 2015."
+  },
+  {
+    "id": 64,
+    "topic": "Luật Dân sự",
+    "question": "A ủy quyền cho B bán một ngôi nhà?",
+    "options": [
+      "B có quyền định đoạt đối với ngôi nhà đó",
+      "B có quyền chiếm hữu đối với ngôi nhà đó",
+      "B có quyền sở hữu đối với ngôi nhà đó",
+      "Cả a, b, c đều sai"
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 195 Bộ luật Dân sự năm 2015, người không phải là chủ sở hữu vẫn có quyền định đoạt tài sản theo ủy quyền của chủ sở hữu; do được A ủy quyền bán nhà nên B có quyền định đoạt ngôi nhà trong phạm vi ủy quyền."
+  },
+  {
+    "id": 65,
+    "topic": "Luật Dân sự",
+    "question": "Tìm đáp án đúng trong các nhận định sau?",
+    "options": [
+      "Mọi hợp đồng dân sự đều phải được lập thành văn bản",
+      "Mọi hợp đồng dân sự đều phải được lập thành văn bản có công chứng, chứng thực",
+      "Hợp đồng dân sự về mua bán nhà cửa, đất đai bắt buộc phải có công chứng, chứng thực",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 2,
+    "explanation": "Hợp đồng dân sự có thể giao kết bằng lời nói, văn bản hoặc hành vi cụ thể (nên a, b sai); riêng hợp đồng mua bán nhà ở, chuyển nhượng quyền sử dụng đất giữa cá nhân với nhau pháp luật bắt buộc phải lập thành văn bản có công chứng hoặc chứng thực."
+  },
+  {
+    "id": 66,
+    "topic": "Luật Dân sự",
+    "question": "Bộ luật Dân sự hiện hành của Việt Nam được ban hành vào năm nào?",
+    "options": [
+      "Năm 1995, có hiệu lực từ ngày 01/7/1996",
+      "Năm 2015, có hiệu lực từ ngày 01/7/2016",
+      "Năm 2005, có hiệu lực từ ngày 01/01/2006",
+      "Năm 1995, được sửa đổi bổ sung năm 2005"
+    ],
+    "answer": 1,
+    "explanation": "Bộ luật Dân sự hiện hành của Việt Nam là Bộ luật Dân sự số 91/2015/QH13 ban hành năm 2015 (lưu ý đính chính ngày hiệu lực: trên thực tế Bộ luật Dân sự năm 2015 có hiệu lực thi hành từ ngày 01/01/2017, không phải 01/7/2016 như đề gốc ghi nhầm)."
+  },
+  {
+    "id": 67,
+    "topic": "Luật Dân sự",
+    "question": "Luật Dân sự điều chỉnh những quan hệ nào?",
+    "options": [
+      "Quan hệ nhân thân và quan hệ kinh tế",
+      "Quan hệ nhân thân và quan hệ tài sản",
+      "Quan hệ tài sản và quan hệ gia đình",
+      "Tất cả các quan hệ xã hội có liên quan đến tài sản"
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 1 Bộ luật Dân sự năm 2015, đối tượng điều chỉnh của Luật Dân sự là các quan hệ nhân thân và quan hệ tài sản được hình thành trên cơ sở bình đẳng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm."
+  },
+  {
+    "id": 68,
+    "topic": "Luật Dân sự",
+    "question": "Nội dung của quyền sở hữu bao gồm?",
+    "options": [
+      "Quyền chiếm hữu",
+      "Quyền sử dụng",
+      "Quyền định đoạt",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 158 Bộ luật Dân sự năm 2015, quyền sở hữu bao gồm ba quyền năng là quyền chiếm hữu, quyền sử dụng và quyền định đoạt tài sản của chủ sở hữu."
+  },
+  {
+    "id": 69,
+    "topic": "Luật Dân sự",
+    "question": "Khách thể của quyền sở hữu bao gồm?",
+    "options": [
+      "Tài sản là vật có thực",
+      "Tiền và giấy tờ trị giá được bằng tiền",
+      "Các quyền về tài sản",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 105 Bộ luật Dân sự năm 2015, tài sản (khách thể của quyền sở hữu) bao gồm vật, tiền, giấy tờ có giá và quyền tài sản."
+  },
+  {
+    "id": 70,
+    "topic": "Luật Dân sự",
+    "question": "Nguyên tắc giao kết hợp đồng dân sự là?",
+    "options": [
+      "Tự do giao kết hợp đồng nhưng không trái pháp luật, đạo đức xã hội",
+      "Tự nguyện, bình đẳng",
+      "Không được vi phạm phong tục tập quán tốt đẹp của dân tộc",
+      "Cả a và b đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Theo nguyên tắc cơ bản của pháp luật dân sự (Điều 3 BLDS 2015; Điều 389 BLDS 2005), việc giao kết hợp đồng dựa trên nguyên tắc tự do giao kết nhưng không trái pháp luật, đạo đức xã hội và tự nguyện, bình đẳng, thiện chí, trung thực."
+  },
+  {
+    "id": 71,
+    "topic": "Luật Dân sự",
+    "question": "Diện những người thừa kế theo pháp luật bao gồm?",
+    "options": [
+      "Những người có tên trong nội dung của di chúc",
+      "Những người theo thứ tự hàng thừa kế được quy định tại Điều 676 Bộ luật Dân sự",
+      "Vợ, chồng; cha, mẹ; các con; người giám hộ của người để lại di sản",
+      "Những người có quan hệ huyết thống trong phạm vi ba đời với người để lại di sản"
+    ],
+    "answer": 1,
+    "explanation": "Diện và hàng thừa kế theo pháp luật được xác định theo thứ tự 3 hàng thừa kế quy định trong Bộ luật Dân sự (Điều 676 BLDS 2005; cập nhật: nay là Điều 651 Bộ luật Dân sự năm 2015)."
+  },
+  {
+    "id": 72,
+    "topic": "Luật Hôn nhân và gia đình",
+    "question": "Theo quy định của Luật Hôn nhân - gia đình thì những trường hợp nào sau đây không bị cấm kết hôn?",
+    "options": [
+      "Có quan hệ trong phạm vi ba đời, có cùng dòng máu về trực hệ",
+      "Kết hôn với người bị nhiễm HIV/AIDS",
+      "Người mất năng lực hành vi dân sự",
+      "Những người cùng giới tính"
+    ],
+    "answer": 1,
+    "explanation": "Pháp luật hôn nhân và gia đình Việt Nam không cấm kết hôn với người bị nhiễm HIV/AIDS (lưu ý thêm: từ Luật HN&GĐ năm 2014, Nhà nước bỏ quy định cấm nhưng vẫn không thừa nhận hôn nhân giữa những người cùng giới tính)."
+  },
+  {
+    "id": 73,
+    "topic": "Luật Hôn nhân và gia đình",
+    "question": "Thủ tục kết hôn theo quy định của Luật Hôn nhân - gia đình Việt Nam là?",
+    "options": [
+      "Chỉ cần tổ chức tiệc cưới",
+      "Phải đăng ký kết hôn ở Ủy ban nhân dân nơi bên nam thường trú",
+      "Phải đăng ký kết hôn tại Tòa án",
+      "Phải đăng ký tại Ủy ban nhân dân nơi bên nam hoặc bên nữ thường trú"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 9 Luật Hôn nhân và gia đình năm 2014 và Luật Hộ tịch năm 2014, việc kết hôn phải được đăng ký tại cơ quan đăng ký hộ tịch có thẩm quyền (UBND cấp xã nơi cư trú của một trong hai bên nam hoặc nữ)."
+  },
+  {
+    "id": 74,
+    "topic": "Luật Hôn nhân và gia đình",
+    "question": "Khi tìm hiểu về quyền và nghĩa vụ tài sản của vợ chồng thì khẳng định nào sau đây là đúng?",
+    "options": [
+      "Vợ, chồng có trách nhiệm ngang nhau đối với tài sản chung và tài sản riêng của vợ, chồng",
+      "Vợ chồng có quyền ủy quyền cho nhau trong mọi vấn đề",
+      "Vợ, chồng có quyền có tài sản riêng",
+      "Khi ly hôn thì toàn bộ tài sản của vợ, chồng phải chia đôi"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 43 Luật Hôn nhân và gia đình năm 2014, vợ, chồng có quyền có tài sản riêng (như tài sản có trước khi kết hôn, được thừa kế riêng, tặng cho riêng...); các khẳng định còn lại đều sai quy định."
+  },
+  {
+    "id": 75,
+    "topic": "Luật Dân sự",
+    "question": "Năng lực hành vi đầy đủ của công dân khi tham gia quan hệ tố tụng dân sự là?",
+    "options": [
+      "Người không mắc bệnh tâm thần, chưa thành niên",
+      "Người không mắc bệnh tâm thần, đủ 16 tuổi trở lên",
+      "Người không mắc bệnh tâm thần, đủ 18 tuổi trở lên",
+      "Người không mắc bệnh tâm thần, đủ 21 tuổi trở lên"
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 3 Điều 69 Bộ luật Tố tụng dân sự năm 2015, đương sự là người từ đủ 18 tuổi trở lên có đầy đủ năng lực hành vi tố tụng dân sự (trừ người mất năng lực hành vi dân sự do bệnh tâm thần hoặc bệnh khác)."
+  },
+  {
+    "id": 76,
+    "topic": "Luật Dân sự",
+    "question": "Tìm đáp án đúng trong các nhận định sau: A 17 tuổi được hưởng thừa kế một ngôi nhà của cha mẹ?",
+    "options": [
+      "A không thể tự mình ký hợp đồng để bán ngôi nhà mà phải được người giám hộ thay mặt ký",
+      "A có thể tự mình ký hợp đồng để bán ngôi nhà",
+      "A chỉ được ký hợp đồng bán ngôi nhà nếu họ hàng của A đồng ý",
+      "A không được bán ngôi nhà khi chưa đủ 18 tuổi"
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 4 Điều 21 Bộ luật Dân sự năm 2015, người từ đủ 15 đến chưa đủ 18 tuổi không được tự mình thực hiện giao dịch liên quan đến bất động sản mà phải có sự đồng ý hoặc đại diện của người đại diện theo pháp luật (người giám hộ)."
+  },
+  {
+    "id": 77,
+    "topic": "Luật Dân sự",
+    "question": "Trình tự, thủ tục giải quyết một vụ án dân sự nói chung là?",
+    "options": [
+      "Thụ lý vụ án - hòa giải - xét xử - thi hành án dân sự",
+      "Xét xử sơ thẩm - xét xử phúc thẩm - xét lại bản án theo thủ tục giám đốc thẩm, tái thẩm",
+      "Hòa giải - xét xử sơ thẩm - xét xử phúc thẩm",
+      "Xét xử sơ thẩm - xét xử phúc thẩm"
+    ],
+    "answer": 0,
+    "explanation": "Trình tự giải quyết một vụ án dân sự thông thường trải qua các giai đoạn cơ bản: khởi kiện và thụ lý vụ án, chuẩn bị xét xử và hòa giải, xét xử vụ án và thi hành bản án, quyết định dân sự."
+  },
+  {
+    "id": 78,
+    "topic": "Luật Dân sự",
+    "question": "Thừa kế là?",
+    "options": [
+      "Sự chuyển quyền sở hữu đối với tài sản của cha mẹ, ông bà cho con, cháu",
+      "Sự chuyển quyền sở hữu đối với tài sản của người chết cho người thừa kế thông qua ý nguyện cá nhân bằng di chúc hoặc căn cứ vào quy định của pháp luật",
+      "Sự chuyển quyền sở hữu đối với tài sản của người chết cho con cháu và được lập thành văn bản theo quy định của pháp luật",
+      "Cả a, b, c đều không đúng"
+    ],
+    "answer": 1,
+    "explanation": "Thừa kế là sự chuyển dịch tài sản của người đã chết sang cho những người còn sống (người thừa kế) theo ý chí của người chết thể hiện trong di chúc hoặc theo quy định của pháp luật."
+  },
+  {
+    "id": 79,
+    "topic": "Luật Dân sự",
+    "question": "Người để lại di sản thừa kế là?",
+    "options": [
+      "Tổ chức hoặc cá nhân đã chết có tài sản để lại",
+      "Cá nhân có tài sản muốn để lại cho con cháu và đã lập thành di chúc",
+      "Cá nhân đã chết có tài sản để lại",
+      "Người lập di chúc để lại tài sản của mình cho người thân"
+    ],
+    "answer": 2,
+    "explanation": "Người để lại di sản thừa kế chỉ có thể là cá nhân đã chết (hoặc bị Tòa án tuyên bố là đã chết) và có tài sản thuộc quyền sở hữu của mình để lại; tổ chức không thể là người để lại di sản."
+  },
+  {
+    "id": 80,
+    "topic": "Luật Dân sự",
+    "question": "Người thừa kế là người được hưởng di sản của người chết để lại theo di chúc hoặc theo quy định của pháp luật. Người thừa kế có thể là?",
+    "options": [
+      "Cá nhân",
+      "Tổ chức",
+      "Nhà nước",
+      "Cả a, b, c"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 613 và Điều 622 Bộ luật Dân sự năm 2015, người thừa kế theo pháp luật là cá nhân, còn người thừa kế theo di chúc có thể là cá nhân, tổ chức hoặc Nhà nước (di sản không có người nhận thừa kế cũng thuộc về Nhà nước)."
+  },
+  {
+    "id": 81,
+    "topic": "Luật Dân sự",
+    "question": "Điền đáp án thích hợp vào chỗ trống: Thời hiệu khởi kiện về quyền thừa kế là ..., kể từ thời điểm mở thừa kế?",
+    "options": [
+      "3 năm",
+      "5 năm",
+      "10 năm",
+      "15 năm"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 645 Bộ luật Dân sự 2005 (nguồn câu hỏi), thời hiệu khởi kiện về quyền thừa kế là 10 năm kể từ thời điểm mở thừa kế (cập nhật: theo Điều 623 Bộ luật Dân sự 2015 hiện hành, thời hiệu yêu cầu chia di sản là 30 năm đối với bất động sản, 10 năm đối với động sản và 10 năm để yêu cầu xác nhận quyền thừa kế)."
+  },
+  {
+    "id": 82,
+    "topic": "Luật Dân sự",
+    "question": "Hình thức thừa kế theo di chúc bao gồm?",
+    "options": [
+      "Di chúc bằng văn bản không có người làm chứng",
+      "Di chúc bằng văn bản có người làm chứng",
+      "Di chúc bằng văn bản có công chứng, chứng thực",
+      "Cả a, b, c"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 628 Bộ luật Dân sự năm 2015, di chúc bằng văn bản bao gồm di chúc không có người làm chứng, di chúc có người làm chứng, di chúc có công chứng và di chúc có chứng thực (ngoài ra còn có di chúc miệng trong trường hợp tính mạng bị đe dọa tại Điều 629)."
+  },
+  {
+    "id": 83,
+    "topic": "Luật Dân sự",
+    "question": "Theo quy định tại Bộ luật Dân sự thì những người nào sau đây là người thừa kế không phụ thuộc vào nội dung của di chúc?",
+    "options": [
+      "Cha mẹ đẻ, vợ, chồng",
+      "Con chưa thành niên, cha mẹ đẻ",
+      "Cha mẹ, vợ, chồng, con chưa thành niên, con thành niên không còn khả năng lao động",
+      "Cha mẹ đẻ, con đẻ"
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 644 Bộ luật Dân sự năm 2015, những người thừa kế không phụ thuộc vào nội dung di chúc gồm: con chưa thành niên, cha, mẹ, vợ, chồng và con thành niên mà không có khả năng lao động."
+  },
+  {
+    "id": 84,
+    "topic": "Luật Dân sự",
+    "question": "Hàng thừa kế thứ nhất theo quy định của pháp luật bao gồm?",
+    "options": [
+      "Vợ, chồng",
+      "Cha mẹ đẻ, con đẻ",
+      "Cha mẹ nuôi, con nuôi",
+      "Cả a, b, c"
+    ],
+    "answer": 3,
+    "explanation": "Theo điểm a khoản 1 Điều 651 Bộ luật Dân sự năm 2015, hàng thừa kế thứ nhất gồm vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết."
+  },
+  {
+    "id": 85,
+    "topic": "Luật Dân sự",
+    "question": "A kết hôn với B, có 2 con chung là C và D (C đã kết hôn, D 15 tuổi). Tài sản của vợ chồng A là 400 triệu. A chết để lại di chúc cho bà E 200 triệu đồng. Hỏi trong tình huống trên những người nào được hưởng di sản thừa kế của A?",
+    "options": [
+      "Chỉ bà E được hưởng",
+      "Chỉ hai con của A là C và D được hưởng",
+      "E, B, C, D được hưởng",
+      "E, C, D được hưởng"
+    ],
+    "answer": 2,
+    "explanation": "Di sản của A là 200 triệu (1/2 tài sản chung) được di chúc cho E, nhưng theo Điều 644 BLDS 2015 vợ (B) và con chưa thành niên (D, 15 tuổi) vẫn được hưởng ít nhất 2/3 suất thừa kế theo pháp luật. Trong 4 phương án đề bài, chỉ phương án c bao gồm đầy đủ E, B và D (lưu ý theo luật, C đã thành niên có khả năng lao động thực tế sẽ không được hưởng nếu di sản đã định đoạt hết bằng di chúc)."
+  },
+  {
+    "id": 86,
+    "topic": "Luật Dân sự",
+    "question": "Quyền sở hữu tài sản được bảo vệ bởi Luật nào?",
+    "options": [
+      "Chỉ có Luật Dân sự mới bảo vệ quyền sở hữu tài sản",
+      "Chỉ có Luật Hình sự và Luật Dân sự bảo vệ",
+      "Quyền sở hữu tài sản được bảo vệ bởi nhiều luật như Luật Dân sự, Luật Hình sự, Luật Hành chính...",
+      "Tất cả các Luật đều bảo vệ"
+    ],
+    "answer": 2,
+    "explanation": "Quyền sở hữu tài sản được Hiến pháp ghi nhận và được bảo vệ bằng nhiều ngành luật khác nhau tùy tính chất, mức độ xâm phạm như Luật Dân sự, Luật Hành chính, Luật Hình sự..."
+  },
+  {
+    "id": 87,
+    "topic": "Luật Hôn nhân và gia đình",
+    "question": "Kết hôn trái pháp luật là?",
+    "options": [
+      "Nam nữ về chung sống với nhau như vợ, chồng nhưng không có đăng ký kết hôn",
+      "Nam nữ đăng ký kết hôn không có sự đồng ý của cha mẹ",
+      "Việc xác lập quan hệ vợ chồng có đăng ký kết hôn nhưng vi phạm điều kiện kết hôn do pháp luật quy định",
+      "Nam nữ xác lập quan hệ vợ chồng có đăng ký kết hôn nhưng không tổ chức lễ cưới"
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 6 Điều 3 Luật Hôn nhân và gia đình năm 2014, kết hôn trái pháp luật là việc nam, nữ đã đăng ký kết hôn tại cơ quan nhà nước có thẩm quyền nhưng một bên hoặc cả hai bên vi phạm điều kiện kết hôn theo Điều 8 Luật này."
+  },
+  {
+    "id": 88,
+    "topic": "Luật Hôn nhân và gia đình",
+    "question": "Theo quy định của Luật Hôn nhân và gia đình Việt Nam, gia đình là những người?",
+    "options": [
+      "Cùng chung sống với nhau dưới một mái nhà",
+      "Có cùng huyết thống và cùng chung sống trong một nhà",
+      "Gắn bó với nhau do quan hệ hôn nhân, quan hệ huyết thống, quan hệ nuôi dưỡng, có quyền và nghĩa vụ pháp lý theo quy định của pháp luật",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 2 Điều 3 Luật Hôn nhân và gia đình năm 2014, gia đình là tập hợp những người gắn bó với nhau do hôn nhân, quan hệ huyết thống hoặc quan hệ nuôi dưỡng, làm phát sinh các quyền và nghĩa vụ giữa họ với nhau theo quy định của pháp luật."
+  },
+  {
+    "id": 89,
+    "topic": "Luật Hôn nhân và gia đình",
+    "question": "Tìm đáp án đúng trong tình huống sau: A và B yêu nhau thắm thiết cùng hẹn ước tiến tới hôn nhân nhưng khi A và B đi đăng ký kết hôn thì UBND xã nơi thường trú của A và B không cho phép A và B kết hôn vì?",
+    "options": [
+      "Phát hiện B có cùng họ Nguyễn với A",
+      "Phát hiện B đang mắc căn bệnh hiểm nghèo",
+      "Phát hiện B đã có con riêng",
+      "Cả a, b, c đều sai"
+    ],
+    "answer": 3,
+    "explanation": "Luật Hôn nhân và gia đình năm 2014 không cấm kết hôn vì trùng họ (nếu không thuộc phạm vi ba đời hoặc trực hệ), mắc bệnh hiểm nghèo (vẫn có năng lực hành vi dân sự) hay có con riêng, nên cả a, b, c đều không phải lý do hợp pháp để từ chối đăng ký kết hôn."
+  },
+  {
+    "id": 90,
+    "topic": "Luật Hôn nhân và gia đình",
+    "question": "A yêu và làm lễ đính hôn với B, sau đó A lại yêu và kết hôn với C. Việc làm của A là?",
+    "options": [
+      "Vi phạm Luật Hôn nhân và gia đình",
+      "Không vi phạm Luật Hôn nhân và gia đình",
+      "Vừa vi phạm pháp luật, vừa vi phạm đạo đức",
+      "Cả a và c đều đúng"
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 9 Luật Hôn nhân và gia đình năm 2014, quan hệ vợ chồng chỉ phát sinh khi có đăng ký kết hôn; lễ đính hôn chỉ mang tính phong tục, không làm phát sinh quan hệ hôn nhân hợp pháp nên việc A kết hôn với C không vi phạm Luật Hôn nhân và gia đình."
+  },
+  {
+    "id": 91,
+    "topic": "Luật Hôn nhân và gia đình",
+    "question": "Quan hệ vợ, chồng chấm dứt khi nào?",
+    "options": [
+      "Chỉ khi vợ, chồng ly hôn",
+      "Khi vợ, chồng không còn yêu thương nhau và thỏa thuận chia tài sản, sống riêng",
+      "Khi vợ chồng hủy giấy đăng ký kết hôn",
+      "Khi một hoặc 2 bên vợ, chồng chết hoặc vợ, chồng có quyết định cho ly hôn có hiệu lực của Tòa án"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 57 và Điều 65 Luật Hôn nhân và gia đình năm 2014, quan hệ hôn nhân chấm dứt khi một hoặc hai bên vợ, chồng chết (hoặc bị Tòa án tuyên bố đã chết) hoặc kể từ ngày bản án, quyết định ly hôn của Tòa án có hiệu lực pháp luật."
+  },
+  {
+    "id": 92,
+    "topic": "Luật Hôn nhân và gia đình",
+    "question": "A và B là vợ chồng, đã có con chung. Sau thời gian chung sống phát sinh mâu thuẫn và hai bên thỏa thuận cắt đôi giấy hôn thú, viết cam kết trả tự do cho nhau. Sau đó A yêu C và được UBND xã cho phép đăng ký kết hôn. Việc làm của UBND xã là?",
+    "options": [
+      "Đúng theo quy định của pháp luật",
+      "Sai, vì A và B chưa đến UBND xã xin thỏa thuận ly hôn mà tự cắt đôi giấy hôn thú",
+      "Sai, vì A và B vẫn tồn tại hôn nhân hợp pháp",
+      "Sai, vì UBND xã chưa hòa giải cho A và B mà đã kết hôn cho A và C"
+    ],
+    "answer": 2,
+    "explanation": "Việc tự cắt giấy kết hôn và viết cam kết không làm chấm dứt hôn nhân (chỉ Tòa án mới có thẩm quyền giải quyết ly hôn). Vì A và B vẫn đang tồn tại hôn nhân hợp pháp nên việc UBND xã đăng ký kết hôn cho A và C là trái pháp luật."
+  },
+  {
+    "id": 93,
+    "topic": "Luật Hôn nhân và gia đình",
+    "question": "Tài sản của vợ chồng được chia khi nào?",
+    "options": [
+      "Chỉ khi vợ, chồng ly hôn",
+      "Khi vợ chồng ly hôn và cả khi hôn nhân còn tồn tại",
+      "Khi Tòa án cho phép chia",
+      "Chỉ khi vợ chồng thỏa thuận chia"
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 38 và Điều 59 Luật Hôn nhân và gia đình năm 2014, tài sản chung của vợ chồng có thể được chia khi ly hôn và cả trong thời kỳ hôn nhân còn tồn tại (theo thỏa thuận hoặc yêu cầu Tòa án giải quyết)."
+  },
+  {
+    "id": 94,
+    "topic": "Luật Hôn nhân và gia đình",
+    "question": "A và B là vợ chồng. Vì bị bệnh hiểm nghèo A đã chết. Một năm sau B kết hôn với người khác. B có được hưởng di sản thừa kế do A để lại không?",
+    "options": [
+      "B không được hưởng vì đã kết hôn với người khác",
+      "B chỉ được hưởng nếu A có di chúc cho B",
+      "B được hưởng vì tại thời điểm mở thừa kế A và B vẫn tồn tại hôn nhân hợp pháp",
+      "Cả a, b, c đều sai"
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 3 Điều 655 Bộ luật Dân sự năm 2015, người đang là vợ hoặc chồng của một người tại thời điểm người đó chết thì dù sau đó đã kết hôn với người khác vẫn được hưởng di sản thừa kế của người chết."
+  },
+  {
+    "id": 95,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Tội phạm và hình phạt được quy định ở đâu?",
+    "options": [
+      "Trong nhiều văn bản Luật",
+      "Trong Luật Hiến pháp, Luật Hình sự",
+      "Chỉ trong Luật Hình sự",
+      "Trong Luật Hình sự và Luật Hành chính"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 2 và Điều 8 Bộ luật Hình sự năm 2015, chỉ Bộ luật Hình sự (Luật Hình sự) mới có thẩm quyền quy định hành vi nào là tội phạm và hình phạt áp dụng đối với tội phạm đó."
+  },
+  {
+    "id": 96,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Bộ luật Hình sự hiện hành ở nước ta là?",
+    "options": [
+      "Bộ luật Hình sự năm 1985 được sửa đổi, bổ sung năm 2009",
+      "Bộ luật Hình sự năm 1995 được sửa đổi, bổ sung năm 2000",
+      "Bộ luật Hình sự năm 1999 được sửa đổi, bổ sung năm 2009",
+      "Bộ luật Hình sự năm 2015 được sửa đổi, bổ sung năm 2017"
+    ],
+    "answer": 3,
+    "explanation": "Bộ luật Hình sự hiện hành của Việt Nam là Bộ luật Hình sự số 100/2015/QH13 được sửa đổi, bổ sung năm 2017 (có hiệu lực thi hành từ ngày 01/01/2018)."
+  },
+  {
+    "id": 97,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Theo quy định tại Điều 5 Bộ luật Hình sự hiện hành thì?",
+    "options": [
+      "Mọi hành vi phạm tội trên lãnh thổ Việt Nam đều bị truy cứu trách nhiệm hình sự theo pháp luật hình sự Việt Nam",
+      "Mọi hành vi phạm tội trên lãnh thổ Việt Nam đều bị truy cứu trách nhiệm hình sự theo pháp luật hình sự Việt Nam, trừ một số trường hợp người phạm tội là người nước ngoài thuộc đối tượng giải quyết bằng con đường ngoại giao",
+      "Chỉ hành vi phạm tội trên lãnh thổ Việt Nam của người Việt Nam mới bị truy cứu trách nhiệm hình sự theo pháp luật hình sự Việt Nam",
+      "Tất cả những người nước ngoài phạm tội trên lãnh thổ Việt Nam đều bị truy cứu trách nhiệm hình sự theo pháp luật hình sự Việt Nam"
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 5 Bộ luật Hình sự năm 2015, Bộ luật này áp dụng đối với mọi hành vi phạm tội thực hiện trên lãnh thổ Việt Nam; riêng người nước ngoài được hưởng quyền miễn trừ ngoại giao hoặc lãnh sự theo pháp luật Việt Nam và điều ước quốc tế thì được giải quyết bằng con đường ngoại giao."
+  },
+  {
+    "id": 98,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Tìm đáp án sai trong nhận định sau: Yếu tố loại trừ trách nhiệm hình sự của người gây thiệt hại là?",
+    "options": [
+      "Sự kiện bất ngờ",
+      "Phòng vệ chính đáng",
+      "Thực hiện tội phạm trong trạng thái tinh thần bị kích động mạnh",
+      "Tình thế cấp thiết"
+    ],
+    "answer": 2,
+    "explanation": "Theo Chương IV Bộ luật Hình sự năm 2015, sự kiện bất ngờ, phòng vệ chính đáng và tình thế cấp thiết là các trường hợp loại trừ trách nhiệm hình sự; còn phạm tội trong trạng thái tinh thần bị kích động mạnh chỉ là tình tiết giảm nhẹ hoặc định khung giảm nhẹ, không loại trừ trách nhiệm hình sự."
+  },
+  {
+    "id": 99,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Theo quy định của pháp luật hình sự hiện hành thì giá trị tài sản tối thiểu trong hành vi trộm cắp phải là bao nhiêu mới bị coi là tội phạm?",
+    "options": [
+      "500.000 đồng",
+      "1.000.000 đồng",
+      "1.500.000 đồng",
+      "2.000.000 đồng"
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 173 Bộ luật Hình sự năm 2015, hành vi trộm cắp tài sản có giá trị từ 2.000.000 đồng trở lên mới bị truy cứu trách nhiệm hình sự về Tội trộm cắp tài sản (trừ các trường hợp dưới 2.000.000 đồng nhưng có thêm dấu hiệu luật định như đã bị xử phạt hành chính hoặc có tiền án chưa xóa án tích)."
+  },
+  {
+    "id": 100,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Tội phạm khác với các vi phạm pháp luật khác ở dấu hiệu nào sau đây?",
+    "options": [
+      "Tính nguy hiểm đáng kể cho xã hội của hành vi",
+      "Tính có lỗi của người thực hiện hành vi",
+      "Tính phải chịu trách nhiệm pháp lý",
+      "Xâm hại quan hệ xã hội được pháp luật bảo vệ"
+    ],
+    "answer": 0,
+    "explanation": "Mọi vi phạm pháp luật đều có lỗi, xâm hại quan hệ xã hội được pháp luật bảo vệ và phải chịu trách nhiệm pháp lý; dấu hiệu cơ bản phân biệt tội phạm với các vi phạm khác là tính nguy hiểm đáng kể cho xã hội của hành vi (Điều 8 BLHS 2015)."
+  },
+  {
+    "id": 101,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Tìm đáp án đúng trong các nhận định sau?",
+    "options": [
+      "Tất cả các hành vi vi phạm pháp luật đều có thể phải chịu hình phạt",
+      "Hành vi tội phạm được quy định trong nhiều văn bản pháp luật",
+      "Hình phạt chỉ áp dụng cho tội phạm",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 30 Bộ luật Hình sự năm 2015, hình phạt là biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước, chỉ được quy định trong Bộ luật Hình sự và chỉ áp dụng đối với tội phạm."
+  },
+  {
+    "id": 102,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Phân biệt tội phạm với các vi phạm pháp luật khác qua các dấu hiệu?",
+    "options": [
+      "Tội phạm có tính nguy hiểm đáng kể",
+      "Tội phạm được quy định trong Luật Hình sự",
+      "Tội phạm phải chịu hình phạt",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 3,
+    "explanation": "Tội phạm được phân biệt với các vi phạm pháp luật khác đồng thời qua cả ba dấu hiệu đặc trưng: tính nguy hiểm đáng kể cho xã hội, tính trái pháp luật hình sự (được quy định trong BLHS) và tính phải chịu hình phạt."
+  },
+  {
+    "id": 103,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Độ tuổi bắt đầu chịu trách nhiệm hình sự?",
+    "options": [
+      "14 tuổi",
+      "16 tuổi",
+      "18 tuổi",
+      "20 tuổi"
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 2 Điều 12 Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung năm 2017), người từ đủ 14 tuổi đến dưới 16 tuổi bắt đầu phải chịu trách nhiệm hình sự về một số tội phạm rất nghiêm trọng và đặc biệt nghiêm trọng do luật định."
+  },
+  {
+    "id": 104,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Bộ luật Hình sự Việt Nam 2015 chia tội phạm thành các loại?",
+    "options": [
+      "Tội ít nghiêm trọng; tội nghiêm trọng; tội rất nghiêm trọng và tội đặc biệt nghiêm trọng",
+      "Tội ít nghiêm trọng và tội nghiêm trọng",
+      "Tội ít nghiêm trọng và tội rất nghiêm trọng",
+      "Tội không nghiêm trọng và tội đặc biệt nghiêm trọng"
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 9 Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung năm 2017), căn cứ tính chất và mức độ nguy hiểm cho xã hội, tội phạm được phân thành 4 loại: ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng và đặc biệt nghiêm trọng."
+  },
+  {
+    "id": 105,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Tìm đáp án đúng cho nhận định sau: A 14 tuổi 2 tháng, A phạm tội rất nghiêm trọng do cố ý?",
+    "options": [
+      "A không phải chịu trách nhiệm hình sự vì tuổi còn nhỏ",
+      "A phải chịu trách nhiệm hành chính do hành vi mà mình gây ra",
+      "A phải chịu trách nhiệm hình sự",
+      "Cha mẹ hoặc người giám hộ của A phải chịu trách nhiệm thay A"
+    ],
+    "answer": 2,
+    "explanation": "A đã đủ 14 tuổi (14 tuổi 2 tháng) và phạm tội rất nghiêm trọng do cố ý nên phải chịu trách nhiệm hình sự (theo BLHS 1999 là mọi tội rất nghiêm trọng do cố ý; cập nhật: khoản 2 Điều 12 BLHS 2015 sửa đổi 2017 quy định áp dụng đối với các tội rất nghiêm trọng, đặc biệt nghiêm trọng thuộc danh mục điều luật cụ thể)."
+  },
+  {
+    "id": 106,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "B 16 tuổi 1 tháng, B chỉ phải chịu trách nhiệm hình sự khi?",
+    "options": [
+      "B thực hiện tội phạm",
+      "B phạm tội nghiêm trọng do cố ý",
+      "B phạm tội rất nghiêm trọng và tội đặc biệt nghiêm trọng",
+      "Cả b và c đều đúng"
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 12 Bộ luật Hình sự năm 2015, người từ đủ 16 tuổi trở lên phải chịu trách nhiệm hình sự về mọi tội phạm (trừ những tội phạm mà Bộ luật có quy định khác), nên B (16 tuổi 1 tháng) phải chịu trách nhiệm hình sự khi thực hiện tội phạm."
+  },
+  {
+    "id": 107,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "A 17 tuổi, có hành vi gây thương tích cho B 15%. A sẽ phải chịu trách nhiệm hình sự trong trường hợp nào?",
+    "options": [
+      "Trong mọi trường hợp",
+      "A không phải chịu trách nhiệm hình sự, chỉ phải chịu trách nhiệm hành chính",
+      "Trong trường hợp A cố ý gây thương tích cho B",
+      "Cả a, b, c đều sai"
+    ],
+    "answer": 2,
+    "explanation": "A đã đủ 16 tuổi nên chịu trách nhiệm hình sự về mọi tội phạm. Với tỷ lệ tổn thương cơ thể 15%, A đủ yếu tố cấu thành Tội cố ý gây thương tích (Điều 134 BLHS 2015, từ 11% trở lên), nhưng nếu là vô ý thì chưa đủ ngưỡng 31% của Tội vô ý gây thương tích (Điều 138 BLHS 2015)."
+  },
+  {
+    "id": 108,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "A là tài xế đi đúng phần đường, đúng tốc độ, kỹ thuật xe bảo đảm an toàn; trong ngõ có một người phóng vụt ra, lao đầu vào xe và chết?",
+    "options": [
+      "A phải chịu trách nhiệm hình sự vì gây ra tai nạn đặc biệt nghiêm trọng",
+      "A không phải chịu trách nhiệm hình sự vì A không có lỗi trong việc gây ra tai nạn",
+      "A chỉ phải chịu trách nhiệm hình sự khi gia đình nạn nhân khiếu kiện",
+      "Cả a, b, c đều chưa đúng"
+    ],
+    "answer": 1,
+    "explanation": "A đã chấp hành đúng quy tắc giao thông và không thể thấy trước hay buộc phải thấy trước tình huống bất ngờ trên (Điều 20 BLHS 2015 về sự kiện bất ngờ); vì không có lỗi nên A không phải chịu trách nhiệm hình sự."
+  },
+  {
+    "id": 109,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Chủ thể của tội phạm là?",
+    "options": [
+      "Tổ chức hoặc cá nhân từ 18 tuổi trở lên thực hiện hành vi phạm tội",
+      "Người thực hiện hành vi phạm tội, đạt độ tuổi luật định và có năng lực trách nhiệm hình sự",
+      "Người thực hiện tội phạm và gây ra hậu quả",
+      "Người đủ 16 tuổi trở lên và cố ý thực hiện tội phạm"
+    ],
+    "answer": 1,
+    "explanation": "Chủ thể cá nhân của tội phạm là người có năng lực trách nhiệm hình sự, đạt độ tuổi luật định và thực hiện hành vi phạm tội cụ thể (lưu ý: từ Bộ luật Hình sự năm 2015 còn bổ sung pháp nhân thương mại là chủ thể của một số tội phạm)."
+  },
+  {
+    "id": 110,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Hình phạt được áp dụng với?",
+    "options": [
+      "Vi phạm hành chính và vi phạm hình sự",
+      "Các vi phạm pháp luật",
+      "Tội phạm",
+      "Hành vi cố ý phạm tội"
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 30 Bộ luật Hình sự năm 2015, hình phạt chỉ được áp dụng đối với tội phạm (bao gồm cả tội phạm thực hiện với lỗi cố ý và vô ý), không áp dụng cho các loại vi phạm pháp luật khác."
+  },
+  {
+    "id": 111,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Theo quy định của Bộ luật Hình sự Việt Nam thì hệ thống hình phạt gồm?",
+    "options": [
+      "Hình phạt tù giam và các hình phạt khác",
+      "Hình phạt cơ bản và hình phạt không cơ bản",
+      "Hình phạt chủ yếu và hình phạt không chủ yếu",
+      "Các hình phạt chính và các hình phạt bổ sung"
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 32 (và Điều 33 đối với pháp nhân thương mại) Bộ luật Hình sự năm 2015, hệ thống hình phạt được chia thành hai nhóm: các hình phạt chính và các hình phạt bổ sung."
+  },
+  {
+    "id": 112,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Hình phạt trong Luật Hình sự Việt Nam được áp dụng nhằm mục đích?",
+    "options": [
+      "Trừng trị người phạm tội, giáo dục và đấu tranh phòng chống tội phạm",
+      "Bắt người phạm tội bồi thường thiệt hại đã gây ra",
+      "Trừng trị người phạm tội",
+      "Giáo dục phòng ngừa chung"
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 31 Bộ luật Hình sự năm 2015, hình phạt nhằm trừng trị người (hoặc pháp nhân thương mại) phạm tội, đồng thời giáo dục họ ý thức tuân thủ pháp luật, ngăn ngừa phạm tội mới và phòng ngừa, đấu tranh chống tội phạm chung."
+  },
+  {
+    "id": 113,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Một người bị coi là có tội khi?",
+    "options": [
+      "Bị cơ quan công an bắt theo lệnh bắt của Viện Kiểm sát",
+      "Bị cơ quan công an khởi tố, điều tra về hành vi vi phạm pháp luật",
+      "Bị Tòa án đưa ra xét xử",
+      "Có bản án kết tội có hiệu lực pháp luật của Tòa án"
+    ],
+    "answer": 3,
+    "explanation": "Theo nguyên tắc suy đoán vô tội tại khoản 1 Điều 31 Hiến pháp năm 2013 và Điều 13 Bộ luật Tố tụng hình sự năm 2015, một người chỉ bị coi là có tội khi đã có bản án kết tội có hiệu lực pháp luật của Tòa án."
+  },
+  {
+    "id": 114,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Cơ quan tiến hành tố tụng hình sự là?",
+    "options": [
+      "Cơ quan điều tra - Tòa án - Cơ quan thi hành án",
+      "Viện Kiểm sát - Tòa án - Cơ quan thi hành án",
+      "Tòa án - Viện Kiểm sát - Cơ quan điều tra",
+      "Cả a, b, c đều đúng"
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 34 Bộ luật Tố tụng hình sự năm 2015, cơ quan tiến hành tố tụng hình sự gồm ba cơ quan là Cơ quan điều tra, Viện Kiểm sát và Tòa án."
+  },
+  {
+    "id": 115,
+    "topic": "Luật Hình sự & Tố tụng hình sự",
+    "question": "Thủ tục tố tụng giải quyết một vụ án hình sự là?",
+    "options": [
+      "Khởi tố - điều tra - truy tố - xét xử - thi hành án hình sự",
+      "Điều tra - xét xử sơ thẩm - xét xử phúc thẩm",
+      "Thụ lý vụ án - điều tra - xét xử - thi hành án",
+      "Điều tra - truy tố - xét xử sơ thẩm - xét xử phúc thẩm - xét xử theo thủ tục giám đốc thẩm, tái thẩm"
+    ],
+    "answer": 0,
+    "explanation": "Theo Bộ luật Tố tụng hình sự năm 2015, trình tự tố tụng giải quyết một vụ án hình sự gồm các giai đoạn cơ bản: khởi tố vụ án hình sự, điều tra, truy tố, xét xử và thi hành bản án, quyết định của Tòa án."
+  },
+  {
+    "id": 116,
+    "topic": "Luật Doanh nghiệp & Kinh doanh",
+    "question": "Chủ thể kinh doanh ở nước ta hiện nay bao gồm mấy loại?",
+    "options": [
+      "2 loại: Doanh nghiệp và hộ kinh doanh cá thể",
+      "2 loại: Doanh nghiệp Nhà nước và doanh nghiệp tư nhân",
+      "3 loại: Doanh nghiệp, công ty cổ phần, công ty trách nhiệm hữu hạn",
+      "4 loại: Công ty cổ phần, công ty hợp danh, công ty trách nhiệm hữu hạn, doanh nghiệp Nhà nước"
+    ],
+    "answer": 0,
+    "explanation": "Trong các phương án nêu trên, chủ thể kinh doanh phổ biến theo giáo trình Pháp luật đại cương gồm doanh nghiệp và hộ kinh doanh (lưu ý mở rộng: theo pháp luật hiện hành, ngoài doanh nghiệp và hộ kinh doanh còn có hợp tác xã, liên hiệp hợp tác xã theo Luật Hợp tác xã)."
+  },
+  {
+    "id": 117,
+    "topic": "Luật Doanh nghiệp & Kinh doanh",
+    "question": "Các loại hình doanh nghiệp ở Việt Nam bao gồm?",
+    "options": [
+      "Công ty trách nhiệm hữu hạn một thành viên; hai thành viên trở lên",
+      "Công ty cổ phần; công ty hợp danh",
+      "Doanh nghiệp tư nhân",
+      "Cả a, b, c"
+    ],
+    "answer": 3,
+    "explanation": "Theo Luật Doanh nghiệp năm 2020, các loại hình doanh nghiệp ở Việt Nam bao gồm: công ty TNHH (một thành viên và hai thành viên trở lên), công ty cổ phần, công ty hợp danh và doanh nghiệp tư nhân."
+  },
+  {
+    "id": 118,
+    "topic": "Luật Doanh nghiệp & Kinh doanh",
+    "question": "Doanh nghiệp tư nhân là?",
+    "options": [
+      "Doanh nghiệp do nhiều cá nhân làm chủ",
+      "Doanh nghiệp do một cá nhân làm chủ và tự chịu trách nhiệm",
+      "Mọi quyền lợi và nghĩa vụ của doanh nghiệp do mọi người tham gia vào doanh nghiệp quyết định",
+      "Doanh nghiệp do một hoặc hai cá nhân làm chủ"
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 188 Luật Doanh nghiệp năm 2020, doanh nghiệp tư nhân là doanh nghiệp do một cá nhân làm chủ và tự chịu trách nhiệm bằng toàn bộ tài sản của mình về mọi hoạt động của doanh nghiệp."
+  }
+]

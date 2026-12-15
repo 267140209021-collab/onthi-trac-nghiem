@@ -1,0 +1,1315 @@
+[
+  {
+    "id": 1,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Bộ luật Lao động đang có hiệu lực hiện nay là",
+    "options": [
+      "Bộ luật Lao động năm 2024.",
+      "Bộ luật Lao động năm 2019 (số 45/2019/QH14), đã được sửa đổi, bổ sung một số điều.",
+      "Bộ luật Lao động năm 1994.",
+      "Bộ luật Lao động năm 2012."
+    ],
+    "answer": 1,
+    "explanation": "Bộ luật Lao động hiện hành là Bộ luật Lao động năm 2019 (số 45/2019/QH14) do Quốc hội thông qua ngày 20/11/2019, đã được sửa đổi, bổ sung một số điều theo các văn bản luật liên quan."
+  },
+  {
+    "id": 2,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Bộ luật Lao động năm 2019 có hiệu lực thi hành từ ngày",
+    "options": [
+      "01/01/2021.",
+      "20/11/2019.",
+      "01/7/2020.",
+      "01/01/2020."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 220 Bộ luật Lao động 2019, Bộ luật này có hiệu lực thi hành từ ngày 01/01/2021, thay thế Bộ luật Lao động năm 2012."
+  },
+  {
+    "id": 3,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Đối tượng điều chỉnh của Luật Lao động là",
+    "options": [
+      "quan hệ hôn nhân, quan hệ cha mẹ và con.",
+      "quan hệ tài sản và quan hệ nhân thân giữa các chủ thể bình đẳng.",
+      "quan hệ lao động và các quan hệ khác liên quan trực tiếp đến quan hệ lao động.",
+      "quan hệ giữa cơ quan nhà nước với công dân trong hoạt động quản lý hành chính."
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 1 Bộ luật Lao động 2019, phạm vi điều chỉnh của Luật Lao động gồm tiêu chuẩn lao động, quyền, nghĩa vụ, trách nhiệm trong quan hệ lao động và các quan hệ khác liên quan trực tiếp đến quan hệ lao động."
+  },
+  {
+    "id": 4,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Phương pháp điều chỉnh đặc trưng của Luật Lao động là",
+    "options": [
+      "kết hợp phương pháp thỏa thuận với phương pháp mệnh lệnh.",
+      "phương pháp trừng trị.",
+      "chỉ dùng phương pháp bình đẳng, thỏa thuận như Luật Dân sự.",
+      "chỉ dùng phương pháp mệnh lệnh – phục tùng."
+    ],
+    "answer": 0,
+    "explanation": "Luật Lao động vừa đề cao sự tự do thỏa thuận khi giao kết hợp đồng lao động, vừa áp dụng phương pháp mệnh lệnh trong quá trình người sử dụng lao động quản lý, điều hành, giám sát lao động (cùng sự tham gia của tổ chức đại diện người lao động)."
+  },
+  {
+    "id": 5,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Theo Bộ luật Lao động 2019, người lao động là người",
+    "options": [
+      "từ đủ 18 tuổi trở lên và có hộ khẩu thường trú.",
+      "tự kinh doanh, tự tạo việc làm cho bản thân.",
+      "làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động.",
+      "có việc làm và thu nhập ổn định, không phụ thuộc vào việc có ký hợp đồng hay không."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 3 Bộ luật Lao động 2019, người lao động là người làm việc cho người sử dụng lao động theo thỏa thuận, được trả lương và chịu sự quản lý, điều hành, giám sát của người sử dụng lao động."
+  },
+  {
+    "id": 6,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Độ tuổi lao động tối thiểu của người lao động (trừ các trường hợp đặc biệt luật quy định) là",
+    "options": [
+      "đủ 13 tuổi.",
+      "đủ 16 tuổi.",
+      "đủ 18 tuổi.",
+      "đủ 15 tuổi."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 3 Bộ luật Lao động 2019, độ tuổi lao động tối thiểu của người lao động là đủ 15 tuổi, trừ trường hợp quy định tại Mục 1 Chương XI về lao động chưa thành niên."
+  },
+  {
+    "id": 7,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Người lao động chưa thành niên là người lao động",
+    "options": [
+      "chưa đủ 21 tuổi.",
+      "chưa đủ 16 tuổi.",
+      "chưa đủ 15 tuổi.",
+      "chưa đủ 18 tuổi."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 143 Bộ luật Lao động 2019, lao động chưa thành niên là người lao động chưa đủ 18 tuổi."
+  },
+  {
+    "id": 8,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Người sử dụng lao động là cá nhân thì phải",
+    "options": [
+      "có năng lực hành vi dân sự đầy đủ.",
+      "có trình độ đại học.",
+      "có đăng ký kinh doanh.",
+      "từ đủ 21 tuổi trở lên."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 2 Điều 3 Bộ luật Lao động 2019, trường hợp người sử dụng lao động là cá nhân thì phải có năng lực hành vi dân sự đầy đủ."
+  },
+  {
+    "id": 9,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Chủ thể nào sau đây có thể là người sử dụng lao động?",
+    "options": [
+      "Doanh nghiệp.",
+      "Hợp tác xã.",
+      "Hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động.",
+      "Cả A, B và C."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 2 Điều 3 Bộ luật Lao động 2019, người sử dụng lao động là doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn, sử dụng người lao động làm việc cho mình theo thỏa thuận."
+  },
+  {
+    "id": 10,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Quyền nào sau đây là quyền của người lao động?",
+    "options": [
+      "Xử lý kỷ luật lao động.",
+      "Đóng cửa tạm thời nơi làm việc.",
+      "Ban hành nội quy lao động.",
+      "Đơn phương chấm dứt hợp đồng lao động theo quy định của pháp luật."
+    ],
+    "answer": 3,
+    "explanation": "Theo điểm đ khoản 1 Điều 5 Bộ luật Lao động 2019, người lao động có quyền đơn phương chấm dứt hợp đồng lao động; các phương án còn lại là quyền của người sử dụng lao động theo Điều 6."
+  },
+  {
+    "id": 11,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Quyền nào sau đây là quyền của người sử dụng lao động?",
+    "options": [
+      "Hưởng trợ cấp thôi việc.",
+      "Nghỉ hằng năm hưởng nguyên lương.",
+      "Tuyển dụng, bố trí, quản lý, điều hành, giám sát lao động.",
+      "Đình công."
+    ],
+    "answer": 2,
+    "explanation": "Theo điểm a khoản 1 Điều 6 Bộ luật Lao động 2019, người sử dụng lao động có quyền tuyển dụng, bố trí, quản lý, điều hành, giám sát lao động; khen thưởng và xử lý vi phạm kỷ luật lao động."
+  },
+  {
+    "id": 12,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Đình công là",
+    "options": [
+      "việc người lao động nghỉ việc không hưởng lương theo thỏa thuận.",
+      "việc một người lao động tự ý nghỉ làm để phản đối người sử dụng lao động.",
+      "việc người sử dụng lao động tạm đóng cửa nơi làm việc.",
+      "sự ngừng việc tạm thời, tự nguyện và có tổ chức của người lao động nhằm đạt được yêu cầu trong quá trình giải quyết tranh chấp lao động."
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 198 Bộ luật Lao động 2019, đình công là sự ngừng việc tạm thời, tự nguyện và có tổ chức của người lao động nhằm đạt được yêu cầu trong quá trình giải quyết tranh chấp lao động."
+  },
+  {
+    "id": 13,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Chủ thể có quyền tổ chức và lãnh đạo đình công là",
+    "options": [
+      "người sử dụng lao động.",
+      "bất kỳ nhóm nào từ 10 người lao động trở lên.",
+      "tổ chức đại diện người lao động có quyền thương lượng tập thể và là một bên tranh chấp lao động tập thể.",
+      "Ủy ban nhân dân cấp xã nơi doanh nghiệp đặt trụ sở."
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 198 Bộ luật Lao động 2019, đình công phải do tổ chức đại diện người lao động có quyền thương lượng tập thể là một bên tranh chấp lao động tập thể tổ chức và lãnh đạo."
+  },
+  {
+    "id": 14,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Đình công chỉ được tiến hành đối với",
+    "options": [
+      "tranh chấp lao động tập thể về quyền.",
+      "tranh chấp lao động tập thể về lợi ích (trong các trường hợp luật định).",
+      "tranh chấp lao động cá nhân.",
+      "mọi loại tranh chấp lao động."
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 199 Bộ luật Lao động 2019, người lao động chỉ có quyền đình công trong trường hợp hòa giải không thành hoặc hết thời hạn hòa giải mà hòa giải viên không tiến hành hòa giải, hoặc Ban trọng tài lao động không được thành lập/không ra quyết định đối với tranh chấp lao động tập thể về lợi ích."
+  },
+  {
+    "id": 15,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Thỏa ước lao động tập thể là",
+    "options": [
+      "thỏa thuận đạt được thông qua thương lượng tập thể và được các bên ký kết bằng văn bản.",
+      "hợp đồng giữa người sử dụng lao động với từng người lao động.",
+      "văn bản do người sử dụng lao động ban hành để quy định kỷ luật lao động.",
+      "quyết định của cơ quan quản lý nhà nước về lao động."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 75 Bộ luật Lao động 2019, thỏa ước lao động tập thể là thỏa thuận đạt được thông qua thương lượng tập thể và được các bên ký kết bằng văn bản."
+  },
+  {
+    "id": 16,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Thỏa ước lao động tập thể có thời hạn",
+    "options": [
+      "không quá 01 năm.",
+      "từ 01 năm đến 03 năm.",
+      "từ 03 năm đến 05 năm.",
+      "không xác định thời hạn."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 5 Điều 78 Bộ luật Lao động 2019, thỏa ước lao động tập thể có thời hạn từ 01 năm đến 03 năm, thời hạn cụ thể do các bên thỏa thuận và ghi trong thỏa ước."
+  },
+  {
+    "id": 17,
+    "topic": "Phần I. Khái quát Luật Lao động, chủ thể, quan hệ lao động",
+    "question": "Người sử dụng lao động sử dụng từ bao nhiêu người lao động trở lên thì phải ban hành nội quy lao động bằng văn bản?",
+    "options": [
+      "20 người.",
+      "50 người.",
+      "10 người.",
+      "05 người."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 118 Bộ luật Lao động 2019, người sử dụng lao động sử dụng từ 10 người lao động trở lên phải ban hành nội quy lao động bằng văn bản."
+  },
+  {
+    "id": 18,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Hợp đồng lao động là",
+    "options": [
+      "quyết định tuyển dụng của cơ quan nhà nước đối với công chức.",
+      "thỏa thuận theo đó bên cung ứng dịch vụ thực hiện công việc cho bên sử dụng dịch vụ.",
+      "văn bản do người sử dụng lao động ban hành, người lao động bắt buộc phải chấp nhận.",
+      "sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động, quyền và nghĩa vụ của mỗi bên."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 13 Bộ luật Lao động 2019, hợp đồng lao động là sự thỏa thuận giữa người lao động và người sử dụng lao động về việc làm có trả công, tiền lương, điều kiện lao động, quyền và nghĩa vụ của mỗi bên trong quan hệ lao động."
+  },
+  {
+    "id": 19,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Hai bên ký văn bản tên là \"Hợp đồng cộng tác\" nhưng nội dung thể hiện việc làm có trả lương và sự quản lý, điều hành, giám sát của một bên. Văn bản này",
+    "options": [
+      "chỉ là thỏa thuận đạo đức, không có giá trị pháp lý.",
+      "được coi là hợp đồng lao động.",
+      "là hợp đồng vô hiệu.",
+      "là hợp đồng dịch vụ."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 13 Bộ luật Lao động 2019, trường hợp hai bên thỏa thuận bằng tên gọi khác nhưng có nội dung thể hiện về việc làm có trả công, tiền lương và sự quản lý, điều hành, giám sát của một bên thì được coi là hợp đồng lao động."
+  },
+  {
+    "id": 20,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Theo Bộ luật Lao động 2019, hợp đồng lao động gồm những loại nào?",
+    "options": [
+      "Chỉ có hợp đồng xác định thời hạn.",
+      "Hợp đồng không xác định thời hạn, hợp đồng xác định thời hạn và hợp đồng mùa vụ dưới 12 tháng.",
+      "Hợp đồng thử việc, hợp đồng chính thức và hợp đồng mùa vụ.",
+      "Hợp đồng không xác định thời hạn và hợp đồng xác định thời hạn."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 20 Bộ luật Lao động 2019, hợp đồng lao động chỉ còn 02 loại là hợp đồng lao động không xác định thời hạn và hợp đồng lao động xác định thời hạn (đã bỏ loại hợp đồng theo mùa vụ)."
+  },
+  {
+    "id": 21,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Hợp đồng lao động xác định thời hạn có thời hạn",
+    "options": [
+      "không quá 12 tháng.",
+      "không quá 60 tháng.",
+      "không quá 24 tháng.",
+      "không quá 36 tháng."
+    ],
+    "answer": 3,
+    "explanation": "Theo điểm b khoản 1 Điều 20 Bộ luật Lao động 2019, hợp đồng lao động xác định thời hạn là hợp đồng mà hai bên xác định thời hạn, thời điểm chấm dứt hiệu lực của hợp đồng trong thời gian không quá 36 tháng kể từ thời điểm có hiệu lực."
+  },
+  {
+    "id": 22,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Khi hợp đồng xác định thời hạn hết hạn mà người lao động vẫn tiếp tục làm việc, hai bên phải ký hợp đồng mới trong thời hạn",
+    "options": [
+      "30 ngày kể từ ngày hợp đồng hết hạn.",
+      "60 ngày kể từ ngày hợp đồng hết hạn.",
+      "10 ngày kể từ ngày hợp đồng hết hạn.",
+      "15 ngày kể từ ngày hợp đồng hết hạn."
+    ],
+    "answer": 0,
+    "explanation": "Theo điểm a khoản 2 Điều 20 Bộ luật Lao động 2019, trong thời hạn 30 ngày kể từ ngày hợp đồng lao động hết hạn mà người lao động vẫn tiếp tục làm việc thì hai bên phải ký kết hợp đồng lao động mới."
+  },
+  {
+    "id": 23,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Nếu quá thời hạn trên mà hai bên không ký hợp đồng mới thì hợp đồng xác định thời hạn đã giao kết",
+    "options": [
+      "đương nhiên chấm dứt.",
+      "trở thành hợp đồng xác định thời hạn 36 tháng.",
+      "trở thành hợp đồng lao động không xác định thời hạn.",
+      "bị vô hiệu."
+    ],
+    "answer": 2,
+    "explanation": "Theo điểm b khoản 2 Điều 20 Bộ luật Lao động 2019, nếu hết thời hạn 30 ngày kể từ ngày hợp đồng hết hạn mà hai bên không ký kết hợp đồng mới thì hợp đồng xác định thời hạn đã giao kết trở thành hợp đồng lao động không xác định thời hạn."
+  },
+  {
+    "id": 24,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Trong trường hợp thông thường, hai bên được ký thêm hợp đồng lao động xác định thời hạn",
+    "options": [
+      "không giới hạn số lần.",
+      "0 lần, hết hạn bắt buộc ký hợp đồng không xác định thời hạn.",
+      "02 lần.",
+      "01 lần; sau đó nếu tiếp tục làm việc thì phải ký hợp đồng không xác định thời hạn."
+    ],
+    "answer": 3,
+    "explanation": "Theo điểm c khoản 2 Điều 20 Bộ luật Lao động 2019, nếu hai bên ký kết hợp đồng mới là hợp đồng xác định thời hạn thì chỉ được ký thêm 01 lần, sau đó nếu người lao động vẫn tiếp tục làm việc thì phải ký hợp đồng không xác định thời hạn (trừ các trường hợp ngoại lệ luật định)."
+  },
+  {
+    "id": 25,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Hợp đồng lao động có thể giao kết bằng lời nói đối với hợp đồng có thời hạn (trừ một số trường hợp luật định)",
+    "options": [
+      "dưới 01 tháng.",
+      "bất kỳ thời hạn nào.",
+      "dưới 03 tháng.",
+      "dưới 12 tháng."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 2 Điều 14 Bộ luật Lao động 2019, hai bên có thể giao kết hợp đồng lao động bằng lời nói đối với hợp đồng có thời hạn dưới 01 tháng, trừ các trường hợp quy định tại khoản 2 Điều 18, điểm a khoản 1 Điều 145 và khoản 1 Điều 162."
+  },
+  {
+    "id": 26,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Hợp đồng lao động giao kết qua phương tiện điện tử dưới hình thức thông điệp dữ liệu",
+    "options": [
+      "có giá trị như hợp đồng lao động bằng văn bản.",
+      "chỉ có giá trị khi được công chứng.",
+      "không có giá trị pháp lý.",
+      "chỉ áp dụng với doanh nghiệp nhà nước."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 14 Bộ luật Lao động 2019, hợp đồng lao động được giao kết thông qua phương tiện điện tử dưới hình thức thông điệp dữ liệu theo quy định của pháp luật về giao dịch điện tử có giá trị như hợp đồng lao động bằng văn bản."
+  },
+  {
+    "id": 27,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Khi giao kết, thực hiện hợp đồng lao động, người sử dụng lao động không được",
+    "options": [
+      "yêu cầu người lao động cung cấp thông tin về học vấn, trình độ chuyên môn.",
+      "giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động.",
+      "yêu cầu người lao động tuân thủ nội quy lao động.",
+      "thỏa thuận về thử việc."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 17 Bộ luật Lao động 2019, người sử dụng lao động không được giữ bản chính giấy tờ tùy thân, văn bằng, chứng chỉ của người lao động khi giao kết, thực hiện hợp đồng lao động."
+  },
+  {
+    "id": 28,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Hành vi nào sau đây người sử dụng lao động không được làm?",
+    "options": [
+      "Cung cấp thông tin về công việc, địa điểm làm việc cho người lao động.",
+      "Yêu cầu người lao động thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng.",
+      "Thỏa thuận với người lao động về bảo vệ bí mật kinh doanh.",
+      "Ký phụ lục hợp đồng lao động để sửa đổi mức lương."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 2 Điều 17 Bộ luật Lao động 2019, người sử dụng lao động bị cấm yêu cầu người lao động phải thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng lao động."
+  },
+  {
+    "id": 29,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Thời gian thử việc tối đa đối với công việc của người quản lý doanh nghiệp là",
+    "options": [
+      "90 ngày.",
+      "60 ngày.",
+      "180 ngày.",
+      "30 ngày."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 25 Bộ luật Lao động 2019, thời gian thử việc không quá 180 ngày đối với công việc của người quản lý doanh nghiệp theo quy định của Luật Doanh nghiệp và Luật Quản lý, sử dụng vốn nhà nước đầu tư vào sản xuất, kinh doanh tại doanh nghiệp."
+  },
+  {
+    "id": 30,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Thời gian thử việc tối đa đối với công việc cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên là",
+    "options": [
+      "180 ngày.",
+      "60 ngày.",
+      "06 ngày làm việc.",
+      "30 ngày."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 2 Điều 25 Bộ luật Lao động 2019, thời gian thử việc không quá 60 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên."
+  },
+  {
+    "id": 31,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Thời gian thử việc tối đa đối với công việc cần trình độ trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ là",
+    "options": [
+      "30 ngày.",
+      "60 ngày.",
+      "06 ngày làm việc.",
+      "15 ngày."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 3 Điều 25 Bộ luật Lao động 2019, thời gian thử việc không quá 30 ngày đối với công việc có chức danh nghề nghiệp cần trình độ chuyên môn, kỹ thuật trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ."
+  },
+  {
+    "id": 32,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Thời gian thử việc tối đa đối với công việc khác (không thuộc các nhóm trên) là",
+    "options": [
+      "03 ngày làm việc.",
+      "06 ngày làm việc.",
+      "15 ngày.",
+      "30 ngày."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 4 Điều 25 Bộ luật Lao động 2019, thời gian thử việc không quá 06 ngày làm việc đối với các công việc khác không thuộc các nhóm trên."
+  },
+  {
+    "id": 33,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Tiền lương của người lao động trong thời gian thử việc ít nhất bằng",
+    "options": [
+      "100% mức lương của công việc đó.",
+      "75% mức lương của công việc đó.",
+      "70% mức lương của công việc đó.",
+      "85% mức lương của công việc đó."
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 26 Bộ luật Lao động 2019, tiền lương của người lao động trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó."
+  },
+  {
+    "id": 34,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Không áp dụng thử việc đối với người lao động giao kết hợp đồng lao động có thời hạn",
+    "options": [
+      "dưới 01 tháng.",
+      "dưới 12 tháng.",
+      "dưới 03 tháng.",
+      "không xác định thời hạn."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 3 Điều 24 Bộ luật Lao động 2019, không áp dụng thử việc đối với người lao động giao kết hợp đồng lao động có thời hạn dưới 01 tháng."
+  },
+  {
+    "id": 35,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Với một công việc, người sử dụng lao động và người lao động được thỏa thuận thử việc",
+    "options": [
+      "01 lần.",
+      "03 lần.",
+      "không giới hạn số lần.",
+      "02 lần."
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 25 Bộ luật Lao động 2019, chỉ được thử việc một lần đối với một công việc và phải bảo đảm các điều kiện về thời gian tối đa theo từng nhóm công việc."
+  },
+  {
+    "id": 36,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Trường hợp nào sau đây là trường hợp tạm hoãn thực hiện hợp đồng lao động?",
+    "options": [
+      "Người lao động bị kết án phạt tù không được hưởng án treo.",
+      "Người lao động chết.",
+      "Người lao động thực hiện nghĩa vụ quân sự.",
+      "Hai bên thỏa thuận chấm dứt hợp đồng."
+    ],
+    "answer": 2,
+    "explanation": "Theo điểm a khoản 1 Điều 30 Bộ luật Lao động 2019, người lao động thực hiện nghĩa vụ quân sự, nghĩa vụ tham gia Dân quân tự vệ là trường hợp tạm hoãn thực hiện hợp đồng lao động; các phương án khác là căn cứ chấm dứt hợp đồng theo Điều 34."
+  },
+  {
+    "id": 37,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Hết thời hạn tạm hoãn hợp đồng, người lao động phải có mặt tại nơi làm việc và người sử dụng lao động phải nhận người lao động trở lại làm việc trong thời hạn",
+    "options": [
+      "30 ngày.",
+      "07 ngày.",
+      "15 ngày.",
+      "45 ngày."
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 31 Bộ luật Lao động 2019, trong thời hạn 15 ngày kể từ ngày hết thời hạn tạm hoãn thực hiện hợp đồng lao động, người lao động phải có mặt tại nơi làm việc và người sử dụng lao động phải nhận người lao động trở lại làm việc."
+  },
+  {
+    "id": 38,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Người lao động có hợp đồng không xác định thời hạn đơn phương chấm dứt hợp đồng thì phải báo trước ít nhất",
+    "options": [
+      "45 ngày.",
+      "03 ngày làm việc.",
+      "60 ngày.",
+      "30 ngày."
+    ],
+    "answer": 0,
+    "explanation": "Theo điểm a khoản 1 Điều 35 Bộ luật Lao động 2019, người lao động làm việc theo hợp đồng lao động không xác định thời hạn khi đơn phương chấm dứt hợp đồng phải báo trước ít nhất 45 ngày."
+  },
+  {
+    "id": 39,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Người lao động có hợp đồng xác định thời hạn từ 12 tháng đến 36 tháng đơn phương chấm dứt hợp đồng thì phải báo trước ít nhất",
+    "options": [
+      "03 ngày làm việc.",
+      "45 ngày.",
+      "30 ngày.",
+      "15 ngày."
+    ],
+    "answer": 2,
+    "explanation": "Theo điểm b khoản 1 Điều 35 Bộ luật Lao động 2019, người lao động làm việc theo hợp đồng xác định thời hạn có thời hạn từ 12 tháng đến 36 tháng khi đơn phương chấm dứt hợp đồng phải báo trước ít nhất 30 ngày."
+  },
+  {
+    "id": 40,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Người lao động có hợp đồng xác định thời hạn dưới 12 tháng đơn phương chấm dứt hợp đồng thì phải báo trước ít nhất",
+    "options": [
+      "30 ngày.",
+      "45 ngày.",
+      "03 ngày làm việc.",
+      "10 ngày."
+    ],
+    "answer": 2,
+    "explanation": "Theo điểm c khoản 1 Điều 35 Bộ luật Lao động 2019, người lao động làm việc theo hợp đồng xác định thời hạn có thời hạn dưới 12 tháng khi đơn phương chấm dứt hợp đồng phải báo trước ít nhất 03 ngày làm việc."
+  },
+  {
+    "id": 41,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Người lao động được đơn phương chấm dứt hợp đồng lao động không cần báo trước khi",
+    "options": [
+      "muốn chuyển sang nơi làm việc khác có lương cao hơn.",
+      "bị người sử dụng lao động ngược đãi, đánh đập hoặc có lời nói, hành vi nhục mạ ảnh hưởng đến sức khỏe, nhân phẩm, danh dự.",
+      "được bố trí đúng công việc theo hợp đồng nhưng không còn thích công việc đó.",
+      "muốn nghỉ để đi du lịch dài ngày."
+    ],
+    "answer": 1,
+    "explanation": "Theo điểm c khoản 2 Điều 35 Bộ luật Lao động 2019, người lao động có quyền đơn phương chấm dứt hợp đồng lao động không cần báo trước nếu bị người sử dụng lao động ngược đãi, đánh đập hoặc có lời nói, hành vi nhục mạ, hành vi làm ảnh hưởng đến sức khỏe, nhân phẩm, danh dự."
+  },
+  {
+    "id": 42,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Người lao động đã làm việc thường xuyên từ đủ 12 tháng trở lên, khi chấm dứt hợp đồng trong các trường hợp luật định, được trả trợ cấp thôi việc: mỗi năm làm việc được trợ cấp",
+    "options": [
+      "một tháng tiền lương.",
+      "một nửa tháng tiền lương.",
+      "hai tháng tiền lương.",
+      "một phần tư tháng tiền lương."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 46 Bộ luật Lao động 2019, khi hợp đồng chấm dứt theo các trường hợp luật định, người lao động đã làm việc thường xuyên từ đủ 12 tháng trở lên được trả trợ cấp thôi việc: mỗi năm làm việc được trợ cấp một nửa tháng tiền lương."
+  },
+  {
+    "id": 43,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Trợ cấp mất việc làm được tính như sau:",
+    "options": [
+      "mỗi năm làm việc trả 01 tháng tiền lương nhưng ít nhất bằng 02 tháng tiền lương.",
+      "mỗi năm làm việc trả 02 tháng tiền lương.",
+      "mỗi năm làm việc trả 01 tháng tiền lương nhưng ít nhất bằng 03 tháng tiền lương.",
+      "mỗi năm làm việc trả một nửa tháng tiền lương."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 47 Bộ luật Lao động 2019, người sử dụng lao động trả trợ cấp mất việc làm cho người lao động đã làm việc thường xuyên từ đủ 12 tháng trở lên bị mất việc làm: cứ mỗi năm làm việc trả 01 tháng tiền lương nhưng ít nhất bằng 02 tháng tiền lương."
+  },
+  {
+    "id": 44,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Trong thời hạn bao lâu kể từ ngày chấm dứt hợp đồng, hai bên phải thanh toán đầy đủ các khoản tiền liên quan đến quyền lợi của mỗi bên (trường hợp thông thường)?",
+    "options": [
+      "45 ngày.",
+      "14 ngày làm việc.",
+      "30 ngày làm việc.",
+      "07 ngày làm việc."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 48 Bộ luật Lao động 2019, trong thời hạn 14 ngày làm việc kể từ ngày chấm dứt hợp đồng lao động, hai bên có trách nhiệm thanh toán đầy đủ các khoản tiền liên quan đến quyền lợi của mỗi bên (trường hợp đặc biệt có thể kéo dài nhưng không quá 30 ngày)."
+  },
+  {
+    "id": 45,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Người sử dụng lao động đơn phương chấm dứt hợp đồng lao động trái pháp luật thì phải",
+    "options": [
+      "nhận người lao động trở lại làm việc, trả tiền lương, đóng bảo hiểm cho những ngày không được làm việc và trả thêm ít nhất 02 tháng tiền lương.",
+      "chỉ bồi thường một nửa tháng tiền lương.",
+      "chỉ cần xin lỗi công khai người lao động.",
+      "chỉ trả trợ cấp thôi việc theo quy định."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 41 Bộ luật Lao động 2019, người sử dụng lao động đơn phương chấm dứt hợp đồng lao động trái pháp luật phải nhận người lao động trở lại làm việc, trả tiền lương, đóng BHXH, BHYT, BHTN trong những ngày không được làm việc và trả thêm ít nhất 02 tháng tiền lương theo hợp đồng."
+  },
+  {
+    "id": 46,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Người lao động đơn phương chấm dứt hợp đồng lao động trái pháp luật thì",
+    "options": [
+      "không được trợ cấp thôi việc và phải bồi thường nửa tháng tiền lương theo hợp đồng.",
+      "vẫn được hưởng trợ cấp thôi việc đầy đủ.",
+      "phải bồi thường 02 tháng tiền lương và bị cấm làm việc 01 năm.",
+      "bị truy cứu trách nhiệm hình sự."
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 40 Bộ luật Lao động 2019, người lao động đơn phương chấm dứt hợp đồng lao động trái pháp luật thì không được trợ cấp thôi việc, phải bồi thường nửa tháng tiền lương theo hợp đồng (cùng khoản tương ứng tiền lương cho những ngày không báo trước và chi phí đào tạo nếu có)."
+  },
+  {
+    "id": 47,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Hợp đồng lao động vô hiệu toàn bộ khi",
+    "options": [
+      "hợp đồng được giao kết qua phương tiện điện tử.",
+      "hợp đồng có kèm theo phụ lục.",
+      "hợp đồng có thời hạn 36 tháng.",
+      "công việc hai bên giao kết trong hợp đồng là công việc bị pháp luật cấm."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 49 Bộ luật Lao động 2019, hợp đồng lao động vô hiệu toàn bộ khi toàn bộ nội dung vi phạm pháp luật, người giao kết không đúng thẩm quyền/vi phạm nguyên tắc giao kết, hoặc công việc giao kết là công việc bị pháp luật cấm."
+  },
+  {
+    "id": 48,
+    "topic": "Phần II. Hợp đồng lao động",
+    "question": "Phụ lục hợp đồng lao động",
+    "options": [
+      "có thể làm thay đổi loại hợp đồng lao động đã giao kết.",
+      "chỉ có giá trị tham khảo.",
+      "là bộ phận của hợp đồng lao động, có hiệu lực như hợp đồng lao động.",
+      "là văn bản độc lập, không liên quan đến hợp đồng lao động."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 22 Bộ luật Lao động 2019, phụ lục hợp đồng lao động là bộ phận của hợp đồng lao động và có hiệu lực như hợp đồng lao động (lưu ý không được sửa đổi thời hạn hợp đồng)."
+  },
+  {
+    "id": 49,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Thời giờ làm việc bình thường không quá",
+    "options": [
+      "08 giờ trong 01 ngày và 48 giờ trong 01 tuần.",
+      "09 giờ trong 01 ngày và 54 giờ trong 01 tuần.",
+      "10 giờ trong 01 ngày và 60 giờ trong 01 tuần.",
+      "08 giờ trong 01 ngày và 40 giờ trong 01 tuần."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 105 Bộ luật Lao động 2019, thời giờ làm việc bình thường không quá 08 giờ trong 01 ngày và không quá 48 giờ trong 01 tuần."
+  },
+  {
+    "id": 50,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Nếu người sử dụng lao động quy định thời giờ làm việc theo tuần thì thời giờ làm việc bình thường không quá",
+    "options": [
+      "10 giờ trong 01 ngày và 60 giờ trong 01 tuần.",
+      "08 giờ trong 01 ngày và 40 giờ trong 01 tuần.",
+      "10 giờ trong 01 ngày và 48 giờ trong 01 tuần.",
+      "12 giờ trong 01 ngày và 48 giờ trong 01 tuần."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 2 Điều 105 Bộ luật Lao động 2019, trường hợp người sử dụng lao động quy định thời giờ làm việc theo tuần thì thời giờ làm việc bình thường không quá 10 giờ trong 01 ngày và không quá 48 giờ trong 01 tuần."
+  },
+  {
+    "id": 51,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Số giờ làm thêm của người lao động không quá bao nhiêu giờ trong 01 tháng?",
+    "options": [
+      "30 giờ.",
+      "40 giờ.",
+      "60 giờ.",
+      "50 giờ."
+    ],
+    "answer": 1,
+    "explanation": "Theo điểm b khoản 2 Điều 107 Bộ luật Lao động 2019, tổng số giờ làm thêm của người lao động không quá 40 giờ trong 01 tháng."
+  },
+  {
+    "id": 52,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Trong trường hợp thông thường, số giờ làm thêm không quá bao nhiêu giờ trong 01 năm?",
+    "options": [
+      "300 giờ.",
+      "400 giờ.",
+      "150 giờ.",
+      "200 giờ."
+    ],
+    "answer": 3,
+    "explanation": "Theo điểm c khoản 2 Điều 107 Bộ luật Lao động 2019, số giờ làm thêm của người lao động không quá 200 giờ trong 01 năm (chỉ được đến 300 giờ/năm trong một số ngành, nghề, trường hợp đặc biệt tại khoản 3)."
+  },
+  {
+    "id": 53,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Giờ làm việc ban đêm được tính",
+    "options": [
+      "từ 21 giờ đến 05 giờ sáng ngày hôm sau.",
+      "từ 22 giờ đến 06 giờ sáng ngày hôm sau.",
+      "từ 23 giờ đến 06 giờ sáng ngày hôm sau.",
+      "từ 22 giờ đến 05 giờ sáng ngày hôm sau."
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 106 Bộ luật Lao động 2019, giờ làm việc ban đêm được tính từ 22 giờ đến 06 giờ sáng ngày hôm sau."
+  },
+  {
+    "id": 54,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Người lao động làm thêm giờ vào ngày thường được trả lương ít nhất bằng",
+    "options": [
+      "130% tiền lương.",
+      "120% tiền lương.",
+      "150% tiền lương.",
+      "200% tiền lương."
+    ],
+    "answer": 2,
+    "explanation": "Theo điểm a khoản 1 Điều 98 Bộ luật Lao động 2019, người lao động làm thêm giờ vào ngày thường được trả lương ít nhất bằng 150% đơn giá tiền lương hoặc tiền lương thực trả theo công việc đang làm."
+  },
+  {
+    "id": 55,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Người lao động làm thêm giờ vào ngày nghỉ hằng tuần được trả lương ít nhất bằng",
+    "options": [
+      "150% tiền lương.",
+      "300% tiền lương.",
+      "100% tiền lương.",
+      "200% tiền lương."
+    ],
+    "answer": 3,
+    "explanation": "Theo điểm b khoản 1 Điều 98 Bộ luật Lao động 2019, người lao động làm thêm giờ vào ngày nghỉ hằng tuần được trả lương ít nhất bằng 200% đơn giá tiền lương hoặc tiền lương thực trả."
+  },
+  {
+    "id": 56,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Người lao động làm thêm giờ vào ngày nghỉ lễ, tết, ngày nghỉ có hưởng lương được trả lương ít nhất bằng (chưa kể tiền lương ngày lễ, tết, ngày nghỉ có hưởng lương với người hưởng lương ngày)",
+    "options": [
+      "300% tiền lương.",
+      "200% tiền lương.",
+      "400% tiền lương.",
+      "150% tiền lương."
+    ],
+    "answer": 0,
+    "explanation": "Theo điểm c khoản 1 Điều 98 Bộ luật Lao động 2019, làm thêm giờ vào ngày nghỉ lễ, tết, ngày nghỉ có hưởng lương được trả ít nhất bằng 300%, chưa kể tiền lương ngày lễ, tết, ngày nghỉ có hưởng lương đối với người lao động hưởng lương ngày."
+  },
+  {
+    "id": 57,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Người lao động làm việc vào ban đêm được trả thêm ít nhất bằng",
+    "options": [
+      "50% tiền lương.",
+      "15% tiền lương.",
+      "20% tiền lương.",
+      "30% tiền lương."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 2 Điều 98 Bộ luật Lao động 2019, người lao động làm việc vào ban đêm được trả thêm ít nhất bằng 30% tiền lương tính theo đơn giá tiền lương hoặc tiền lương thực trả theo công việc của ngày làm việc bình thường."
+  },
+  {
+    "id": 58,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Người lao động làm việc ban ngày theo thời giờ làm việc bình thường từ 06 giờ trở lên trong một ngày thì được nghỉ giữa giờ ít nhất",
+    "options": [
+      "60 phút liên tục.",
+      "15 phút liên tục.",
+      "30 phút liên tục.",
+      "45 phút liên tục."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 109 Bộ luật Lao động 2019, người lao động làm việc từ 06 giờ trở lên trong một ngày thì được nghỉ giữa giờ ít nhất 30 phút liên tục (nếu làm việc ban đêm thì ít nhất 45 phút liên tục)."
+  },
+  {
+    "id": 59,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Mỗi tuần, người lao động được nghỉ hằng tuần ít nhất",
+    "options": [
+      "24 giờ liên tục.",
+      "12 giờ liên tục.",
+      "48 giờ liên tục.",
+      "36 giờ liên tục."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 111 Bộ luật Lao động 2019, mỗi tuần người lao động được nghỉ ít nhất 24 giờ liên tục."
+  },
+  {
+    "id": 60,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Người lao động làm việc đủ 12 tháng trong điều kiện bình thường được nghỉ hằng năm, hưởng nguyên lương",
+    "options": [
+      "10 ngày làm việc.",
+      "12 ngày làm việc.",
+      "14 ngày làm việc.",
+      "16 ngày làm việc."
+    ],
+    "answer": 1,
+    "explanation": "Theo điểm a khoản 1 Điều 113 Bộ luật Lao động 2019, người lao động làm việc đủ 12 tháng cho một người sử dụng lao động trong điều kiện bình thường được nghỉ hằng năm 12 ngày làm việc, hưởng nguyên lương."
+  },
+  {
+    "id": 61,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Người lao động chưa thành niên, người lao động khuyết tật, người làm nghề nặng nhọc, độc hại, nguy hiểm được nghỉ hằng năm",
+    "options": [
+      "16 ngày làm việc.",
+      "18 ngày làm việc.",
+      "14 ngày làm việc.",
+      "12 ngày làm việc."
+    ],
+    "answer": 2,
+    "explanation": "Theo điểm b khoản 1 Điều 113 Bộ luật Lao động 2019, người lao động chưa thành niên, lao động là người khuyết tật, người làm nghề, công việc nặng nhọc, độc hại, nguy hiểm được nghỉ hằng năm 14 ngày làm việc."
+  },
+  {
+    "id": 62,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Cứ đủ 05 năm làm việc cho một người sử dụng lao động thì số ngày nghỉ hằng năm của người lao động được",
+    "options": [
+      "tăng thêm 02 ngày.",
+      "tăng thêm 01 ngày.",
+      "tăng thêm 03 ngày.",
+      "giữ nguyên, không tăng."
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 114 Bộ luật Lao động 2019, cứ đủ 05 năm làm việc cho một người sử dụng lao động thì số ngày nghỉ hằng năm của người lao động được tăng thêm tương ứng 01 ngày."
+  },
+  {
+    "id": 63,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Ngày lễ nào sau đây đã trở thành ngày người lao động được nghỉ làm việc, hưởng nguyên lương từ năm 2026?",
+    "options": [
+      "Ngày 20/11 – Ngày Nhà giáo Việt Nam.",
+      "Ngày 24/11 – Ngày Văn hóa Việt Nam.",
+      "Ngày 08/3 – Ngày Quốc tế Phụ nữ.",
+      "Ngày 10/10 – Ngày Giải phóng Thủ đô."
+    ],
+    "answer": 1,
+    "explanation": "Theo Nghị quyết 28/2026/QH16 bổ sung quy định về ngày nghỉ lễ, tết vào Bộ luật Lao động 2019, từ năm 2026 ngày 24/11 – Ngày Văn hóa Việt Nam là ngày người lao động được nghỉ làm việc, hưởng nguyên lương."
+  },
+  {
+    "id": 64,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Người lao động kết hôn được nghỉ việc riêng, hưởng nguyên lương",
+    "options": [
+      "02 ngày.",
+      "01 ngày.",
+      "05 ngày.",
+      "03 ngày."
+    ],
+    "answer": 3,
+    "explanation": "Theo điểm a khoản 1 Điều 115 Bộ luật Lao động 2019, người lao động kết hôn được nghỉ việc riêng 03 ngày và vẫn hưởng nguyên lương."
+  },
+  {
+    "id": 65,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Người lao động có con đẻ, con nuôi kết hôn được nghỉ việc riêng, hưởng nguyên lương",
+    "options": [
+      "03 ngày.",
+      "02 ngày.",
+      "không được nghỉ.",
+      "01 ngày."
+    ],
+    "answer": 3,
+    "explanation": "Theo điểm b khoản 1 Điều 115 Bộ luật Lao động 2019, người lao động có con đẻ, con nuôi kết hôn được nghỉ việc riêng 01 ngày và vẫn hưởng nguyên lương."
+  },
+  {
+    "id": 66,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Nhận định nào đúng về nguyên tắc trả lương?",
+    "options": [
+      "Người sử dụng lao động được tự ý trả lương chậm khi doanh nghiệp gặp khó khăn.",
+      "Người sử dụng lao động phải trả lương bình đẳng, không phân biệt giới tính đối với người lao động làm công việc có giá trị như nhau.",
+      "Nam được trả lương cao hơn nữ khi làm cùng công việc vì nam có sức khỏe tốt hơn.",
+      "Tiền lương chỉ được trả bằng tiền mặt."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 3 Điều 90 Bộ luật Lao động 2019, người sử dụng lao động phải bảo đảm trả lương bình đẳng, không phân biệt giới tính đối với người lao động làm công việc có giá trị như nhau."
+  },
+  {
+    "id": 67,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Mức lương trả cho người lao động làm việc trong điều kiện bình thường, đủ thời giờ làm việc bình thường và hoàn thành định mức không được thấp hơn",
+    "options": [
+      "85% mức lương tối thiểu.",
+      "mức lương trung bình của ngành.",
+      "mức lương tối thiểu.",
+      "mức lương cơ sở."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 2 Điều 90 và khoản 1 Điều 91 Bộ luật Lao động 2019, mức lương theo công việc hoặc chức danh của người lao động làm việc trong điều kiện bình thường không được thấp hơn mức lương tối thiểu."
+  },
+  {
+    "id": 68,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Mức lương tối thiểu được xác lập theo",
+    "options": [
+      "vùng, ấn định theo tháng, theo giờ.",
+      "từng doanh nghiệp tự quy định.",
+      "trình độ học vấn của người lao động.",
+      "từng tỉnh do UBND tỉnh quyết định."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 2 Điều 91 Bộ luật Lao động 2019, mức lương tối thiểu được xác lập theo vùng, ấn định theo tháng, theo giờ và do Chính phủ quyết định, công bố trên cơ sở khuyến nghị của Hội đồng tiền lương quốc gia."
+  },
+  {
+    "id": 69,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Hành vi nào sau đây người sử dụng lao động không được làm về tiền lương?",
+    "options": [
+      "Thông báo bảng kê trả lương cho người lao động.",
+      "Ép buộc người lao động chi tiêu lương vào việc mua hàng hóa, sử dụng dịch vụ của người sử dụng lao động.",
+      "Trả lương qua tài khoản ngân hàng của người lao động.",
+      "Trả lương theo sản phẩm."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 2 Điều 94 Bộ luật Lao động 2019, người sử dụng lao động không được hạn chế hoặc can thiệp vào quyền tự quyết chi tiêu lương của người lao động; không được ép buộc người lao động chi tiêu lương vào việc mua hàng hóa, sử dụng dịch vụ của mình hoặc đơn vị khác do mình chỉ định."
+  },
+  {
+    "id": 70,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Các hình thức xử lý kỷ luật lao động theo Bộ luật Lao động 2019 là",
+    "options": [
+      "khiển trách; kéo dài thời hạn nâng lương không quá 06 tháng; cách chức; sa thải.",
+      "cảnh cáo; giáng chức; cách chức; sa thải.",
+      "phạt tiền; khiển trách; cắt thưởng; sa thải.",
+      "khiển trách; cảnh cáo; hạ bậc lương; buộc thôi việc."
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 124 Bộ luật Lao động 2019, có 04 hình thức xử lý kỷ luật lao động: khiển trách; kéo dài thời hạn nâng lương không quá 06 tháng; cách chức; và sa thải."
+  },
+  {
+    "id": 71,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Hành vi nào sau đây bị nghiêm cấm khi xử lý kỷ luật lao động?",
+    "options": [
+      "Cho người lao động tự bào chữa hoặc nhờ người khác bào chữa.",
+      "Phạt tiền, cắt lương thay việc xử lý kỷ luật lao động.",
+      "Lập biên bản về hành vi vi phạm.",
+      "Mời tổ chức đại diện người lao động tham gia phiên họp xử lý kỷ luật."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 2 Điều 127 Bộ luật Lao động 2019, nghiêm cấm hành vi phạt tiền, cắt lương thay việc xử lý kỷ luật lao động."
+  },
+  {
+    "id": 72,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Thời hiệu xử lý kỷ luật lao động trong trường hợp thông thường là",
+    "options": [
+      "03 tháng kể từ ngày xảy ra hành vi vi phạm.",
+      "06 tháng kể từ ngày xảy ra hành vi vi phạm.",
+      "24 tháng kể từ ngày xảy ra hành vi vi phạm.",
+      "12 tháng kể từ ngày xảy ra hành vi vi phạm."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 123 Bộ luật Lao động 2019, thời hiệu xử lý kỷ luật lao động là 06 tháng kể từ ngày xảy ra hành vi vi phạm."
+  },
+  {
+    "id": 73,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Đối với hành vi vi phạm liên quan trực tiếp đến tài chính, tài sản, tiết lộ bí mật công nghệ, bí mật kinh doanh, thời hiệu xử lý kỷ luật lao động là",
+    "options": [
+      "24 tháng.",
+      "06 tháng.",
+      "12 tháng.",
+      "36 tháng."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 123 Bộ luật Lao động 2019, trường hợp hành vi vi phạm liên quan trực tiếp đến tài chính, tài sản, tiết lộ bí mật công nghệ, bí mật kinh doanh của người sử dụng lao động thì thời hiệu xử lý kỷ luật lao động là 12 tháng."
+  },
+  {
+    "id": 74,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Người lao động có thể bị sa thải khi tự ý bỏ việc không có lý do chính đáng",
+    "options": [
+      "07 ngày liên tục.",
+      "03 ngày cộng dồn trong 30 ngày hoặc 15 ngày cộng dồn trong 365 ngày.",
+      "10 ngày cộng dồn trong 30 ngày hoặc 30 ngày cộng dồn trong 365 ngày.",
+      "05 ngày cộng dồn trong 30 ngày hoặc 20 ngày cộng dồn trong 365 ngày."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 4 Điều 125 Bộ luật Lao động 2019, người sử dụng lao động có thể áp dụng hình thức sa thải khi người lao động tự ý bỏ việc 05 ngày cộng dồn trong thời hạn 30 ngày hoặc 20 ngày cộng dồn trong thời hạn 365 ngày tính từ ngày đầu tiên tự ý bỏ việc mà không có lý do chính đáng."
+  },
+  {
+    "id": 75,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Không được xử lý kỷ luật lao động đối với người lao động đang trong thời gian",
+    "options": [
+      "mang thai (lao động nữ).",
+      "làm việc theo hợp đồng xác định thời hạn.",
+      "thử việc đã kết thúc và được nhận chính thức.",
+      "làm việc bình thường tại doanh nghiệp."
+    ],
+    "answer": 0,
+    "explanation": "Theo điểm d khoản 4 Điều 122 Bộ luật Lao động 2019, không được xử lý kỷ luật lao động đối với người lao động nữ đang mang thai, người lao động nghỉ thai sản, nuôi con dưới 12 tháng tuổi."
+  },
+  {
+    "id": 76,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Trong thời gian bị tạm đình chỉ công việc, người lao động được tạm ứng",
+    "options": [
+      "30% tiền lương.",
+      "70% tiền lương.",
+      "50% tiền lương.",
+      "100% tiền lương."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 3 Điều 128 Bộ luật Lao động 2019, trong thời gian bị tạm đình chỉ công việc, người lao động được tạm ứng 50% tiền lương trước khi bị đình chỉ công việc."
+  },
+  {
+    "id": 77,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Người lao động làm hư hỏng dụng cụ, thiết bị do sơ suất, giá trị thiệt hại không quá 10 tháng lương tối thiểu vùng, thì phải bồi thường",
+    "options": [
+      "toàn bộ giá trị thiệt hại.",
+      "nhiều nhất 03 tháng tiền lương.",
+      "nhiều nhất 01 tháng tiền lương.",
+      "nhiều nhất 06 tháng tiền lương."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 129 Bộ luật Lao động 2019, trường hợp người lao động gây thiệt hại không nghiêm trọng do sơ suất với giá trị không quá 10 tháng lương tối thiểu vùng thì phải bồi thường nhiều nhất là 03 tháng tiền lương và bị khấu trừ hằng tháng vào lương."
+  },
+  {
+    "id": 78,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Tiền bồi thường thiệt hại được khấu trừ hằng tháng vào lương không quá",
+    "options": [
+      "10% tiền lương thực trả hằng tháng.",
+      "50% tiền lương thực trả hằng tháng.",
+      "30% tiền lương thực trả hằng tháng.",
+      "20% tiền lương thực trả hằng tháng."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 3 Điều 102 Bộ luật Lao động 2019, mức khấu trừ tiền lương hằng tháng để bồi thường thiệt hại không được quá 30% tiền lương thực trả hằng tháng của người lao động sau khi trích nộp các khoản bảo hiểm bắt buộc và thuế thu nhập cá nhân."
+  },
+  {
+    "id": 79,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Khi kết thúc lộ trình điều chỉnh, tuổi nghỉ hưu của người lao động trong điều kiện lao động bình thường là",
+    "options": [
+      "nam đủ 62 tuổi, nữ đủ 60 tuổi.",
+      "nam đủ 60 tuổi, nữ đủ 55 tuổi.",
+      "nam đủ 65 tuổi, nữ đủ 60 tuổi.",
+      "nam, nữ cùng đủ 62 tuổi."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 2 Điều 169 Bộ luật Lao động 2019, tuổi nghỉ hưu trong điều kiện lao động bình thường được điều chỉnh theo lộ trình cho đến khi đủ 62 tuổi đối với lao động nam (vào năm 2028) và đủ 60 tuổi đối với lao động nữ (vào năm 2035)."
+  },
+  {
+    "id": 80,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Lao động nữ sinh con thứ nhất (sinh một con) được nghỉ thai sản trước và sau khi sinh",
+    "options": [
+      "06 tháng, trong đó thời gian nghỉ trước khi sinh không quá 02 tháng.",
+      "12 tháng, trong đó thời gian nghỉ trước khi sinh không quá 03 tháng.",
+      "04 tháng, trong đó thời gian nghỉ trước khi sinh không quá 01 tháng.",
+      "05 tháng, trong đó thời gian nghỉ trước khi sinh không quá 01 tháng."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 139 Bộ luật Lao động 2019, lao động nữ sinh một con được nghỉ thai sản trước và sau khi sinh là 06 tháng, thời gian nghỉ trước khi sinh không quá 02 tháng."
+  },
+  {
+    "id": 81,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Từ ngày 01/7/2026, lao động nữ sinh con thứ hai được nghỉ thai sản trước và sau khi sinh",
+    "options": [
+      "06 tháng.",
+      "08 tháng.",
+      "07 tháng.",
+      "09 tháng."
+    ],
+    "answer": 2,
+    "explanation": "Theo quy định sửa đổi của Luật Dân số năm 2025 có hiệu lực từ ngày 01/7/2026, lao động nữ sinh con thứ hai được kéo dài thời gian nghỉ thai sản lên 07 tháng."
+  },
+  {
+    "id": 82,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Lao động nữ nuôi con dưới 12 tháng tuổi được nghỉ mỗi ngày trong thời gian làm việc, hưởng đủ tiền lương",
+    "options": [
+      "90 phút.",
+      "45 phút.",
+      "30 phút.",
+      "60 phút."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 4 Điều 137 Bộ luật Lao động 2019, lao động nữ trong thời gian nuôi con dưới 12 tháng tuổi được nghỉ mỗi ngày 60 phút trong thời gian làm việc và vẫn được hưởng đủ tiền lương theo hợp đồng lao động."
+  },
+  {
+    "id": 83,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Lao động nữ trong thời gian hành kinh được nghỉ mỗi ngày, hưởng đủ tiền lương",
+    "options": [
+      "30 phút, tối thiểu 03 ngày trong 01 tháng.",
+      "60 phút, tối thiểu 05 ngày trong 01 tháng.",
+      "15 phút, tối thiểu 03 ngày trong 01 tháng.",
+      "45 phút, tối thiểu 02 ngày trong 01 tháng."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 4 Điều 137 Bộ luật Lao động 2019, lao động nữ trong thời gian hành kinh được nghỉ mỗi ngày 30 phút, tính vào thời giờ làm việc và vẫn hưởng đủ tiền lương (tối thiểu 03 ngày trong một tháng theo quy định hướng dẫn thi hành)."
+  },
+  {
+    "id": 84,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Lao động nữ mang thai từ tháng thứ 07 (hoặc tháng thứ 06 nếu làm việc ở vùng cao, vùng sâu, vùng xa…), người sử dụng lao động không được",
+    "options": [
+      "cho người đó nghỉ hằng năm.",
+      "bố trí người đó làm việc trong giờ hành chính.",
+      "trả lương cho người đó.",
+      "sử dụng người đó làm việc ban đêm, làm thêm giờ, đi công tác xa."
+    ],
+    "answer": 3,
+    "explanation": "Theo điểm a khoản 1 Điều 137 Bộ luật Lao động 2019, người sử dụng lao động không được sử dụng lao động nữ mang thai từ tháng thứ 07 (hoặc từ tháng thứ 06 nếu làm việc ở vùng cao, vùng sâu, vùng xa, biên giới, hải đảo) làm việc ban đêm, làm thêm giờ và đi công tác xa."
+  },
+  {
+    "id": 85,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Người sử dụng lao động không được sa thải hoặc đơn phương chấm dứt hợp đồng lao động với người lao động vì lý do",
+    "options": [
+      "tự ý bỏ việc 05 ngày cộng dồn trong 30 ngày không có lý do chính đáng.",
+      "trộm cắp tài sản của doanh nghiệp.",
+      "sử dụng ma túy tại nơi làm việc.",
+      "kết hôn, mang thai, nghỉ thai sản, nuôi con dưới 12 tháng tuổi."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 3 Điều 137 Bộ luật Lao động 2019, người sử dụng lao động không được sa thải hoặc đơn phương chấm dứt hợp đồng lao động đối với người lao động vì lý do kết hôn, mang thai, nghỉ thai sản, nuôi con dưới 12 tháng tuổi."
+  },
+  {
+    "id": 86,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Thời hiệu yêu cầu hòa giải viên lao động giải quyết tranh chấp lao động cá nhân (tính từ ngày phát hiện hành vi vi phạm) là",
+    "options": [
+      "03 tháng.",
+      "09 tháng.",
+      "06 tháng.",
+      "01 năm."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 190 Bộ luật Lao động 2019, thời hiệu yêu cầu hòa giải viên lao động thực hiện hòa giải tranh chấp lao động cá nhân là 06 tháng kể từ ngày phát hiện ra hành vi mà bên tranh chấp cho rằng quyền và lợi ích hợp pháp của mình bị vi phạm."
+  },
+  {
+    "id": 87,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Thời hiệu yêu cầu Tòa án giải quyết tranh chấp lao động cá nhân (tính từ ngày phát hiện hành vi vi phạm) là",
+    "options": [
+      "09 tháng.",
+      "01 năm.",
+      "06 tháng.",
+      "02 năm."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 3 Điều 190 Bộ luật Lao động 2019, thời hiệu yêu cầu Tòa án giải quyết tranh chấp lao động cá nhân là 01 năm kể từ ngày phát hiện hành vi vi phạm."
+  },
+  {
+    "id": 88,
+    "topic": "Phần III. Thời giờ làm việc, nghỉ ngơi, tiền lương, kỷ luật, lao động nữ, tranh chấp",
+    "question": "Cơ quan, tổ chức, cá nhân có thẩm quyền giải quyết tranh chấp lao động cá nhân gồm",
+    "options": [
+      "Hòa giải viên lao động.",
+      "Hội đồng trọng tài lao động.",
+      "Tòa án nhân dân.",
+      "Cả A, B và C."
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 187 Bộ luật Lao động 2019, thẩm quyền giải quyết tranh chấp lao động cá nhân thuộc về Hòa giải viên lao động, Hội đồng trọng tài lao động và Tòa án nhân dân."
+  },
+  {
+    "id": 89,
+    "topic": "Phần IV. Bài tập tình huống",
+    "question": "Em A (17 tuổi) xin vào làm phục vụ tại một quán ăn (không phải công việc bị cấm với người chưa thành niên). Nhận định nào đúng?",
+    "options": [
+      "A không được làm việc vì chưa đủ 18 tuổi.",
+      "A được giao kết hợp đồng lao động nếu có sự đồng ý bằng văn bản của người đại diện theo pháp luật.",
+      "A chỉ được ký hợp đồng dịch vụ, không được ký hợp đồng lao động.",
+      "Chỉ cha mẹ của A được ký hợp đồng thay A, A không cần biết nội dung."
+    ],
+    "answer": 1,
+    "explanation": "Theo điểm c khoản 4 Điều 18 Bộ luật Lao động 2019, người lao động từ đủ 15 tuổi đến chưa đủ 18 tuổi được tự mình giao kết hợp đồng lao động khi có sự đồng ý bằng văn bản của người đại diện theo pháp luật."
+  },
+  {
+    "id": 90,
+    "topic": "Phần IV. Bài tập tình huống",
+    "question": "Công ty X ký hợp đồng xác định thời hạn 12 tháng với anh B. Hết hạn, B vẫn tiếp tục làm việc, đã 40 ngày trôi qua nhưng hai bên chưa ký hợp đồng mới. Khi đó",
+    "options": [
+      "hợp đồng tự động gia hạn thêm 12 tháng.",
+      "hợp đồng đã chấm dứt, B làm việc không có hợp đồng.",
+      "hợp đồng đã ký trở thành hợp đồng lao động không xác định thời hạn.",
+      "hợp đồng trở thành hợp đồng xác định thời hạn 36 tháng."
+    ],
+    "answer": 2,
+    "explanation": "Theo điểm b khoản 2 Điều 20 Bộ luật Lao động 2019, vì đã quá 30 ngày kể từ ngày hợp đồng hết hạn mà hai bên không ký hợp đồng mới (đã 40 ngày) nên hợp đồng xác định thời hạn đã giao kết đương nhiên trở thành hợp đồng lao động không xác định thời hạn."
+  },
+  {
+    "id": 91,
+    "topic": "Phần IV. Bài tập tình huống",
+    "question": "Chị C đã ký với công ty hai hợp đồng xác định thời hạn liên tiếp (lần 1: 24 tháng, lần 2: 12 tháng). Hết hợp đồng lần 2, công ty muốn tiếp tục sử dụng C (C không thuộc trường hợp ngoại lệ). Công ty phải ký với C",
+    "options": [
+      "hợp đồng xác định thời hạn 36 tháng.",
+      "hợp đồng xác định thời hạn 12 tháng.",
+      "hợp đồng lao động không xác định thời hạn.",
+      "hợp đồng thử việc mới."
+    ],
+    "answer": 2,
+    "explanation": "Theo điểm c khoản 2 Điều 20 Bộ luật Lao động 2019, sau khi đã ký 02 hợp đồng xác định thời hạn liên tiếp mà không thuộc trường hợp ngoại lệ, nếu tiếp tục làm việc thì hai bên bắt buộc phải ký hợp đồng lao động không xác định thời hạn."
+  },
+  {
+    "id": 92,
+    "topic": "Phần IV. Bài tập tình huống",
+    "question": "Công ty tuyển anh D làm kế toán (yêu cầu trình độ đại học), thỏa thuận thử việc 90 ngày với lương thử việc bằng 80% lương chính thức. Thỏa thuận này",
+    "options": [
+      "hợp pháp vì hai bên tự nguyện thỏa thuận.",
+      "chỉ vi phạm về thời gian thử việc.",
+      "chỉ vi phạm về tiền lương thử việc.",
+      "vi phạm cả về thời gian thử việc và tiền lương thử việc."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 2 Điều 25 và Điều 26 Bộ luật Lao động 2019, công việc cần trình độ từ cao đẳng trở lên chỉ được thử việc tối đa 60 ngày (90 ngày là vượt mức) và lương thử việc ít nhất bằng 85% mức lương chính thức (80% là thấp hơn luật định)."
+  },
+  {
+    "id": 93,
+    "topic": "Phần IV. Bài tập tình huống",
+    "question": "Khi nhận chị E vào làm, công ty yêu cầu chị nộp bản chính bằng đại học để công ty giữ và đặt cọc 5 triệu đồng để \"giữ chân\". Nhận định nào đúng?",
+    "options": [
+      "Chỉ việc giữ bản chính văn bằng là vi phạm.",
+      "Cả hai yêu cầu đều hợp pháp nếu ghi vào hợp đồng.",
+      "Cả hai yêu cầu đều vi phạm pháp luật lao động.",
+      "Chỉ việc đặt cọc 5 triệu đồng là vi phạm."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 và khoản 2 Điều 17 Bộ luật Lao động 2019, người sử dụng lao động bị cấm giữ bản chính văn bằng, chứng chỉ và cấm yêu cầu người lao động thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác cho việc thực hiện hợp đồng."
+  },
+  {
+    "id": 94,
+    "topic": "Phần IV. Bài tập tình huống",
+    "question": "Anh G có hợp đồng lao động không xác định thời hạn, muốn nghỉ việc để chuyển sang công ty khác (không thuộc trường hợp được nghỉ không cần báo trước). Anh G phải báo trước cho công ty ít nhất",
+    "options": [
+      "không cần báo trước vì đó là quyền của người lao động.",
+      "03 ngày làm việc.",
+      "30 ngày.",
+      "45 ngày."
+    ],
+    "answer": 3,
+    "explanation": "Theo điểm a khoản 1 Điều 35 Bộ luật Lao động 2019, người lao động làm việc theo hợp đồng không xác định thời hạn khi đơn phương chấm dứt hợp đồng (không thuộc khoản 2) phải báo trước cho người sử dụng lao động ít nhất 45 ngày."
+  },
+  {
+    "id": 95,
+    "topic": "Phần IV. Bài tập tình huống",
+    "question": "Chị H nghỉ việc hợp pháp, thời gian làm việc được tính để hưởng trợ cấp thôi việc của chị là 04 năm. Chị H được trợ cấp thôi việc bằng",
+    "options": [
+      "02 tháng tiền lương.",
+      "04 tháng tiền lương.",
+      "01 tháng tiền lương.",
+      "08 tháng tiền lương."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 46 Bộ luật Lao động 2019, mỗi năm làm việc được trợ cấp thôi việc bằng nửa tháng tiền lương; với 04 năm làm việc, chị H được hưởng 4 × 0,5 = 02 tháng tiền lương."
+  },
+  {
+    "id": 96,
+    "topic": "Phần IV. Bài tập tình huống",
+    "question": "Anh K làm thêm 03 giờ vào ban ngày ngày Chủ nhật (ngày nghỉ hằng tuần của công ty). Tiền lương giờ bình thường của K là 50.000 đồng. Tiền lương làm thêm giờ K được nhận ít nhất là",
+    "options": [
+      "450.000 đồng.",
+      "225.000 đồng.",
+      "150.000 đồng.",
+      "300.000 đồng."
+    ],
+    "answer": 3,
+    "explanation": "Theo điểm b khoản 1 Điều 98 Bộ luật Lao động 2019, làm thêm giờ vào ngày nghỉ hằng tuần được trả ít nhất bằng 200%; do đó anh K nhận ít nhất 3 giờ × 50.000 đồng × 200% = 300.000 đồng."
+  },
+  {
+    "id": 97,
+    "topic": "Phần IV. Bài tập tình huống",
+    "question": "Chị M (hưởng lương tháng) đi làm 08 giờ ban ngày vào ngày 02/9 theo yêu cầu của công ty. Tiền lương giờ bình thường của M là 40.000 đồng. Tiền lương làm thêm giờ M được nhận ít nhất (chưa kể tiền lương ngày lễ) là",
+    "options": [
+      "960.000 đồng.",
+      "320.000 đồng.",
+      "640.000 đồng.",
+      "480.000 đồng."
+    ],
+    "answer": 0,
+    "explanation": "Theo điểm c khoản 1 Điều 98 Bộ luật Lao động 2019, làm thêm giờ vào ngày nghỉ lễ (02/9) được trả ít nhất bằng 300% (chưa kể tiền lương ngày lễ); do đó chị M nhận ít nhất 8 giờ × 40.000 đồng × 300% = 960.000 đồng."
+  },
+  {
+    "id": 98,
+    "topic": "Phần IV. Bài tập tình huống",
+    "question": "Anh N lấy cắp tài sản của công ty ngày 01/3/2026; nội quy quy định hành vi này bị sa thải. Ngày 01/11/2026 công ty mới phát hiện và tổ chức xử lý kỷ luật. Nhận định nào đúng?",
+    "options": [
+      "Công ty chỉ được khiển trách, không được sa thải.",
+      "Đã hết thời hiệu vì thời hiệu xử lý kỷ luật lao động là 06 tháng.",
+      "Công ty vẫn được xử lý kỷ luật vì thời hiệu đối với hành vi liên quan đến tài sản là 12 tháng.",
+      "Công ty không được xử lý kỷ luật, chỉ được báo công an."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 123 Bộ luật Lao động 2019, thời hiệu xử lý kỷ luật đối với hành vi liên quan trực tiếp đến tài sản của người sử dụng lao động là 12 tháng; từ 01/3/2026 đến 01/11/2026 mới là 08 tháng nên vẫn còn thời hiệu."
+  },
+  {
+    "id": 99,
+    "topic": "Phần IV. Bài tập tình huống",
+    "question": "Chị P đi làm muộn nhiều lần, công ty trừ thẳng 1.000.000 đồng vào lương tháng để \"phạt\" thay cho việc xử lý kỷ luật. Việc làm này",
+    "options": [
+      "hợp pháp nếu chị P đồng ý.",
+      "trái pháp luật vì cấm phạt tiền, cắt lương thay việc xử lý kỷ luật lao động.",
+      "hợp pháp nếu nội quy lao động có quy định.",
+      "hợp pháp vì số tiền dưới 30% tiền lương."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 2 Điều 127 Bộ luật Lao động 2019, pháp luật nghiêm cấm hành vi phạt tiền, cắt lương thay việc xử lý kỷ luật lao động."
+  },
+  {
+    "id": 100,
+    "topic": "Phần IV. Bài tập tình huống",
+    "question": "Chị Q đang mang thai tháng thứ 5. Công ty định sa thải Q với lý do \"mang thai làm năng suất giảm\". Nhận định nào đúng?",
+    "options": [
+      "Công ty được sa thải nếu trả trợ cấp thôi việc.",
+      "Công ty được sa thải nếu nội quy lao động có quy định.",
+      "Công ty được sa thải nếu báo trước 30 ngày.",
+      "Công ty không được sa thải chị Q vì lý do mang thai."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 3 Điều 137 và điểm d khoản 4 Điều 122 Bộ luật Lao động 2019, người sử dụng lao động không được xử lý kỷ luật lao động và không được sa thải hoặc đơn phương chấm dứt hợp đồng lao động với lao động nữ vì lý do mang thai."
+  },
+  {
+    "id": 101,
+    "topic": "Phần IV. Bài tập tình huống",
+    "question": "Anh T có hợp đồng xác định thời hạn 24 tháng, bị ốm đau phải điều trị 03 tháng liên tục nhưng chưa hồi phục. Công ty có được đơn phương chấm dứt hợp đồng với T vì lý do này không?",
+    "options": [
+      "Không bao giờ được, dù T điều trị bao lâu.",
+      "Chưa được, vì với hợp đồng từ 12 đến 36 tháng phải điều trị 06 tháng liên tục mà chưa hồi phục.",
+      "Được ngay, vì T không thể làm việc.",
+      "Chỉ được khi T đã điều trị đủ 12 tháng liên tục."
+    ],
+    "answer": 1,
+    "explanation": "Theo điểm b khoản 1 Điều 36 Bộ luật Lao động 2019, với người lao động làm việc theo hợp đồng xác định thời hạn từ 12 tháng đến 36 tháng bị ốm đau, người sử dụng lao động chỉ được đơn phương chấm dứt hợp đồng khi người đó đã điều trị 06 tháng liên tục mà khả năng lao động chưa hồi phục."
+  }
+]

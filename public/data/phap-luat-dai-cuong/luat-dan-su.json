@@ -1,0 +1,1224 @@
+[
+  {
+    "id": 1,
+    "topic": "Phần A. Khái niệm, đối tượng, phương pháp và quan hệ pháp luật dân sự",
+    "question": "Đối tượng điều chỉnh của Luật Dân sự là",
+    "options": [
+      "các quan hệ phát sinh trong quản lý hành chính nhà nước.",
+      "các quan hệ về thu, chi ngân sách nhà nước.",
+      "các quan hệ tài sản và quan hệ nhân thân.",
+      "các quan hệ giữa Nhà nước và người phạm tội."
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 1 Bộ luật Dân sự 2015, phạm vi điều chỉnh của Luật Dân sự là các quan hệ nhân thân và quan hệ tài sản của cá nhân, pháp nhân được hình thành trên cơ sở bình đẳng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm."
+  },
+  {
+    "id": 2,
+    "topic": "Phần A. Khái niệm, đối tượng, phương pháp và quan hệ pháp luật dân sự",
+    "question": "Phương pháp điều chỉnh đặc trưng của Luật Dân sự là",
+    "options": [
+      "quyền uy.",
+      "bình đẳng, thỏa thuận.",
+      "cưỡng chế bằng hình phạt.",
+      "mệnh lệnh – phục tùng."
+    ],
+    "answer": 1,
+    "explanation": "Luật Dân sự điều chỉnh các quan hệ tư bằng phương pháp bình đẳng, tự do thỏa thuận, tự định đoạt và tự chịu trách nhiệm giữa các chủ thể, khác với phương pháp mệnh lệnh – phục tùng của Luật Hành chính hay Hình sự."
+  },
+  {
+    "id": 3,
+    "topic": "Phần A. Khái niệm, đối tượng, phương pháp và quan hệ pháp luật dân sự",
+    "question": "Quan hệ nào sau đây do Luật Dân sự điều chỉnh?",
+    "options": [
+      "Cảnh sát giao thông phạt tiền anh B.",
+      "Ông A nộp thuế thu nhập cá nhân.",
+      "Tòa án tuyên phạt tù anh E về tội trộm cắp.",
+      "Ông C bán chiếc xe máy của mình cho bà D."
+    ],
+    "answer": 3,
+    "explanation": "Việc ông C bán xe máy cho bà D là hợp đồng mua bán tài sản dựa trên sự bình đẳng, thỏa thuận nên thuộc đối tượng điều chỉnh của Luật Dân sự. Các phương án còn lại thuộc phạm vi điều chỉnh của Luật Hành chính, Luật Thuế và Luật Hình sự."
+  },
+  {
+    "id": 4,
+    "topic": "Phần A. Khái niệm, đối tượng, phương pháp và quan hệ pháp luật dân sự",
+    "question": "Quyền nào sau đây là quyền nhân thân không gắn với tài sản?",
+    "options": [
+      "Quyền có họ, tên.",
+      "Quyền của tác giả đối với sáng chế.",
+      "Quyền nhân thân của tác giả đối với tác phẩm.",
+      "Quyền được nhận nhuận bút khi tác phẩm được xuất bản."
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 25 và Điều 26 Bộ luật Dân sự 2015, quyền có họ, tên là quyền nhân thân gắn liền với mỗi cá nhân và không mang lại lợi ích vật chất trực tiếp, không gắn với tài sản."
+  },
+  {
+    "id": 5,
+    "topic": "Phần A. Khái niệm, đối tượng, phương pháp và quan hệ pháp luật dân sự",
+    "question": "Điều nào sau đây không phải là nguyên tắc cơ bản của pháp luật dân sự?",
+    "options": [
+      "Thiện chí, trung thực.",
+      "Mọi cá nhân, pháp nhân đều bình đẳng.",
+      "Bên yếu thế phải phục tùng mệnh lệnh của bên có quyền lực.",
+      "Tự do, tự nguyện cam kết, thỏa thuận."
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 3 Bộ luật Dân sự 2015, các nguyên tắc cơ bản của pháp luật dân sự gồm bình đẳng, tự do tự nguyện cam kết thỏa thuận, thiện chí trung thực, tôn trọng lợi ích quốc gia/công cộng và tự chịu trách nhiệm; không tồn tại nguyên tắc phục tùng mệnh lệnh."
+  },
+  {
+    "id": 6,
+    "topic": "Phần A. Khái niệm, đối tượng, phương pháp và quan hệ pháp luật dân sự",
+    "question": "Khi các bên không có thỏa thuận và pháp luật không quy định, thì được áp dụng trước tiên",
+    "options": [
+      "quy định tương tự của pháp luật.",
+      "lẽ công bằng.",
+      "án lệ.",
+      "tập quán, nếu tập quán không trái với nguyên tắc cơ bản của pháp luật dân sự."
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 5 và Điều 6 Bộ luật Dân sự 2015, khi các bên không có thỏa thuận và pháp luật không quy định thì áp dụng tập quán trước tiên (với điều kiện không trái nguyên tắc cơ bản tại Điều 3), sau đó mới xét đến áp dụng tương tự pháp luật, án lệ và lẽ công bằng."
+  },
+  {
+    "id": 7,
+    "topic": "Phần A. Khái niệm, đối tượng, phương pháp và quan hệ pháp luật dân sự",
+    "question": "Theo Bộ luật Dân sự 2015, khi chưa có điều luật để áp dụng, Tòa án",
+    "options": [
+      "không được từ chối giải quyết vụ việc dân sự.",
+      "phải chờ Quốc hội ban hành luật mới.",
+      "được từ chối giải quyết vụ việc.",
+      "chuyển vụ việc sang cơ quan hành chính."
+    ],
+    "answer": 0,
+    "explanation": "Khoản 2 Điều 14 Bộ luật Dân sự 2015 quy định Tòa án không được từ chối giải quyết vụ, việc dân sự vì lý do chưa có điều luật để áp dụng; trong trường hợp này Tòa án áp dụng tập quán, tương tự pháp luật, nguyên tắc cơ bản, án lệ hoặc lẽ công bằng."
+  },
+  {
+    "id": 8,
+    "topic": "Phần A. Khái niệm, đối tượng, phương pháp và quan hệ pháp luật dân sự",
+    "question": "Các yếu tố cấu thành quan hệ pháp luật dân sự gồm",
+    "options": [
+      "mặt khách quan, mặt chủ quan.",
+      "giả định, quy định, chế tài.",
+      "chủ thể, hành vi, hậu quả.",
+      "chủ thể, khách thể, nội dung."
+    ],
+    "answer": 3,
+    "explanation": "Giống như mọi quan hệ pháp luật khác, quan hệ pháp luật dân sự được cấu thành bởi 3 yếu tố: chủ thể tham gia quan hệ, khách thể (lợi ích mà các bên hướng tới) và nội dung (quyền, nghĩa vụ dân sự của các bên)."
+  },
+  {
+    "id": 9,
+    "topic": "Phần A. Khái niệm, đối tượng, phương pháp và quan hệ pháp luật dân sự",
+    "question": "Khách thể của quan hệ pháp luật dân sự có thể là",
+    "options": [
+      "chỉ là tiền.",
+      "tài sản, hành vi, giá trị nhân thân.",
+      "chỉ là quyền sử dụng đất.",
+      "chỉ là tài sản."
+    ],
+    "answer": 1,
+    "explanation": "Khách thể của quan hệ pháp luật dân sự là những lợi ích mà các chủ thể hướng tới khi tham gia quan hệ, bao gồm tài sản, hành vi (thực hiện hoặc không thực hiện công việc), dịch vụ, kết quả sáng tạo trí tuệ và các giá trị nhân thân."
+  },
+  {
+    "id": 10,
+    "topic": "Phần A. Khái niệm, đối tượng, phương pháp và quan hệ pháp luật dân sự",
+    "question": "Đặc điểm nổi bật của quan hệ pháp luật dân sự là",
+    "options": [
+      "luôn có một bên là cơ quan nhà nước.",
+      "bên vi phạm chịu trách nhiệm trước Nhà nước.",
+      "các chủ thể độc lập về tổ chức, tài sản và bình đẳng về địa vị pháp lý.",
+      "chỉ phát sinh theo quyết định của Tòa án."
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 1 và Điều 3 Bộ luật Dân sự 2015, đặc trưng cơ bản của quan hệ pháp luật dân sự là sự độc lập về tổ chức, tài sản và bình đẳng về địa vị pháp lý giữa các chủ thể tham gia."
+  },
+  {
+    "id": 11,
+    "topic": "Phần A. Khái niệm, đối tượng, phương pháp và quan hệ pháp luật dân sự",
+    "question": "Quan hệ nào sau đây không phải là quan hệ dân sự?",
+    "options": [
+      "Bà C lập di chúc để lại nhà cho cháu.",
+      "Hai hộ gia đình thỏa thuận đổi đất vườn cho nhau.",
+      "Chi cục Thuế ra quyết định truy thu thuế của công ty D.",
+      "Anh A cho anh B mượn xe đạp."
+    ],
+    "answer": 2,
+    "explanation": "Việc Chi cục Thuế ra quyết định truy thu thuế là quan hệ quản lý hành chính – tài chính mang tính quyền lực nhà nước, không phải quan hệ bình đẳng thỏa thuận nên không thuộc Luật Dân sự."
+  },
+  {
+    "id": 12,
+    "topic": "Phần A. Khái niệm, đối tượng, phương pháp và quan hệ pháp luật dân sự",
+    "question": "Chủ thể của quan hệ pháp luật dân sự theo Bộ luật Dân sự 2015 gồm",
+    "options": [
+      "chỉ pháp nhân.",
+      "chỉ cá nhân.",
+      "cá nhân, pháp nhân, hộ gia đình, tổ hợp tác là chủ thể độc lập ngang nhau.",
+      "cá nhân và pháp nhân (ngoài ra còn Nhà nước và các chủ thể công pháp trong một số quan hệ)."
+    ],
+    "answer": 3,
+    "explanation": "Bộ luật Dân sự 2015 xác định hai loại chủ thể cơ bản của quan hệ pháp luật dân sự là cá nhân và pháp nhân (cùng Nhà nước, cơ quan nhà nước khi tham gia quan hệ dân sự theo Điều 97); hộ gia đình và tổ hợp tác không còn là chủ thể độc lập mà các thành viên là chủ thể (Điều 101)."
+  },
+  {
+    "id": 13,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Năng lực pháp luật dân sự của cá nhân",
+    "options": [
+      "có từ khi người đó sinh ra và chấm dứt khi người đó chết.",
+      "khác nhau tùy theo tài sản của mỗi người.",
+      "có từ khi cá nhân đủ 6 tuổi.",
+      "có từ khi cá nhân đủ 18 tuổi."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 3 Điều 16 Bộ luật Dân sự 2015, năng lực pháp luật dân sự của cá nhân có từ khi người đó sinh ra và chấm dứt khi người đó chết, mọi cá nhân đều có năng lực pháp luật dân sự như nhau."
+  },
+  {
+    "id": 14,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Người có năng lực hành vi dân sự đầy đủ là",
+    "options": [
+      "người từ đủ 18 tuổi trở lên, trừ người mất, bị hạn chế năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi.",
+      "người đã kết hôn.",
+      "mọi người từ đủ 15 tuổi có thu nhập riêng.",
+      "mọi người từ đủ 16 tuổi trở lên."
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 20 Bộ luật Dân sự 2015, người thành niên (từ đủ 18 tuổi trở lên) có năng lực hành vi dân sự đầy đủ, trừ các trường hợp bị Tòa án tuyên bố mất, hạn chế năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi theo các Điều 22, 23, 24."
+  },
+  {
+    "id": 15,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Giao dịch dân sự của người chưa đủ 6 tuổi do ai xác lập, thực hiện?",
+    "options": [
+      "UBND cấp xã nơi người đó cư trú.",
+      "Người đó cùng với giáo viên chủ nhiệm.",
+      "Chính người đó.",
+      "Người đại diện theo pháp luật của người đó."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 2 Điều 21 Bộ luật Dân sự 2015, giao dịch dân sự của người chưa đủ sáu tuổi hoàn toàn do người đại diện theo pháp luật của người đó xác lập, thực hiện."
+  },
+  {
+    "id": 16,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Người từ đủ 6 tuổi đến chưa đủ 15 tuổi được tự mình xác lập, thực hiện giao dịch dân sự",
+    "options": [
+      "liên quan đến bất động sản có giá trị nhỏ.",
+      "phục vụ nhu cầu sinh hoạt hằng ngày phù hợp với lứa tuổi.",
+      "không được tự xác lập bất kỳ giao dịch nào.",
+      "mọi giao dịch có giá trị dưới 10 triệu đồng."
+    ],
+    "answer": 1,
+    "explanation": "Khoản 3 Điều 21 Bộ luật Dân sự 2015 quy định người từ đủ sáu tuổi đến chưa đủ mười lăm tuổi khi xác lập, thực hiện giao dịch dân sự phải được người đại diện theo pháp luật đồng ý, trừ giao dịch dân sự phục vụ nhu cầu sinh hoạt hằng ngày phù hợp với lứa tuổi."
+  },
+  {
+    "id": 17,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Người từ đủ 15 tuổi đến chưa đủ 18 tuổi tự mình xác lập, thực hiện giao dịch dân sự, trừ giao dịch",
+    "options": [
+      "gửi tiền tiết kiệm từ tiền công của mình.",
+      "mua đồ ăn, thức uống hằng ngày.",
+      "mua sách vở, đồ dùng học tập.",
+      "liên quan đến bất động sản, động sản phải đăng ký và giao dịch khác theo luật phải được người đại diện đồng ý."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 4 Điều 21 Bộ luật Dân sự 2015, người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi được tự mình xác lập, thực hiện giao dịch dân sự, trừ giao dịch liên quan đến bất động sản, động sản phải đăng ký và giao dịch dân sự khác theo quy định của luật phải được người đại diện theo pháp luật đồng ý."
+  },
+  {
+    "id": 18,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Một người chỉ bị coi là mất năng lực hành vi dân sự khi",
+    "options": [
+      "bệnh viện cấp giấy chứng nhận bệnh.",
+      "có quyết định của Tòa án tuyên bố, trên cơ sở kết luận giám định pháp y tâm thần.",
+      "gia đình xác nhận người đó bị bệnh tâm thần.",
+      "UBND cấp xã ra quyết định."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 22 Bộ luật Dân sự 2015, chỉ Tòa án mới có thẩm quyền ra quyết định tuyên bố một người mất năng lực hành vi dân sự trên cơ sở kết luận giám định pháp y tâm thần khi có yêu cầu của người có quyền, lợi ích liên quan hoặc cơ quan, tổ chức hữu quan."
+  },
+  {
+    "id": 19,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Người có thể bị Tòa án tuyên bố hạn chế năng lực hành vi dân sự là",
+    "options": [
+      "người không có việc làm.",
+      "người chưa thành niên.",
+      "người bị bệnh tâm thần không nhận thức được hành vi.",
+      "người nghiện ma túy, nghiện các chất kích thích khác dẫn đến phá tán tài sản của gia đình."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 24 Bộ luật Dân sự 2015, người nghiện ma túy hoặc nghiện các chất kích thích khác dẫn đến phá tán tài sản của gia đình thì theo yêu cầu của người có quyền, lợi ích liên quan hoặc cơ quan, tổ chức hữu quan, Tòa án có thể ra quyết định tuyên bố người này bị hạn chế năng lực hành vi dân sự."
+  },
+  {
+    "id": 20,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Người có quyền, lợi ích liên quan có thể yêu cầu Tòa án tuyên bố một người mất tích khi người đó biệt tích (đã áp dụng đầy đủ biện pháp thông báo, tìm kiếm) trong thời hạn",
+    "options": [
+      "2 năm liền trở lên.",
+      "1 năm liền trở lên.",
+      "5 năm liền trở lên.",
+      "3 năm liền trở lên."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 68 Bộ luật Dân sự 2015, khi một người biệt tích 02 năm liền trở lên mà đã áp dụng đầy đủ các biện pháp thông báo, tìm kiếm nhưng vẫn không có tin tức xác thực về việc còn sống hay đã chết thì Tòa án có thể tuyên bố người đó mất tích."
+  },
+  {
+    "id": 21,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Người đã bị tuyên bố mất tích có thể bị tuyên bố là đã chết khi, kể từ ngày quyết định tuyên bố mất tích có hiệu lực, vẫn không có tin tức xác thực là còn sống sau",
+    "options": [
+      "1 năm.",
+      "3 năm.",
+      "2 năm.",
+      "5 năm."
+    ],
+    "answer": 1,
+    "explanation": "Theo điểm a khoản 1 Điều 71 Bộ luật Dân sự 2015, sau 03 năm kể từ ngày quyết định tuyên bố mất tích của Tòa án có hiệu lực pháp luật mà vẫn không có tin tức xác thực là còn sống, người có quyền, lợi ích liên quan có thể yêu cầu Tòa án tuyên bố người đó là đã chết."
+  },
+  {
+    "id": 22,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Điều nào sau đây không phải là điều kiện để một tổ chức được công nhận là pháp nhân?",
+    "options": [
+      "Được thành lập theo quy định của pháp luật.",
+      "Có ít nhất 10 thành viên sáng lập.",
+      "Có tài sản độc lập với cá nhân, pháp nhân khác và tự chịu trách nhiệm bằng tài sản của mình.",
+      "Có cơ cấu tổ chức theo quy định."
+    ],
+    "answer": 1,
+    "explanation": "Điều 74 Bộ luật Dân sự 2015 quy định 4 điều kiện công nhận pháp nhân: thành lập hợp pháp, có cơ cấu tổ chức chặt chẽ, có tài sản độc lập và tự chịu trách nhiệm, nhân danh mình tham gia quan hệ pháp luật độc lập; pháp luật không yêu cầu có ít nhất 10 thành viên sáng lập."
+  },
+  {
+    "id": 23,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Pháp nhân chịu trách nhiệm dân sự về việc thực hiện quyền, nghĩa vụ dân sự bằng",
+    "options": [
+      "tài sản của pháp nhân.",
+      "tài sản của tất cả thành viên.",
+      "tài sản riêng của người đứng đầu pháp nhân.",
+      "ngân sách nhà nước."
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 87 Bộ luật Dân sự 2015, pháp nhân chịu trách nhiệm dân sự bằng tài sản của mình; pháp nhân không chịu trách nhiệm thay cho người của pháp nhân và ngược lại, trừ trường hợp luật có quy định khác."
+  },
+  {
+    "id": 24,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Theo Bộ luật Dân sự 2015, pháp nhân được chia thành",
+    "options": [
+      "pháp nhân thương mại và pháp nhân phi thương mại.",
+      "pháp nhân lớn và pháp nhân nhỏ.",
+      "pháp nhân trong nước và pháp nhân nước ngoài.",
+      "pháp nhân nhà nước và pháp nhân tư nhân."
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 75 và Điều 76 Bộ luật Dân sự 2015, dựa vào mục tiêu hoạt động, pháp nhân được phân loại thành hai nhóm là pháp nhân thương mại (mục tiêu chính là tìm kiếm lợi nhuận) và pháp nhân phi thương mại."
+  },
+  {
+    "id": 25,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Các loại đại diện theo Bộ luật Dân sự 2015 gồm",
+    "options": [
+      "chỉ có đại diện theo ủy quyền.",
+      "đại diện theo pháp luật và đại diện theo ủy quyền.",
+      "đại diện đương nhiên và đại diện cử.",
+      "đại diện theo hợp đồng và đại diện theo tập quán."
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 135 Bộ luật Dân sự 2015, quyền đại diện được xác lập theo hai căn cứ là đại diện theo ủy quyền và đại diện theo pháp luật."
+  },
+  {
+    "id": 26,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Cha, mẹ đối với con chưa thành niên là",
+    "options": [
+      "người đại diện theo pháp luật.",
+      "người làm chứng.",
+      "người giám hộ cử.",
+      "người đại diện theo ủy quyền."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 136 Bộ luật Dân sự 2015, cha, mẹ đối với con chưa thành niên là người đại diện theo pháp luật của cá nhân."
+  },
+  {
+    "id": 27,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Người từ đủ 15 tuổi đến chưa đủ 18 tuổi có thể là người đại diện theo ủy quyền không?",
+    "options": [
+      "Không, trong mọi trường hợp.",
+      "Chỉ khi được UBND cấp xã cho phép.",
+      "Có, trừ trường hợp pháp luật quy định giao dịch phải do người từ đủ 18 tuổi xác lập, thực hiện.",
+      "Có, trong mọi trường hợp."
+    ],
+    "answer": 2,
+    "explanation": "Khoản 3 Điều 138 Bộ luật Dân sự 2015 cho phép người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi làm người đại diện theo ủy quyền, trừ trường hợp pháp luật quy định giao dịch dân sự phải do người từ đủ mười tám tuổi trở lên xác lập, thực hiện."
+  },
+  {
+    "id": 28,
+    "topic": "Phần B. Chủ thể: cá nhân, pháp nhân, đại diện",
+    "question": "Giao dịch dân sự do người không có quyền đại diện xác lập, thực hiện",
+    "options": [
+      "luôn do Nhà nước chịu trách nhiệm.",
+      "đương nhiên có hiệu lực nếu có lợi cho người được đại diện.",
+      "không làm phát sinh quyền, nghĩa vụ đối với người được đại diện, trừ một số trường hợp như người được đại diện đã công nhận giao dịch.",
+      "luôn làm phát sinh quyền, nghĩa vụ đối với người được đại diện."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 142 Bộ luật Dân sự 2015, giao dịch do người không có quyền đại diện xác lập không làm phát sinh quyền, nghĩa vụ đối với người được đại diện, trừ trường hợp người được đại diện công nhận giao dịch, biết mà không phản đối trong thời hạn hợp lý, hoặc có lỗi dẫn đến bên kia không biết."
+  },
+  {
+    "id": 29,
+    "topic": "Phần C. Tài sản và quyền sở hữu",
+    "question": "Theo Bộ luật Dân sự 2015, tài sản bao gồm",
+    "options": [
+      "vật, tiền, giấy tờ có giá và quyền tài sản.",
+      "chỉ những vật hữu hình có thể cầm nắm được.",
+      "vật và tiền.",
+      "tiền và giấy tờ có giá."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 105 Bộ luật Dân sự 2015, tài sản bao gồm 4 loại: vật, tiền, giấy tờ có giá và quyền tài sản."
+  },
+  {
+    "id": 30,
+    "topic": "Phần C. Tài sản và quyền sở hữu",
+    "question": "Tài sản nào sau đây là bất động sản?",
+    "options": [
+      "Tiền gửi tiết kiệm.",
+      "Cổ phiếu.",
+      "Xe ô tô.",
+      "Nhà ở gắn liền với đất."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 107 Bộ luật Dân sự 2015, bất động sản gồm đất đai, nhà và công trình xây dựng gắn liền với đất đai, tài sản khác gắn liền với đất đai/nhà/công trình xây dựng và tài sản khác theo quy định của pháp luật."
+  },
+  {
+    "id": 31,
+    "topic": "Phần C. Tài sản và quyền sở hữu",
+    "question": "Quyền sử dụng đất là",
+    "options": [
+      "giấy tờ có giá.",
+      "không phải là tài sản.",
+      "vật.",
+      "quyền tài sản."
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 115 Bộ luật Dân sự 2015, quyền tài sản là quyền trị giá được bằng tiền, bao gồm quyền tài sản đối với đối tượng quyền sở hữu trí tuệ, quyền sử dụng đất và các quyền tài sản khác."
+  },
+  {
+    "id": 32,
+    "topic": "Phần C. Tài sản và quyền sở hữu",
+    "question": "Sản vật tự nhiên mà tài sản mang lại được gọi là hoa lợi. Ví dụ nào sau đây là hoa lợi?",
+    "options": [
+      "Tiền lãi gửi ngân hàng.",
+      "Tiền lương hằng tháng.",
+      "Trứng do đàn gà đẻ ra.",
+      "Tiền cho thuê xe."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 109 Bộ luật Dân sự 2015, hoa lợi là sản vật tự nhiên mà tài sản mang lại (như trứng gà, quả cây, gia súc con); còn tiền lãi ngân hàng hay tiền thuê xe là lợi tức."
+  },
+  {
+    "id": 33,
+    "topic": "Phần C. Tài sản và quyền sở hữu",
+    "question": "Tiền thuê nhà hằng tháng mà ông A thu được từ việc cho thuê căn nhà của mình là",
+    "options": [
+      "hoa lợi.",
+      "lợi tức.",
+      "vật phụ.",
+      "vật đồng bộ."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 2 Điều 109 Bộ luật Dân sự 2015, lợi tức là khoản lợi thu được từ việc khai thác tài sản (như tiền cho thuê nhà, tiền lãi cho vay)."
+  },
+  {
+    "id": 34,
+    "topic": "Phần C. Tài sản và quyền sở hữu",
+    "question": "Quyền sở hữu bao gồm",
+    "options": [
+      "quyền chiếm hữu, quyền sử dụng và quyền định đoạt.",
+      "quyền chiếm hữu, quyền định đoạt và quyền thừa kế.",
+      "quyền chiếm hữu và quyền sử dụng.",
+      "quyền sử dụng và quyền định đoạt."
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 158 Bộ luật Dân sự 2015, quyền sở hữu bao gồm ba quyền năng cơ bản: quyền chiếm hữu, quyền sử dụng và quyền định đoạt tài sản của chủ sở hữu theo quy định của luật."
+  },
+  {
+    "id": 35,
+    "topic": "Phần C. Tài sản và quyền sở hữu",
+    "question": "Hành vi nào sau đây thể hiện quyền định đoạt của chủ sở hữu đối với chiếc xe máy?",
+    "options": [
+      "Bán chiếc xe cho người khác.",
+      "Dùng xe chở hàng để kiếm tiền.",
+      "Lái xe đi làm hằng ngày.",
+      "Cất giữ xe trong nhà."
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 192 Bộ luật Dân sự 2015, quyền định đoạt là quyền chuyển giao quyền sở hữu tài sản, từ bỏ quyền sở hữu, tiêu dùng hoặc tiêu hủy tài sản; do đó bán xe là thực hiện quyền định đoạt."
+  },
+  {
+    "id": 36,
+    "topic": "Phần C. Tài sản và quyền sở hữu",
+    "question": "Bộ luật Dân sự 2015 quy định các hình thức sở hữu gồm",
+    "options": [
+      "sở hữu cá nhân và sở hữu pháp nhân.",
+      "sở hữu toàn dân và sở hữu hỗn hợp.",
+      "sở hữu toàn dân, sở hữu riêng và sở hữu chung.",
+      "sở hữu nhà nước, sở hữu tập thể, sở hữu tư nhân."
+    ],
+    "answer": 2,
+    "explanation": "Chương XIII Bộ luật Dân sự 2015 (từ Điều 197 đến Điều 220) quy định ba hình thức sở hữu là: sở hữu toàn dân, sở hữu riêng và sở hữu chung."
+  },
+  {
+    "id": 37,
+    "topic": "Phần C. Tài sản và quyền sở hữu",
+    "question": "Đất đai ở Việt Nam thuộc",
+    "options": [
+      "sở hữu của người được cấp giấy chứng nhận.",
+      "sở hữu chung của cộng đồng dân cư.",
+      "sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và thống nhất quản lý.",
+      "sở hữu của UBND cấp xã."
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 53 Hiến pháp 2013 và Điều 197 Bộ luật Dân sự 2015, đất đai thuộc sở hữu toàn dân do Nhà nước đại diện chủ sở hữu và thống nhất quản lý; người dân chỉ có quyền sử dụng đất."
+  },
+  {
+    "id": 38,
+    "topic": "Phần C. Tài sản và quyền sở hữu",
+    "question": "Tài sản chung của vợ chồng thuộc hình thức",
+    "options": [
+      "sở hữu toàn dân.",
+      "sở hữu chung hợp nhất có thể phân chia.",
+      "sở hữu riêng của người đứng tên.",
+      "sở hữu chung theo phần."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 213 Bộ luật Dân sự 2015, sở hữu chung của vợ chồng là sở hữu chung hợp nhất có thể phân chia (khi vợ chồng thỏa thuận hoặc theo quyết định của Tòa án)."
+  },
+  {
+    "id": 39,
+    "topic": "Phần C. Tài sản và quyền sở hữu",
+    "question": "Người chiếm hữu tài sản không có căn cứ pháp luật nhưng ngay tình, liên tục, công khai thì trở thành chủ sở hữu sau thời hạn (động sản / bất động sản)",
+    "options": [
+      "5 năm / 10 năm.",
+      "10 năm / 30 năm.",
+      "20 năm / 30 năm.",
+      "10 năm / 20 năm."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 236 Bộ luật Dân sự 2015, người chiếm hữu không có căn cứ pháp luật nhưng ngay tình, liên tục, công khai trong thời hạn 10 năm đối với động sản và 30 năm đối với bất động sản thì trở thành chủ sở hữu tài sản đó (trừ trường hợp luật có quy định khác)."
+  },
+  {
+    "id": 40,
+    "topic": "Phần C. Tài sản và quyền sở hữu",
+    "question": "Sau 1 năm kể từ ngày thông báo công khai về tài sản bị đánh rơi mà không xác định được chủ sở hữu, nếu tài sản có giá trị nhỏ hơn hoặc bằng 10 lần mức lương cơ sở thì tài sản đó",
+    "options": [
+      "thuộc sở hữu của người nhặt được.",
+      "thuộc về UBND cấp xã nơi nhặt được.",
+      "thuộc về Nhà nước.",
+      "được chia đôi giữa người nhặt được và Nhà nước."
+    ],
+    "answer": 0,
+    "explanation": "Theo điểm a khoản 2 Điều 230 Bộ luật Dân sự 2015, sau 01 năm kể từ ngày thông báo công khai mà không xác định được chủ sở hữu tài sản bị đánh rơi, bỏ quên, nếu giá trị tài sản nhỏ hơn hoặc bằng 10 lần mức lương cơ sở thì tài sản thuộc quyền sở hữu của người tìm thấy."
+  },
+  {
+    "id": 41,
+    "topic": "Phần C. Tài sản và quyền sở hữu",
+    "question": "Theo Bộ luật Dân sự 2015, \"quyền khác đối với tài sản\" gồm",
+    "options": [
+      "quyền chiếm hữu, quyền sử dụng, quyền định đoạt.",
+      "quyền đối với bất động sản liền kề, quyền hưởng dụng, quyền bề mặt.",
+      "quyền tác giả và quyền sở hữu công nghiệp.",
+      "quyền thừa kế và quyền tặng cho."
+    ],
+    "answer": 1,
+    "explanation": "Khoản 2 Điều 159 Bộ luật Dân sự 2015 quy định ba loại quyền khác đối với tài sản (vật quyền hạn chế) gồm: quyền đối với bất động sản liền kề, quyền hưởng dụng và quyền bề mặt."
+  },
+  {
+    "id": 42,
+    "topic": "Phần C. Tài sản và quyền sở hữu",
+    "question": "Tài sản nào sau đây là vật tiêu hao (qua một lần sử dụng thì mất đi hoặc không giữ được tính chất ban đầu)?",
+    "options": [
+      "Xe đạp.",
+      "Xăng.",
+      "Ti vi.",
+      "Ngôi nhà."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 112 Bộ luật Dân sự 2015, vật tiêu hao là vật khi đã qua một lần sử dụng thì mất đi hoặc không giữ được tính chất, hình dáng và tính năng sử dụng ban đầu; xăng là vật tiêu hao, còn xe đạp, ti vi, ngôi nhà là vật không tiêu hao."
+  },
+  {
+    "id": 43,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Giao dịch dân sự là",
+    "options": [
+      "quyết định của cơ quan nhà nước về tài sản.",
+      "chỉ là hợp đồng giữa hai bên.",
+      "hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự.",
+      "mọi hành vi của cá nhân trong đời sống hằng ngày."
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 116 Bộ luật Dân sự 2015, giao dịch dân sự là hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự."
+  },
+  {
+    "id": 44,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Giao dịch nào sau đây là hành vi pháp lý đơn phương?",
+    "options": [
+      "Hợp đồng vay tiền.",
+      "Hợp đồng thuê nhà.",
+      "Hợp đồng mua bán nhà.",
+      "Lập di chúc."
+    ],
+    "answer": 3,
+    "explanation": "Lập di chúc là hành vi pháp lý đơn phương vì chỉ thể hiện ý chí của một bên (người lập di chúc) nhằm chuyển tài sản của mình cho người khác sau khi chết, còn các hợp đồng đều cần sự thỏa thuận của từ hai bên trở lên."
+  },
+  {
+    "id": 45,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Điều nào sau đây không phải là điều kiện có hiệu lực của giao dịch dân sự?",
+    "options": [
+      "Mục đích, nội dung không vi phạm điều cấm của luật, không trái đạo đức xã hội.",
+      "Chủ thể có năng lực pháp luật dân sự, năng lực hành vi dân sự phù hợp với giao dịch.",
+      "Chủ thể tham gia hoàn toàn tự nguyện.",
+      "Mọi giao dịch đều phải được công chứng."
+    ],
+    "answer": 3,
+    "explanation": "Theo Điều 117 Bộ luật Dân sự 2015, hình thức (như lập văn bản, công chứng, chứng thực) chỉ là điều kiện có hiệu lực của giao dịch dân sự trong trường hợp luật có quy định, không bắt buộc công chứng đối với mọi giao dịch."
+  },
+  {
+    "id": 46,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Giao dịch dân sự có mục đích, nội dung vi phạm điều cấm của luật thì",
+    "options": [
+      "vô hiệu.",
+      "vẫn có hiệu lực nếu các bên tự nguyện.",
+      "có hiệu lực sau khi nộp phạt.",
+      "chỉ vô hiệu một phần."
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 123 Bộ luật Dân sự 2015, giao dịch dân sự có mục đích, nội dung vi phạm điều cấm của luật, trái đạo đức xã hội thì vô hiệu."
+  },
+  {
+    "id": 47,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "A và B lập hợp đồng tặng cho nhà để che giấu việc mua bán nhà nhằm trốn thuế. Theo Bộ luật Dân sự 2015",
+    "options": [
+      "chỉ cần nộp đủ thuế là cả hai có hiệu lực.",
+      "cả hai giao dịch đều có hiệu lực.",
+      "giao dịch tặng cho có hiệu lực, giao dịch mua bán vô hiệu.",
+      "giao dịch tặng cho vô hiệu do giả tạo; giao dịch mua bán bị che giấu vẫn có hiệu lực, trừ trường hợp nó cũng vô hiệu."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 124 Bộ luật Dân sự 2015, khi các bên xác lập giao dịch dân sự một cách giả tạo nhằm che giấu một giao dịch dân sự khác thì giao dịch dân sự giả tạo (tặng cho) vô hiệu, còn giao dịch bị che giấu (mua bán) vẫn có hiệu lực, trừ trường hợp giao dịch đó cũng vô hiệu theo quy định của pháp luật."
+  },
+  {
+    "id": 48,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu do bị nhầm lẫn, lừa dối, đe dọa là",
+    "options": [
+      "2 năm.",
+      "3 năm.",
+      "5 năm.",
+      "1 năm."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 132 Bộ luật Dân sự 2015, thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu trong các trường hợp bị nhầm lẫn, lừa dối, đe dọa, cưỡng ép (Điều 126, 127) là 02 năm."
+  },
+  {
+    "id": 49,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Đối với giao dịch dân sự vô hiệu do vi phạm điều cấm của luật, trái đạo đức xã hội, thời hiệu yêu cầu tuyên bố vô hiệu là",
+    "options": [
+      "10 năm.",
+      "3 năm.",
+      "2 năm.",
+      "không bị hạn chế."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 3 Điều 132 Bộ luật Dân sự 2015, đối với giao dịch dân sự vô hiệu do vi phạm điều cấm của luật, trái đạo đức xã hội (Điều 123) hoặc vô hiệu do giả tạo (Điều 124) thì thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu không bị hạn chế."
+  },
+  {
+    "id": 50,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Hậu quả pháp lý của giao dịch dân sự vô hiệu là",
+    "options": [
+      "chỉ mất hiệu lực kể từ ngày Tòa án tuyên.",
+      "bên có lỗi bị phạt tù.",
+      "không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự kể từ thời điểm giao dịch được xác lập; các bên khôi phục tình trạng ban đầu, hoàn trả cho nhau những gì đã nhận.",
+      "tài sản giao dịch luôn bị tịch thu sung công."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 và khoản 2 Điều 131 Bộ luật Dân sự 2015, giao dịch dân sự vô hiệu không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự của các bên kể từ thời điểm giao dịch được xác lập; các bên khôi phục lại tình trạng ban đầu, hoàn trả cho nhau những gì đã nhận (nếu không hoàn trả được bằng hiện vật thì trị giá thành tiền để hoàn trả)."
+  },
+  {
+    "id": 51,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Hợp đồng là",
+    "options": [
+      "hành vi pháp lý đơn phương.",
+      "sự thỏa thuận giữa các bên về việc xác lập, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự.",
+      "quyết định của một bên buộc bên kia phải thực hiện.",
+      "văn bản bắt buộc phải có công chứng."
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 385 Bộ luật Dân sự 2015, hợp đồng là sự thỏa thuận giữa các bên về việc xác lập, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự."
+  },
+  {
+    "id": 52,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Hợp đồng nào sau đây là hợp đồng song vụ (mỗi bên đều có nghĩa vụ đối với nhau)?",
+    "options": [
+      "Hợp đồng tặng cho tài sản không điều kiện.",
+      "Hợp đồng mua bán tài sản.",
+      "Hứa thưởng.",
+      "Lập di chúc."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 402 Bộ luật Dân sự 2015, hợp đồng song vụ là hợp đồng mà mỗi bên đều có nghĩa vụ đối với nhau; trong hợp đồng mua bán tài sản, bên bán có nghĩa vụ giao tài sản và bên mua có nghĩa vụ trả tiền."
+  },
+  {
+    "id": 53,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Hợp đồng được giao kết vào thời điểm (khi các bên không có thỏa thuận khác)",
+    "options": [
+      "bên đề nghị nhận được chấp nhận giao kết.",
+      "bên được đề nghị nhận được lời đề nghị.",
+      "hai bên bắt đầu thương lượng.",
+      "bên đề nghị gửi lời đề nghị."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 400 Bộ luật Dân sự 2015, hợp đồng được giao kết vào thời điểm bên đề nghị nhận được chấp nhận giao kết (trừ trường hợp các bên có thỏa thuận khác hoặc luật quy định khác)."
+  },
+  {
+    "id": 54,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Theo Bộ luật Dân sự 2015, lãi suất vay do các bên thỏa thuận không được vượt quá (trừ trường hợp luật khác có liên quan quy định khác)",
+    "options": [
+      "150% lãi suất cơ bản.",
+      "20%/năm của khoản tiền vay.",
+      "10%/năm của khoản tiền vay.",
+      "50%/năm của khoản tiền vay."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 468 Bộ luật Dân sự 2015, trường hợp các bên có thỏa thuận về lãi suất thì lãi suất theo thỏa thuận không được vượt quá 20%/năm của khoản tiền vay, trừ trường hợp luật khác có liên quan quy định khác (mức 150% lãi suất cơ bản là quy định cũ của BLDS 2005)."
+  },
+  {
+    "id": 55,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "A đặt cọc cho B 50 triệu đồng để bảo đảm việc ký hợp đồng mua nhà. Sau đó B từ chối ký hợp đồng. Nếu không có thỏa thuận khác, B phải",
+    "options": [
+      "trả lại 50 triệu đồng và một khoản tiền tương đương 50 triệu đồng.",
+      "không phải trả gì.",
+      "trả lại 50 triệu đồng và một khoản tiền gấp ba giá trị cọc.",
+      "trả lại 50 triệu đồng."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 2 Điều 328 Bộ luật Dân sự 2015, nếu bên nhận đặt cọc (B) từ chối việc giao kết, thực hiện hợp đồng thì phải trả cho bên đặt cọc (A) tài sản đặt cọc (50 triệu đồng) và một khoản tiền tương đương giá trị tài sản đặt cọc (50 triệu đồng), trừ trường hợp có thỏa thuận khác."
+  },
+  {
+    "id": 56,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Biện pháp bảo đảm trong đó bên có nghĩa vụ giao tài sản thuộc quyền sở hữu của mình cho bên kia để bảo đảm thực hiện nghĩa vụ là",
+    "options": [
+      "cầm cố.",
+      "bảo lãnh.",
+      "thế chấp.",
+      "tín chấp."
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 309 Bộ luật Dân sự 2015, cầm cố tài sản là việc một bên giao tài sản thuộc quyền sở hữu của mình cho bên kia để bảo đảm thực hiện nghĩa vụ; khác với thế chấp (Điều 317) là không giao tài sản cho bên kia."
+  },
+  {
+    "id": 57,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Biện pháp nào sau đây không thuộc các biện pháp bảo đảm thực hiện nghĩa vụ theo Bộ luật Dân sự 2015?",
+    "options": [
+      "Ký quỹ.",
+      "Phạt vi phạm.",
+      "Bảo lưu quyền sở hữu.",
+      "Đặt cọc."
+    ],
+    "answer": 1,
+    "explanation": "Điều 292 Bộ luật Dân sự 2015 liệt kê 9 biện pháp bảo đảm gồm: cầm cố, thế chấp, đặt cọc, ký cược, ký quỹ, bảo lưu quyền sở hữu, bảo lãnh, tín chấp và cầm giữ tài sản. Phạt vi phạm (Điều 418) là chế tài trách nhiệm do vi phạm hợp đồng, không phải biện pháp bảo đảm."
+  },
+  {
+    "id": 58,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Thời hiệu khởi kiện yêu cầu Tòa án giải quyết tranh chấp hợp đồng là",
+    "options": [
+      "10 năm kể từ ngày ký hợp đồng.",
+      "3 năm kể từ ngày người có quyền yêu cầu biết hoặc phải biết quyền và lợi ích hợp pháp của mình bị xâm phạm.",
+      "2 năm kể từ ngày hợp đồng hết hạn.",
+      "1 năm kể từ ngày ký hợp đồng."
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 429 Bộ luật Dân sự 2015, thời hiệu khởi kiện để yêu cầu Tòa án giải quyết tranh chấp hợp đồng là 03 năm, kể từ ngày người có quyền yêu cầu biết hoặc phải biết quyền và lợi ích hợp pháp của mình bị xâm phạm."
+  },
+  {
+    "id": 59,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Trường hợp nào sau đây không áp dụng thời hiệu khởi kiện?",
+    "options": [
+      "Yêu cầu tuyên bố hợp đồng vô hiệu do bị lừa dối.",
+      "Yêu cầu giải quyết tranh chấp hợp đồng vay.",
+      "Yêu cầu bồi thường thiệt hại ngoài hợp đồng.",
+      "Yêu cầu bảo vệ quyền nhân thân không gắn với tài sản."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 155 Bộ luật Dân sự 2015, thời hiệu khởi kiện không áp dụng đối với yêu cầu bảo vệ quyền nhân thân không gắn với tài sản (ngoài ra còn có yêu cầu bảo vệ quyền sở hữu, tranh chấp về quyền sử dụng đất theo Luật Đất đai và trường hợp khác do luật quy định)."
+  },
+  {
+    "id": 60,
+    "topic": "Phần D. Giao dịch dân sự, hợp đồng và thời hiệu",
+    "question": "Bộ luật Dân sự 2015 quy định bao nhiêu loại thời hiệu?",
+    "options": [
+      "5 loại.",
+      "4 loại.",
+      "2 loại.",
+      "3 loại."
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 150 Bộ luật Dân sự 2015, có 04 loại thời hiệu: thời hiệu hưởng quyền dân sự, thời hiệu miễn trừ nghĩa vụ dân sự, thời hiệu khởi kiện và thời hiệu yêu cầu giải quyết việc dân sự."
+  },
+  {
+    "id": 61,
+    "topic": "Phần E. Thừa kế",
+    "question": "Thời điểm mở thừa kế là",
+    "options": [
+      "thời điểm người có tài sản chết (hoặc ngày được xác định trong quyết định của Tòa án tuyên bố người đó đã chết).",
+      "thời điểm di chúc được công chứng.",
+      "thời điểm Tòa án thụ lý đơn chia thừa kế.",
+      "thời điểm những người thừa kế họp bàn chia di sản."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 611 Bộ luật Dân sự 2015, thời điểm mở thừa kế là thời điểm người có tài sản chết; trường hợp Tòa án tuyên bố một người là đã chết thì thời điểm mở thừa kế là ngày chết được xác định tại khoản 2 Điều 71."
+  },
+  {
+    "id": 62,
+    "topic": "Phần E. Thừa kế",
+    "question": "Địa điểm mở thừa kế là",
+    "options": [
+      "nơi người để lại di sản sinh ra.",
+      "nơi có bất động sản có giá trị lớn nhất trong mọi trường hợp.",
+      "nơi cư trú cuối cùng của người để lại di sản.",
+      "nơi người thừa kế cư trú."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 2 Điều 611 Bộ luật Dân sự 2015, địa điểm mở thừa kế là nơi cư trú cuối cùng của người để lại di sản; nếu không xác định được nơi cư trú cuối cùng thì mới là nơi có toàn bộ di sản hoặc nơi có phần lớn di sản."
+  },
+  {
+    "id": 63,
+    "topic": "Phần E. Thừa kế",
+    "question": "Di sản thừa kế bao gồm",
+    "options": [
+      "tài sản riêng của người chết và phần tài sản của người chết trong tài sản chung với người khác.",
+      "chỉ những tài sản đã đăng ký quyền sở hữu.",
+      "tài sản của cả gia đình người chết.",
+      "toàn bộ tài sản chung của vợ chồng."
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 612 Bộ luật Dân sự 2015, di sản bao gồm tài sản riêng của người chết và phần tài sản của người chết trong tài sản chung với người khác."
+  },
+  {
+    "id": 64,
+    "topic": "Phần E. Thừa kế",
+    "question": "Người thừa kế là cá nhân phải là người",
+    "options": [
+      "có hộ khẩu cùng nơi với người để lại di sản.",
+      "còn sống vào thời điểm mở thừa kế, hoặc sinh ra và còn sống sau thời điểm mở thừa kế nhưng đã thành thai trước khi người để lại di sản chết.",
+      "đã thành niên vào thời điểm mở thừa kế.",
+      "có quan hệ huyết thống với người để lại di sản."
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 613 Bộ luật Dân sự 2015, người thừa kế là cá nhân phải là người còn sống vào thời điểm mở thừa kế hoặc sinh ra và còn sống sau thời điểm mở thừa kế nhưng đã thành thai trước khi người để lại di sản chết."
+  },
+  {
+    "id": 65,
+    "topic": "Phần E. Thừa kế",
+    "question": "Thời hiệu để người thừa kế yêu cầu chia di sản (bất động sản / động sản), kể từ thời điểm mở thừa kế, là",
+    "options": [
+      "30 năm / 10 năm.",
+      "10 năm / 5 năm.",
+      "20 năm / 10 năm.",
+      "30 năm / 30 năm."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 623 Bộ luật Dân sự 2015, thời hiệu để người thừa kế yêu cầu chia di sản là 30 năm đối với bất động sản và 10 năm đối với động sản, kể từ thời điểm mở thừa kế."
+  },
+  {
+    "id": 66,
+    "topic": "Phần E. Thừa kế",
+    "question": "Người nào sau đây không được quyền hưởng di sản (nếu người để lại di sản không biết hành vi đó và không cho hưởng theo di chúc)?",
+    "options": [
+      "Vợ đang sống ly thân nhưng chưa ly hôn.",
+      "Con sinh ra sau khi cha chết nhưng đã thành thai trước đó.",
+      "Người bị kết án về hành vi cố ý xâm phạm tính mạng của người để lại di sản.",
+      "Con nuôi hợp pháp của người để lại di sản."
+    ],
+    "answer": 2,
+    "explanation": "Theo điểm a khoản 1 Điều 621 Bộ luật Dân sự 2015, người bị kết án về hành vi cố ý xâm phạm tính mạng, sức khỏe hoặc ngược đãi nghiêm trọng người để lại di sản không được quyền hưởng di sản, trừ khi người để lại di sản đã biết hành vi đó nhưng vẫn cho hưởng theo di chúc."
+  },
+  {
+    "id": 67,
+    "topic": "Phần E. Thừa kế",
+    "question": "Người từ đủ 15 tuổi đến chưa đủ 18 tuổi được lập di chúc nếu",
+    "options": [
+      "có thu nhập riêng.",
+      "không được lập di chúc trong mọi trường hợp.",
+      "di chúc được lập thành văn bản và được cha, mẹ hoặc người giám hộ đồng ý về việc lập di chúc.",
+      "được UBND cấp xã xác nhận."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 2 Điều 625 Bộ luật Dân sự 2015, người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi được lập di chúc nếu được cha, mẹ hoặc người giám hộ đồng ý về việc lập di chúc, và theo khoản 2 Điều 630 di chúc đó phải được lập thành văn bản."
+  },
+  {
+    "id": 68,
+    "topic": "Phần E. Thừa kế",
+    "question": "Người lập di chúc miệng khi tính mạng bị đe dọa. Sau bao lâu kể từ thời điểm di chúc miệng mà người đó còn sống, minh mẫn, sáng suốt thì di chúc miệng mặc nhiên bị hủy bỏ?",
+    "options": [
+      "6 tháng.",
+      "2 tháng.",
+      "1 tháng.",
+      "3 tháng."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 2 Điều 629 Bộ luật Dân sự 2015, sau 03 tháng kể từ thời điểm di chúc miệng mà người lập di chúc còn sống, minh mẫn, sáng suốt thì di chúc miệng mặc nhiên bị hủy bỏ."
+  },
+  {
+    "id": 69,
+    "topic": "Phần E. Thừa kế",
+    "question": "Di chúc có hiệu lực từ",
+    "options": [
+      "thời điểm di chúc được công chứng.",
+      "thời điểm mở thừa kế.",
+      "thời điểm lập di chúc.",
+      "thời điểm người thừa kế nhận được di chúc."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 1 Điều 643 Bộ luật Dân sự 2015, di chúc có hiệu lực từ thời điểm mở thừa kế (tức là thời điểm người lập di chúc chết)."
+  },
+  {
+    "id": 70,
+    "topic": "Phần E. Thừa kế",
+    "question": "Hàng thừa kế thứ nhất gồm",
+    "options": [
+      "ông bà nội, ông bà ngoại và cha mẹ của người chết.",
+      "vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết.",
+      "vợ, chồng, con đẻ và anh, chị, em ruột của người chết.",
+      "chỉ vợ, chồng và con đẻ của người chết."
+    ],
+    "answer": 1,
+    "explanation": "Theo điểm a khoản 1 Điều 651 Bộ luật Dân sự 2015, hàng thừa kế thứ nhất gồm: vợ, chồng, cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi, con đẻ, con nuôi của người chết."
+  },
+  {
+    "id": 71,
+    "topic": "Phần E. Thừa kế",
+    "question": "Anh, chị, em ruột của người chết thuộc hàng thừa kế thứ",
+    "options": [
+      "nhất.",
+      "ba.",
+      "tư.",
+      "hai."
+    ],
+    "answer": 3,
+    "explanation": "Theo điểm b khoản 1 Điều 651 Bộ luật Dân sự 2015, hàng thừa kế thứ hai gồm: ông nội, bà nội, ông ngoại, bà ngoại, anh ruột, chị ruột, em ruột của người chết và cháu ruột mà người chết là ông nội, bà nội, ông ngoại, bà ngoại."
+  },
+  {
+    "id": 72,
+    "topic": "Phần E. Thừa kế",
+    "question": "Người nào sau đây không thuộc nhóm người thừa kế không phụ thuộc vào nội dung của di chúc?",
+    "options": [
+      "Con đã thành niên nhưng không có khả năng lao động.",
+      "Vợ hoặc chồng của người lập di chúc.",
+      "Con chưa thành niên của người lập di chúc.",
+      "Con đã thành niên và có khả năng lao động."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 1 Điều 644 Bộ luật Dân sự 2015, người thừa kế không phụ thuộc vào nội dung của di chúc gồm: con chưa thành niên, cha, mẹ, vợ, chồng và con thành niên mà không có khả năng lao động. Do đó, con đã thành niên và có khả năng lao động không thuộc nhóm này."
+  },
+  {
+    "id": 73,
+    "topic": "Phần E. Thừa kế",
+    "question": "Người thừa kế không phụ thuộc vào nội dung của di chúc được hưởng phần di sản bằng",
+    "options": [
+      "một nửa suất của một người thừa kế theo pháp luật.",
+      "một suất của một người thừa kế theo pháp luật.",
+      "hai phần ba suất của một người thừa kế theo pháp luật.",
+      "một phần ba toàn bộ di sản."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 644 Bộ luật Dân sự 2015, những người thừa kế không phụ thuộc vào nội dung của di chúc vẫn được hưởng phần di sản bằng hai phần ba (2/3) suất của một người thừa kế theo pháp luật nếu di sản được chia theo pháp luật."
+  },
+  {
+    "id": 74,
+    "topic": "Phần E. Thừa kế",
+    "question": "Con của người để lại di sản chết trước hoặc cùng thời điểm với người để lại di sản, thì cháu được hưởng phần di sản mà cha hoặc mẹ của cháu được hưởng nếu còn sống. Đây là",
+    "options": [
+      "tặng cho tài sản.",
+      "thừa kế theo hàng thứ hai.",
+      "thừa kế thế vị.",
+      "thừa kế theo di chúc."
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 652 Bộ luật Dân sự 2015, đây là trường hợp thừa kế thế vị (cháu thế vị cha/mẹ hưởng phần di sản mà cha/mẹ được hưởng nếu còn sống; tương tự cho chắt nếu cháu cũng chết trước hoặc cùng thời điểm)."
+  },
+  {
+    "id": 75,
+    "topic": "Phần E. Thừa kế",
+    "question": "Ông A chết không để lại di chúc. Tài sản chung của ông A và vợ là bà B trị giá 1,2 tỷ đồng; ông A không có tài sản riêng. Ông A có mẹ là bà C (cha đã chết trước), hai con là D và E. Mỗi người thừa kế được hưởng bao nhiêu từ di sản của ông A?",
+    "options": [
+      "300 triệu đồng.",
+      "120 triệu đồng.",
+      "240 triệu đồng.",
+      "150 triệu đồng."
+    ],
+    "answer": 3,
+    "explanation": "Di sản của ông A là một nửa tài sản chung vợ chồng: 1,2 tỷ / 2 = 600 triệu đồng (Điều 612 BLDS 2015). Chia theo pháp luật cho 4 người thuộc hàng thừa kế thứ nhất gồm bà B (vợ), bà C (mẹ) và hai con D, E: 600 triệu / 4 = 150 triệu đồng/người."
+  },
+  {
+    "id": 76,
+    "topic": "Phần E. Thừa kế",
+    "question": "Ông A chết, để lại di chúc hợp pháp cho toàn bộ di sản 900 triệu đồng cho người bạn là X. Ông A có vợ là bà B, con D (10 tuổi) và con E (25 tuổi, khỏe mạnh); cha mẹ ông A đã chết. Không ai từ chối nhận di sản. Bà B được hưởng bao nhiêu?",
+    "options": [
+      "200 triệu đồng.",
+      "450 triệu đồng.",
+      "Không được hưởng gì.",
+      "300 triệu đồng."
+    ],
+    "answer": 0,
+    "explanation": "Nếu chia theo pháp luật, hàng thừa kế thứ nhất gồm 3 người (bà B, con D, con E) nên 1 suất thừa kế theo pháp luật là 900 / 3 = 300 triệu đồng. Bà B là vợ nên thuộc diện thừa kế không phụ thuộc nội dung di chúc (Điều 644 BLDS 2015), được hưởng 2/3 suất = 2/3 × 300 = 200 triệu đồng."
+  },
+  {
+    "id": 77,
+    "topic": "Phần E. Thừa kế",
+    "question": "Với dữ kiện câu 76, người bạn X thực tế được hưởng bao nhiêu?",
+    "options": [
+      "300 triệu đồng.",
+      "600 triệu đồng.",
+      "500 triệu đồng.",
+      "900 triệu đồng."
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 644 BLDS 2015, có 2 người thừa kế không phụ thuộc nội dung di chúc là bà B (vợ) và con D (10 tuổi, chưa thành niên), mỗi người hưởng 200 triệu đồng (tổng 400 triệu đồng); con E đã thành niên, khỏe mạnh nên không được hưởng. Vậy X thực tế còn lại 900 - 400 = 500 triệu đồng."
+  },
+  {
+    "id": 78,
+    "topic": "Phần E. Thừa kế",
+    "question": "Việc từ chối nhận di sản",
+    "options": [
+      "chỉ có hiệu lực khi được Tòa án chấp thuận.",
+      "phải được lập thành văn bản, trước thời điểm phân chia di sản và không nhằm trốn tránh việc thực hiện nghĩa vụ tài sản.",
+      "được thực hiện để không phải trả nợ cho người khác.",
+      "có thể thực hiện bằng lời nói vào bất cứ lúc nào."
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 620 Bộ luật Dân sự 2015, việc từ chối nhận di sản phải được lập thành văn bản, thể hiện trước thời điểm phân chia di sản, gửi đến người quản lý di sản, những người thừa kế khác và không được nhằm mục đích trốn tránh việc thực hiện nghĩa vụ tài sản của mình đối với người khác."
+  },
+  {
+    "id": 79,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Trách nhiệm dân sự chủ yếu mang tính chất",
+    "options": [
+      "hành chính.",
+      "tài sản.",
+      "kỷ luật.",
+      "hình phạt."
+    ],
+    "answer": 1,
+    "explanation": "Trách nhiệm dân sự phát sinh khi một bên vi phạm nghĩa vụ dân sự hoặc gây thiệt hại, chủ yếu mang tính chất tài sản (như bồi thường thiệt hại, phạt vi phạm) nhằm khôi phục lợi ích vật chất cho bên bị xâm phạm."
+  },
+  {
+    "id": 80,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Theo Bộ luật Dân sự 2015, trách nhiệm bồi thường thiệt hại ngoài hợp đồng phát sinh khi",
+    "options": [
+      "có hành vi xâm phạm, có thiệt hại và có mối quan hệ nhân quả giữa hành vi và thiệt hại (trừ trường hợp luật quy định khác).",
+      "chỉ cần người gây thiệt hại có lỗi cố ý.",
+      "chỉ cần có thiệt hại xảy ra, bất kể do ai gây ra.",
+      "bắt buộc có đủ bốn yếu tố: hành vi trái pháp luật, thiệt hại, quan hệ nhân quả và lỗi."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 1 Điều 584 Bộ luật Dân sự 2015, căn cứ phát sinh trách nhiệm bồi thường thiệt hại gồm hành vi xâm phạm, có thiệt hại xảy ra và mối quan hệ nhân quả giữa hành vi với thiệt hại (BLDS 2015 đã bỏ yếu tố lỗi ra khỏi điều kiện bắt buộc mà người bị thiệt hại phải chứng minh)."
+  },
+  {
+    "id": 81,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Nguyên tắc bồi thường thiệt hại là thiệt hại thực tế phải được bồi thường",
+    "options": [
+      "một nửa và trả dần.",
+      "chỉ khi người gây thiệt hại có điều kiện kinh tế.",
+      "toàn bộ và kịp thời (trừ trường hợp có thỏa thuận hoặc luật quy định khác).",
+      "theo mức do Tòa án ấn định trước."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 585 Bộ luật Dân sự 2015, thiệt hại thực tế phải được bồi thường toàn bộ và kịp thời; các bên có thể thỏa thuận về mức, hình thức và phương thức bồi thường, trừ trường hợp pháp luật có quy định khác."
+  },
+  {
+    "id": 82,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Người gây thiệt hại không phải chịu trách nhiệm bồi thường trong trường hợp",
+    "options": [
+      "thiệt hại dưới 1 triệu đồng.",
+      "gây thiệt hại do vô ý.",
+      "người gây thiệt hại nghèo.",
+      "thiệt hại phát sinh do sự kiện bất khả kháng hoặc hoàn toàn do lỗi của bên bị thiệt hại (trừ trường hợp có thỏa thuận hoặc luật quy định khác)."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 2 Điều 584 Bộ luật Dân sự 2015, người gây thiệt hại không phải chịu trách nhiệm bồi thường trong trường hợp thiệt hại phát sinh là do sự kiện bất khả kháng hoặc hoàn toàn do lỗi của bên bị thiệt hại, trừ trường hợp có thỏa thuận khác hoặc luật có quy định khác."
+  },
+  {
+    "id": 83,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Người chưa đủ 15 tuổi gây thiệt hại mà còn cha, mẹ thì",
+    "options": [
+      "không ai phải bồi thường vì người gây thiệt hại chưa đủ tuổi.",
+      "nhà trường phải bồi thường trong mọi trường hợp.",
+      "cha, mẹ phải bồi thường toàn bộ; nếu tài sản của cha, mẹ không đủ mà con có tài sản riêng thì lấy tài sản đó để bồi thường phần còn thiếu.",
+      "người đó tự bồi thường bằng tài sản của mình trước, cha mẹ chỉ bù phần thiếu."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 2 Điều 586 Bộ luật Dân sự 2015, người chưa đủ mười lăm tuổi gây thiệt hại mà còn cha, mẹ thì cha, mẹ phải bồi thường toàn bộ thiệt hại; nếu tài sản của cha, mẹ không đủ mà con có tài sản riêng thì lấy tài sản đó để bồi thường phần còn thiếu (trừ trường hợp Điều 599)."
+  },
+  {
+    "id": 84,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Người từ đủ 15 tuổi đến chưa đủ 18 tuổi gây thiệt hại thì",
+    "options": [
+      "được miễn bồi thường.",
+      "Nhà nước bồi thường thay.",
+      "cha, mẹ phải bồi thường toàn bộ.",
+      "phải bồi thường bằng tài sản của mình; nếu không đủ thì cha, mẹ phải bồi thường phần còn thiếu bằng tài sản của mình."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 2 Điều 586 Bộ luật Dân sự 2015, người từ đủ mười lăm tuổi đến chưa đủ mười tám tuổi gây thiệt hại thì phải bồi thường bằng tài sản của mình; nếu không đủ tài sản để bồi thường thì cha, mẹ phải bồi thường phần còn thiếu bằng tài sản của mình."
+  },
+  {
+    "id": 85,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Đối với thiệt hại do nguồn nguy hiểm cao độ (phương tiện giao thông cơ giới, hệ thống tải điện…) gây ra, chủ sở hữu, người được giao chiếm hữu, sử dụng",
+    "options": [
+      "chỉ bồi thường khi có lỗi.",
+      "phải bồi thường cả khi không có lỗi, trừ một số trường hợp luật quy định.",
+      "chỉ bồi thường khi có lỗi cố ý.",
+      "không bao giờ phải bồi thường."
+    ],
+    "answer": 1,
+    "explanation": "Theo khoản 3 Điều 601 Bộ luật Dân sự 2015, chủ sở hữu, người chiếm hữu, sử dụng nguồn nguy hiểm cao độ phải bồi thường thiệt hại cả khi không có lỗi, trừ trường hợp thiệt hại xảy ra hoàn toàn do lỗi cố ý của người bị thiệt hại hoặc trong trường hợp bất khả kháng, tình thế cấp thiết."
+  },
+  {
+    "id": 86,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Nhân viên của công ty X gây thiệt hại cho khách hàng khi đang thực hiện nhiệm vụ được giao. Ai phải bồi thường cho khách hàng?",
+    "options": [
+      "Công ty X; công ty có quyền yêu cầu nhân viên có lỗi hoàn trả theo quy định.",
+      "Khách hàng tự chịu.",
+      "Chỉ nhân viên đó.",
+      "Cơ quan quản lý nhà nước về lao động."
+    ],
+    "answer": 0,
+    "explanation": "Theo Điều 597 Bộ luật Dân sự 2015, pháp nhân (công ty X) phải bồi thường thiệt hại do người của mình gây ra trong khi thực hiện nhiệm vụ được giao; sau khi bồi thường, pháp nhân có quyền yêu cầu người có lỗi trong việc gây thiệt hại phải hoàn trả một khoản tiền theo quy định."
+  },
+  {
+    "id": 87,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Khi sức khỏe bị xâm phạm, nếu các bên không thỏa thuận được thì mức bồi thường bù đắp tổn thất về tinh thần tối đa cho một người là",
+    "options": [
+      "30 lần mức lương cơ sở.",
+      "10 lần mức lương cơ sở.",
+      "50 lần mức lương cơ sở.",
+      "100 lần mức lương cơ sở."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 2 Điều 590 Bộ luật Dân sự 2015, mức bồi thường bù đắp tổn thất về tinh thần do sức khỏe bị xâm phạm do các bên thỏa thuận; nếu không thỏa thuận được thì mức tối đa cho một người không quá 50 lần mức lương cơ sở do Nhà nước quy định."
+  },
+  {
+    "id": 88,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Khi tính mạng bị xâm phạm, nếu không có thỏa thuận thì mức bồi thường bù đắp tổn thất về tinh thần tối đa cho một người bị thiệt hại là",
+    "options": [
+      "50 lần mức lương cơ sở.",
+      "200 lần mức lương cơ sở.",
+      "70 lần mức lương cơ sở.",
+      "100 lần mức lương cơ sở."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 2 Điều 591 Bộ luật Dân sự 2015, mức bồi thường bù đắp tổn thất về tinh thần do tính mạng bị xâm phạm nếu các bên không thỏa thuận được thì mức tối đa cho một người có tính mạng bị xâm phạm không quá 100 lần mức lương cơ sở do Nhà nước quy định."
+  },
+  {
+    "id": 89,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Người gây thiệt hại trong trường hợp vượt quá giới hạn phòng vệ chính đáng thì",
+    "options": [
+      "được Nhà nước bồi thường thay.",
+      "phải bồi thường cho người bị thiệt hại.",
+      "chỉ bị phạt cảnh cáo.",
+      "không phải bồi thường."
+    ],
+    "answer": 1,
+    "explanation": "Theo Điều 594 Bộ luật Dân sự 2015, người gây thiệt hại trong trường hợp phòng vệ chính đáng không phải bồi thường, nhưng nếu gây thiệt hại do vượt quá giới hạn phòng vệ chính đáng thì phải bồi thường cho người bị thiệt hại."
+  },
+  {
+    "id": 90,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Con chó của ông H cắn người hàng xóm bị thương. Người bị thương không có lỗi. Ai phải bồi thường?",
+    "options": [
+      "UBND xã nơi xảy ra sự việc.",
+      "Không ai, vì con chó không có năng lực hành vi.",
+      "Ông H với tư cách chủ sở hữu súc vật.",
+      "Người bị thương tự chịu."
+    ],
+    "answer": 2,
+    "explanation": "Theo khoản 1 Điều 603 Bộ luật Dân sự 2015, chủ sở hữu súc vật (ông H) phải bồi thường thiệt hại do súc vật gây ra cho người khác khi người bị thiệt hại không có lỗi."
+  },
+  {
+    "id": 91,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "An (13 tuổi) đá bóng làm vỡ cửa kính nhà hàng xóm, thiệt hại 2 triệu đồng. Cha mẹ An còn sống và có đủ tiền. Ai phải bồi thường?",
+    "options": [
+      "An tự bồi thường.",
+      "Cha mẹ và An mỗi bên một nửa.",
+      "Nhà hàng xóm tự chịu vì An chưa đủ tuổi.",
+      "Cha mẹ An bồi thường toàn bộ."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 2 Điều 586 Bộ luật Dân sự 2015, An 13 tuổi là người chưa đủ 15 tuổi gây thiệt hại và còn cha mẹ có đủ tài sản, nên cha mẹ An phải bồi thường toàn bộ thiệt hại 2 triệu đồng."
+  },
+  {
+    "id": 92,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Bình (16 tuổi) có tài sản riêng 1 triệu đồng, đi xe đạp va vào người khác gây thiệt hại 5 triệu đồng. Cha mẹ Bình còn sống. Việc bồi thường được thực hiện thế nào?",
+    "options": [
+      "Bình bồi thường 1 triệu đồng, cha mẹ bồi thường 4 triệu đồng còn thiếu.",
+      "Bình chỉ bồi thường 1 triệu đồng, phần còn lại được miễn.",
+      "Cha mẹ Bình bồi thường toàn bộ 5 triệu đồng.",
+      "Bình phải tự bồi thường đủ 5 triệu đồng, cha mẹ không liên quan."
+    ],
+    "answer": 0,
+    "explanation": "Theo khoản 2 Điều 586 Bộ luật Dân sự 2015, Bình 16 tuổi (từ đủ 15 đến chưa đủ 18 tuổi) phải bồi thường bằng tài sản riêng của mình trước (1 triệu đồng), phần còn thiếu (5 - 1 = 4 triệu đồng) do cha mẹ bồi thường bằng tài sản của mình."
+  },
+  {
+    "id": 93,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Thời hiệu khởi kiện yêu cầu bồi thường thiệt hại ngoài hợp đồng, kể từ ngày người có quyền yêu cầu biết hoặc phải biết quyền, lợi ích hợp pháp của mình bị xâm phạm, là",
+    "options": [
+      "1 năm.",
+      "2 năm.",
+      "3 năm.",
+      "5 năm."
+    ],
+    "answer": 2,
+    "explanation": "Theo Điều 588 Bộ luật Dân sự 2015, thời hiệu khởi kiện yêu cầu bồi thường thiệt hại là 03 năm, kể từ ngày người có quyền yêu cầu biết hoặc phải biết quyền, lợi ích hợp pháp của mình bị xâm phạm."
+  },
+  {
+    "id": 94,
+    "topic": "Phần F. Trách nhiệm dân sự, bồi thường thiệt hại ngoài hợp đồng và tình huống",
+    "question": "Xe máy của ông K để trong nhà, khóa cẩn thận, bị L lấy trộm. L điều khiển xe gây tai nạn cho người đi đường. Ông K hoàn toàn không có lỗi. Ai phải bồi thường cho người bị nạn?",
+    "options": [
+      "Người bị nạn tự chịu.",
+      "Ông K và L liên đới bồi thường.",
+      "Ông K với tư cách chủ sở hữu nguồn nguy hiểm cao độ.",
+      "L – người chiếm hữu, sử dụng nguồn nguy hiểm cao độ trái pháp luật."
+    ],
+    "answer": 3,
+    "explanation": "Theo khoản 4 Điều 601 Bộ luật Dân sự 2015, khi nguồn nguy hiểm cao độ bị chiếm hữu, sử dụng trái pháp luật thì người đang chiếm hữu, sử dụng trái pháp luật (L) phải bồi thường thiệt hại; chủ sở hữu (ông K) chỉ phải liên đới bồi thường nếu có lỗi trong việc để nguồn nguy hiểm cao độ bị chiếm hữu, sử dụng trái pháp luật."
+  }
+]
