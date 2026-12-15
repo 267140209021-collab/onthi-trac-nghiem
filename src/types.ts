@@ -13,6 +13,13 @@ export interface Section {
   quizzes: QuizMeta[];
 }
 
+export interface StudyGuideMeta {
+  id: string;
+  title: string;
+  subtitle?: string;
+  file: string;
+}
+
 export interface Subject {
   id: string;
   name: string;
@@ -20,6 +27,7 @@ export interface Subject {
   icon?: string;
   color?: string;
   description?: string;
+  guides?: StudyGuideMeta[];
   sections: Section[];
 }
 

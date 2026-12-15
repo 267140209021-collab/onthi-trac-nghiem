@@ -31,10 +31,12 @@ import { HomeView } from './components/HomeView';
 import { SubjectView } from './components/SubjectView';
 import { SectionView } from './components/SectionView';
 import { QuizView } from './components/QuizView';
+import { GuideView } from './components/GuideView';
 
 type ViewState =
   | { view: 'home' }
   | { view: 'subject'; subjectId: string }
+  | { view: 'guide'; subjectId: string; guideId: string }
   | { view: 'section'; subjectId: string; sectionId: string }
   | {
       view: 'quiz';
@@ -317,6 +319,10 @@ export function App() {
         onClick: () => setRoute({ view: 'subject', subjectId: currentSubject.id }),
       });
     }
+    if (currentSubject && route.view === 'guide') {
+      const g = currentSubject.guides?.find((item) => item.id === route.guideId);
+      items.push({ label: g ? `Lý thuyết: ${g.title}` : 'Lý thuyết rút gọn' });
+    }
     if (currentSubject && currentSection) {
       items.push({
         label: currentSection.name,
@@ -332,7 +338,7 @@ export function App() {
       items.push({ label: currentQuiz.title });
     }
     return items;
-  }, [currentQuiz, currentSection, currentSubject]);
+  }, [currentQuiz, currentSection, currentSubject, route]);
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors">
@@ -390,6 +396,20 @@ export function App() {
               setRoute({ view: 'section', subjectId: currentSubject.id, sectionId });
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
+            onSelectGuide={(guideId) => {
+              setRoute({ view: 'guide', subjectId: currentSubject.id, guideId });
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+          />
+        ) : route.view === 'guide' && currentSubject && currentSubject.guides ? (
+          <GuideView
+            subject={currentSubject}
+            guides={currentSubject.guides}
+            activeGuideId={route.guideId}
+            onSelectGuide={(guideId) =>
+              setRoute({ view: 'guide', subjectId: currentSubject.id, guideId })
+            }
+            onBack={() => setRoute({ view: 'subject', subjectId: currentSubject.id })}
           />
         ) : route.view === 'section' && currentSubject && currentSection ? (
           <SectionView

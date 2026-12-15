@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, BookMarked, Flame, Star } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookMarked, BookOpenText, Flame, Star } from 'lucide-react';
 import type { QuizProgress, Subject } from '../types';
 import { summarizeProgress } from '../utils/storage';
 import { IconBadge } from './IconBadge';
@@ -8,6 +8,7 @@ interface SubjectViewProps {
   allProgress: Record<string, QuizProgress>;
   onBack: () => void;
   onSelectSection: (sectionId: string) => void;
+  onSelectGuide: (guideId: string) => void;
 }
 
 export function SubjectView({
@@ -15,6 +16,7 @@ export function SubjectView({
   allProgress,
   onBack,
   onSelectSection,
+  onSelectGuide,
 }: SubjectViewProps) {
   const accent = subject.color ?? '#4f46e5';
 
@@ -42,6 +44,38 @@ export function SubjectView({
           Đổi môn
         </button>
       </div>
+
+      {subject.guides && subject.guides.length > 0 && (
+        <div className="space-y-3">
+          <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
+            <BookOpenText className="w-5 h-5 text-amber-600 dark:text-amber-400" />
+            Tài liệu lý thuyết rút gọn ({subject.guides.length} bài)
+          </h2>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+            {subject.guides.map((guide) => (
+              <button
+                key={guide.id}
+                onClick={() => onSelectGuide(guide.id)}
+                className="group text-left rounded-2xl bg-gradient-to-br from-amber-50/80 to-white dark:from-amber-950/30 dark:to-slate-900 border border-amber-200/80 dark:border-amber-800/50 p-4 shadow-sm hover:shadow-md hover:border-amber-400 dark:hover:border-amber-600 transition-all cursor-pointer flex flex-col justify-between gap-2.5"
+              >
+                <div>
+                  <h3 className="font-bold text-sm sm:text-base text-slate-900 dark:text-white group-hover:text-amber-700 dark:group-hover:text-amber-400 transition-colors">
+                    {guide.title}
+                  </h3>
+                  {guide.subtitle && (
+                    <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">
+                      {guide.subtitle}
+                    </p>
+                  )}
+                </div>
+                <span className="inline-flex items-center gap-1 text-xs font-semibold text-amber-700 dark:text-amber-400 group-hover:translate-x-0.5 transition-transform">
+                  Đọc tóm tắt <ArrowRight className="w-3.5 h-3.5" />
+                </span>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
 
       <div className="space-y-3">
         <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
