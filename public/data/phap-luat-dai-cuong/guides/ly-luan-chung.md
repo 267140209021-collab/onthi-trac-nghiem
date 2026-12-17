@@ -1,151 +1,143 @@
-# 01. LÝ LUẬN CHUNG VỀ NHÀ NƯỚC VÀ PHÁP LUẬT (BẢN RÚT GỌN ĐỦ Ý THI)
+# Tóm tắt Pháp luật đại cương (Chương I – IV)
 
-> **Phạm vi:** Chương I (Nhà nước & Pháp luật), Chương II (QPPL, VBQPPL, Quan hệ pháp luật), Chương III (Vi phạm pháp luật, Trách nhiệm pháp lý, Pháp chế XHCN).
-
----
-
-## I. NHỮNG VẤN ĐỀ CƠ BẢN VỀ NHÀ NƯỚC
-
-### 1. Nguồn gốc Nhà nước
-- **Các học thuyết phi Mácxít** *(hạn chế chung: duy tâm, tách rời kinh tế, coi Nhà nước siêu giai cấp)*:
-  - **Thần học:** Thượng đế tạo ra (3 phái: giáo quyền, quân chủ, dân quyền).
-  - **Gia trưởng:** Phát triển tự nhiên từ gia đình & quyền gia trưởng.
-  - **Khế ước xã hội** *(tiến bộ nhất trong nhóm phi Mácxít)*: Hợp đồng tự nguyện giữa các cá nhân; chủ quyền thuộc về nhân dân.
-  - **Bạo lực:** Chiến tranh giữa các thị tộc (kẻ thắng nô dịch kẻ bại).
-  - **Tâm lý:** Nhu cầu tâm lý muốn phụ thuộc thủ lĩnh, giáo sĩ.
-- **Học thuyết Mác - Lênin:** Nhà nước là **phạm trù lịch sử** (chưa có trong CS nguyên thủy — nơi quản lý theo *thị tộc → bào tộc → bộ lạc*, quyền lực cao nhất là *Hội đồng thị tộc*, dựa trên sở hữu chung & tập quán).
-  - **Nguyên nhân sâu xa:** LLSX phát triển qua **3 lần phân công lao động** → dư thừa của cải → **chế độ tư hữu**:
-    1. *Lần 1:* Chăn nuôi tách khỏi trồng trọt (mầm mống tư hữu, chủ nô – nô lệ).
-    2. *Lần 2:* Thủ công nghiệp tách khỏi nông nghiệp (phân hóa giàu nghèo mạnh).
-    3. *Lần 3:* Thương nghiệp ra đời (tiền tệ, cho vay lãi, tích tụ tài sản).
-  - **Nguyên nhân trực tiếp:** Mâu thuẫn giai cấp gay gắt **không thể điều hòa được** → Nhà nước ra đời.
-
-### 2. Bản chất, 5 Đặc trưng, Chức năng & Bộ máy Nhà nước
-- **Bản chất (2 mặt thống nhất):**
-  - **Tính giai cấp** *(quyết định)*: Bộ máy trấn áp đặc biệt bảo vệ lợi ích giai cấp thống trị (thiểu số ở NN bóc lột; đa số nhân dân ở NN XHCN).
-  - **Vai trò xã hội:** Quản lý công việc chung (y tế, giáo dục, hạ tầng, môi trường...) để xã hội ổn định.
-- **5 Dấu hiệu (thuộc tính) đặc trưng của Nhà nước:**
-  1. Thiết lập **quyền lực công cộng đặc biệt** (tách khỏi dân, có bộ máy cưỡng chế chuyên trách).
-  2. Phân chia dân cư theo **đơn vị hành chính – lãnh thổ** (không theo huyết thống) → xuất hiện **quốc tịch**.
-  3. Có **chủ quyền quốc gia** (tối cao đối nội, độc lập đối ngoại).
-  4. Ban hành **pháp luật** bắt buộc chung và quản lý xã hội bằng pháp luật.
-  5. Quy định và thu các loại **thuế** bắt buộc để nuôi bộ máy.
-- **Chức năng:** **Đối nội** *(chủ yếu, quyết định: kinh tế, văn hóa-GD, an ninh, trật tự)* & **Đối ngoại** *(phòng thủ, ngoại giao)*.
-  - *Hình thức pháp lý:* Xây dựng PL, chấp hành PL, bảo vệ PL.
-  - *Phương pháp:* Thuyết phục & Cưỡng chế *(NN bóc lột: cưỡng chế chủ yếu; NN XHCN: thuyết phục chủ yếu)*.
-- **Bộ máy Nhà nước:** Hệ thống cơ quan từ TW đến địa phương có **thẩm quyền nhà nước** (ban hành văn bản bắt buộc thi hành).
-  - *NN tư sản:* **Tam quyền phân lập** (Lập pháp – Nghị viện; Hành pháp – Chính phủ; Tư pháp – Tòa án) độc lập, kiềm chế nhau.
-  - *NN XHCN (Việt Nam):* **Quyền lực thống nhất**, có sự phân công, phối hợp và kiểm soát giữa lập pháp – hành pháp – tư pháp; của dân, do dân, vì dân (liên minh công – nông – trí thức, Đảng lãnh đạo).
-
-### 3. Kiểu Nhà nước, Hình thức Nhà nước & Chế độ chính trị
-| 4 Kiểu Nhà nước | Cơ sở kinh tế & Đặc trưng lõi |
-|---|---|
-| **Chủ nô** | Sở hữu tuyệt đối TLSX + nô lệ ("công cụ biết nói"); bộ máy quân sự – hành chính. |
-| **Phong kiến** | Sở hữu ruộng đất của địa chủ, bóc lột **địa tô**, chế độ đẳng cấp; quân chủ phân quyền cát cứ / trung ương tập quyền. |
-| **Tư sản** | Tư hữu tư bản, bóc lột **giá trị thặng dư**; tam quyền phân lập. |
-| **XHCN** *(kiểu cuối cùng, "nửa nhà nước")* | Công hữu TLSX; ra đời qua cách mạng vô sản (Công xã Pari 1871, CM Tháng Mười 1917, NN dân chủ nhân dân; VN từ CMT8/1945). |
-
-- **Hình thức Nhà nước** *(gồm 3 yếu tố khi học tổng quát: chính thể, cấu trúc, chế độ chính trị)*:
-  - **Chính thể:** **Quân chủ** *(thừa kế: tuyệt đối / hạn chế)* vs **Cộng hòa** *(bầu cử theo nhiệm kỳ: dân chủ / quý tộc)*.
-  - **Cấu trúc:** **Đơn nhất** *(1 hệ thống cơ quan & 1 hệ thống PL chung — VD: Việt Nam)* vs **Liên bang** *(2 hệ thống cơ quan & 2 hệ thống PL: liên bang + bang — VD: Mỹ, Đức)*; ngoài ra có *Liên minh* (lỏng lẻo).
-  - **Chế độ chính trị:** Phương pháp **Dân chủ** *(trực tiếp / đại diện)* vs **Phản dân chủ** *(độc tài, quân phiệt, phát xít)*.
+> **Học phần:** Pháp luật đại cương (LAW101) • Đến hết Luật Hiến pháp Việt Nam • **Căn cứ:** Giáo trình TS. Lê Minh Toàn (2019) và Hiến pháp 2013.
 
 ---
 
-## II. NHỮNG VẤN ĐỀ CƠ BẢN VỀ PHÁP LUẬT
+## Chương I. Những vấn đề cơ bản về Nhà nước và Pháp luật
 
-- **Nguồn gốc:** Ra đời **cùng lúc với Nhà nước** (do tư hữu + mâu thuẫn giai cấp). Hình thành theo **2 con đường**: (1) Nhà nước thừa nhận tập quán sẵn có → **Tập quán pháp**; (2) Nhà nước chủ động ban hành **Văn bản QPPL** hoặc thừa nhận **Tiền lệ pháp (Án lệ)**.
-- **Bản chất:** **Tính giai cấp** (ý chí giai cấp thống trị được đề lên thành luật) + **Giá trị xã hội** (thước đo hành vi, lợi ích số đông) + Tính dân tộc + Tính mở.
-- **3 Thuộc tính của pháp luật:**
-  1. **Tính quy phạm phổ biến (bắt buộc chung):** Áp dụng rộng rãi, lặp lại nhiều lần với mọi chủ thể.
-  2. **Tính xác định chặt chẽ về mặt hình thức:** Rõ ràng, chính xác, logic trong văn bản/điều luật.
-  3. **Tính cưỡng chế (được bảo đảm thực hiện bởi Nhà nước):** Bắt buộc tuân thủ, vi phạm chịu trách nhiệm pháp lý.
-- **3 Chức năng của pháp luật:** **Điều chỉnh** (quy định, cho phép, cấm đoán), **Bảo vệ** (cưỡng chế qua chế tài), **Giáo dục** (định hướng ý thức).
-- **4 Kiểu pháp luật:** Chủ nô → Phong kiến (*"pháp luật quả đấm"*) → Tư sản *(lần đầu ghi nhận công dân, tự do hợp đồng, pháp chế; 2 hệ thống: **Ănglô-Xắcxông/Common Law** chuộng án lệ vs **Châu Âu lục địa/Civil Law** chuộng VBQPPL)* → **XHCN** *(Việt Nam lấy VBQPPL làm nguồn chính và có thừa nhận án lệ)*.
+### I. Những vấn đề cơ bản về nhà nước
 
----
+#### 1. Nguồn gốc của nhà nước
 
-## III. QUY PHẠM PHÁP LUẬT & VĂN BẢN QUY PHẠM PHÁP LUẬT
+| Nhóm quan điểm | Nội dung cốt lõi |
+| --- | --- |
+| **Thuyết thần học** | Thượng đế sáng tạo ra nhà nước; quyền lực vĩnh cửu. Gồm 3 phái: giáo quyền, quân chủ, dân quyền. |
+| **Thuyết gia trưởng** | Nhà nước phát triển từ gia đình và quyền gia trưởng; tồn tại tự nhiên (Aristote, Bodin, More). |
+| **Thuyết khế ước xã hội** | Nhà nước là hợp đồng giữa những người sống tự nhiên; chủ quyền thuộc nhân dân (Hobbes, Locke, Montesquieu, Rousseau). |
+| **Thuyết bạo lực** | Thị tộc chiến thắng dùng bạo lực nô dịch thị tộc chiến bại (Hume, Gumplowicz, Dühring). |
+| **Thuyết tâm lý** | Nhu cầu tâm lý nguyên thủy muốn phụ thuộc vào thủ lĩnh, giáo sĩ (Petorazitki, Phoreder). |
+| **Học thuyết Mác – Lênin** | Nhà nước là phạm trù lịch sử, nảy sinh khi có **chế độ tư hữu** (kinh tế) và **mâu thuẫn giai cấp không thể điều hòa** (xã hội). |
 
-### 1. Quy phạm pháp luật (QPPL)
-- Là đơn vị nhỏ nhất của hệ thống pháp luật: quy tắc xử sự chung, bắt buộc chung, áp dụng lặp lại nhiều lần, do Nhà nước ban hành/thừa nhận và bảo đảm thực hiện.
-- **Cơ cấu 3 bộ phận** *(mô hình "Nếu – Thì – Nếu không thì")* — *Lưu ý: 1 điều luật không nhất thiết trình bày đủ cả 3 bộ phận*:
+- **Ba lần phân công lao động xã hội:**
+  1. Chăn nuôi tách khỏi trồng trọt (mầm mống tư hữu, nô lệ, phụ hệ).
+  2. Thủ công nghiệp tách khỏi nông nghiệp (phân hóa giàu nghèo sâu sắc).
+  3. Thương nghiệp ra đời (thương nhân, đồng tiền, cho vay lãi, tư hữu ruộng đất).
 
-| Bộ phận | Trả lời câu hỏi | Vai trò & Phân loại chính |
-|---|---|---|
-| **Giả định** | *Ai? Khi nào? Trong điều kiện/hoàn cảnh nào?* | Xác định chủ thể & tình huống tác động *(đơn giản / phức tạp; xác định / tương đối)*. |
-| **Quy định** | *Được làm gì? Phải làm gì? Cấm làm gì?* | **Bộ phận trung tâm** chứa mệnh lệnh Nhà nước *(cấm đoán, bắt buộc, cho phép/tùy nghi)*. |
-| **Chế tài** | *Hậu quả bất lợi gì nếu làm trái?* | Biện pháp cưỡng chế *(xác định / khung tương đối / lựa chọn; hình phạt, khôi phục, triệt tiêu)*. |
+#### 2. Bản chất và 5 dấu hiệu đặc trưng của nhà nước
 
-### 2. Văn bản quy phạm pháp luật (VBQPPL)
-- **Thứ bậc hiệu lực pháp lý từ cao xuống thấp:**
-  1. **Hiến pháp** *(cao nhất)* → Bộ luật, Luật, Nghị quyết của **Quốc hội**.
-  2. Pháp lệnh, Nghị quyết của **UBTVQH** (và Nghị quyết liên tịch).
-  3. Lệnh, Quyết định của **Chủ tịch nước**.
-  4. Nghị định của **Chính phủ** → Quyết định của **Thủ tướng Chính phủ**.
-  5. Nghị quyết Hội đồng Thẩm phán **TANDTC** → Thông tư (Chánh án TANDTC, Viện trưởng VKSNDTC, Bộ trưởng, Thủ trưởng cơ quan ngang bộ).
-  6. Nghị quyết **HĐND** & Quyết định **UBND** các cấp (tỉnh → huyện → xã).
-- **Thời điểm có hiệu lực** *(tính từ ngày ký/thông qua, trừ thủ tục rút gọn)*:
-  - Trung ương: **không sớm hơn 45 ngày** (đăng Công báo VN).
-  - Cấp tỉnh: **không sớm hơn 10 ngày** (đăng Công báo tỉnh).
-  - Cấp huyện/xã: **không sớm hơn 07 ngày** (niêm yết công khai).
-- **Hiệu lực trở về trước (Hồi tố):**
-  - Chỉ cấp **Trung ương** được quy định khi thật cần thiết.
-  - **Cấm hồi tố** khi quy định trách nhiệm pháp lý **mới hoặc nặng hơn**.
-  - Văn bản của **HĐND/UBND các cấp tuyệt đối không được hồi tố**.
-- **Nguyên tắc áp dụng khi có mâu thuẫn:**
-  - Khác cấp → áp dụng văn bản **hiệu lực cao hơn**.
-  - Cùng cơ quan ban hành → áp dụng văn bản **ban hành sau**.
-  - Văn bản mới quy định trách nhiệm **nhẹ hơn / không quy định** → áp dụng văn bản mới.
-  - Khác với **Điều ước quốc tế** VN là thành viên → ưu tiên **Điều ước quốc tế** *(trừ Hiến pháp)*.
-- **Phân biệt kỹ thuật hệ thống hóa:** **Hợp nhất** *(ghép văn bản sửa đổi vào văn bản gốc)* | **Pháp điển** *(sắp xếp QPPL còn hiệu lực thành Bộ pháp điển)* | **Rà soát, hệ thống hóa** *(định kỳ kiểm tra, bãi bỏ quy định chồng chéo, hết hiệu lực)*.
+- **Bản chất:** Thống nhất giữa *tính giai cấp* (công cụ trấn áp của giai cấp thống trị) và *vai trò xã hội* (giải quyết công việc chung: y tế, giáo dục, giao thông, môi trường...).
+- **5 dấu hiệu đặc trưng:**
+  1. Quyền lực công cộng đặc biệt tách khỏi dân cư.
+  2. Phân chia dân cư theo lãnh thổ – hành chính (hình thành quốc tịch).
+  3. Có chủ quyền quốc gia.
+  4. Ban hành pháp luật và quản lý bắt buộc.
+  5. Quy định và thu thuế bắt buộc.
+
+#### 3. Kiểu nhà nước, chức năng, bộ máy và hình thức nhà nước
+
+- **4 kiểu nhà nước:** Chủ nô, phong kiến, tư sản (đều dựa trên tư hữu) và **nhà nước XHCN** (dựa trên công hữu, là "nửa nhà nước"). Ba hình thức ra đời nhà nước XHCN: Công xã Pari (1871), Cách mạng Tháng Mười Nga (1917), Nhà nước dân chủ nhân dân.
+- **Nhà nước CHXHCN Việt Nam (Điều 2 Hiến pháp 2013):** Nhà nước pháp quyền XHCN của Nhân dân, do Nhân dân, vì Nhân dân; nền tảng là liên minh công nhân – nông dân – trí thức.
+- **Bộ máy nhà nước:** Nhà nước tư sản tổ chức theo *phân quyền* (tam quyền phân lập); nhà nước XHCN tổ chức theo *tập trung thống nhất quyền lực* thuộc về Nhân dân, có phân công, phối hợp, kiểm soát giữa lập pháp, hành pháp, tư pháp.
+- **Hình thức nhà nước:** *Chính thể* (quân chủ / cộng hòa) và *cấu trúc* (đơn nhất / liên bang; lịch sử có liên minh).
+- **Chế độ chính trị:** Phương pháp dân chủ (trực tiếp, đại diện) và phản dân chủ (độc tài, quân phiệt, phátxít).
+
+### II. Những vấn đề cơ bản về pháp luật
+
+- **Hai con đường hình thành:** (1) Nhà nước cải cách hoặc thừa nhận phong tục, tập quán; (2) Hoạt động sáng tạo pháp luật (ban hành VBQPPL, thừa nhận tiền lệ pháp/án lệ).
+- **Bản chất:** Tính giai cấp, giá trị xã hội, tính dân tộc và tính mở.
+- **3 chức năng:** Điều chỉnh (cơ bản nhất), bảo vệ, giáo dục.
+- **3 thuộc tính cơ bản:** (1) *Tính quy phạm phổ biến* (bắt buộc chung); (2) *Tính xác định chặt chẽ về mặt hình thức*; (3) *Tính cưỡng chế*.
+- **4 kiểu pháp luật:** Chủ nô, phong kiến, tư sản (Ănglô Xắcxông trọng tiền lệ pháp; châu Âu lục địa trọng văn bản), XHCN. Việt Nam công nhận **án lệ** do Hội đồng Thẩm phán TAND tối cao công bố.
 
 ---
 
-## IV. QUAN HỆ PHÁP LUẬT (QHPL)
+## Chương II. Quy phạm pháp luật, Văn bản QPPL, Quan hệ pháp luật
 
-- **3 Thành phần của QHPL:**
-  1. **Chủ thể:** Cá nhân / Tổ chức *(cơ quan NN, tổ chức XH, pháp nhân thương mại & phi thương mại)* phải có **năng lực chủ thể** = **Năng lực pháp luật** *(khả năng có quyền & nghĩa vụ; cá nhân có từ khi sinh ra đến khi chết)* + **Năng lực hành vi** *(khả năng tự mình xác lập, thực hiện quyền & nghĩa vụ; phụ thuộc tuổi & nhận thức; dân sự đầy đủ từ **đủ 18 tuổi**)*.
-  2. **Nội dung:** **Quyền chủ thể** *(được làm, yêu cầu bên kia thực hiện, yêu cầu NN bảo vệ)* & **Nghĩa vụ pháp lý** *(cách xử sự bắt buộc phải làm)*.
-  3. **Khách thể:** Giá trị vật chất, tinh thần hoặc lợi ích xã hội mà các bên hướng tới.
-- **Sự kiện pháp lý:** Tình huống thực tế làm **phát sinh, thay đổi hoặc chấm dứt** QHPL. Chia 2 loại theo ý chí:
-  - **Sự biến:** Không phụ thuộc ý chí con người *(bão lụt, động đất, cái chết tự nhiên, sinh ra)*.
-  - **Hành vi:** Phụ thuộc ý chí con người *(hành vi hợp pháp / hành vi trái pháp luật)*.
+### I. Quy phạm pháp luật (QPPL)
 
----
+QPPL là quy tắc xử sự chung, bắt buộc chung, áp dụng lặp đi lặp lại do cơ quan hoặc người có thẩm quyền ban hành. Cấu trúc gồm 3 bộ phận (*Nếu – Thì – Khác*):
 
-## V. VI PHẠM PHÁP LUẬT, TRÁCH NHIỆM PHÁP LÝ & PHÁP CHẾ XHCN
+| Bộ phận | Vai trò và phân loại chính |
+| --- | --- |
+| **Giả định** | Mô tả tình huống, hoàn cảnh (chủ thể, thời gian, địa điểm, điều kiện) chịu sự tác động của QPPL. |
+| **Quy định** | Bộ phận trung tâm; nêu quy tắc xử sự (quyền, nghĩa vụ) phải tuân theo (cấm đoán, bắt buộc, trao quyền). |
+| **Chế tài** | Hậu quả pháp lý bất lợi Nhà nước dự kiến áp dụng khi chủ thể không làm đúng phần quy định. |
 
-### 1. Vi phạm pháp luật (VPPL)
-- **5 Dấu hiệu:** (1) Là hành vi cụ thể *(hành động / không hành động — **không xử lý suy nghĩ**)*; (2) Trái pháp luật; (3) Gây thiệt hại cho xã hội; (4) Có **lỗi**; (5) Có tính bị trừng phạt (do chủ thể có **năng lực trách nhiệm pháp lý** thực hiện).
-- **4 Yếu tố cấu thành VPPL:**
-  1. **Mặt khách quan:** Hành vi trái PL, hậu quả nguy hại, **mối quan hệ nhân quả** (hành vi → hậu quả), thời gian, địa điểm, phương tiện.
-  2. **Mặt chủ quan:** **Lỗi** *(cố ý trực tiếp, cố ý gián tiếp, vô ý vì quá tự tin, vô ý do cẩu thả)*, động cơ, mục đích.
-  3. **Chủ thể:** Cá nhân/tổ chức có năng lực trách nhiệm pháp lý.
-  4. **Khách thể:** Quan hệ xã hội được pháp luật bảo vệ bị xâm hại.
+### II. Văn bản quy phạm pháp luật (VBQPPL)
 
-### 2. 5 Loại Vi phạm pháp luật & Trách nhiệm pháp lý tương ứng
-| Loại VPPL / TNPL | Đối tượng xâm hại | Cơ quan / Người áp dụng | Đặc điểm lõi |
-|---|---|---|---|
-| **Hình sự (Tội phạm)** | XH, tính mạng, tài sản... *(quy định trong BLHS)* | **Tòa án** | Nghiêm khắc nhất; áp dụng với cá nhân & pháp nhân thương mại. |
-| **Hành chính** | Quy định quản lý nhà nước *(chưa phải tội phạm)* | **Cơ quan quản lý NN** có thẩm quyền | Phạt cảnh cáo, phạt tiền, tước giấy phép... |
-| **Dân sự** | Quan hệ tài sản & nhân thân | **Tòa án** *(hoặc thỏa thuận)* | Chủ yếu mang tính bồi hoàn, khôi phục thiệt hại. |
-| **Kỷ luật** | Nội quy lao động, học tập, công vụ nội bộ | **Thủ trưởng** cơ quan, tổ chức, trường học | Khiển trách, cảnh cáo, hạ bậc lương, buộc thôi việc... |
-| **Công vụ** | Quyền lợi công dân do công vụ trái luật | **Nền hành chính / Nhà nước** | Bồi thường thiệt hại do quyết định/hành vi hành chính trái luật. |
+> **Thứ bậc hiệu lực từ cao xuống thấp (Luật Ban hành VBQPPL 2015):** (1) Hiến pháp; (2) Bộ luật, luật, NQ của QH; (3) Pháp lệnh, NQ của UBTVQH, NQ liên tịch với MTTQ; (4) Lệnh, QĐ của Chủ tịch nước; (5) Nghị định của CP, NQ liên tịch với MTTQ; (6) QĐ của Thủ tướng; (7) NQ của HĐTP TANDTC; (8) Thông tư / TTLT / QĐ của Tổng KTNN; (9) NQ HĐND, QĐ UBND cấp tỉnh; (10) VBQPPL đơn vị HC–KT đặc biệt; (11) NQ HĐND, QĐ UBND cấp huyện (*từ 01/7/2025 bỏ cấp huyện*); (12) NQ HĐND, QĐ UBND cấp xã.
 
-- **Trách nhiệm pháp lý:** Cơ sở phát sinh **duy nhất** là VPPL; gắn liền cưỡng chế nhà nước; dựa trên quyết định có hiệu lực của cơ quan/người có thẩm quyền.
+- **Thời điểm có hiệu lực (theo giáo trình):** Không sớm hơn **45 ngày** (Trung ương), **10 ngày** (cấp tỉnh), **07 ngày** (cấp huyện, xã). Đăng Công báo gửi trong **03 ngày**.
+- **Hiệu lực trở về trước (hồi tố):** Chỉ cơ quan Trung ương quy định trong trường hợp cần thiết; **cấm hồi tố** để quy định trách nhiệm pháp lý mới hoặc nặng hơn. Địa phương không được quy định hồi tố.
+- **5 nguyên tắc áp dụng VBQPPL:**
+  1. Áp dụng văn bản đang có hiệu lực đối với hành vi xảy ra tại thời điểm đó (trừ trường hợp hồi tố).
+  2. Các văn bản quy định khác nhau về cùng một vấn đề → áp dụng văn bản có **hiệu lực pháp lý cao hơn**.
+  3. Cùng một cơ quan ban hành quy định khác nhau → áp dụng văn bản **ban hành sau**.
+  4. Văn bản mới quy định trách nhiệm pháp lý nhẹ hơn hoặc bỏ trách nhiệm pháp lý → áp dụng **văn bản mới**.
+  5. Văn bản trong nước khác điều ước quốc tế mà Việt Nam là thành viên → áp dụng **điều ước quốc tế (trừ Hiến pháp)**.
 
-### 3. Pháp chế XHCN
-- Là chế độ đòi hỏi **mọi cơ quan, tổ chức, cán bộ, công dân** phải tôn trọng và thực hiện pháp luật nghiêm chỉnh, triệt để, chính xác. Gắn mật thiết với **dân chủ XHCN** *(dân chủ củng cố pháp chế; pháp chế bảo vệ dân chủ)*.
-- **4 Yêu cầu cơ bản:** (1) Tôn trọng tính tối cao của Hiến pháp & luật; (2) Thống nhất pháp chế trên toàn quốc; (3) Cơ quan xây dựng/thực hiện/bảo vệ PL hoạt động tích cực, hiệu quả; (4) Gắn pháp chế với nâng cao văn hóa.
-- **4 Biện pháp tăng cường:** Tăng cường lãnh đạo của Đảng; Hoàn thiện hệ thống PL; Đẩy mạnh tổ chức thực hiện & giáo dục PL; Tăng cường kiểm tra, giám sát và xử lý nghiêm minh.
+### III. Quan hệ pháp luật (QHPL)
+
+- **3 yếu tố cấu thành:**
+  1. *Chủ thể:* Cá nhân, tổ chức (năng lực chủ thể = năng lực pháp luật + năng lực hành vi).
+  2. *Nội dung:* Quyền chủ thể và nghĩa vụ pháp lý.
+  3. *Khách thể:* Giá trị vật chất, tinh thần, xã hội mà các bên hướng tới.
+- **Sự kiện pháp lý:** Gồm *Sự biến* (không phụ thuộc ý chí con người: thiên tai, dịch bệnh...) và *Hành vi* (phụ thuộc ý chí con người: hợp pháp hoặc bất hợp pháp).
 
 ---
 
-## ⚡ Bảng chốt số liệu & Bẫy thi hay ra
-- **3 lần phân công lao động** (Chăn nuôi → Thủ công nghiệp → Thương nghiệp) — *Bẫy: không có lần thứ 4!*
-- **5 thuộc tính Nhà nước** vs **3 thuộc tính Pháp luật** vs **3 bộ phận QPPL** (Giả định – Quy định – Chế tài) vs **3 thành phần QHPL** (Chủ thể – Nội dung – Khách thể) vs **4 yếu tố cấu thành VPPL**.
-- **Mốc hiệu lực VBQPPL:** Trung ương **≥ 45 ngày** | Cấp tỉnh **≥ 10 ngày** | Cấp huyện/xã **≥ 07 ngày**.
-- **Hồi tố:** Cấp địa phương (HĐND/UBND) **tuyệt đối cấm hồi tố**; cấm hồi tố làm **nặng thêm** hoặc **tạo mới** trách nhiệm pháp lý.
-- **Năng lực pháp luật** có từ lúc **sinh ra đến khi chết**; **Năng lực hành vi dân sự đầy đủ** từ **đủ 18 tuổi**.
-- **Hành vi trái PL chưa chắc là VPPL** (nếu thiếu lỗi hoặc người thực hiện mất năng lực trách nhiệm pháp lý, VD trẻ dưới tuổi hoặc người tâm thần). **Suy nghĩ xấu không phải là VPPL**.
+## Chương III. Vi phạm pháp luật, Trách nhiệm pháp lý, Pháp chế XHCN
+
+### I. Vi phạm pháp luật (VPPL)
+
+- **5 dấu hiệu:** Hành vi cụ thể (hành động hoặc không hành động); trái pháp luật; gây thiệt hại cho xã hội; có lỗi; phải bị trừng phạt theo pháp luật.
+- **4 yếu tố cấu thành:**
+  - *Mặt khách quan:* Hành vi, hậu quả, mối quan hệ nhân quả.
+  - *Khách thể:* Quan hệ xã hội được pháp luật bảo vệ bị xâm hại.
+  - *Mặt chủ quan:* Lỗi, động cơ, mục đích — 4 hình thức lỗi: *cố ý trực tiếp, cố ý gián tiếp, vô ý quá tự tin, vô ý cẩu thả*.
+  - *Chủ thể:* Cá nhân có năng lực trách nhiệm pháp lý hoặc tổ chức.
+- **5 loại VPPL:** Hình sự (tội phạm), hành chính, dân sự, kỷ luật, công vụ.
+
+### II. Trách nhiệm pháp lý (TNPL)
+
+| Loại trách nhiệm | Chủ thể áp dụng chính | Tính chất chế tài đặc trưng |
+| --- | --- | --- |
+| **Trách nhiệm hình sự** | Chỉ Tòa án nhân dân | Nghiêm khắc nhất (hình phạt theo Bộ luật Hình sự). |
+| **Trách nhiệm hành chính** | Chủ yếu cơ quan quản lý nhà nước, người có thẩm quyền | Phạt tiền, cảnh cáo... (nhẹ hơn hình sự). |
+| **Trách nhiệm dân sự** | Tòa án nhân dân | Chủ yếu mang tính bồi hoàn thiệt hại. |
+| **Trách nhiệm kỷ luật** | Thủ trưởng cơ quan, người đứng đầu đơn vị, giám đốc | Khiển trách, cảnh cáo, cách chức, buộc thôi việc, sa thải... |
+| **Trách nhiệm công vụ** | Cơ quan có thẩm quyền; Tòa án hành chính | Bồi thường do quyết định/hành vi hành chính trái luật gây ra. |
+
+### III. Pháp chế xã hội chủ nghĩa
+
+- **6 đảm bảo:** Kinh tế, chính trị, tư tưởng, pháp lý, tổ chức và xã hội.
+- **4 biện pháp tăng cường:**
+  1. Tăng cường sự lãnh đạo của Đảng (cơ bản, bao trùm).
+  2. Hoàn thiện hệ thống pháp luật XHCN.
+  3. Tăng cường tổ chức thực hiện pháp luật.
+  4. Tăng cường kiểm tra, giám sát, xử lý nghiêm vi phạm.
+
+---
+
+## Chương IV. Luật Hiến pháp Việt Nam (Hiến pháp 2013)
+
+> Hiến pháp 2013 được Quốc hội thông qua ngày **28/11/2013**, có hiệu lực từ ngày **01/01/2014**.
+
+- **Chế độ chính trị:** Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Nhà nước và xã hội, hoạt động trong khuôn khổ Hiến pháp và pháp luật. 4 nguyên tắc bầu cử: **phổ thông, bình đẳng, trực tiếp, bỏ phiếu kín**. Nguyên tắc tổ chức bộ máy: **tập trung dân chủ**. 5 tổ chức chính trị – xã hội: Công đoàn, Hội Nông dân, Đoàn TNCS, Hội LHPN, Hội Cựu chiến binh.
+- **Quyền con người, quyền và nghĩa vụ công dân:** Chỉ bị hạn chế theo quy định của **luật** vì lý do quốc phòng, an ninh, trật tự an toàn xã hội, đạo đức xã hội, sức khỏe cộng đồng. Bầu cử và trưng cầu ý dân: **đủ 18 tuổi**; ứng cử: **đủ 21 tuổi**. Nghĩa vụ trung thành với Tổ quốc (phản bội Tổ quốc là tội nặng nhất), bảo vệ Tổ quốc/nghĩa vụ quân sự, tuân theo Hiến pháp và pháp luật, nộp thuế.
+- **Kinh tế – Xã hội:** Kinh tế thị trường định hướng XHCN, **kinh tế nhà nước giữ vai trò chủ đạo**; đất đai, tài nguyên thuộc sở hữu toàn dân. Phát triển **giáo dục** và **khoa học – công nghệ là quốc sách hàng đầu**.
+
+### Hệ thống cơ quan trong bộ máy nhà nước
+
+| Cơ quan | Vị trí, chức năng | Cơ cấu, nhiệm kỳ và thẩm quyền trọng tâm |
+| --- | --- | --- |
+| **Quốc hội** | Cơ quan đại biểu cao nhất của nhân dân; cơ quan quyền lực nhà nước cao nhất. | Nhiệm kỳ **5 năm**; họp **2 kỳ/năm**. Quyết định **đại xá**, trưng cầu ý dân. Thông qua luật cần **> 1/2** tổng số đại biểu. |
+| **UBTVQH** | Cơ quan thường trực của Quốc hội. | Ban hành **pháp lệnh**, nghị quyết; giải thích Hiến pháp, luật, pháp lệnh; quyết định tình trạng khẩn cấp, tổng động viên. |
+| **Chủ tịch nước** | Người đứng đầu Nhà nước về đối nội và đối ngoại. | Ban hành **lệnh, quyết định**; công bố Hiến pháp, luật, pháp lệnh; quyết định **đặc xá**; thống lĩnh LLVT; quốc tịch. |
+| **Chính phủ** | Cơ quan hành chính nhà nước cao nhất, thực hiện quyền hành pháp, cơ quan chấp hành của QH. | Gồm Thủ tướng, Phó Thủ tướng, Bộ trưởng, Thủ trưởng cơ quan ngang bộ; làm việc tập thể, quyết định theo đa số. |
+| **Tòa án nhân dân** | Cơ quan xét xử, thực hiện quyền tư pháp. | Sơ thẩm có hội thẩm; thẩm phán, hội thẩm độc lập và chỉ tuân theo pháp luật; xét xử công khai, tập thể, bảo đảm tranh tụng. |
+| **Viện kiểm sát nhân dân** | Thực hành quyền công tố và kiểm sát hoạt động tư pháp. | Tổ chức theo nguyên tắc tập trung thống nhất, chịu sự lãnh đạo của Viện trưởng VKSND tối cao. |
+| **Chính quyền địa phương** | Tổ chức và bảo đảm thi hành Hiến pháp, pháp luật tại địa phương. | Gồm **HĐND** (quyền lực ở địa phương) và **UBND** (chấp hành của HĐND). *(Từ 01/7/2025: 2 cấp tỉnh – xã, bỏ cấp huyện)*. |
+
+- **Sửa đổi Hiến pháp:** Quyền đề nghị thuộc Chủ tịch nước, UBTVQH, Chính phủ hoặc ít nhất **1/3** tổng số ĐBQH. Quyết định làm, sửa đổi và thông qua Hiến pháp cần ít nhất **2/3** tổng số ĐBQH tán thành.
