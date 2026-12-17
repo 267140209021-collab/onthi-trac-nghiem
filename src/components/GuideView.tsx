@@ -42,8 +42,21 @@ function highlightText(text: string, query: string, keyPrefix: string): ReactNod
 }
 
 function renderInline(text: string, query: string, keyPrefix: string): ReactNode[] {
+  const cleaned = text.replace(/<br\s*\/?>/gi, '\n');
+  if (cleaned.includes('\n')) {
+    const lines = cleaned.split('\n');
+    return lines.flatMap((line, idx) =>
+      idx === 0
+        ? renderInlineSegment(line, query, `${keyPrefix}-ln-${idx}`)
+        : [<br key={`${keyPrefix}-br-${idx}`} />, ...renderInlineSegment(line, query, `${keyPrefix}-ln-${idx}`)]
+    );
+  }
+  return renderInlineSegment(cleaned, query, keyPrefix);
+}
+
+function renderInlineSegment(text: string, query: string, keyPrefix: string): ReactNode[] {
   const tokens: ReactNode[] = [];
-  const pattern = /(`[^`]+`|\*\*[^*]+\*\*|\*[^*]+\*)/g;
+  const pattern = /(`[^`]+`|\*\*(?:(?!\*\*).)+\*\*|\*(?!\s)(?:[^*]+?)(?<!\s)\*)/g;
   let lastIdx = 0;
   let match: RegExpExecArray | null;
   let k = 0;
@@ -69,7 +82,7 @@ function renderInline(text: string, query: string, keyPrefix: string): ReactNode
     } else if (raw.startsWith('**')) {
       tokens.push(
         <strong key={`${keyPrefix}-${k++}`} className="font-bold text-slate-900 dark:text-white">
-          {highlightText(raw.slice(2, -2), query, `${keyPrefix}-b-${k}`)}
+          {renderInlineSegment(raw.slice(2, -2), query, `${keyPrefix}-b-${k}`)}
         </strong>
       );
     } else if (raw.startsWith('*')) {

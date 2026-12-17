@@ -70,27 +70,45 @@
         },
         {
           "id": "luat-dan-su",
-          "title": "02. Luật Dân sự (BLDS 2015)",
-          "subtitle": "Chủ thể, 4 mốc tuổi NLHV, Tài sản, Giao dịch vô hiệu, Hợp đồng, Quyền sở hữu & Thừa kế.",
+          "title": "02. Luật Dân sự (LAW101)",
+          "subtitle": "Bản rút gọn LAW101: Chủ thể & 4 mốc tuổi NLHV, Tài sản, Giao dịch, Hợp đồng, Quyền sở hữu & Thừa kế.",
           "file": "data/phap-luat-dai-cuong/guides/luat-dan-su.md"
         },
         {
           "id": "luat-hanh-chinh",
-          "title": "03. Luật Hành chính",
-          "subtitle": "QHPL hành chính, Cơ quan hành chính (cập nhật 2 cấp 2025), VPHC, Xử phạt & Biện pháp XLHC.",
+          "title": "03. Luật Hành chính (LAW101)",
+          "subtitle": "Bản rút gọn LAW101: QHPL hành chính, Cơ quan hành chính (2 cấp 2025), VPHC, Xử phạt & Biện pháp XLHC.",
           "file": "data/phap-luat-dai-cuong/guides/luat-hanh-chinh.md"
         },
         {
           "id": "luat-hon-nhan-gia-dinh",
-          "title": "04. Luật Hôn nhân & Gia đình",
-          "subtitle": "Kết hôn, Cấm kết hôn, Tài sản chung/riêng, Cha mẹ - con, Cấp dưỡng & Ly hôn (cập nhật 2025).",
+          "title": "04. Luật Hôn nhân & Gia đình (LAW101)",
+          "subtitle": "Bản rút gọn LAW101: Kết hôn, Kết hôn trái PL, Tài sản chung/riêng, Cha mẹ - con, Cấp dưỡng & Ly hôn.",
           "file": "data/phap-luat-dai-cuong/guides/luat-hon-nhan-gia-dinh.md"
         },
         {
           "id": "luat-lao-dong-binh-dang-gioi",
-          "title": "05. Luật Lao động & Bình đẳng giới",
-          "subtitle": "HĐLĐ, Thử việc, Thời giờ, Tiền lương, Kỷ luật, Thai sản & 8 lĩnh vực Bình đẳng giới.",
+          "title": "05. Luật Lao động & BĐG (LAW101)",
+          "subtitle": "Bản rút gọn LAW101: HĐLĐ, Thử việc, Thời giờ, Tiền lương, Kỷ luật, BHXH & 8 lĩnh vực Bình đẳng giới.",
           "file": "data/phap-luat-dai-cuong/guides/luat-lao-dong-binh-dang-gioi.md"
+        },
+        {
+          "id": "luat-hinh-su",
+          "title": "06. Luật Hình sự (LAW101)",
+          "subtitle": "BLHS 2015: Tội phạm & 4 loại tội phạm, Cấu thành tội phạm, 4 hình thức lỗi, Đồng phạm, Thời hiệu & Hình phạt.",
+          "file": "data/phap-luat-dai-cuong/guides/luat-hinh-su.md"
+        },
+        {
+          "id": "luat-phong-chong-tham-nhung",
+          "title": "07. Luật Phòng, chống tham nhũng (LAW101)",
+          "subtitle": "Luật PCTN 2018: 12 hành vi khu vực NN, 3 hành vi ngoài NN, 7 tội phạm tham nhũng (Đ.353–359) & 3 trụ cột PCTN.",
+          "file": "data/phap-luat-dai-cuong/guides/luat-phong-chong-tham-nhung.md"
+        },
+        {
+          "id": "luat-giao-duc-nha-giao",
+          "title": "08. Luật Giáo dục & Nhà giáo (LAW101)",
+          "subtitle": "Luật Giáo dục (cập nhật 01/01/2026) & Luật Nhà giáo 73/2025/QH15: Phổ cập, Quyền/NV người học & nhà giáo, Điều cấm.",
+          "file": "data/phap-luat-dai-cuong/guides/luat-giao-duc-nha-giao.md"
         }
       ],
       "sections": [
