@@ -158,6 +158,16 @@ export function mergePayloads(
   return { merged, localChanged, remoteNeedsPush };
 }
 
+export class RateLimitError extends Error {
+  readonly retryAfterMs: number;
+
+  constructor(message: string, retryAfterMs: number) {
+    super(message);
+    this.name = 'RateLimitError';
+    this.retryAfterMs = retryAfterMs;
+  }
+}
+
 async function githubRequest<T>(
   path: string,
   token: string,
@@ -183,9 +193,45 @@ async function githubRequest<T>(
   if (res.status === 401) {
     throw new Error('Token GitHub không hợp lệ hoặc đã hết hạn. Vui lòng kiểm tra lại.');
   }
-  if (res.status === 403) {
+  if (res.status === 403 || res.status === 429) {
+    let apiMsg = '';
+    try {
+      const errBody = (await res.json()) as { message?: string };
+      apiMsg = typeof errBody?.message === 'string' ? errBody.message : '';
+    } catch {
+      // Ignore body parse errors
+    }
+
+    const retryAfterHeader = res.headers.get('Retry-After');
+    const remainingHeader = res.headers.get('X-RateLimit-Remaining');
+    const resetHeader = res.headers.get('X-RateLimit-Reset');
+    const isRateLimit =
+      res.status === 429 ||
+      retryAfterHeader !== null ||
+      remainingHeader === '0' ||
+      /rate limit|secondary|abuse|too many|slow down/i.test(apiMsg);
+
+    if (isRateLimit) {
+      let retryAfterMs = 60_000;
+      const retrySec = retryAfterHeader ? Number(retryAfterHeader) : NaN;
+      if (Number.isFinite(retrySec) && retrySec > 0) {
+        retryAfterMs = retrySec * 1000;
+      } else if (remainingHeader === '0' && resetHeader) {
+        const resetSec = Number(resetHeader);
+        if (Number.isFinite(resetSec) && resetSec > 0) {
+          retryAfterMs = Math.max(30_000, resetSec * 1000 - Date.now());
+        }
+      }
+      retryAfterMs = Math.min(Math.max(retryAfterMs, 30_000), 300_000);
+      const waitSec = Math.ceil(retryAfterMs / 1000);
+      throw new RateLimitError(
+        `GitHub tạm giới hạn tốc độ do đồng bộ liên tục. Bài làm vẫn lưu an toàn trên máy và sẽ tự đồng bộ lại sau ${waitSec} giây (không cần tạo lại Token).`,
+        retryAfterMs
+      );
+    }
+
     throw new Error(
-      'Token thiếu quyền "gist" hoặc bị giới hạn tốc độ API. Hãy tạo lại Token có chọn quyền gist.'
+      'Token không có quyền "gist" (403). Hãy kiểm tra lại quyền gist của Token.'
     );
   }
   if (res.status === 404) {
@@ -207,7 +253,7 @@ async function createSyncGist(token: string, payload: BackupPayload): Promise<st
       public: false,
       files: {
         [SYNC_FILENAME]: {
-          content: JSON.stringify(payload, null, 2),
+          content: JSON.stringify(payload),
         },
       },
     }),
@@ -229,7 +275,7 @@ async function updateSyncGist(
       description: SYNC_DESCRIPTION,
       files: {
         [SYNC_FILENAME]: {
-          content: JSON.stringify(payload, null, 2),
+          content: JSON.stringify(payload),
         },
       },
     }),

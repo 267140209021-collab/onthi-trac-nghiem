@@ -21,6 +21,7 @@ import {
 import {
   clearCloudSyncConfig,
   loadCloudSyncConfig,
+  RateLimitError,
   saveCloudSyncConfig,
   syncWithGist,
   type SyncResult,
@@ -46,6 +47,10 @@ type ViewState =
       initialFilter?: FilterType;
     };
 
+const AUTO_SYNC_DEBOUNCE_MS = 8_000;
+const MIN_AUTO_SYNC_INTERVAL_MS = 30_000;
+const MIN_AUTO_PULL_INTERVAL_MS = 30_000;
+
 export function App() {
   const [catalog, setCatalog] = useState<Catalog | null>(null);
   const [catalogError, setCatalogError] = useState<string | null>(null);
@@ -63,9 +68,12 @@ export function App() {
   const [syncError, setSyncError] = useState<string | null>(null);
   const [syncModalOpen, setSyncModalOpen] = useState(false);
   const syncInFlightRef = useRef(false);
-  const syncQueuedRef = useRef(false);
+  const dirtyRef = useRef(false);
   const syncDebounceRef = useRef<number | null>(null);
+  const retryTimerRef = useRef<number | null>(null);
+  const lastSyncAttemptRef = useRef<number>(0);
   const lastAutoPullRef = useRef<number>(0);
+  const rateLimitUntilRef = useRef<number>(0);
   const syncConfigRef = useRef<CloudSyncConfig | null>(syncConfig);
   useEffect(() => {
     syncConfigRef.current = syncConfig;
@@ -158,81 +166,167 @@ export function App() {
     };
   }, [route, currentQuiz]);
 
-  const runCloudSync = useCallback(async () => {
+  const scheduleAutoSyncRef = useRef<() => void>(() => {});
+
+  const runCloudSync = useCallback(async (options?: { manual?: boolean }) => {
     const cfg = syncConfigRef.current;
     if (!cfg) return;
-    if (syncInFlightRef.current) {
-      syncQueuedRef.current = true;
+
+    const now = Date.now();
+    if (rateLimitUntilRef.current > now) {
+      if (options?.manual) {
+        const remainSec = Math.ceil((rateLimitUntilRef.current - now) / 1000);
+        setSyncStatus('error');
+        setSyncError(
+          `GitHub đang tạm nghỉ giới hạn tốc độ, vui lòng thử lại sau ${remainSec} giây. Bài làm vẫn lưu an toàn trên máy.`
+        );
+      }
       return;
     }
+
+    if (syncInFlightRef.current) {
+      dirtyRef.current = true;
+      return;
+    }
+
+    if (syncDebounceRef.current !== null) {
+      window.clearTimeout(syncDebounceRef.current);
+      syncDebounceRef.current = null;
+    }
+    if (retryTimerRef.current !== null) {
+      window.clearTimeout(retryTimerRef.current);
+      retryTimerRef.current = null;
+    }
+
     syncInFlightRef.current = true;
+    const wasDirty = dirtyRef.current;
+    dirtyRef.current = false;
     setSyncStatus('syncing');
     setSyncError(null);
+
     try {
       const res = await syncWithGist(cfg);
+      const finishedAt = Date.now();
       setSyncConfig(res.config);
-      lastAutoPullRef.current = Date.now();
+      lastSyncAttemptRef.current = finishedAt;
+      lastAutoPullRef.current = finishedAt;
+      rateLimitUntilRef.current = 0;
       if (res.localChanged) {
         setSettings(loadSettings());
         setAllProgress(loadAllQuizProgress());
       }
       setSyncStatus('synced');
     } catch (err) {
+      if (wasDirty) {
+        dirtyRef.current = true;
+      }
       setSyncStatus('error');
-      setSyncError(err instanceof Error ? err.message : 'Đồng bộ thất bại.');
+      if (err instanceof RateLimitError) {
+        rateLimitUntilRef.current = Date.now() + err.retryAfterMs;
+        setSyncError(err.message);
+        if (syncConfigRef.current?.autoSync) {
+          retryTimerRef.current = window.setTimeout(() => {
+            retryTimerRef.current = null;
+            void runCloudSync();
+          }, err.retryAfterMs + 1500);
+        }
+      } else {
+        setSyncError(err instanceof Error ? err.message : 'Đồng bộ thất bại.');
+      }
     } finally {
       syncInFlightRef.current = false;
-      if (syncQueuedRef.current) {
-        syncQueuedRef.current = false;
-        window.setTimeout(() => {
-          void runCloudSync();
-        }, 400);
+      if (
+        dirtyRef.current &&
+        syncConfigRef.current?.autoSync &&
+        Date.now() >= rateLimitUntilRef.current
+      ) {
+        scheduleAutoSyncRef.current();
       }
     }
   }, []);
 
   const scheduleAutoSync = useCallback(() => {
+    dirtyRef.current = true;
     const cfg = syncConfigRef.current;
     if (!cfg || !cfg.autoSync) return;
+
+    const now = Date.now();
+    const waitRateLimit = Math.max(0, rateLimitUntilRef.current - now + 1500);
+    const waitThrottle = Math.max(0, MIN_AUTO_SYNC_INTERVAL_MS - (now - lastSyncAttemptRef.current));
+    const delay = Math.max(AUTO_SYNC_DEBOUNCE_MS, waitThrottle, waitRateLimit);
+
     if (syncDebounceRef.current !== null) {
       window.clearTimeout(syncDebounceRef.current);
     }
     syncDebounceRef.current = window.setTimeout(() => {
       syncDebounceRef.current = null;
       void runCloudSync();
-    }, 2200);
+    }, delay);
   }, [runCloudSync]);
 
-  // Initial pull on app open + auto-pull when switching back to tab or reconnecting online
+  useEffect(() => {
+    scheduleAutoSyncRef.current = scheduleAutoSync;
+  }, [scheduleAutoSync]);
+
+  const flushPendingSync = useCallback(() => {
+    const cfg = syncConfigRef.current;
+    if (!cfg || !cfg.autoSync) return;
+    if (!dirtyRef.current) return;
+    if (Date.now() < rateLimitUntilRef.current) return;
+    void runCloudSync();
+  }, [runCloudSync]);
+
+  // Initial pull on app open + auto-flush on hide + auto-pull when switching back to tab or reconnecting online
   useEffect(() => {
     if (syncConfigRef.current?.autoSync) {
       void runCloudSync();
     }
 
-    const handleVisibilityOrOnline = () => {
-      if (document.visibilityState !== 'visible') return;
+    const handleVisibilityChange = () => {
       const cfg = syncConfigRef.current;
       if (!cfg || !cfg.autoSync) return;
-      if (Date.now() - lastAutoPullRef.current < 15000) return;
+      if (document.visibilityState === 'hidden') {
+        flushPendingSync();
+        return;
+      }
+      if (Date.now() < rateLimitUntilRef.current) return;
+      if (Date.now() - lastAutoPullRef.current < MIN_AUTO_PULL_INTERVAL_MS) return;
       void runCloudSync();
     };
 
-    document.addEventListener('visibilitychange', handleVisibilityOrOnline);
-    window.addEventListener('online', handleVisibilityOrOnline);
+    const handleOnline = () => {
+      const cfg = syncConfigRef.current;
+      if (!cfg || !cfg.autoSync) return;
+      if (Date.now() < rateLimitUntilRef.current) return;
+      if (!dirtyRef.current && Date.now() - lastAutoPullRef.current < MIN_AUTO_PULL_INTERVAL_MS) {
+        return;
+      }
+      void runCloudSync();
+    };
+
+    document.addEventListener('visibilitychange', handleVisibilityChange);
+    window.addEventListener('online', handleOnline);
     return () => {
-      document.removeEventListener('visibilitychange', handleVisibilityOrOnline);
-      window.removeEventListener('online', handleVisibilityOrOnline);
+      document.removeEventListener('visibilitychange', handleVisibilityChange);
+      window.removeEventListener('online', handleOnline);
       if (syncDebounceRef.current !== null) {
         window.clearTimeout(syncDebounceRef.current);
       }
+      if (retryTimerRef.current !== null) {
+        window.clearTimeout(retryTimerRef.current);
+      }
     };
-  }, [runCloudSync]);
+  }, [flushPendingSync, runCloudSync]);
 
   const handleCloudConnected = useCallback((result: SyncResult) => {
+    const now = Date.now();
     setSyncConfig(result.config);
     setSyncStatus('synced');
     setSyncError(null);
-    lastAutoPullRef.current = Date.now();
+    lastSyncAttemptRef.current = now;
+    lastAutoPullRef.current = now;
+    rateLimitUntilRef.current = 0;
+    dirtyRef.current = false;
     if (result.localChanged) {
       setSettings(loadSettings());
       setAllProgress(loadAllQuizProgress());
@@ -253,6 +347,12 @@ export function App() {
       window.clearTimeout(syncDebounceRef.current);
       syncDebounceRef.current = null;
     }
+    if (retryTimerRef.current !== null) {
+      window.clearTimeout(retryTimerRef.current);
+      retryTimerRef.current = null;
+    }
+    dirtyRef.current = false;
+    rateLimitUntilRef.current = 0;
     clearCloudSyncConfig();
     setSyncConfig(null);
     setSyncStatus('disconnected');
@@ -316,7 +416,10 @@ export function App() {
     if (currentSubject) {
       items.push({
         label: currentSubject.shortName ?? currentSubject.name,
-        onClick: () => setRoute({ view: 'subject', subjectId: currentSubject.id }),
+        onClick: () => {
+          flushPendingSync();
+          setRoute({ view: 'subject', subjectId: currentSubject.id });
+        },
       });
     }
     if (currentSubject && route.view === 'guide') {
@@ -326,19 +429,21 @@ export function App() {
     if (currentSubject && currentSection) {
       items.push({
         label: currentSection.name,
-        onClick: () =>
+        onClick: () => {
+          flushPendingSync();
           setRoute({
             view: 'section',
             subjectId: currentSubject.id,
             sectionId: currentSection.id,
-          }),
+          });
+        },
       });
     }
     if (currentQuiz) {
       items.push({ label: currentQuiz.title });
     }
     return items;
-  }, [currentQuiz, currentSection, currentSubject, route]);
+  }, [currentQuiz, currentSection, currentSubject, flushPendingSync, route]);
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors">
@@ -349,7 +454,10 @@ export function App() {
         syncStatus={syncStatus}
         onOpenCloudSync={() => setSyncModalOpen(true)}
         onToggleDarkMode={() => updateSettings({ darkMode: !settings.darkMode })}
-        onGoHome={() => setRoute({ view: 'home' })}
+        onGoHome={() => {
+          flushPendingSync();
+          setRoute({ view: 'home' });
+        }}
         onBackupRestored={handleBackupRestored}
       />
 
@@ -360,7 +468,7 @@ export function App() {
         errorMessage={syncError}
         onClose={() => setSyncModalOpen(false)}
         onConnected={handleCloudConnected}
-        onSyncNow={runCloudSync}
+        onSyncNow={() => runCloudSync({ manual: true })}
         onToggleAutoSync={handleToggleAutoSync}
         onDisconnect={handleDisconnectCloud}
       />
@@ -442,13 +550,14 @@ export function App() {
               initialFilter={route.initialFilter}
               onUpdateProgress={(next) => handleUpdateQuizProgress(currentQuiz.id, next)}
               onUpdateSettings={updateSettings}
-              onBack={() =>
+              onBack={() => {
+                flushPendingSync();
                 setRoute({
                   view: 'section',
                   subjectId: currentSubject.id,
                   sectionId: currentSection.id,
-                })
-              }
+                });
+              }}
             />
           )
         ) : (

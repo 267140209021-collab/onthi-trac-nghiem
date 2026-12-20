@@ -275,7 +275,7 @@ export function CloudSyncModal({
                   Tự động đồng bộ 2 chiều
                 </div>
                 <div className="text-xs text-slate-500 dark:text-slate-400">
-                  Tự đẩy lên Cloud sau khi làm bài & tự kéo về khi mở lại tab
+                  Tự gom & đẩy lên Cloud định kỳ (~30s hoặc khi thoát bài) & kéo về khi mở lại tab
                 </div>
               </div>
               <input
