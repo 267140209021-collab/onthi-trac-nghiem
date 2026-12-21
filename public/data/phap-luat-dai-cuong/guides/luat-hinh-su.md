@@ -123,3 +123,18 @@ Là diễn biến tâm lý bên trong của chủ thể khi phạm tội, gồm 
 - **Biện pháp tư pháp:** Tịch thu vật, tiền trực tiếp liên quan đến tội phạm; trả lại tài sản, sửa chữa, bồi thường thiệt hại; buộc công khai xin lỗi; bắt buộc chữa bệnh (với cá nhân); khôi phục tình trạng ban đầu (với pháp nhân).
 - **4 căn cứ quyết định hình phạt:** Quy định của BLHS; tính chất, mức độ nguy hiểm của hành vi; nhân thân người phạm tội; tình tiết giảm nhẹ và tăng nặng (tình tiết đã là dấu hiệu định tội hoặc định khung thì không tính lại; Tòa có thể coi tình tiết khác là giảm nhẹ nhưng không được tự thêm tình tiết tăng nặng).
 - **Tái phạm & Tái phạm nguy hiểm:** Tái phạm là đã bị kết án, chưa xóa án tích mà lại phạm tội cố ý (hoặc rất/đặc biệt nghiêm trọng do vô ý). Tái phạm nguy hiểm là đã tái phạm chưa xóa án tích lại phạm tội cố ý, hoặc đã bị kết án rất/đặc biệt nghiêm trọng do cố ý chưa xóa án tích lại phạm tội rất/đặc biệt nghiêm trọng do cố ý.
+
+---
+
+## VI. Bảng chốt con số vàng & Bẫy thi trắc nghiệm
+
+| Mốc / Điểm hay hỏi | Nội dung chốt nhanh |
+| --- | --- |
+| **Nguồn quy định tội phạm & hình phạt** | **Chỉ Bộ luật Hình sự** (Nghị định, Thông tư không được đặt ra tội danh mới) |
+| **Phân loại 4 loại tội phạm (Đ.9)** | Căn cứ mức cao nhất của **khung hình phạt**: **≤ 3 năm** (ít nghiêm trọng) • **> 3–7 năm** (nghiêm trọng) • **> 7–15 năm** (rất nghiêm trọng) • **> 15–20 năm, chung thân, tử hình** (đặc biệt nghiêm trọng) |
+| **Tuổi chịu TNHS (Đ.12)** | **< 14**: không chịu TNHS • **14 – < 16**: chỉ tội **rất/đặc biệt nghiêm trọng** thuộc danh mục • **≥ 16**: mọi tội phạm |
+| **Phạm tội khi say rượu/chất kích thích** | **Vẫn phải chịu TNHS** bình thường (không được coi là mất năng lực TNHS do bệnh tâm thần) |
+| **Khách thể vs Đối tượng tác động** | Trộm xe máy: xe máy là *đối tượng tác động*, còn *quan hệ sở hữu tài sản* mới là **khách thể** |
+| **Đồng phạm** | Chỉ có ở tội **cố ý** (≥ 2 người); **người thực hành** bắt buộc phải có; đồng phạm khác **không** chịu TNHS về hành vi vượt quá |
+| **Thời hiệu truy cứu TNHS** | **5 / 10 / 15 / 20 năm** theo 4 loại tội phạm; **không áp dụng thời hiệu** với an ninh quốc gia, phá hoại hòa bình và **tham ô / nhận hối lộ khoản 3, 4** |
+| **Hình phạt (Đ.32)** | Cá nhân: **7 chính + 7 bổ sung**; Pháp nhân thương mại: **3 chính + 3 bổ sung**; mỗi tội chỉ **1 hình phạt chính** |

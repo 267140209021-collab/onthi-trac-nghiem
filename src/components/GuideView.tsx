@@ -4,6 +4,7 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpenText,
+  List,
   Loader2,
   Network,
   Printer,
@@ -120,11 +121,40 @@ function parseTableRow(line: string): string[] {
     .map((c) => c.trim());
 }
 
+function extractTocHeadings(markdown: string): { id: string; label: string }[] {
+  const lines = markdown.replace(/\r\n/g, '\n').split('\n');
+  const toc: { id: string; label: string }[] = [];
+  let h2Idx = 0;
+  for (const raw of lines) {
+    const m = raw.trim().match(/^##\s+(.*)$/);
+    if (m) {
+      const clean = m[1].replace(/\*\*/g, '').replace(/\*/g, '').replace(/`/g, '').trim();
+      toc.push({ id: `sec-${h2Idx++}`, label: clean });
+    }
+  }
+  return toc;
+}
+
+function getCalloutStyle(firstLine: string): string {
+  const plain = firstLine.replace(/\*\*/g, '').replace(/\*/g, '').trim().toLowerCase();
+  if (/^(bẫy|dễ nhầm|lưu ý|cảnh báo|chú ý)/.test(plain)) {
+    return 'border-rose-500 bg-rose-50/85 dark:bg-rose-950/30 text-rose-950 dark:text-rose-100';
+  }
+  if (/^(ghi nhớ|mẹo nhớ|chốt nhanh|quy tắc vàng|ý chính)/.test(plain)) {
+    return 'border-emerald-500 bg-emerald-50/85 dark:bg-emerald-950/30 text-emerald-950 dark:text-emerald-100';
+  }
+  if (/^(ví dụ|tình huống|công thức|cách tính)/.test(plain)) {
+    return 'border-indigo-500 bg-indigo-50/85 dark:bg-indigo-950/30 text-indigo-950 dark:text-indigo-100';
+  }
+  return 'border-amber-500 bg-amber-50/80 dark:bg-amber-950/30 text-slate-700 dark:text-slate-300';
+}
+
 function renderMarkdownBlocks(markdown: string, query: string): ReactNode[] {
   const lines = markdown.replace(/\r\n/g, '\n').split('\n');
   const blocks: ReactNode[] = [];
   let i = 0;
   let bKey = 0;
+  let h2Idx = 0;
 
   while (i < lines.length) {
     const line = lines[i];
@@ -136,7 +166,7 @@ function renderMarkdownBlocks(markdown: string, query: string): ReactNode[] {
     }
 
     if (/^---+$/.test(trimmed)) {
-      blocks.push(<hr key={`b-${bKey++}`} className="my-5 border-slate-200 dark:border-slate-800" />);
+      blocks.push(<hr key={`b-${bKey++}`} className="my-6 border-slate-200 dark:border-slate-800" />);
       i++;
       continue;
     }
@@ -155,10 +185,12 @@ function renderMarkdownBlocks(markdown: string, query: string): ReactNode[] {
           </h1>
         );
       } else if (level === 2) {
+        const secId = `sec-${h2Idx++}`;
         blocks.push(
           <h2
+            id={secId}
             key={`b-${bKey++}`}
-            className="text-base sm:text-lg font-extrabold text-amber-700 dark:text-amber-400 mt-7 mb-3 pl-3 border-l-4 border-amber-500"
+            className="scroll-mt-24 text-base sm:text-lg font-extrabold text-amber-800 dark:text-amber-300 mt-8 mb-3.5 px-3.5 py-2 rounded-xl bg-amber-50/90 dark:bg-amber-950/40 border-l-4 border-amber-500"
           >
             {content}
           </h2>
@@ -167,7 +199,7 @@ function renderMarkdownBlocks(markdown: string, query: string): ReactNode[] {
         blocks.push(
           <h3
             key={`b-${bKey++}`}
-            className="text-sm sm:text-base font-bold text-slate-900 dark:text-white mt-5 mb-2"
+            className="text-sm sm:text-base font-bold text-slate-900 dark:text-white mt-5 mb-2 flex items-center gap-2"
           >
             {content}
           </h3>
@@ -192,10 +224,11 @@ function renderMarkdownBlocks(markdown: string, query: string): ReactNode[] {
         qLines.push(lines[i].trim().replace(/^>\s?/, ''));
         i++;
       }
+      const calloutStyle = getCalloutStyle(qLines[0] ?? '');
       blocks.push(
         <blockquote
           key={`b-${bKey++}`}
-          className="my-3.5 px-4 py-3 rounded-r-xl border-l-4 border-amber-500 bg-amber-50/80 dark:bg-amber-950/30 text-sm text-slate-700 dark:text-slate-300 space-y-1"
+          className={`my-4 px-4 py-3 rounded-xl border-l-4 text-sm leading-relaxed space-y-1.5 ${calloutStyle}`}
         >
           {qLines.map((ql, qi) => (
             <p key={qi}>{renderInline(ql, query, `q-${bKey}-${qi}`)}</p>
@@ -241,7 +274,7 @@ function renderMarkdownBlocks(markdown: string, query: string): ReactNode[] {
               {rows.map((row, ri) => (
                 <tr
                   key={ri}
-                  className="hover:bg-slate-50/70 dark:hover:bg-slate-800/40 transition-colors"
+                  className="even:bg-slate-50/60 dark:even:bg-slate-800/25 hover:bg-amber-50/40 dark:hover:bg-slate-800/50 transition-colors"
                 >
                   {row.map((cell, ci) => (
                     <td
@@ -407,6 +440,11 @@ export function GuideView({
     const m = content.match(new RegExp(escapeRegExp(query), 'gi'));
     return m ? m.length : 0;
   }, [content, query]);
+
+  const tocHeadings = useMemo(
+    () => (content ? extractTocHeadings(content) : []),
+    [content]
+  );
 
   const renderedBlocks = useMemo(
     () => (content ? renderMarkdownBlocks(content, query) : []),
@@ -614,9 +652,35 @@ export function GuideView({
           <span className="text-sm font-medium">{error}</span>
         </div>
       ) : (
-        <article className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-8 shadow-sm">
-          {renderedBlocks}
-        </article>
+        <div className="space-y-4">
+          {tocHeadings.length >= 2 && (
+            <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3.5 sm:p-4 shadow-sm">
+              <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
+                <List className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+                Mục lục nhảy nhanh
+              </div>
+              <div className="flex flex-wrap gap-1.5">
+                {tocHeadings.map((item) => (
+                  <button
+                    key={item.id}
+                    type="button"
+                    onClick={() => {
+                      const el = document.getElementById(item.id);
+                      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }}
+                    className="px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 hover:bg-amber-100 dark:bg-slate-800 dark:hover:bg-amber-950/60 text-slate-700 hover:text-amber-800 dark:text-slate-300 dark:hover:text-amber-300 transition-colors cursor-pointer"
+                  >
+                    {item.label}
+                  </button>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <article className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-8 shadow-sm">
+            {renderedBlocks}
+          </article>
+        </div>
       )}
     </div>
   );
