@@ -255,10 +255,10 @@
           "description": "5 bộ đề trắc nghiệm chuẩn có tình huống thực tế cho từng ngành luật trọng tâm.",
           "quizzes": [
             {
-              "id": "pldc-luat-dan-su",
-              "title": "Luật Dân sự (94 câu)",
-              "description": "6 phần theo Bộ luật Dân sự 2015: Quan hệ PL dân sự, Chủ thể & đại diện, Tài sản & sở hữu, Giao dịch & hợp đồng, Thừa kế, Bồi thường thiệt hại & tình huống.",
-              "questionCount": 94,
+              "id": "pldc-luat-dan-su-v2",
+              "title": "Luật Dân sự (100 câu • Bản chuẩn kiểm định)",
+              "description": "6 phần theo đúng Bài giảng Luật Dân sự (BLDS 2015): Khái niệm & nguyên tắc, Chủ thể & tài sản, Giao dịch vô hiệu, Hợp đồng, Quyền sở hữu, Thừa kế & bài tập chia di sản.",
+              "questionCount": 100,
               "file": "data/phap-luat-dai-cuong/luat-dan-su.json",
               "guideId": "luat-dan-su"
             },
