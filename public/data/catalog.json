@@ -279,10 +279,10 @@
               "guideId": "luat-hon-nhan-gia-dinh"
             },
             {
-              "id": "pldc-luat-lao-dong",
-              "title": "Luật Lao động (101 câu)",
-              "description": "4 phần theo Bộ luật Lao động 2019 (cập nhật 2026): Khái quát & chủ thể, Hợp đồng lao động, Thời giờ - tiền lương - kỷ luật - lao động nữ, Bài tập tình huống.",
-              "questionCount": 101,
+              "id": "pldc-luat-lao-dong-v2",
+              "title": "Luật Lao động (100 câu • Bản chuẩn kiểm định)",
+              "description": "7 phần theo đúng Bài giảng Luật Lao động (BLLĐ 2019 & Luật BHXH 2024): Khái niệm & chủ thể, HĐLĐ & thử việc, Chấm dứt & trợ cấp, Giờ làm & nghỉ, Tiền lương, Kỷ luật, Lao động đặc thù & tranh chấp.",
+              "questionCount": 100,
               "file": "data/phap-luat-dai-cuong/luat-lao-dong.json",
               "guideId": "luat-lao-dong-binh-dang-gioi"
             },
