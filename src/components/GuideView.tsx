@@ -2,19 +2,24 @@ import { useEffect, useMemo, useState, type ReactNode } from 'react';
 import {
   AlertTriangle,
   ArrowLeft,
+  ArrowRight,
   BookOpenText,
   Loader2,
+  Network,
   Printer,
   Search,
   X,
 } from 'lucide-react';
-import type { StudyGuideMeta, Subject } from '../types';
+import type { GuideTab, StudyGuideMeta, Subject } from '../types';
+import { MindmapGallery } from './MindmapGallery';
 
 interface GuideViewProps {
   subject: Subject;
   guides: StudyGuideMeta[];
   activeGuideId: string;
-  onSelectGuide: (guideId: string) => void;
+  activeTab: GuideTab;
+  onSelectGuide: (guideId: string, tab?: GuideTab) => void;
+  onSelectTab: (tab: GuideTab) => void;
   onBack: () => void;
 }
 
@@ -336,7 +341,9 @@ export function GuideView({
   subject,
   guides,
   activeGuideId,
+  activeTab,
   onSelectGuide,
+  onSelectTab,
   onBack,
 }: GuideViewProps) {
   const [content, setContent] = useState<string>('');
@@ -349,8 +356,25 @@ export function GuideView({
     [guides, activeGuideId]
   );
 
+  const hasTheory = Boolean(activeGuide?.file);
+  const mindmaps = activeGuide?.mindmaps ?? [];
+  const hasMindmaps = mindmaps.length > 0;
+  const effectiveTab: GuideTab =
+    activeTab === 'mindmap' && hasMindmaps
+      ? 'mindmap'
+      : hasTheory
+        ? 'theory'
+        : hasMindmaps
+          ? 'mindmap'
+          : 'theory';
+
   useEffect(() => {
-    if (!activeGuide) return;
+    if (!activeGuide || !activeGuide.file) {
+      setContent('');
+      setError(null);
+      setLoading(false);
+      return;
+    }
     let active = true;
     setLoading(true);
     setError(null);
@@ -395,12 +419,28 @@ export function GuideView({
       <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
-            <div className="w-10 h-10 rounded-xl bg-amber-100 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 flex items-center justify-center shrink-0">
-              <BookOpenText className="w-5 h-5" />
+            <div
+              className={`w-10 h-10 rounded-xl flex items-center justify-center shrink-0 ${
+                effectiveTab === 'mindmap'
+                  ? 'bg-teal-100 dark:bg-teal-950/60 text-teal-600 dark:text-teal-400'
+                  : 'bg-amber-100 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400'
+              }`}
+            >
+              {effectiveTab === 'mindmap' ? (
+                <Network className="w-5 h-5" />
+              ) : (
+                <BookOpenText className="w-5 h-5" />
+              )}
             </div>
             <div className="min-w-0">
-              <div className="text-xs font-semibold uppercase tracking-wider text-amber-600 dark:text-amber-400">
-                Lý thuyết rút gọn • {subject.name}
+              <div
+                className={`text-xs font-semibold uppercase tracking-wider ${
+                  effectiveTab === 'mindmap'
+                    ? 'text-teal-600 dark:text-teal-400'
+                    : 'text-amber-600 dark:text-amber-400'
+                }`}
+              >
+                {effectiveTab === 'mindmap' ? 'Sơ đồ Mindmap' : 'Lý thuyết rút gọn'} • {subject.name}
               </div>
               <h1 className="font-bold text-base sm:text-lg text-slate-900 dark:text-white truncate">
                 {activeGuide?.title}
@@ -409,14 +449,16 @@ export function GuideView({
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
-            <button
-              onClick={() => window.print()}
-              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
-              title="In hoặc Lưu thành PDF"
-            >
-              <Printer className="w-3.5 h-3.5" />
-              In / PDF
-            </button>
+            {effectiveTab === 'theory' && hasTheory && (
+              <button
+                onClick={() => window.print()}
+                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
+                title="In hoặc Lưu thành PDF"
+              >
+                <Printer className="w-3.5 h-3.5" />
+                In / PDF
+              </button>
+            )}
             <button
               onClick={onBack}
               className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
@@ -427,58 +469,141 @@ export function GuideView({
           </div>
         </div>
 
-        {/* Guide Switcher Pills */}
-        <div className="flex flex-wrap items-center gap-1.5 pt-3 border-t border-slate-100 dark:border-slate-800">
-          {guides.map((g) => {
-            const isActive = g.id === activeGuide?.id;
-            return (
+        {/* Theory / Mindmap Tab Switcher */}
+        {(hasTheory || hasMindmaps) && (
+          <div className="flex flex-wrap items-center gap-2 pt-3 border-t border-slate-100 dark:border-slate-800">
+            {hasTheory && (
               <button
-                key={g.id}
-                onClick={() => {
-                  onSelectGuide(g.id);
-                  window.scrollTo({ top: 0, behavior: 'smooth' });
-                }}
-                className={`px-3 py-1.5 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
-                  isActive
+                type="button"
+                onClick={() => onSelectTab('theory')}
+                className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+                  effectiveTab === 'theory'
                     ? 'bg-amber-600 text-white shadow-sm'
                     : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300'
                 }`}
               >
-                {g.title}
+                <BookOpenText className="w-4 h-4" />
+                Lý thuyết rút gọn
+              </button>
+            )}
+            {hasMindmaps && (
+              <button
+                type="button"
+                onClick={() => onSelectTab('mindmap')}
+                className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+                  effectiveTab === 'mindmap'
+                    ? 'bg-teal-600 text-white shadow-sm'
+                    : 'bg-teal-50 hover:bg-teal-100 dark:bg-teal-950/40 dark:hover:bg-teal-950/70 text-teal-700 dark:text-teal-300 border border-teal-200/80 dark:border-teal-800/60'
+                }`}
+              >
+                <Network className="w-4 h-4" />
+                Mindmap ({mindmaps.length} sơ đồ)
+              </button>
+            )}
+          </div>
+        )}
+
+        {/* Guide Switcher Pills */}
+        <div className="flex flex-wrap items-center gap-1.5 pt-3 border-t border-slate-100 dark:border-slate-800">
+          {guides.map((g) => {
+            const isActive = g.id === activeGuide?.id;
+            const mmCount = g.mindmaps?.length ?? 0;
+            return (
+              <button
+                key={g.id}
+                onClick={() => {
+                  const nextTab: GuideTab =
+                    !g.file && mmCount > 0
+                      ? 'mindmap'
+                      : effectiveTab === 'mindmap' && mmCount > 0
+                        ? 'mindmap'
+                        : 'theory';
+                  onSelectGuide(g.id, nextTab);
+                  window.scrollTo({ top: 0, behavior: 'smooth' });
+                }}
+                className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold transition-all cursor-pointer ${
+                  isActive
+                    ? effectiveTab === 'mindmap'
+                      ? 'bg-teal-600 text-white shadow-sm'
+                      : 'bg-amber-600 text-white shadow-sm'
+                    : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300'
+                }`}
+              >
+                <span>{g.title}</span>
+                {mmCount > 0 && (
+                  <span
+                    className={`inline-flex items-center gap-0.5 px-1.5 py-0.5 rounded-md text-[10px] font-bold ${
+                      isActive
+                        ? 'bg-white/20 text-white'
+                        : 'bg-teal-100 dark:bg-teal-950/70 text-teal-700 dark:text-teal-300'
+                    }`}
+                  >
+                    <Network className="w-2.5 h-2.5" />
+                    {mmCount}
+                  </span>
+                )}
               </button>
             );
           })}
         </div>
 
-        {/* Search Bar */}
-        <div className="relative">
-          <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
-          <input
-            type="text"
-            value={search}
-            onChange={(e) => setSearch(e.target.value)}
-            placeholder="Tìm nhanh từ khóa trong bài (VD: 30 ngày, 2/3, 18 tuổi, 45 ngày, bẫy)..."
-            className="w-full pl-10 pr-24 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:outline-none focus:border-amber-500"
-          />
-          {query && (
-            <div className="absolute right-2.5 top-1/2 -translate-y-1/2 flex items-center gap-1.5">
-              <span className="text-xs font-semibold text-amber-600 dark:text-amber-400">
-                {matchCount} kết quả
-              </span>
-              <button
-                onClick={() => setSearch('')}
-                className="p-1 rounded-md text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer"
-                aria-label="Xóa tìm kiếm"
-              >
-                <X className="w-3.5 h-3.5" />
-              </button>
-            </div>
-          )}
-        </div>
+        {/* Search Bar (only on Theory tab) */}
+        {effectiveTab === 'theory' && hasTheory && (
+          <div className="relative">
+            <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" />
+            <input
+              type="text"
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+              placeholder="Tìm nhanh từ khóa trong bài (VD: 30 ngày, 2/3, 18 tuổi, 45 ngày, bẫy)..."
+              className="w-full pl-10 pr-24 py-2.5 rounded-xl text-sm bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-slate-900 dark:text-white focus:outline-none focus:border-amber-500"
+            />
+            {query && (
+              <div className="absolute right-2.5 top-1/2 -translate-y-1/2 flex items-center gap-1.5">
+                <span className="text-xs font-semibold text-amber-600 dark:text-amber-400">
+                  {matchCount} kết quả
+                </span>
+                <button
+                  onClick={() => setSearch('')}
+                  className="p-1 rounded-md text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 cursor-pointer"
+                  aria-label="Xóa tìm kiếm"
+                >
+                  <X className="w-3.5 h-3.5" />
+                </button>
+              </div>
+            )}
+          </div>
+        )}
       </div>
 
-      {/* Content Card */}
-      {loading ? (
+      {/* Quick Mindmap Banner when reading Theory */}
+      {effectiveTab === 'theory' && hasMindmaps && (
+        <button
+          type="button"
+          onClick={() => onSelectTab('mindmap')}
+          className="w-full flex items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-gradient-to-r from-teal-50 to-emerald-50 dark:from-teal-950/40 dark:to-emerald-950/30 border border-teal-200/80 dark:border-teal-800/60 hover:border-teal-400 dark:hover:border-teal-600 text-left transition-all cursor-pointer group"
+        >
+          <div className="flex items-center gap-2.5 min-w-0">
+            <Network className="w-5 h-5 text-teal-600 dark:text-teal-400 shrink-0" />
+            <div className="min-w-0">
+              <div className="text-xs sm:text-sm font-bold text-teal-900 dark:text-teal-200">
+                Mục này có {mindmaps.length} sơ đồ Mindmap trực quan
+              </div>
+              <div className="text-xs text-teal-700/80 dark:text-teal-300/80 truncate">
+                Bấm để xem sơ đồ tư duy phóng to sắc nét, dễ nhớ các mốc điều luật
+              </div>
+            </div>
+          </div>
+          <span className="inline-flex items-center gap-1 text-xs font-bold text-teal-700 dark:text-teal-300 shrink-0 group-hover:translate-x-0.5 transition-transform">
+            Xem Mindmap <ArrowRight className="w-3.5 h-3.5" />
+          </span>
+        </button>
+      )}
+
+      {/* Content Area */}
+      {effectiveTab === 'mindmap' && hasMindmaps ? (
+        <MindmapGallery mindmaps={mindmaps} />
+      ) : loading ? (
         <div className="flex flex-col items-center justify-center py-20 gap-3 text-slate-500">
           <Loader2 className="w-7 h-7 animate-spin text-amber-600" />
           <span className="text-sm font-medium">Đang tải bản tóm tắt lý thuyết...</span>

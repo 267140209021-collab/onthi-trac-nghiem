@@ -4,6 +4,7 @@ export interface QuizMeta {
   description?: string;
   questionCount: number;
   file: string;
+  guideId?: string;
 }
 
 export interface Section {
@@ -13,11 +14,21 @@ export interface Section {
   quizzes: QuizMeta[];
 }
 
+export interface MindmapItem {
+  id: string;
+  title: string;
+  subtitle?: string;
+  image: string;
+}
+
+export type GuideTab = 'theory' | 'mindmap';
+
 export interface StudyGuideMeta {
   id: string;
   title: string;
   subtitle?: string;
-  file: string;
+  file?: string;
+  mindmaps?: MindmapItem[];
 }
 
 export interface Subject {

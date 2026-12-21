@@ -5,6 +5,7 @@ import type {
   Catalog,
   CloudSyncConfig,
   FilterType,
+  GuideTab,
   LastQuizRef,
   Question,
   QuizProgress,
@@ -37,7 +38,7 @@ import { GuideView } from './components/GuideView';
 type ViewState =
   | { view: 'home' }
   | { view: 'subject'; subjectId: string }
-  | { view: 'guide'; subjectId: string; guideId: string }
+  | { view: 'guide'; subjectId: string; guideId: string; tab?: GuideTab }
   | { view: 'section'; subjectId: string; sectionId: string }
   | {
       view: 'quiz';
@@ -424,7 +425,8 @@ export function App() {
     }
     if (currentSubject && route.view === 'guide') {
       const g = currentSubject.guides?.find((item) => item.id === route.guideId);
-      items.push({ label: g ? `Lý thuyết: ${g.title}` : 'Lý thuyết rút gọn' });
+      const prefix = route.tab === 'mindmap' ? 'Mindmap' : 'Lý thuyết';
+      items.push({ label: g ? `${prefix}: ${g.title}` : prefix });
     }
     if (currentSubject && currentSection) {
       items.push({
@@ -504,8 +506,8 @@ export function App() {
               setRoute({ view: 'section', subjectId: currentSubject.id, sectionId });
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
-            onSelectGuide={(guideId) => {
-              setRoute({ view: 'guide', subjectId: currentSubject.id, guideId });
+            onSelectGuide={(guideId, tab) => {
+              setRoute({ view: 'guide', subjectId: currentSubject.id, guideId, tab });
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
           />
@@ -514,8 +516,12 @@ export function App() {
             subject={currentSubject}
             guides={currentSubject.guides}
             activeGuideId={route.guideId}
-            onSelectGuide={(guideId) =>
-              setRoute({ view: 'guide', subjectId: currentSubject.id, guideId })
+            activeTab={route.tab ?? 'theory'}
+            onSelectGuide={(guideId, tab) =>
+              setRoute({ view: 'guide', subjectId: currentSubject.id, guideId, tab })
+            }
+            onSelectTab={(tab) =>
+              setRoute({ view: 'guide', subjectId: currentSubject.id, guideId: route.guideId, tab })
             }
             onBack={() => setRoute({ view: 'subject', subjectId: currentSubject.id })}
           />
@@ -528,6 +534,10 @@ export function App() {
             onStartQuiz={(quizId, options) =>
               openQuiz(currentSubject.id, currentSection.id, quizId, options)
             }
+            onOpenGuide={(guideId, tab) => {
+              setRoute({ view: 'guide', subjectId: currentSubject.id, guideId, tab });
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
           />
         ) : route.view === 'quiz' && currentSubject && currentSection && currentQuiz ? (
           loadingQuiz ? (

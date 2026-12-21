@@ -72,31 +72,119 @@
           "id": "luat-dan-su",
           "title": "02. Luật Dân sự (LAW101)",
           "subtitle": "Bản rút gọn LAW101: Chủ thể & 4 mốc tuổi NLHV, Tài sản, Giao dịch, Hợp đồng, Quyền sở hữu & Thừa kế.",
-          "file": "data/phap-luat-dai-cuong/guides/luat-dan-su.md"
+          "file": "data/phap-luat-dai-cuong/guides/luat-dan-su.md",
+          "mindmaps": [
+            {
+              "id": "mm-ds-1",
+              "title": "Luật Dân sự: Nền tảng & Chủ thể",
+              "subtitle": "Khái quát & 5 nguyên tắc (Đ.3), Thứ tự áp dụng (Đ.5–6), Chủ thể & NLPLDS, 4 mốc tuổi NLHVDS & 3 tình trạng Tòa tuyên (Đ.22–24).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/dan-su-01-nen-tang-chu-the.webp"
+            },
+            {
+              "id": "mm-ds-2",
+              "title": "Luật Dân sự: Tài sản & Sở hữu",
+              "subtitle": "4 loại tài sản (Đ.105), BĐS/ĐS (Đ.107), 3 quyền năng sở hữu (Đ.158), Xác lập & thời hiệu (Đ.236), 3 hình thức sở hữu & 3 công cụ bảo vệ.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/dan-su-02-tai-san-so-huu.webp"
+            },
+            {
+              "id": "mm-ds-3",
+              "title": "Luật Dân sự: Giao dịch & Hợp đồng",
+              "subtitle": "Giao dịch & hiệu lực (Đ.116–117), Giao kết hợp đồng, 6 loại hợp đồng (Đ.402), Vô hiệu & thời hiệu (Đ.123–132), Hủy bỏ & đơn phương.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/dan-su-03-giao-dich-hop-dong.webp"
+            },
+            {
+              "id": "mm-ds-4",
+              "title": "Luật Dân sự: Thừa kế",
+              "subtitle": "Mở thừa kế & thời hiệu (Đ.623), Không được hưởng (Đ.621), Di chúc, Hưởng 2/3 suất (Đ.644), 3 hàng thừa kế theo pháp luật & Thế vị (Đ.652).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/dan-su-04-thua-ke.webp"
+            }
+          ]
         },
         {
           "id": "luat-hanh-chinh",
           "title": "03. Luật Hành chính (LAW101)",
           "subtitle": "Bản rút gọn LAW101: QHPL hành chính, Cơ quan hành chính (2 cấp 2025), VPHC, Xử phạt & Biện pháp XLHC.",
-          "file": "data/phap-luat-dai-cuong/guides/luat-hanh-chinh.md"
+          "file": "data/phap-luat-dai-cuong/guides/luat-hanh-chinh.md",
+          "mindmaps": [
+            {
+              "id": "mm-hc-1",
+              "title": "Luật Hành chính: Nền tảng & VPHC",
+              "subtitle": "Khái quát & phương pháp mệnh lệnh – phục tùng, QHPL hành chính, Cơ quan hành chính 2 cấp (01/7/2025), Vi phạm hành chính (Đ.2) & độ tuổi.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hanh-chinh-01-nen-tang-vphc.webp"
+            },
+            {
+              "id": "mm-hc-2",
+              "title": "Luật Hành chính: Xử phạt & Thời hiệu",
+              "subtitle": "Nguyên tắc & thủ tục (Đ.3), 5 hình thức xử phạt (Đ.21), Biện pháp KPHQ (Đ.28), 4 biện pháp XLHC & 3 biện pháp thay thế, Thời hiệu & 6 trường hợp không phạt (Đ.11).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hanh-chinh-02-xu-phat-thoi-hieu.webp"
+            }
+          ]
         },
         {
           "id": "luat-hon-nhan-gia-dinh",
           "title": "04. Luật Hôn nhân & Gia đình (LAW101)",
           "subtitle": "Bản rút gọn LAW101: Kết hôn, Kết hôn trái PL, Tài sản chung/riêng, Cha mẹ - con, Cấp dưỡng & Ly hôn.",
-          "file": "data/phap-luat-dai-cuong/guides/luat-hon-nhan-gia-dinh.md"
+          "file": "data/phap-luat-dai-cuong/guides/luat-hon-nhan-gia-dinh.md",
+          "mindmaps": [
+            {
+              "id": "mm-hngd-1",
+              "title": "Luật Hôn nhân & GĐ: Kết hôn & Trái pháp luật",
+              "subtitle": "Khái quát & 4 đặc điểm, 4 điều kiện kết hôn (Đ.8), 4 nhóm hành vi cấm (Đ.5), Thủ tục đăng ký (01/7/2025) & Hủy kết hôn trái pháp luật.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hngd-01-ket-hon-trai-pl.webp"
+            },
+            {
+              "id": "mm-hngd-2",
+              "title": "Luật Hôn nhân & GĐ: Quan hệ & Ly hôn",
+              "subtitle": "Nhân thân & Tài sản chung/riêng (Đ.33, Đ.43), Cha mẹ – con & Cấp dưỡng, Yêu cầu ly hôn (Đ.51), Thuận tình vs Đơn phương (Đ.55–56), Chia tài sản & Nuôi con (Đ.59–81).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hngd-02-quan-he-ly-hon.webp"
+            }
+          ]
         },
         {
           "id": "luat-lao-dong-binh-dang-gioi",
           "title": "05. Luật Lao động & BĐG (LAW101)",
           "subtitle": "Bản rút gọn LAW101: HĐLĐ, Thử việc, Thời giờ, Tiền lương, Kỷ luật, BHXH & 8 lĩnh vực Bình đẳng giới.",
-          "file": "data/phap-luat-dai-cuong/guides/luat-lao-dong-binh-dang-gioi.md"
+          "file": "data/phap-luat-dai-cuong/guides/luat-lao-dong-binh-dang-gioi.md",
+          "mindmaps": [
+            {
+              "id": "mm-ld-1",
+              "title": "Luật Lao động: Hợp đồng lao động",
+              "subtitle": "Khái niệm, tuổi lao động & 3 điều cấm (Đ.17), 2 loại HĐLĐ (Đ.20) & thử việc, Chuyển việc – tạm hoãn, Đơn phương chấm dứt (Đ.35–36), Trợ cấp & HĐ vô hiệu (Đ.46–49).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/lao-dong-01-hop-dong-lao-dong.webp"
+            },
+            {
+              "id": "mm-ld-2",
+              "title": "Luật Lao động: Giờ làm, Nghỉ & Lương",
+              "subtitle": "Giờ làm tiêu chuẩn (Đ.105), Giới hạn làm thêm (Đ.107), Nghỉ phép năm & lễ tết (Đ.113), Tiền lương & hệ số làm thêm (Đ.90–98), Khấu trừ & ngừng việc (Đ.99, Đ.102).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/lao-dong-02-gio-lam-nghi-luong.webp"
+            }
+          ]
         },
         {
           "id": "luat-hinh-su",
           "title": "06. Luật Hình sự (LAW101)",
           "subtitle": "BLHS 2015: Tội phạm & 4 loại tội phạm, Cấu thành tội phạm, 4 hình thức lỗi, Đồng phạm, Thời hiệu & Hình phạt.",
-          "file": "data/phap-luat-dai-cuong/guides/luat-hinh-su.md"
+          "file": "data/phap-luat-dai-cuong/guides/luat-hinh-su.md",
+          "mindmaps": [
+            {
+              "id": "mm-hs-1",
+              "title": "Luật Hình sự: Tội phạm & Đồng phạm",
+              "subtitle": "Khái quát & nguyên tắc (Đ.1–7), 4 loại tội phạm (Đ.9), Độ tuổi chịu TNHS (Đ.12), 4 giai đoạn phạm tội (Đ.14–16) & Đồng phạm – 4 vai trò (Đ.17).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hinh-su-01-toi-pham-dong-pham.webp"
+            },
+            {
+              "id": "mm-hs-2",
+              "title": "Luật Hình sự: Hình phạt & Miễn giảm TNHS",
+              "subtitle": "7 hình phạt chính & 7 hình phạt bổ sung (Đ.32), Biện pháp tư pháp (Đ.46–48), Quyết định hình phạt (Đ.50–56), Miễn giảm TNHS, Án treo & Xóa án tích.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hinh-su-02-hinh-phat-mien-giam.webp"
+            },
+            {
+              "id": "mm-hs-3",
+              "title": "Luật Hình sự: Tội phạm điển hình & Pháp nhân thương mại",
+              "subtitle": "Nhóm tội xâm phạm tính mạng/sức khỏe, sở hữu, kinh tế & tham nhũng (Đ.353–356), TNHS pháp nhân thương mại (Đ.75–77) & Người dưới 18 tuổi phạm tội (Đ.90).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hinh-su-03-toi-pham-dien-hinh-pntm.webp"
+            }
+          ]
         },
         {
           "id": "luat-phong-chong-tham-nhung",
@@ -109,6 +197,55 @@
           "title": "08. Luật Giáo dục & Nhà giáo (LAW101)",
           "subtitle": "Luật Giáo dục (cập nhật 01/01/2026) & Luật Nhà giáo 73/2025/QH15: Phổ cập, Quyền/NV người học & nhà giáo, Điều cấm.",
           "file": "data/phap-luat-dai-cuong/guides/luat-giao-duc-nha-giao.md"
+        },
+        {
+          "id": "cac-luat-mo-rong-mindmap",
+          "title": "09. Mindmap các luật mở rộng (DN, Đất đai, Thương mại & Tố tụng)",
+          "subtitle": "Trọn bộ 7 sơ đồ tư duy: Luật Doanh nghiệp (2), Luật Đất đai (2), Luật Thương mại (1), Tố tụng Dân sự (1) & Tố tụng Hình sự (1).",
+          "mindmaps": [
+            {
+              "id": "mm-dn-1",
+              "title": "Luật Doanh nghiệp: Các loại hình doanh nghiệp",
+              "subtitle": "So sánh TNHH 1 thành viên (Đ.74), TNHH 2 thành viên trở lên (Đ.46), Công ty Cổ phần (Đ.111), Công ty Hợp danh (Đ.177) & Doanh nghiệp tư nhân (Đ.188).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/doanh-nghiep-01-loai-hinh.webp"
+            },
+            {
+              "id": "mm-dn-2",
+              "title": "Luật Doanh nghiệp: Thành lập, Quản trị & Giải thể, Phá sản",
+              "subtitle": "Đăng ký thành lập & góp vốn 90 ngày, Quyền & nghĩa vụ DN, Tổ chức lại DN (chia/tách/hợp nhất/sáp nhập/chuyển đổi), Giải thể & Phá sản.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/doanh-nghiep-02-thanh-lap-giai-the.webp"
+            },
+            {
+              "id": "mm-dd-1",
+              "title": "Luật Đất đai: Quy hoạch, Giao đất & Đăng ký",
+              "subtitle": "Sở hữu toàn dân & 3 nhóm đất, Quy hoạch & kế hoạch sử dụng đất, Giao đất/cho thuê/chuyển mục đích, Thẩm quyền cấp GCN (Sổ đỏ) & Đăng ký biến động 30 ngày.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/dat-dai-01-quy-hoach-giao-dat.webp"
+            },
+            {
+              "id": "mm-dd-2",
+              "title": "Luật Đất đai: Thu hồi, Bồi thường & Quyền sử dụng đất",
+              "subtitle": "Các trường hợp thu hồi đất, Trình tự thủ tục & thông báo thu hồi, Bồi thường – hỗ trợ – tái định cư, Quyền giao dịch & Giải quyết tranh chấp đất đai.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/dat-dai-02-thu-hoi-boi-thuong.webp"
+            },
+            {
+              "id": "mm-tm-1",
+              "title": "Luật Thương mại: Hoạt động & Chế tài",
+              "subtitle": "Khái quát & thương nhân, Hợp đồng thương mại, Các hoạt động điển hình (xúc tiến, trung gian...), Chế tài (phạt tối đa 8%, bồi thường...) & Miễn trách nhiệm.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/thuong-mai-01-hoat-dong-che-tai.webp"
+            },
+            {
+              "id": "mm-ttds-1",
+              "title": "Luật Tố tụng Dân sự: Thẩm quyền & Thủ tục",
+              "subtitle": "Nguyên tắc cơ bản & đương sự, Thẩm quyền của Tòa án, Chứng cứ & chứng minh, Thủ tục sơ thẩm – hòa giải & Kháng cáo 15 ngày, Phúc thẩm, Giám đốc thẩm.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/to-tung-dan-su-01-tham-quyen-thu-tuc.webp"
+            },
+            {
+              "id": "mm-tths-1",
+              "title": "Luật Tố tụng Hình sự: Cơ quan, Biện pháp & Giai đoạn",
+              "subtitle": "4 cơ quan tiến hành tố tụng & người tham gia, Biện pháp ngăn chặn (tạm giữ 3 ngày, tạm giam), Khởi tố & điều tra, Truy tố VKS & Xét xử – Thi hành án.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/to-tung-hinh-su-01-co-quan-giai-doan.webp"
+            }
+          ]
         }
       ],
       "sections": [
@@ -122,28 +259,32 @@
               "title": "Luật Dân sự (94 câu)",
               "description": "6 phần theo Bộ luật Dân sự 2015: Quan hệ PL dân sự, Chủ thể & đại diện, Tài sản & sở hữu, Giao dịch & hợp đồng, Thừa kế, Bồi thường thiệt hại & tình huống.",
               "questionCount": 94,
-              "file": "data/phap-luat-dai-cuong/luat-dan-su.json"
+              "file": "data/phap-luat-dai-cuong/luat-dan-su.json",
+              "guideId": "luat-dan-su"
             },
             {
               "id": "pldc-luat-hanh-chinh",
               "title": "Luật Hành chính (94 câu)",
               "description": "6 phần: Khái niệm & nguồn, Quản lý hành chính, Cơ quan & cán bộ công chức, Vi phạm hành chính, Xử phạt VPHC và 13 câu tình huống.",
               "questionCount": 94,
-              "file": "data/phap-luat-dai-cuong/luat-hanh-chinh.json"
+              "file": "data/phap-luat-dai-cuong/luat-hanh-chinh.json",
+              "guideId": "luat-hanh-chinh"
             },
             {
               "id": "pldc-luat-hon-nhan-gia-dinh",
               "title": "Luật Hôn nhân và gia đình (80 câu)",
               "description": "6 phần theo Luật HN&GĐ 2014: Nguyên tắc, Kết hôn, Quan hệ vợ chồng & tài sản, Cha mẹ - con - cấp dưỡng - mang thai hộ, Ly hôn và tình huống.",
               "questionCount": 80,
-              "file": "data/phap-luat-dai-cuong/luat-hon-nhan-gia-dinh.json"
+              "file": "data/phap-luat-dai-cuong/luat-hon-nhan-gia-dinh.json",
+              "guideId": "luat-hon-nhan-gia-dinh"
             },
             {
               "id": "pldc-luat-lao-dong",
               "title": "Luật Lao động (101 câu)",
               "description": "4 phần theo Bộ luật Lao động 2019 (cập nhật 2026): Khái quát & chủ thể, Hợp đồng lao động, Thời giờ - tiền lương - kỷ luật - lao động nữ, Bài tập tình huống.",
               "questionCount": 101,
-              "file": "data/phap-luat-dai-cuong/luat-lao-dong.json"
+              "file": "data/phap-luat-dai-cuong/luat-lao-dong.json",
+              "guideId": "luat-lao-dong-binh-dang-gioi"
             },
             {
               "id": "pldc-luat-binh-dang-gioi",

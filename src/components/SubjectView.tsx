@@ -1,5 +1,5 @@
-import { ArrowLeft, ArrowRight, BookMarked, BookOpenText, Flame, Star } from 'lucide-react';
-import type { QuizProgress, Subject } from '../types';
+import { ArrowLeft, ArrowRight, BookMarked, BookOpenText, Flame, Network, Star } from 'lucide-react';
+import type { GuideTab, QuizProgress, Subject } from '../types';
 import { summarizeProgress } from '../utils/storage';
 import { IconBadge } from './IconBadge';
 
@@ -8,7 +8,7 @@ interface SubjectViewProps {
   allProgress: Record<string, QuizProgress>;
   onBack: () => void;
   onSelectSection: (sectionId: string) => void;
-  onSelectGuide: (guideId: string) => void;
+  onSelectGuide: (guideId: string, tab?: GuideTab) => void;
 }
 
 export function SubjectView({
@@ -19,6 +19,10 @@ export function SubjectView({
   onSelectGuide,
 }: SubjectViewProps) {
   const accent = subject.color ?? '#4f46e5';
+  const totalMindmaps = (subject.guides ?? []).reduce(
+    (sum, g) => sum + (g.mindmaps?.length ?? 0),
+    0
+  );
 
   return (
     <div className="space-y-6">
@@ -49,30 +53,86 @@ export function SubjectView({
         <div className="space-y-3">
           <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
             <BookOpenText className="w-5 h-5 text-amber-600 dark:text-amber-400" />
-            Tài liệu lý thuyết rút gọn ({subject.guides.length} bài)
+            {totalMindmaps > 0
+              ? `Tài liệu lý thuyết & Mindmap (${subject.guides.length} mục • ${totalMindmaps} sơ đồ)`
+              : `Tài liệu lý thuyết rút gọn (${subject.guides.length} bài)`}
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-            {subject.guides.map((guide) => (
-              <button
-                key={guide.id}
-                onClick={() => onSelectGuide(guide.id)}
-                className="group text-left rounded-2xl bg-gradient-to-br from-amber-50/80 to-white dark:from-amber-950/30 dark:to-slate-900 border border-amber-200/80 dark:border-amber-800/50 p-4 shadow-sm hover:shadow-md hover:border-amber-400 dark:hover:border-amber-600 transition-all cursor-pointer flex flex-col justify-between gap-2.5"
-              >
-                <div>
-                  <h3 className="font-bold text-sm sm:text-base text-slate-900 dark:text-white group-hover:text-amber-700 dark:group-hover:text-amber-400 transition-colors">
-                    {guide.title}
-                  </h3>
-                  {guide.subtitle && (
-                    <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">
-                      {guide.subtitle}
-                    </p>
-                  )}
+            {subject.guides.map((guide) => {
+              const mmCount = guide.mindmaps?.length ?? 0;
+              const hasTheory = Boolean(guide.file);
+              const defaultTab: GuideTab = hasTheory ? 'theory' : 'mindmap';
+
+              return (
+                <div
+                  key={guide.id}
+                  onClick={() => onSelectGuide(guide.id, defaultTab)}
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      onSelectGuide(guide.id, defaultTab);
+                    }
+                  }}
+                  className={`group text-left rounded-2xl p-4 shadow-sm hover:shadow-md transition-all cursor-pointer flex flex-col justify-between gap-3 border ${
+                    hasTheory
+                      ? 'bg-gradient-to-br from-amber-50/80 to-white dark:from-amber-950/30 dark:to-slate-900 border-amber-200/80 dark:border-amber-800/50 hover:border-amber-400 dark:hover:border-amber-600'
+                      : 'bg-gradient-to-br from-teal-50/80 to-white dark:from-teal-950/30 dark:to-slate-900 border-teal-200/80 dark:border-teal-800/50 hover:border-teal-400 dark:hover:border-teal-600'
+                  }`}
+                >
+                  <div>
+                    <h3
+                      className={`font-bold text-sm sm:text-base text-slate-900 dark:text-white transition-colors ${
+                        hasTheory
+                          ? 'group-hover:text-amber-700 dark:group-hover:text-amber-400'
+                          : 'group-hover:text-teal-700 dark:group-hover:text-teal-400'
+                      }`}
+                    >
+                      {guide.title}
+                    </h3>
+                    {guide.subtitle && (
+                      <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">
+                        {guide.subtitle}
+                      </p>
+                    )}
+                  </div>
+
+                  <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200/60 dark:border-slate-800/80">
+                    {hasTheory ? (
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onSelectGuide(guide.id, 'theory');
+                        }}
+                        className="inline-flex items-center gap-1 text-xs font-semibold text-amber-700 dark:text-amber-400 hover:underline cursor-pointer"
+                      >
+                        Đọc tóm tắt <ArrowRight className="w-3.5 h-3.5" />
+                      </button>
+                    ) : (
+                      <span className="text-[11px] font-medium text-teal-700/80 dark:text-teal-300/80">
+                        Bộ sơ đồ tư duy
+                      </span>
+                    )}
+
+                    {mmCount > 0 && (
+                      <button
+                        type="button"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          onSelectGuide(guide.id, 'mindmap');
+                        }}
+                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-bold bg-teal-600/10 hover:bg-teal-600 hover:text-white dark:bg-teal-500/15 dark:hover:bg-teal-600 text-teal-700 dark:text-teal-300 border border-teal-500/25 transition-colors cursor-pointer"
+                      >
+                        <Network className="w-3.5 h-3.5" />
+                        Mindmap ({mmCount})
+                      </button>
+                    )}
+                  </div>
                 </div>
-                <span className="inline-flex items-center gap-1 text-xs font-semibold text-amber-700 dark:text-amber-400 group-hover:translate-x-0.5 transition-transform">
-                  Đọc tóm tắt <ArrowRight className="w-3.5 h-3.5" />
-                </span>
-              </button>
-            ))}
+              );
+            })}
           </div>
         </div>
       )}

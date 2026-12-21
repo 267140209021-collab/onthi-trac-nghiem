@@ -1,5 +1,5 @@
-import { ArrowLeft, CheckCircle2, FileText, Flame, Play, RotateCcw, Star, XCircle } from 'lucide-react';
-import type { FilterType, QuizProgress, Section, Subject } from '../types';
+import { ArrowLeft, CheckCircle2, FileText, Flame, Network, Play, RotateCcw, Star, XCircle } from 'lucide-react';
+import type { FilterType, GuideTab, QuizProgress, Section, Subject } from '../types';
 import { summarizeProgress } from '../utils/storage';
 
 interface SectionViewProps {
@@ -8,6 +8,7 @@ interface SectionViewProps {
   allProgress: Record<string, QuizProgress>;
   onBack: () => void;
   onStartQuiz: (quizId: string, options?: { reset?: boolean; initialFilter?: FilterType }) => void;
+  onOpenGuide?: (guideId: string, tab?: GuideTab) => void;
 }
 
 export function SectionView({
@@ -16,6 +17,7 @@ export function SectionView({
   allProgress,
   onBack,
   onStartQuiz,
+  onOpenGuide,
 }: SectionViewProps) {
   const accent = subject.color ?? '#4f46e5';
 
@@ -52,6 +54,10 @@ export function SectionView({
           {section.quizzes.map((quiz) => {
             const stats = summarizeProgress(allProgress[quiz.id], quiz.questionCount);
             const hasStarted = stats.answered > 0;
+            const linkedGuide = quiz.guideId
+              ? subject.guides?.find((g) => g.id === quiz.guideId)
+              : undefined;
+            const linkedMindmapCount = linkedGuide?.mindmaps?.length ?? 0;
 
             return (
               <div
@@ -133,6 +139,17 @@ export function SectionView({
 
                   {/* Primary Actions */}
                   <div className="flex flex-wrap sm:flex-nowrap items-center gap-2.5 shrink-0">
+                    {linkedGuide && linkedMindmapCount > 0 && onOpenGuide && (
+                      <button
+                        type="button"
+                        onClick={() => onOpenGuide(linkedGuide.id, 'mindmap')}
+                        className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl font-semibold text-sm bg-teal-50 hover:bg-teal-100 dark:bg-teal-950/50 dark:hover:bg-teal-950/80 text-teal-700 dark:text-teal-300 border border-teal-200/80 dark:border-teal-800/60 transition-colors cursor-pointer"
+                      >
+                        <Network className="w-4 h-4" />
+                        Mindmap ({linkedMindmapCount})
+                      </button>
+                    )}
+
                     <button
                       onClick={() => onStartQuiz(quiz.id)}
                       className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm shadow-indigo-500/20 transition-colors cursor-pointer"
