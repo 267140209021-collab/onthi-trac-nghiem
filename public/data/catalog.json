@@ -263,18 +263,18 @@
               "guideId": "luat-dan-su"
             },
             {
-              "id": "pldc-luat-hanh-chinh",
-              "title": "Luật Hành chính (94 câu)",
-              "description": "6 phần: Khái niệm & nguồn, Quản lý hành chính, Cơ quan & cán bộ công chức, Vi phạm hành chính, Xử phạt VPHC và 13 câu tình huống.",
-              "questionCount": 94,
+              "id": "pldc-luat-hanh-chinh-v2",
+              "title": "Luật Hành chính (100 câu • Bản chuẩn kiểm định)",
+              "description": "8 phần theo đúng Bài giảng Luật Hành chính (cập nhật 2025): Khái niệm & nguồn, QHPL hành chính, Cơ quan & CB-CC-VC, VPHC, Độ tuổi & TNHC, Thủ tục & XLHC, Hình thức xử phạt & tính tiền phạt, Thời hiệu & tình huống.",
+              "questionCount": 100,
               "file": "data/phap-luat-dai-cuong/luat-hanh-chinh.json",
               "guideId": "luat-hanh-chinh"
             },
             {
-              "id": "pldc-luat-hon-nhan-gia-dinh",
-              "title": "Luật Hôn nhân và gia đình (80 câu)",
-              "description": "6 phần theo Luật HN&GĐ 2014: Nguyên tắc, Kết hôn, Quan hệ vợ chồng & tài sản, Cha mẹ - con - cấp dưỡng - mang thai hộ, Ly hôn và tình huống.",
-              "questionCount": 80,
+              "id": "pldc-luat-hon-nhan-gia-dinh-v2",
+              "title": "Luật Hôn nhân và gia đình (85 câu • Bản chuẩn kiểm định)",
+              "description": "6 chủ đề theo đúng Tổng hợp Luật HN&GĐ (cập nhật 2025): Nguyên tắc, Điều kiện kết hôn & phạm vi 3 đời, Kết hôn trái PL, Tài sản chung/riêng & nghĩa vụ nợ, Cha mẹ - con - cấp dưỡng, Ly hôn - chia tài sản - nuôi con.",
+              "questionCount": 85,
               "file": "data/phap-luat-dai-cuong/luat-hon-nhan-gia-dinh.json",
               "guideId": "luat-hon-nhan-gia-dinh"
             },

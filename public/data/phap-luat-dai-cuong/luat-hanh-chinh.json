@@ -1,1224 +1,1302 @@
 [
   {
     "id": 1,
-    "topic": "Phần A. Khái niệm, đối tượng, phương pháp điều chỉnh và nguồn của Luật Hành chính",
-    "question": "Đối tượng điều chỉnh của Luật Hành chính là",
+    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp điều chỉnh & nguồn Luật Hành chính",
+    "question": "Trong ba nhánh của quyền lực nhà nước Việt Nam, Luật Hành chính gắn trực tiếp với nhánh quyền lực nào?",
     "options": [
-      "các quan hệ xã hội phát sinh trong hoạt động quản lý hành chính nhà nước.",
-      "các quan hệ phát sinh khi Tòa án xét xử vụ án.",
-      "các quan hệ giữa người lao động và người sử dụng lao động.",
-      "các quan hệ tài sản và quan hệ nhân thân."
+      "Nhánh hành pháp thực hiện hoạt động chấp hành và điều hành.",
+      "Nhánh lập pháp chuyên ban hành Hiến pháp và các đạo luật.",
+      "Nhánh tư pháp chuyên xét xử và giải quyết tranh chấp tại tòa.",
+      "Nhánh kiểm sát chuyên thực hành quyền công tố trước phiên tòa."
     ],
     "answer": 0,
-    "explanation": "Luật Hành chính điều chỉnh các quan hệ xã hội mang tính chấp hành – điều hành phát sinh trong hoạt động quản lý hành chính nhà nước. Các phương án còn lại thuộc đối tượng điều chỉnh của Luật Tố tụng, Luật Lao động và Luật Dân sự."
+    "explanation": "[Nhận biết] Theo Bài 1 (mục 1.1, tr. 2), quyền lực nhà nước thống nhất được phân công cho ba nhánh: lập pháp (Quốc hội), hành pháp (Chính phủ và hệ thống hành chính) và tư pháp (Tòa án cùng Viện kiểm sát). Luật Hành chính gắn với nhánh hành pháp và hoạt động chấp hành – điều hành."
   },
   {
     "id": 2,
-    "topic": "Phần A. Khái niệm, đối tượng, phương pháp điều chỉnh và nguồn của Luật Hành chính",
-    "question": "Phương pháp điều chỉnh đặc trưng của Luật Hành chính là",
+    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp điều chỉnh & nguồn Luật Hành chính",
+    "question": "Đối tượng điều chỉnh của Luật Hành chính là những quan hệ xã hội nào sau đây?",
     "options": [
-      "tự định đoạt.",
-      "bình đẳng, thỏa thuận.",
-      "thương lượng, hòa giải.",
-      "mệnh lệnh – phục tùng (quyền uy)."
+      "Quan hệ tố tụng phát sinh khi Tòa án tiến hành xét xử các vụ án hình sự.",
+      "Quan hệ tài sản và nhân thân giữa các cá nhân, pháp nhân bình đẳng.",
+      "Quan hệ lao động giữa người lao động với doanh nghiệp sử dụng lao động.",
+      "Quan hệ xã hội phát sinh trong hoạt động chấp hành – điều hành nhà nước."
     ],
     "answer": 3,
-    "explanation": "Do tính chất tổ chức, điều hành mang quyền lực nhà nước, phương pháp điều chỉnh đặc trưng của Luật Hành chính là phương pháp mệnh lệnh – phục tùng (quyền uy), thể hiện sự bất bình đẳng về ý chí giữa các bên."
+    "explanation": "[Nhận biết] Theo Bài 1 (mục 1.2, tr. 3), Luật Hành chính là ngành luật điều chỉnh các quan hệ xã hội phát sinh trong hoạt động chấp hành – điều hành (quản lý hành chính nhà nước) của cơ quan hành chính, cơ quan nhà nước khác và tổ chức xã hội được trao quyền quản lý."
   },
   {
     "id": 3,
-    "topic": "Phần A. Khái niệm, đối tượng, phương pháp điều chỉnh và nguồn của Luật Hành chính",
-    "question": "Phương pháp mệnh lệnh – phục tùng thể hiện ở chỗ",
+    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp điều chỉnh & nguồn Luật Hành chính",
+    "question": "Phương pháp điều chỉnh đặc trưng của Luật Hành chính là phương pháp nào?",
     "options": [
-      "chỉ áp dụng giữa các cơ quan nhà nước với nhau.",
-      "một bên được nhân danh Nhà nước đơn phương ra mệnh lệnh, bên kia phải phục tùng.",
-      "hai bên tự thỏa thuận quyền và nghĩa vụ.",
-      "các bên hoàn toàn bình đẳng về ý chí."
+      "Thỏa thuận khi ký kết kết hợp điều hành nội bộ lao động.",
+      "Thương lượng, hòa giải và tự định đoạt quyền tài sản.",
+      "Mệnh lệnh – phục tùng dựa trên sự bất bình đẳng về ý chí.",
+      "Bình đẳng, tự do ý chí và thỏa thuận giữa các chủ thể."
     ],
-    "answer": 1,
-    "explanation": "Trong phương pháp mệnh lệnh – phục tùng, chủ thể mang quyền lực nhà nước có quyền đơn phương ban hành quyết định, mệnh lệnh bắt buộc thi hành và bên kia có nghĩa vụ phải chấp hành."
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Bài 1 (mục 1.4, tr. 3–4), phương pháp điều chỉnh đặc trưng của Luật Hành chính là mệnh lệnh – phục tùng (còn gọi là quyền uy – phục tùng), dựa trên sự bất bình đẳng về ý chí giữa một bên nhân danh quyền lực nhà nước và bên kia phải phục tùng."
   },
   {
     "id": 4,
-    "topic": "Phần A. Khái niệm, đối tượng, phương pháp điều chỉnh và nguồn của Luật Hành chính",
-    "question": "Quan hệ nào sau đây thuộc đối tượng điều chỉnh của Luật Hành chính?",
+    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp điều chỉnh & nguồn Luật Hành chính",
+    "question": "Văn bản nào sau đây được xác định là nguồn của Luật Hành chính?",
     "options": [
-      "Công ty X ký hợp đồng lao động với chị C.",
-      "Cảnh sát giao thông lập biên bản anh D vì vượt đèn đỏ.",
-      "Ông A cho bà B vay 50 triệu đồng.",
-      "Hai công ty ký hợp đồng mua bán hàng hóa."
+      "Mọi quyết định cá biệt xử phạt vi phạm hành chính của công an xã.",
+      "Mọi hợp đồng mua bán dịch vụ có sự tham gia ký kết của cơ quan xã.",
+      "Các điều lệ nội bộ do doanh nghiệp tư nhân ban hành cho nhân viên.",
+      "Các văn bản quy phạm pháp luật có chứa quy phạm pháp luật hành chính."
     ],
-    "answer": 1,
-    "explanation": "Cảnh sát giao thông lập biên bản vi phạm hành chính đối với người vượt đèn đỏ là quan hệ quản lý hành chính nhà nước về trật tự, an toàn giao thông. Các quan hệ còn lại thuộc Luật Lao động, Luật Dân sự và Luật Thương mại."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Bài 1 (mục 1.5, tr. 4), nguồn của Luật Hành chính là các văn bản quy phạm pháp luật có chứa quy phạm pháp luật hành chính (Hiến pháp, luật, pháp lệnh, nghị định, thông tư, văn bản của HĐND, UBND...). Điểm mấu chốt là chỉ văn bản chứa quy phạm hành chính mới là nguồn."
   },
   {
     "id": 5,
-    "topic": "Phần A. Khái niệm, đối tượng, phương pháp điều chỉnh và nguồn của Luật Hành chính",
-    "question": "Quan hệ nào sau đây không thuộc đối tượng điều chỉnh của Luật Hành chính?",
+    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp điều chỉnh & nguồn Luật Hành chính",
+    "question": "Trong cụm từ \"chấp hành – điều hành\", hai mặt hoạt động này được phân biệt như thế nào?",
     "options": [
-      "Anh E lập di chúc để lại nhà cho con.",
-      "Sở Tư pháp cấp phiếu lý lịch tư pháp cho công dân.",
-      "Chủ tịch UBND xã xử phạt một hộ xây nhà không phép.",
-      "Chính phủ chỉ đạo Bộ Giáo dục và Đào tạo."
+      "Chấp hành là thi hành luật, nghị quyết; điều hành là tổ chức, chỉ đạo.",
+      "Chấp hành là xử phạt hành chính; điều hành là kiểm sát các hoạt động tố tụng.",
+      "Chấp hành là ký hợp đồng dân sự; điều hành là giám sát tối cao Quốc hội.",
+      "Chấp hành là ban hành luật mới; điều hành là xét xử tranh chấp tư pháp."
     ],
     "answer": 0,
-    "explanation": "Việc anh E lập di chúc để lại tài sản cho con là quan hệ thừa kế thuộc đối tượng điều chỉnh của Luật Dân sự. Ba phương án còn lại đều là quan hệ phát sinh trong hoạt động quản lý hành chính nhà nước."
+    "explanation": "[Thông hiểu] Theo Bài 1 (mục 1.1, tr. 2), chấp hành là thi hành Hiến pháp, luật, nghị quyết của cơ quan quyền lực (Quốc hội, HĐND); điều hành là trực tiếp tổ chức, chỉ đạo đời sống xã hội (cấp giấy phép, kiểm tra, cấp căn cước, xử phạt...) để đưa ý chí đó vào cuộc sống."
   },
   {
     "id": 6,
-    "topic": "Phần A. Khái niệm, đối tượng, phương pháp điều chỉnh và nguồn của Luật Hành chính",
-    "question": "Chánh án Tòa án nhân dân tỉnh ra quyết định khen thưởng một thư ký Tòa án. Quan hệ này do ngành luật nào điều chỉnh?",
+    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp điều chỉnh & nguồn Luật Hành chính",
+    "question": "Hoạt động nào sau đây thuộc nhóm quan hệ quản lý nội bộ trong cơ quan nhà nước khác nhưng vẫn do Luật Hành chính điều chỉnh?",
     "options": [
-      "Luật Dân sự.",
-      "Luật Hành chính.",
-      "Luật Tố tụng dân sự.",
-      "Luật Hình sự."
+      "Hội đồng xét xử Tòa án tuyên bản án phạt tù đối với bị cáo phạm tội.",
+      "Chánh án Tòa án ban hành quyết định khen thưởng, kỷ luật công chức tòa án.",
+      "Quốc hội tiến hành biểu quyết thông qua dự án luật tại kỳ họp chính thức.",
+      "Viện kiểm sát nhân dân ban hành cáo trạng truy tố bị can trước phiên tòa."
     ],
     "answer": 1,
-    "explanation": "Đối tượng điều chỉnh của Luật Hành chính bao gồm cả các quan hệ quản lý hành chính nội bộ (tổ chức, nhân sự, khen thưởng, kỷ luật) phát sinh trong hoạt động của Tòa án, Viện kiểm sát và cơ quan quyền lực nhà nước."
+    "explanation": "[Thông hiểu] Theo Bài 1 (mục 1.3, tr. 3), đối tượng điều chỉnh của Luật Hành chính gồm 3 nhóm, trong đó nhóm 3 là quản lý nội bộ trong cơ quan nhà nước khác: Tòa án không phải cơ quan hành chính nhưng việc Chánh án khen thưởng, kỷ luật công chức tòa án vẫn là hoạt động hành chính."
   },
   {
     "id": 7,
-    "topic": "Phần A. Khái niệm, đối tượng, phương pháp điều chỉnh và nguồn của Luật Hành chính",
-    "question": "Hoạt động quản lý hành chính nhà nước mang tính chất",
+    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp điều chỉnh & nguồn Luật Hành chính",
+    "question": "Sự \"bất bình đẳng\" trong phương pháp mệnh lệnh – phục tùng của Luật Hành chính được hiểu đúng như thế nào?",
     "options": [
-      "xét xử.",
-      "chấp hành và điều hành.",
-      "lập pháp.",
-      "kiểm sát."
+      "Bất bình đẳng về ý chí trong quản lý, không phải quyền con người.",
+      "Bất bình đẳng cho phép cơ quan quản lý tự ban hành luật ngoài Hiến pháp.",
+      "Bất bình đẳng về quyền con người giữa cán bộ nhà nước và người dân.",
+      "Bất bình đẳng về địa vị tài sản khi hai bên ký hợp đồng mua bán."
     ],
-    "answer": 1,
-    "explanation": "Quản lý hành chính nhà nước mang tính chấp hành (tổ chức thực hiện Hiến pháp, luật và văn bản của cơ quan nhà nước cấp trên) và tính điều hành (chủ động tổ chức, chỉ đạo, điều phối các lĩnh vực đời sống xã hội)."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo mục \"Dễ nhầm\" ở Bài 1 (mục 1.4, tr. 4), bất bình đẳng trong Luật Hành chính là bất bình đẳng về ý chí trong quan hệ quản lý (một bên có quyền đơn phương ra quyết định bảo đảm bằng cưỡng chế), còn trước pháp luật thì công dân và cán bộ vẫn bình đẳng về quyền con người."
   },
   {
     "id": 8,
-    "topic": "Phần A. Khái niệm, đối tượng, phương pháp điều chỉnh và nguồn của Luật Hành chính",
-    "question": "Nguồn của Luật Hành chính là",
+    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp điều chỉnh & nguồn Luật Hành chính",
+    "question": "Nhận định nào sau đây phản ánh đúng về phương pháp điều chỉnh giữa các ngành luật và văn bản Luật XLVPHC áp dụng cho kỳ thi LAW101?",
     "options": [
-      "các quyết định xử phạt vi phạm hành chính.",
-      "các bản án hành chính của Tòa án.",
-      "mọi văn bản do cơ quan nhà nước ban hành.",
-      "các văn bản quy phạm pháp luật có chứa quy phạm pháp luật hành chính."
+      "Luật Hành chính dùng thỏa thuận trước rồi mệnh lệnh; Luật XLVPHC mới đã có hiệu lực từ 01/7/2025.",
+      "Luật Lao động chỉ dùng mệnh lệnh; kỳ thi áp dụng Luật XLVPHC mới thông qua 11/2026.",
+      "Luật Dân sự dùng bình đẳng – thỏa thuận; kỳ thi áp dụng Luật XLVPHC 2012 (sửa đổi đến 2025).",
+      "Luật Hôn nhân và gia đình dùng mệnh lệnh – phục tùng; Luật XLVPHC 2012 đã hết hiệu lực thi hành."
     ],
-    "answer": 3,
-    "explanation": "Nguồn của Luật Hành chính là những văn bản quy phạm pháp luật do cơ quan nhà nước có thẩm quyền ban hành theo trình tự luật định có chứa đựng các quy phạm pháp luật hành chính. Quyết định xử phạt hay bản án là văn bản áp dụng pháp luật, không phải nguồn của Luật Hành chính."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Bài giảng (tr. 2 & tr. 3–4), Luật Dân sự, Hôn nhân và gia đình dùng phương pháp bình đẳng – thỏa thuận; Luật Lao động kết hợp thỏa thuận khi ký HĐ và mệnh lệnh khi làm việc. Căn cứ pháp lý đang áp dụng là Luật XLVPHC 2012 (sửa đổi 2020, 2022, 2025), vì Luật XLVPHC thông qua tháng 11/2026 đến 01/01/2028 mới có hiệu lực."
   },
   {
     "id": 9,
-    "topic": "Phần A. Khái niệm, đối tượng, phương pháp điều chỉnh và nguồn của Luật Hành chính",
-    "question": "Văn bản nào sau đây không phải là nguồn của Luật Hành chính?",
+    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp điều chỉnh & nguồn Luật Hành chính",
+    "question": "Trong bốn tình huống hằng ngày của một sinh viên dưới đây, tình huống nào KHÔNG thuộc đối tượng điều chỉnh của Luật Hành chính?",
     "options": [
-      "Quyết định xử phạt vi phạm hành chính đối với ông X.",
-      "Luật Xử lý vi phạm hành chính.",
-      "Hiến pháp năm 2013.",
-      "Nghị định của Chính phủ quy định xử phạt vi phạm hành chính trong lĩnh vực giao thông."
+      "Cảnh sát giao thông ra hiệu lệnh dừng xe máy khi sinh viên vượt đèn đỏ trên phố.",
+      "Đội quản lý thị trường kiểm tra điều kiện an toàn thực phẩm quán cơm gần trường.",
+      "Công an xã tiếp nhận hồ sơ và làm thủ tục cấp lại thẻ căn cước cho sinh viên.",
+      "Sinh viên thỏa thuận ký hợp đồng thuê phòng trọ dài hạn với chủ nhà tư nhân."
     ],
-    "answer": 0,
-    "explanation": "Quyết định xử phạt vi phạm hành chính đối với ông X là quyết định hành chính cá biệt (văn bản áp dụng pháp luật), chỉ áp dụng một lần cho một đối tượng cụ thể nên không phải là văn bản quy phạm pháp luật và không phải nguồn của Luật Hành chính."
+    "answer": 3,
+    "explanation": "[Vận dụng] Theo Lời mở đầu (tr. 1) và Bài 1 (mục 1.3–1.4, tr. 3–4), cấp căn cước, kiểm tra của quản lý thị trường và dừng xe xử phạt vượt đèn đỏ đều là quan hệ chấp hành – điều hành thuộc Luật Hành chính. Việc sinh viên ký hợp đồng thuê phòng trọ với chủ nhà tư nhân là quan hệ bình đẳng – thỏa thuận thuộc Luật Dân sự."
   },
   {
     "id": 10,
-    "topic": "Phần A. Khái niệm, đối tượng, phương pháp điều chỉnh và nguồn của Luật Hành chính",
-    "question": "Phần lớn quy phạm pháp luật hành chính do chủ thể nào ban hành?",
+    "topic": "Phần 2 (Bài 2): Quan hệ pháp luật hành chính & So sánh với quan hệ dân sự",
+    "question": "Quan hệ pháp luật hành chính chỉ xuất hiện khi hội tụ đủ ba điều kiện nào sau đây?",
     "options": [
-      "Các cơ quan hành chính nhà nước.",
-      "Viện kiểm sát nhân dân tối cao.",
-      "Tòa án nhân dân tối cao.",
-      "Quốc hội."
+      "Quy phạm pháp luật hành chính, sự kiện pháp lý và chủ thể cụ thể.",
+      "Hợp đồng bằng văn bản, công chứng hợp lệ và sự đồng ý hai bên.",
+      "Quyết định cá biệt, cơ quan lập pháp và nguồn kinh phí ngân sách.",
+      "Hành vi vi phạm, thiệt hại vật chất thực tế và bản án của Tòa án."
     ],
     "answer": 0,
-    "explanation": "Do phạm vi quản lý hành chính nhà nước rất rộng và thường xuyên biến động, phần lớn quy phạm pháp luật hành chính (nghị định, thông tư, quyết định của UBND...) do các cơ quan hành chính nhà nước ban hành để cụ thể hóa luật."
+    "explanation": "[Nhận biết] Theo Bài 2 (mục 2.2, tr. 5), ba điều kiện bắt buộc để quan hệ pháp luật hành chính phát sinh là: (1) có quy phạm pháp luật hành chính tương ứng, (2) có sự kiện pháp lý, và (3) có chủ thể cụ thể."
   },
   {
     "id": 11,
-    "topic": "Phần A. Khái niệm, đối tượng, phương pháp điều chỉnh và nguồn của Luật Hành chính",
-    "question": "Biện pháp cưỡng chế nhà nước nào được áp dụng phổ biến nhất và do nhiều chủ thể có thẩm quyền áp dụng nhất?",
+    "topic": "Phần 2 (Bài 2): Quan hệ pháp luật hành chính & So sánh với quan hệ dân sự",
+    "question": "Về chủ thể tham gia, đặc điểm bắt buộc của mọi quan hệ pháp luật hành chính là gì?",
     "options": [
-      "Cưỡng chế dân sự.",
-      "Cưỡng chế kỷ luật.",
-      "Cưỡng chế hành chính.",
-      "Cưỡng chế hình sự."
+      "Hai công dân có thể tự xác lập với nhau thông qua văn bản thỏa thuận.",
+      "Có ít nhất một chủ thể mang quyền lực nhà nước, nhân danh Nhà nước.",
+      "Cả hai bên tham gia đều phải là cơ quan hành chính nhà nước trung ương.",
+      "Bên bị quản lý bắt buộc phải là doanh nghiệp có tư cách pháp nhân."
     ],
-    "answer": 2,
-    "explanation": "Cưỡng chế hành chính được áp dụng trên hầu hết các lĩnh vực quản lý nhà nước (giao thông, thuế, trật tự công cộng, đất đai...) bởi rất nhiều chủ thể có thẩm quyền như UBND, Công an, Hải quan, Quản lý thị trường, Thuế..."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Bài 2 (mục 2.3 đặc điểm [3], tr. 5), quan hệ pháp luật hành chính phải có ít nhất một chủ thể mang quyền lực nhà nước, nhân danh Nhà nước. Hệ quả là hai công dân với nhau không thể tạo ra quan hệ pháp luật hành chính."
   },
   {
     "id": 12,
-    "topic": "Phần A. Khái niệm, đối tượng, phương pháp điều chỉnh và nguồn của Luật Hành chính",
-    "question": "Nhận định nào sau đây là đúng?",
+    "topic": "Phần 2 (Bài 2): Quan hệ pháp luật hành chính & So sánh với quan hệ dân sự",
+    "question": "Tranh chấp phát sinh trong quan hệ pháp luật hành chính được giải quyết chủ yếu bằng con đường nào?",
     "options": [
-      "Luật Hành chính là một ngành luật độc lập trong hệ thống pháp luật Việt Nam.",
-      "Chỉ Chính phủ mới có quyền ban hành quy phạm pháp luật hành chính.",
-      "Mọi quan hệ có một bên là cơ quan hành chính đều là quan hệ pháp luật hành chính.",
-      "Luật Hành chính chỉ gồm các quy định về xử phạt vi phạm hành chính."
+      "Điều tra, truy tố và xét xử theo thủ tục tố tụng hình sự tại Tòa án.",
+      "Hòa giải thương mại tại trung tâm trọng tài hoặc Tòa án dân sự.",
+      "Thủ tục hành chính (khiếu nại) hoặc khởi kiện tại Tòa hành chính.",
+      "Thỏa thuận bồi thường riêng giữa người bị phạt và cán bộ xử phạt."
     ],
-    "answer": 0,
-    "explanation": "Luật Hành chính có đối tượng điều chỉnh và phương pháp điều chỉnh đặc trưng riêng nên là một ngành luật độc lập trong hệ thống pháp luật Việt Nam. Các nhận định khác đều sai vì Quốc hội, Bộ trưởng, UBND... cũng ban hành QPPL hành chính, và cơ quan hành chính vẫn có thể tham gia quan hệ dân sự."
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Bài 2 (mục 2.3 đặc điểm [4] và bảng 2.5, tr. 5–6), tranh chấp trong quan hệ pháp luật hành chính được giải quyết chủ yếu theo thủ tục hành chính (khiếu nại lên cơ quan hành chính) hoặc khởi kiện tại Tòa hành chính."
   },
   {
     "id": 13,
-    "topic": "Phần A. Khái niệm, đối tượng, phương pháp điều chỉnh và nguồn của Luật Hành chính",
-    "question": "UBND tỉnh mua máy tính của một công ty theo hợp đồng mua bán. Quan hệ này",
+    "topic": "Phần 2 (Bài 2): Quan hệ pháp luật hành chính & So sánh với quan hệ dân sự",
+    "question": "Trong quan hệ pháp luật hành chính, bên mang quyền lực nhà nước có thể là chủ thể nào?",
     "options": [
-      "là quan hệ lao động.",
-      "là quan hệ hình sự.",
-      "là quan hệ dân sự vì các bên bình đẳng, thỏa thuận với nhau.",
-      "là quan hệ pháp luật hành chính vì có một bên là cơ quan hành chính."
+      "Cơ quan nhà nước, tổ chức xã hội được trao quyền, cán bộ, công chức có thẩm quyền.",
+      "Mọi công dân đủ 18 tuổi, doanh nghiệp tư nhân và các hộ kinh doanh cá thể.",
+      "Người nước ngoài cư trú hợp pháp, người không quốc tịch và hiệp hội nghề nghiệp.",
+      "Các công ty cổ phần niêm yết, hợp tác xã thương mại và chủ nhà cho thuê trọ."
     ],
-    "answer": 2,
-    "explanation": "Khi UBND tỉnh ký hợp đồng mua máy tính với doanh nghiệp, UBND tỉnh không thực hiện quyền lực quản lý hành chính mà tham gia giao dịch tài sản trên cơ sở bình đẳng, tự nguyện thỏa thuận, nên đây là quan hệ pháp luật dân sự."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Bài 2 (mục 2.4, tr. 6), bên mang quyền lực nhà nước trong quan hệ pháp luật hành chính gồm: cơ quan nhà nước (chủ yếu là cơ quan hành chính), tổ chức xã hội được Nhà nước trao quyền quản lý, và cán bộ, công chức có thẩm quyền (ví dụ chiến sĩ cảnh sát giao thông)."
   },
   {
     "id": 14,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Đặc điểm của quan hệ pháp luật hành chính là",
+    "topic": "Phần 2 (Bài 2): Quan hệ pháp luật hành chính & So sánh với quan hệ dân sự",
+    "question": "Nhận định nào sau đây là chính xác về vai trò của \"sự kiện pháp lý\" trong quan hệ pháp luật hành chính?",
     "options": [
-      "tranh chấp được giải quyết bằng trọng tài thương mại.",
-      "chỉ phát sinh khi các bên thỏa thuận.",
-      "ít nhất một bên là chủ thể được sử dụng quyền lực nhà nước.",
-      "các bên luôn bình đẳng về ý chí."
+      "Sự kiện pháp lý có thể là hành vi hợp pháp như nộp hồ sơ xin cấp hộ chiếu.",
+      "Khi đã ban hành quy phạm pháp luật thì quan hệ tự phát sinh không cần sự kiện.",
+      "Sự kiện pháp lý chỉ xuất hiện khi công dân có hành vi vi phạm pháp luật.",
+      "Sự kiện pháp lý chỉ làm chấm dứt chứ không làm phát sinh quan hệ hành chính."
     ],
-    "answer": 2,
-    "explanation": "Trong mọi quan hệ pháp luật hành chính, bắt buộc phải có ít nhất một bên là cơ quan, tổ chức hoặc cá nhân được trao quyền sử dụng quyền lực nhà nước (chủ thể quản lý hành chính)."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Bài 2 (mục 2.2, tr. 5), thiếu sự kiện pháp lý thì luật vẫn chỉ nằm trên giấy; tuy nhiên sự kiện pháp lý không chỉ là vi phạm (vượt đèn đỏ) mà còn gồm hành vi hợp pháp như công dân nộp hồ sơ xin cấp hộ chiếu làm phát sinh quan hệ với cơ quan xuất nhập cảnh."
   },
   {
     "id": 15,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Quan hệ pháp luật hành chính có thể phát sinh theo yêu cầu của",
+    "topic": "Phần 2 (Bài 2): Quan hệ pháp luật hành chính & So sánh với quan hệ dân sự",
+    "question": "Vì sao nói quan hệ pháp luật hành chính có thể phát sinh do yêu cầu hợp pháp của bất kỳ bên nào mà không cần bên kia đồng ý?",
     "options": [
-      "chỉ Tòa án.",
-      "chỉ khi có hành vi vi phạm pháp luật.",
-      "chỉ cơ quan nhà nước có thẩm quyền.",
-      "bất kỳ bên nào, kể cả yêu cầu hợp pháp của cá nhân, tổ chức."
+      "Vì chỉ phía cơ quan nhà nước mới có quyền chủ động phát sinh quan hệ quản lý.",
+      "Vì cả hai bên đều có quyền đơn phương chấm dứt nghĩa vụ hành chính bất cứ lúc nào.",
+      "Vì cơ quan hành chính được quyền từ chối thụ lý hồ sơ hợp lệ nếu không đồng ý.",
+      "Vì cả lệnh dừng xe của cảnh sát lẫn hồ sơ hợp lệ của dân đều buộc bên kia đáp ứng."
     ],
     "answer": 3,
-    "explanation": "Quan hệ pháp luật hành chính có thể phát sinh theo sáng kiến của chủ thể quản lý (như kiểm tra, xử phạt) hoặc theo yêu cầu hợp pháp của công dân, tổ chức (như đăng ký khai sinh, xin cấp giấy phép, khiếu nại) mà không cần sự thỏa thuận trước."
+    "explanation": "[Thông hiểu] Theo Bài 2 (mục 2.3 đặc điểm [2], tr. 5), quan hệ phát sinh theo yêu cầu hợp pháp của bất kỳ bên nào: phía Nhà nước ra lệnh dừng xe thì dân phải dừng không cần đồng ý; ngược lại phía dân nộp hồ sơ hợp lệ xin cấp căn cước thì cơ quan công an phải thụ lý, không thể từ chối."
   },
   {
     "id": 16,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Quan hệ pháp luật hành chính có thể phát sinh giữa hai cơ quan nhà nước không?",
+    "topic": "Phần 2 (Bài 2): Quan hệ pháp luật hành chính & So sánh với quan hệ dân sự",
+    "question": "Khi anh A vượt đèn đỏ bị chiến sĩ cảnh sát giao thông B lập biên bản và xử phạt tiền, anh A phải chịu trách nhiệm trước ai?",
     "options": [
-      "Chỉ giữa Quốc hội và Chính phủ.",
-      "Không, vì các cơ quan nhà nước bình đẳng với nhau.",
-      "Chỉ khi hai cơ quan cùng cấp.",
-      "Có."
+      "Trước Ủy ban nhân dân nơi cư trú bằng hợp đồng thỏa thuận khắc phục.",
+      "Trước cá nhân chiến sĩ cảnh sát giao thông B bằng khoản tiền bồi thường.",
+      "Trước Nhà nước thông qua việc nộp tiền phạt vào ngân sách nhà nước.",
+      "Trước cộng đồng người đi đường thông qua cam kết xin lỗi công khai."
     ],
-    "answer": 3,
-    "explanation": "Quan hệ pháp luật hành chính hoàn toàn có thể phát sinh giữa hai cơ quan nhà nước, cả theo chiều dọc (cấp trên chỉ đạo cấp dưới như Chính phủ với Bộ, UBND tỉnh với UBND xã) lẫn theo chiều ngang (phối hợp quản lý giữa các bộ, sở)."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Bài 2 (mục 2.3 đặc điểm [5], tr. 6), bên vi phạm trong quan hệ pháp luật hành chính chịu trách nhiệm trước Nhà nước: anh A nộp tiền phạt vào ngân sách nhà nước chứ không phải trả cho cá nhân chiến sĩ cảnh sát B."
   },
   {
     "id": 17,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Trong quan hệ pháp luật hành chính, bên vi phạm phải chịu trách nhiệm trước",
+    "topic": "Phần 2 (Bài 2): Quan hệ pháp luật hành chính & So sánh với quan hệ dân sự",
+    "question": "So sánh giữa quan hệ pháp luật hành chính và quan hệ pháp luật dân sự, cặp tiêu chí nào sau đây được ghép ĐÚNG?",
     "options": [
-      "cộng đồng dân cư.",
-      "Nhà nước.",
-      "Tòa án dân sự.",
-      "bên còn lại trong quan hệ."
+      "Hành chính: phát sinh theo thỏa thuận; Dân sự: phát sinh theo yêu cầu một bên.",
+      "Hành chính: trách nhiệm trước Nhà nước; Dân sự: trách nhiệm trước bên kia.",
+      "Hành chính: có thể chỉ gồm hai công dân; Dân sự: phải có bên mang quyền lực nhà nước.",
+      "Hành chính: giải quyết tại Tòa dân sự; Dân sự: giải quyết bằng khiếu nại hành chính."
     ],
     "answer": 1,
-    "explanation": "Vì vi phạm pháp luật hành chính xâm hại trực tiếp đến trật tự quản lý nhà nước, bên vi phạm phải chịu trách nhiệm pháp lý trước Nhà nước (thông qua cơ quan, người có thẩm quyền đại diện cho Nhà nước xử lý)."
+    "explanation": "[Thông hiểu] Theo bảng so sánh ở Bài 2 (mục 2.5, tr. 6), trong quan hệ pháp luật hành chính bên vi phạm chịu trách nhiệm trước Nhà nước (vị thế bất bình đẳng, phát sinh theo yêu cầu hợp pháp một bên, có bên mang quyền lực, giải quyết bằng khiếu nại/Tòa hành chính); trong quan hệ dân sự các bên chịu trách nhiệm trước bên kia."
   },
   {
     "id": 18,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Sự kiện pháp lý làm phát sinh, thay đổi, chấm dứt quan hệ pháp luật hành chính",
+    "topic": "Phần 2 (Bài 2): Quan hệ pháp luật hành chính & So sánh với quan hệ dân sự",
+    "question": "Ông X và ông Y là hai hộ dân hàng xóm xảy ra tranh chấp ranh giới đất. Sau đó, ông X gửi đơn yêu cầu UBND xã giải quyết. Quan hệ nào là quan hệ pháp luật hành chính?",
     "options": [
-      "chỉ là hành vi trái pháp luật.",
-      "có thể là hành vi hợp pháp, hành vi trái pháp luật hoặc sự biến.",
-      "chỉ là quyết định của Tòa án.",
-      "chỉ là sự biến."
+      "Cả quan hệ tranh chấp giữa hai hộ dân và việc họ tự thuê đơn vị đo đạc tư nhân.",
+      "Quan hệ thỏa thuận tự đo đạc lại hàng rào giữa gia đình ông X và ông Y.",
+      "Quan hệ phát sinh giữa ông X với UBND xã khi UBND xã thụ lý giải quyết đơn.",
+      "Quan hệ tranh chấp ranh giới đất ban đầu trực tiếp giữa ông X và ông Y."
     ],
-    "answer": 1,
-    "explanation": "Sự kiện pháp lý hành chính bao gồm hành vi hợp pháp (nộp hồ sơ xin cấp phép), hành vi trái pháp luật (vi phạm hành chính) và sự biến pháp lý (thiên tai, dịch bệnh, công dân đến độ tuổi nghĩa vụ quân sự hoặc qua đời)."
+    "answer": 2,
+    "explanation": "[Vận dụng] Theo Bài 2 (mục 2.3 đặc điểm [3], tr. 5), hai công dân với nhau không thể tạo ra quan hệ pháp luật hành chính nên tranh chấp ranh đất giữa ông X và ông Y là quan hệ dân sự. Chỉ khi ông X nhờ UBND xã giải quyết thì mới phát sinh quan hệ pháp luật hành chính giữa ông X và UBND xã."
   },
   {
     "id": 19,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Anh A nộp hồ sơ xin cấp hộ chiếu. Quan hệ pháp luật hành chính giữa anh A và cơ quan công an phát sinh do",
+    "topic": "Phần 2 (Bài 2): Quan hệ pháp luật hành chính & So sánh với quan hệ dân sự",
+    "question": "Trường hợp nào sau đây có sự tham gia của cơ quan hành chính nhà nước nhưng KHÔNG phải là quan hệ pháp luật hành chính?",
     "options": [
-      "hành vi vi phạm của anh A.",
-      "một sự biến.",
-      "yêu cầu hợp pháp của công dân.",
-      "hợp đồng giữa anh A và cơ quan công an."
+      "UBND xã ký hợp đồng mua máy in văn phòng với cửa hàng thiết bị điện tử.",
+      "UBND cấp tỉnh ban hành quyết định xử phạt doanh nghiệp xả thải trái phép.",
+      "Phòng chuyên môn thuộc UBND xã kiểm tra thủ tục đăng ký kinh doanh hộ cá thể.",
+      "Sở Xây dựng cấp giấy phép xây dựng công trình nhà ở cho hộ gia đình."
     ],
-    "answer": 2,
-    "explanation": "Việc anh A nộp hồ sơ xin cấp hộ chiếu là hành vi pháp lý hợp pháp thể hiện yêu cầu chính đáng của công dân, làm phát sinh nghĩa vụ tiếp nhận và giải quyết thủ tục hành chính của cơ quan công an có thẩm quyền."
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo Bài 2 (mục 2.3 & 2.5, tr. 5–6), quyền và nghĩa vụ trong quan hệ pháp luật hành chính gắn liền với hoạt động chấp hành – điều hành (quản lý nhà nước), không phải mua bán, vay mượn. Khi UBND xã mua máy in văn phòng, UBND tham gia trên cơ sở bình đẳng, thỏa thuận nên đó là quan hệ dân sự."
   },
   {
     "id": 20,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Năng lực hành vi hành chính của cá nhân phụ thuộc chủ yếu vào",
+    "topic": "Phần 3 (Bài 3): Cơ quan hành chính nhà nước & Cán bộ, công chức, viên chức",
+    "question": "Hệ thống cơ quan hành chính nhà nước Việt Nam được tổ chức thống nhất từ trung ương đến cơ sở, đứng đầu là cơ quan nào?",
     "options": [
-      "độ tuổi và khả năng nhận thức, điều khiển hành vi.",
-      "nghề nghiệp.",
-      "tài sản của cá nhân.",
-      "giới tính."
+      "Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
+      "Tòa án nhân dân tối cao và hệ thống Tòa án các cấp.",
+      "Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam.",
+      "Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam."
     ],
     "answer": 0,
-    "explanation": "Năng lực hành vi hành chính là khả năng cá nhân bằng hành vi của mình thực hiện quyền, nghĩa vụ hành chính và tự chịu trách nhiệm pháp lý, phụ thuộc chủ yếu vào độ tuổi, sức khỏe tâm thần (khả năng nhận thức, điều khiển hành vi)."
+    "explanation": "[Nhận biết] Theo Bài 3 (mục 3.2 và sơ đồ 3.3, tr. 7–8), cơ quan hành chính nhà nước tạo thành một hệ thống thống nhất từ trung ương đến cơ sở, đứng đầu là Chính phủ (cơ quan hành chính nhà nước cao nhất); cấp dưới phục tùng cấp trên."
   },
   {
     "id": 21,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Nhóm nguyên tắc chính trị – xã hội trong quản lý hành chính nhà nước bao gồm",
+    "topic": "Phần 3 (Bài 3): Cơ quan hành chính nhà nước & Cán bộ, công chức, viên chức",
+    "question": "Theo phân loại theo thẩm quyền, nhóm cơ quan hành chính nhà nước có thẩm quyền chung gồm những cơ quan nào?",
     "options": [
-      "nguyên tắc pháp chế xã hội chủ nghĩa.",
-      "nguyên tắc Đảng lãnh đạo.",
-      "nguyên tắc tập trung dân chủ.",
-      "cả A, B và C."
-    ],
-    "answer": 3,
-    "explanation": "Nhóm nguyên tắc chính trị – xã hội phản ánh bản chất chính trị của Nhà nước, bao gồm: Đảng lãnh đạo, nhân dân tham gia quản lý nhà nước, tập trung dân chủ, bình đẳng giữa các dân tộc và pháp chế xã hội chủ nghĩa."
-  },
-  {
-    "id": 22,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Nguyên tắc nào sau đây thuộc nhóm nguyên tắc tổ chức – kỹ thuật?",
-    "options": [
-      "Kết hợp quản lý theo ngành với quản lý theo lãnh thổ.",
-      "Đảng lãnh đạo.",
-      "Nhân dân tham gia quản lý nhà nước.",
-      "Bình đẳng giữa các dân tộc."
-    ],
-    "answer": 0,
-    "explanation": "Kết hợp quản lý theo ngành với quản lý theo lãnh thổ (cùng với nguyên tắc quản lý theo ngành kết hợp chức năng, chế độ thủ trưởng kết hợp tập thể) thuộc nhóm nguyên tắc tổ chức – kỹ thuật; ba phương án còn lại thuộc nhóm nguyên tắc chính trị – xã hội."
-  },
-  {
-    "id": 23,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Trong quản lý hành chính nhà nước, phương pháp được coi là cơ bản và áp dụng trước tiên là",
-    "options": [
-      "cưỡng chế.",
-      "hành chính.",
-      "thuyết phục.",
-      "kinh tế."
-    ],
-    "answer": 2,
-    "explanation": "Phương pháp thuyết phục (giáo dục, giải thích, tuyên truyền, vận động) là phương pháp cơ bản, được ưu tiên áp dụng trước tiên nhằm giúp đối tượng quản lý tự giác chấp hành pháp luật; cưỡng chế chỉ dùng khi thuyết phục không hiệu quả hoặc trong trường hợp cần thiết."
-  },
-  {
-    "id": 24,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Phương pháp quản lý tác động gián tiếp đến đối tượng quản lý thông qua lợi ích vật chất là",
-    "options": [
-      "phương pháp hành chính.",
-      "phương pháp cưỡng chế.",
-      "phương pháp thuyết phục.",
-      "phương pháp kinh tế."
-    ],
-    "answer": 3,
-    "explanation": "Phương pháp kinh tế sử dụng các đòn bẩy kinh tế (thuế, lãi suất, tiền thưởng, ưu đãi đầu tư...) để tác động gián tiếp vào lợi ích vật chất, khuyến khích đối tượng quản lý tự lựa chọn hành vi phù hợp với mục tiêu quản lý."
-  },
-  {
-    "id": 25,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Hoạt động nào sau đây là hình thức quản lý hành chính nhà nước mang tính pháp lý?",
-    "options": [
-      "Tổ chức tọa đàm lấy ý kiến.",
-      "Ban hành quyết định hành chính.",
-      "Đánh máy, lưu trữ hồ sơ.",
-      "Tổ chức hội nghị tổng kết cuối năm."
-    ],
-    "answer": 1,
-    "explanation": "Ban hành quyết định hành chính (văn bản quy phạm hoặc văn bản áp dụng pháp luật) làm phát sinh, thay đổi hoặc chấm dứt quan hệ pháp luật nên mang tính pháp lý. Các hoạt động còn lại là hình thức tổ chức trực tiếp hoặc tác nghiệp vật chất – kỹ thuật, không mang tính pháp lý."
-  },
-  {
-    "id": 26,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Quyết định hành chính có đặc điểm",
-    "options": [
-      "có thể trái với luật nếu thực tiễn đòi hỏi.",
-      "là kết quả thỏa thuận giữa các bên.",
-      "mang tính quyền lực nhà nước và có tính dưới luật.",
-      "do Tòa án ban hành."
-    ],
-    "answer": 2,
-    "explanation": "Quyết định hành chính thể hiện ý chí đơn phương, mang tính quyền lực nhà nước bắt buộc thi hành và luôn có tính dưới luật (phải ban hành trên cơ sở Hiến pháp, luật và không được trái với văn bản của cơ quan nhà nước cấp trên)."
-  },
-  {
-    "id": 27,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Quyết định hành chính cá biệt là quyết định",
-    "options": [
-      "chỉ do Chính phủ ban hành.",
-      "áp dụng một lần đối với một hoặc một số đối tượng cụ thể.",
-      "luôn là nguồn của Luật Hành chính.",
-      "áp dụng nhiều lần đối với mọi người."
-    ],
-    "answer": 1,
-    "explanation": "Quyết định hành chính cá biệt (quyết định áp dụng pháp luật) giải quyết một vụ việc cụ thể, áp dụng một lần đối với một hoặc một số cá nhân, tổ chức xác định và không phải là nguồn của Luật Hành chính."
-  },
-  {
-    "id": 28,
-    "topic": "Phần B. Quan hệ pháp luật hành chính và quản lý hành chính nhà nước",
-    "question": "Quyết định của Chủ tịch UBND xã cấp giấy chứng nhận đăng ký kết hôn cho anh B và chị C là",
-    "options": [
-      "bản án dân sự.",
-      "văn bản quy phạm pháp luật.",
-      "hợp đồng dân sự.",
-      "quyết định hành chính cá biệt."
-    ],
-    "answer": 3,
-    "explanation": "Đây là quyết định áp dụng quy phạm pháp luật hộ tịch để giải quyết một trường hợp cụ thể, chỉ áp dụng một lần đối với hai cá nhân xác định là anh B và chị C, nên là quyết định hành chính cá biệt."
-  },
-  {
-    "id": 29,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "Cơ quan hành chính nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam là",
-    "options": [
-      "Ủy ban Thường vụ Quốc hội.",
-      "Chính phủ.",
-      "Chủ tịch nước.",
-      "Quốc hội."
-    ],
-    "answer": 1,
-    "explanation": "Theo Điều 94 Hiến pháp năm 2013 và Luật Tổ chức Chính phủ năm 2025, Chính phủ là cơ quan hành chính nhà nước cao nhất của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thực hiện quyền hành pháp."
-  },
-  {
-    "id": 30,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "Chính phủ là cơ quan chấp hành của",
-    "options": [
-      "Chủ tịch nước.",
-      "Tòa án nhân dân tối cao.",
-      "Quốc hội.",
-      "Mặt trận Tổ quốc Việt Nam."
-    ],
-    "answer": 2,
-    "explanation": "Theo Điều 94 Hiến pháp năm 2013 và Luật Tổ chức Chính phủ năm 2025, Chính phủ là cơ quan chấp hành của Quốc hội, có nhiệm vụ tổ chức thi hành Hiến pháp, luật và nghị quyết của Quốc hội."
-  },
-  {
-    "id": 31,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "Chính phủ chịu trách nhiệm trước cơ quan nào?",
-    "options": [
-      "Viện kiểm sát nhân dân tối cao.",
-      "Quốc hội.",
-      "Chủ tịch nước.",
-      "Ủy ban Thường vụ Quốc hội."
-    ],
-    "answer": 1,
-    "explanation": "Theo Điều 94 Hiến pháp năm 2013, Chính phủ chịu trách nhiệm trước Quốc hội và báo cáo công tác trước Quốc hội, Ủy ban Thường vụ Quốc hội và Chủ tịch nước."
-  },
-  {
-    "id": 32,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "Ủy ban nhân dân do cơ quan nào bầu ra?",
-    "options": [
-      "Ủy ban nhân dân cấp trên.",
-      "Nhân dân địa phương bầu trực tiếp.",
-      "Chính phủ.",
-      "Hội đồng nhân dân cùng cấp."
-    ],
-    "answer": 3,
-    "explanation": "Theo Điều 114 Hiến pháp năm 2013 và Luật Tổ chức chính quyền địa phương, Ủy ban nhân dân ở cấp chính quyền địa phương do Hội đồng nhân dân cùng cấp bầu ra."
-  },
-  {
-    "id": 33,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "Ủy ban nhân dân ở cấp chính quyền địa phương là",
-    "options": [
-      "cơ quan đại diện cho ý chí của nhân dân địa phương.",
-      "cơ quan tư pháp ở địa phương.",
-      "cơ quan quyền lực nhà nước ở địa phương.",
-      "cơ quan chấp hành của HĐND, cơ quan hành chính nhà nước ở địa phương."
-    ],
-    "answer": 3,
-    "explanation": "Theo Điều 114 Hiến pháp năm 2013, Ủy ban nhân dân là cơ quan chấp hành của Hội đồng nhân dân và là cơ quan hành chính nhà nước ở địa phương; còn cơ quan quyền lực, đại diện ý chí nhân dân ở địa phương là HĐND."
-  },
-  {
-    "id": 34,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "(luật mới) Hiện nay, chính quyền địa phương ở Việt Nam được tổ chức theo mô hình",
-    "options": [
-      "hai cấp: tỉnh, huyện.",
-      "hai cấp: tỉnh, xã.",
-      "một cấp: tỉnh.",
-      "ba cấp: tỉnh, huyện, xã."
-    ],
-    "answer": 1,
-    "explanation": "Từ ngày 01/7/2025, theo quy định mới về tổ chức chính quyền địa phương (không tổ chức cấp huyện), chính quyền địa phương ở Việt Nam được tổ chức theo mô hình 2 cấp gồm cấp tỉnh (tỉnh, thành phố trực thuộc trung ương) và cấp xã (xã, phường, đặc khu)."
-  },
-  {
-    "id": 35,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "Cơ quan hành chính nhà nước có thẩm quyền chung gồm",
-    "options": [
-      "các sở thuộc UBND cấp tỉnh.",
-      "các bộ và cơ quan ngang bộ.",
-      "Quốc hội và HĐND các cấp.",
+      "Bộ, cơ quan ngang bộ và các sở chuyên môn.",
+      "Quốc hội và Hội đồng nhân dân các cấp.",
+      "Sở thuộc UBND tỉnh và phòng chuyên môn cấp xã.",
       "Chính phủ và Ủy ban nhân dân các cấp."
     ],
     "answer": 3,
-    "explanation": "Cơ quan hành chính nhà nước có thẩm quyền chung quản lý mọi lĩnh vực đời sống xã hội trong phạm vi toàn quốc hoặc địa phương, gồm Chính phủ và Ủy ban nhân dân các cấp; các bộ, cơ quan ngang bộ và sở là cơ quan có thẩm quyền chuyên môn."
+    "explanation": "[Nhận biết] Theo Bài 3 (mục 3.3, tr. 8–9), cơ quan hành chính có thẩm quyền chung gồm Chính phủ và UBND các cấp (quản lý mọi ngành, lĩnh vực trong phạm vi lãnh thổ của mình). Bộ, cơ quan ngang bộ, sở, phòng là cơ quan có thẩm quyền chuyên môn."
+  },
+  {
+    "id": 22,
+    "topic": "Phần 3 (Bài 3): Cơ quan hành chính nhà nước & Cán bộ, công chức, viên chức",
+    "question": "Cơ quan nào sau đây là cơ quan ngang bộ thuộc hệ thống cơ quan hành chính ở trung ương?",
+    "options": [
+      "Ủy ban Thường vụ Quốc hội và Văn phòng Chủ tịch nước.",
+      "Tòa án nhân dân tối cao và Hội đồng Thẩm phán Tòa án.",
+      "Viện kiểm sát nhân dân tối cao và Kiểm toán nhà nước.",
+      "Ngân hàng Nhà nước Việt Nam và Thanh tra Chính phủ."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo bảng phân loại tại Bài 3 (mục 3.3, tr. 8), các cơ quan ngang bộ ở trung ương gồm Ngân hàng Nhà nước Việt Nam, Thanh tra Chính phủ, Văn phòng Chính phủ... Các cơ quan ở nhóm khác thuộc nhánh lập pháp, tư pháp hoặc nguyên thủ quốc gia."
+  },
+  {
+    "id": 23,
+    "topic": "Phần 3 (Bài 3): Cơ quan hành chính nhà nước & Cán bộ, công chức, viên chức",
+    "question": "Theo cập nhật tổ chức bộ máy có hiệu lực từ ngày 01/7/2025, chính quyền địa phương ở Việt Nam gồm những cấp nào?",
+    "options": [
+      "Gồm 4 cấp là cấp vùng, cấp tỉnh, cấp huyện và cấp xã.",
+      "Gồm 2 cấp là cấp tỉnh và cấp xã, không còn cấp huyện.",
+      "Gồm 3 cấp là cấp tỉnh, cấp huyện và cấp xã.",
+      "Gồm 2 cấp là cấp vùng và cấp huyện, bỏ cấp xã."
+    ],
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo mục \"Cập nhật\" và sơ đồ ở Bài 3 (mục 3.3, tr. 8–9), từ ngày 01/7/2025 chính quyền địa phương chỉ còn 2 cấp là cấp tỉnh và cấp xã, không còn UBND cấp huyện."
+  },
+  {
+    "id": 24,
+    "topic": "Phần 3 (Bài 3): Cơ quan hành chính nhà nước & Cán bộ, công chức, viên chức",
+    "question": "Dấu hiệu nổi bật để phân biệt cán bộ với công chức theo Luật Cán bộ, công chức là gì?",
+    "options": [
+      "Cán bộ làm việc theo hợp đồng lao động còn công chức được nhân dân bầu.",
+      "Cán bộ hưởng lương từ ngân sách nhà nước còn công chức thì không.",
+      "Cán bộ phải là công dân Việt Nam còn công chức có thể là người nước ngoài.",
+      "Cán bộ được bầu cử, phê chuẩn, bổ nhiệm giữ chức vụ theo nhiệm kỳ."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Luật Cán bộ, công chức (Giáo trình Chương V), cả cán bộ và công chức đều là công dân Việt Nam, làm việc trong cơ quan nhà nước và hưởng lương từ ngân sách; điểm phân biệt nổi bật là cán bộ được bầu cử, phê chuẩn hoặc bổ nhiệm giữ chức vụ, chức danh theo nhiệm kỳ, còn công chức chủ yếu được tuyển dụng vào vị trí việc làm."
+  },
+  {
+    "id": 25,
+    "topic": "Phần 3 (Bài 3): Cơ quan hành chính nhà nước & Cán bộ, công chức, viên chức",
+    "question": "Theo Luật Cán bộ, công chức năm 2025 (hiệu lực từ 01/7/2025), công chức hiện có bao nhiêu hình thức kỷ luật?",
+    "options": [
+      "3 hình thức.",
+      "4 hình thức.",
+      "5 hình thức.",
+      "6 hình thức."
+    ],
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Luật Cán bộ, công chức năm 2025 (hiệu lực 01/7/2025), công chức còn 4 hình thức kỷ luật gồm: Khiển trách, Cảnh cáo, Cách chức (với công chức lãnh đạo, quản lý) và Buộc thôi việc — đã bãi bỏ 2 hình thức cũ là Hạ bậc lương và Giáng chức."
+  },
+  {
+    "id": 26,
+    "topic": "Phần 3 (Bài 3): Cơ quan hành chính nhà nước & Cán bộ, công chức, viên chức",
+    "question": "Nhận định nào sau đây là ĐÚNG khi phân biệt cơ quan hành chính nhà nước với các cơ quan khác trong bộ máy nhà nước?",
+    "options": [
+      "Hội đồng nhân dân các cấp là cơ quan hành chính vì bầu ra Ủy ban nhân dân.",
+      "UBND do HĐND bầu ra nhưng bản thân UBND là cơ quan hành chính nhà nước.",
+      "Cơ quan hành chính chỉ ban hành quyết định cá biệt, không ban hành văn bản quy phạm.",
+      "Chủ tịch nước và Viện kiểm sát là cơ quan hành chính có thẩm quyền chuyên môn."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Bài 3 (mục 3.2 và mục \"Dễ nhầm\" tr. 7, 9), Quốc hội, HĐND (cơ quan quyền lực), Tòa án, Viện kiểm sát và Chủ tịch nước đều không phải cơ quan hành chính. UBND do HĐND cùng cấp bầu ra, trực thuộc và báo cáo trước HĐND, nhưng bản thân UBND là cơ quan hành chính nhà nước và ban hành cả văn bản quy phạm lẫn quyết định cá biệt."
+  },
+  {
+    "id": 27,
+    "topic": "Phần 3 (Bài 3): Cơ quan hành chính nhà nước & Cán bộ, công chức, viên chức",
+    "question": "Phân loại cơ quan hành chính theo chế độ lãnh đạo được thể hiện đúng ở phương án nào sau đây?",
+    "options": [
+      "Chính phủ, UBND làm việc theo chế độ tập thể; bộ, sở, phòng theo chế độ thủ trưởng.",
+      "Tất cả cơ quan trung ương làm việc tập thể; tất cả cơ quan địa phương theo thủ trưởng.",
+      "Chính phủ và các bộ theo chế độ tập thể; UBND cấp tỉnh và cấp xã theo chế độ thủ trưởng.",
+      "Bộ, sở, phòng làm việc theo chế độ tập thể; Chính phủ, UBND theo chế độ thủ trưởng."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Bài 3 (mục 3.3, tr. 9), xét theo chế độ lãnh đạo, Chính phủ và UBND làm việc theo chế độ tập thể (kết hợp vai trò người đứng đầu), còn bộ, sở và phòng chuyên môn làm việc theo chế độ thủ trưởng một người."
+  },
+  {
+    "id": 28,
+    "topic": "Phần 3 (Bài 3): Cơ quan hành chính nhà nước & Cán bộ, công chức, viên chức",
+    "question": "Theo sơ đồ tổ chức hệ thống cơ quan hành chính, Sở Giáo dục và Đào tạo cấp tỉnh chịu sự quản lý hai chiều nào?",
+    "options": [
+      "Trực thuộc Bộ Giáo dục và Đào tạo và chịu hướng dẫn nghiệp vụ của UBND cấp tỉnh.",
+      "Trực thuộc UBND cấp tỉnh và chịu hướng dẫn nghiệp vụ của Bộ Giáo dục và Đào tạo.",
+      "Trực thuộc Chính phủ ở trung ương và phối hợp ngang cấp với Ủy ban nhân dân tỉnh.",
+      "Trực thuộc Hội đồng nhân dân tỉnh và chịu chỉ đạo trực tiếp của Văn phòng Chính phủ."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo sơ đồ Bài 3 (mục 3.3, tr. 8) và nguyên tắc song trùng trực thuộc, Sở là cơ quan chuyên môn trực thuộc UBND cấp tỉnh (quản lý tổ chức, biên chế, công tác), đồng thời chịu sự chỉ đạo, hướng dẫn về chuyên môn, nghiệp vụ của Bộ quản lý ngành (Bộ Giáo dục và Đào tạo)."
+  },
+  {
+    "id": 29,
+    "topic": "Phần 3 (Bài 3): Cơ quan hành chính nhà nước & Cán bộ, công chức, viên chức",
+    "question": "Hình thức kỷ luật nào sau đây ĐÃ BỊ BÃI BỎ đối với công chức theo Luật Cán bộ, công chức năm 2025?",
+    "options": [
+      "Hạ bậc lương và Giáng chức.",
+      "Khiển trách và Cảnh cáo.",
+      "Cách chức và Buộc thôi việc.",
+      "Cảnh cáo và Buộc thôi việc."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Luật Cán bộ, công chức năm 2025 (hiệu lực 01/7/2025), hai hình thức kỷ luật cũ đối với công chức là Hạ bậc lương và Giáng chức đã bị bãi bỏ để tinh gọn và đồng bộ hệ thống kỷ luật, chỉ còn 4 hình thức: Khiển trách, Cảnh cáo, Cách chức và Buộc thôi việc."
+  },
+  {
+    "id": 30,
+    "topic": "Phần 3 (Bài 3): Cơ quan hành chính nhà nước & Cán bộ, công chức, viên chức",
+    "question": "Điểm khác biệt chính xác giữa hình thức kỷ luật của cán bộ và của công chức là gì?",
+    "options": [
+      "Bãi nhiệm chỉ áp dụng với cán bộ do bầu cử; Buộc thôi việc áp dụng với công chức.",
+      "Khiển trách chỉ áp dụng với công chức; Cảnh cáo chỉ áp dụng đối với cán bộ giữ chức.",
+      "Buộc thôi việc chỉ áp dụng với cán bộ do bầu cử; Bãi nhiệm áp dụng với công chức.",
+      "Cả cán bộ và công chức đều có thể bị áp dụng đồng thời cả Bãi nhiệm và Buộc thôi việc."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Luật Cán bộ, công chức, hình thức kỷ luật Bãi nhiệm chỉ áp dụng đối với cán bộ giữ chức vụ do bầu cử (không áp dụng với công chức); ngược lại, Buộc thôi việc áp dụng đối với công chức chứ không áp dụng đối với cán bộ."
+  },
+  {
+    "id": 31,
+    "topic": "Phần 3 (Bài 3): Cơ quan hành chính nhà nước & Cán bộ, công chức, viên chức",
+    "question": "Danh sách nào dưới đây chỉ gồm các cơ quan hành chính nhà nước có thẩm quyền chuyên môn?",
+    "options": [
+      "Viện kiểm sát tỉnh, Bộ Tài chính, Sở Nội vụ và Ủy ban nhân dân cấp xã.",
+      "Bộ GD&ĐT, Thanh tra Chính phủ, Sở Tài chính và Phòng chuyên môn cấp xã.",
+      "UBND cấp tỉnh, Sở Xây dựng, Ngân hàng Nhà nước và Hội đồng nhân dân tỉnh.",
+      "Chính phủ, Bộ Tư pháp, Sở Y tế và Phòng chuyên môn thuộc UBND cấp xã."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng] Theo Bài 3 (mục 3.3, tr. 8–9), cơ quan hành chính thẩm quyền chuyên môn gồm bộ (Bộ GD&ĐT), cơ quan ngang bộ (Thanh tra Chính phủ), sở (Sở Tài chính) và phòng chuyên môn thuộc UBND cấp xã. Chính phủ và UBND là thẩm quyền chung; HĐND và Viện kiểm sát không phải cơ quan hành chính."
+  },
+  {
+    "id": 32,
+    "topic": "Phần 3 (Bài 3): Cơ quan hành chính nhà nước & Cán bộ, công chức, viên chức",
+    "question": "Sau khi tốt nghiệp ngành Sư phạm Toán, bạn Lan trúng tuyển và ký hợp đồng làm việc giảng dạy tại một trường THPT công lập. Bạn Lan thuộc đối tượng nào?",
+    "options": [
+      "Công chức hành chính thuộc biên chế của Sở Giáo dục.",
+      "Người lao động làm việc theo hợp đồng thử việc tư nhân.",
+      "Cán bộ quản lý nhà nước giữ chức vụ theo nhiệm kỳ.",
+      "Viên chức làm việc tại đơn vị sự nghiệp công lập."
+    ],
+    "answer": 3,
+    "explanation": "[Vận dụng] Theo Điều 2 Luật Viên chức, viên chức là công dân Việt Nam được tuyển dụng theo vị trí việc làm, làm việc tại đơn vị sự nghiệp công lập theo chế độ hợp đồng làm việc. Trường THPT công lập là đơn vị sự nghiệp công lập nên giáo viên giảng dạy tại đây là viên chức."
+  },
+  {
+    "id": 33,
+    "topic": "Phần 3 (Bài 3): Cơ quan hành chính nhà nước & Cán bộ, công chức, viên chức",
+    "question": "Anh Hùng là công chức chuyên môn tại một Sở. Khi nhận quyết định thi hành công vụ của cấp trên có căn cứ rõ ràng là trái pháp luật, anh Hùng phải xử sự như thế nào?",
+    "options": [
+      "Im lặng thi hành quyết định ngay để giữ kỷ luật và tự chịu toàn bộ trách nhiệm pháp lý.",
+      "Tự ý đình chỉ ngay và từ chối thực hiện mà không cần báo cáo người ra quyết định.",
+      "Báo cáo bằng văn bản; nếu vẫn yêu cầu thì chấp hành và không chịu trách nhiệm hậu quả.",
+      "Nộp đơn khởi kiện người ra quyết định ra Tòa án nhân dân trước khi chấp hành quyết định."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng] Theo quy định về nghĩa vụ thi hành công vụ trong Luật Cán bộ, công chức, khi phát hiện quyết định của cấp trên trái pháp luật, công chức phải kịp thời báo cáo bằng văn bản với người ra quyết định; nếu người đó vẫn quyết định thi hành thì công chức phải chấp hành (đồng thời báo cáo cấp trên trực tiếp của người ra quyết định) và không phải chịu trách nhiệm về hậu quả."
+  },
+  {
+    "id": 34,
+    "topic": "Phần 4 (Bài 4): Vi phạm hành chính & Cấu thành vi phạm hành chính",
+    "question": "Theo Điều 2 Luật Xử lý vi phạm hành chính, vi phạm hành chính là hành vi có lỗi do cá nhân, tổ chức thực hiện, vi phạm quy định về quản lý nhà nước mà",
+    "options": [
+      "vi phạm nội quy lao động cơ quan và phải chịu hình thức kỷ luật nội bộ.",
+      "là tội phạm ít nghiêm trọng và do Tòa án xét xử theo thủ tục rút gọn.",
+      "không phải tội phạm và theo quy định pháp luật phải bị xử phạt VPHC.",
+      "xâm phạm trực tiếp hợp đồng dân sự và buộc phải bồi thường thiệt hại."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Điều 2 Luật XLVPHC (Bài 4, mục 4.1, tr. 9), VPHC là hành vi có lỗi do cá nhân, tổ chức thực hiện, vi phạm quy định của pháp luật về quản lý nhà nước mà không phải là tội phạm và theo quy định của pháp luật phải bị xử phạt VPHC."
+  },
+  {
+    "id": 35,
+    "topic": "Phần 4 (Bài 4): Vi phạm hành chính & Cấu thành vi phạm hành chính",
+    "question": "Cấu thành của một vi phạm hành chính gồm bốn yếu tố nào sau đây?",
+    "options": [
+      "Hành vi, thiệt hại vật chất, động cơ và mục đích.",
+      "Quy phạm pháp luật, sự kiện pháp lý, chủ thể và chế tài.",
+      "Hành vi, quyết định xử phạt, biên bản và cơ quan thi hành.",
+      "Mặt khách quan, mặt chủ quan, chủ thể và khách thể."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Bài 4 (mục 4.3, tr. 10–11), bốn yếu tố cấu thành VPHC gồm: Mặt khách quan, Mặt chủ quan, Chủ thể và Khách thể."
   },
   {
     "id": 36,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "Cơ quan nào sau đây là cơ quan ngang bộ?",
+    "topic": "Phần 4 (Bài 4): Vi phạm hành chính & Cấu thành vi phạm hành chính",
+    "question": "Hai dấu hiệu BẮT BUỘC phải có trong mọi cấu thành vi phạm hành chính là gì?",
     "options": [
-      "Kiểm toán nhà nước.",
-      "Bộ Tài chính.",
-      "Viện kiểm sát nhân dân tối cao.",
-      "Ngân hàng Nhà nước Việt Nam."
+      "Hành vi trái pháp luật (khách quan) và lỗi của chủ thể (chủ quan).",
+      "Hậu quả thiệt hại vật chất (khách quan) và động cơ vụ lợi (chủ quan).",
+      "Công cụ, phương tiện vi phạm (khách quan) và mục đích rõ ràng (chủ quan).",
+      "Thời gian ban đêm (khách quan) và nhân thân từng tái phạm (chủ thể)."
     ],
-    "answer": 3,
-    "explanation": "Ngân hàng Nhà nước Việt Nam (cùng với Thanh tra Chính phủ, Văn phòng Chính phủ) là cơ quan ngang bộ thuộc cơ cấu tổ chức của Chính phủ. Bộ Tài chính là bộ; Kiểm toán nhà nước là cơ quan do Quốc hội thành lập; VKSND tối cao là cơ quan thực hành quyền công tố và kiểm sát hoạt động tư pháp."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Ghi nhớ Bài 4 (mục 4.3, tr. 10–11), hai dấu hiệu bắt buộc của VPHC là hành vi trái pháp luật (mặt khách quan) và lỗi (mặt chủ quan); hậu quả thường không phải dấu hiệu bắt buộc."
   },
   {
     "id": 37,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "Cơ quan nào sau đây là cơ quan chuyên môn thuộc UBND cấp tỉnh?",
+    "topic": "Phần 4 (Bài 4): Vi phạm hành chính & Cấu thành vi phạm hành chính",
+    "question": "Khách thể của vi phạm hành chính là đối tượng nào sau đây?",
     "options": [
-      "Tòa án nhân dân tỉnh.",
-      "Sở Tư pháp.",
-      "Hội đồng nhân dân tỉnh.",
-      "Bộ Tư pháp."
+      "Tang vật, công cụ và phương tiện dùng để thực hiện vi phạm.",
+      "Cá nhân hoặc tổ chức trực tiếp thực hiện hành vi trái pháp luật.",
+      "Khoản tiền phạt mà người vi phạm phải nộp vào ngân sách.",
+      "Trật tự quản lý hành chính nhà nước được pháp luật bảo vệ."
     ],
-    "answer": 1,
-    "explanation": "Các sở (như Sở Tư pháp, Sở Tài chính, Sở Giáo dục và Đào tạo...) là cơ quan chuyên môn thuộc UBND cấp tỉnh, thực hiện chức năng tham mưu, giúp UBND cấp tỉnh quản lý nhà nước về ngành, lĩnh vực ở địa phương."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Bài 4 (mục 4.3d, tr. 11), khách thể của VPHC là trật tự quản lý hành chính nhà nước được pháp luật bảo vệ (như trật tự an toàn giao thông, trật tự xây dựng, bảo vệ môi trường...)."
   },
   {
     "id": 38,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "Sở Giáo dục và Đào tạo tỉnh chịu sự chỉ đạo, quản lý về tổ chức, biên chế và công tác của …, đồng thời chịu sự chỉ đạo, hướng dẫn, kiểm tra về chuyên môn, nghiệp vụ của …",
+    "topic": "Phần 4 (Bài 4): Vi phạm hành chính & Cấu thành vi phạm hành chính",
+    "question": "Ví dụ nào sau đây minh họa vi phạm hành chính được thực hiện dưới hình thức \"không hành động\"?",
     "options": [
-      "UBND tỉnh – Bộ Giáo dục và Đào tạo.",
-      "Chính phủ – UBND tỉnh.",
-      "HĐND tỉnh – Chính phủ.",
-      "Bộ Giáo dục và Đào tạo – UBND tỉnh."
+      "Người đi xe máy cố tình điều khiển phương tiện vượt qua đèn tín hiệu đỏ.",
+      "Cơ sở kinh doanh xả trực tiếp nước thải chưa qua xử lý ra dòng sông công cộng.",
+      "Người dân tự ý bày bán hàng hóa lấn chiếm phần vỉa hè dành cho người đi bộ.",
+      "Chủ nhà cho thuê trọ không thực hiện thủ tục đăng ký tạm trú cho người thuê."
     ],
-    "answer": 0,
-    "explanation": "Theo nguyên tắc song trùng trực thuộc (kết hợp quản lý theo ngành với lãnh thổ), Sở Giáo dục và Đào tạo chịu sự quản lý về tổ chức, biên chế và công tác của UBND tỉnh, đồng thời chịu sự chỉ đạo, hướng dẫn chuyên môn, nghiệp vụ của Bộ Giáo dục và Đào tạo."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Bài 4 (mục 4.1, tr. 10), hành vi vi phạm gồm cả hành động và không hành động; ví dụ điển hình của không hành động là doanh nghiệp không nộp báo cáo đúng hạn hoặc chủ nhà không đăng ký tạm trú cho người thuê."
   },
   {
     "id": 39,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "Dấu hiệu nổi bật để phân biệt cán bộ với công chức là",
+    "topic": "Phần 4 (Bài 4): Vi phạm hành chính & Cấu thành vi phạm hành chính",
+    "question": "Tiêu chí cốt lõi để phân biệt vi phạm hành chính với tội phạm (khi cùng thuộc một loại hành vi như trộm cắp tài sản) là gì?",
     "options": [
-      "cán bộ được bầu cử, phê chuẩn, bổ nhiệm giữ chức vụ, chức danh theo nhiệm kỳ.",
-      "cán bộ hưởng lương từ ngân sách nhà nước.",
-      "cán bộ làm việc trong cơ quan nhà nước.",
-      "cán bộ là công dân Việt Nam."
+      "Chức danh của người phát hiện hành vi vi phạm tại thời điểm xảy ra vụ việc.",
+      "Loại hành vi cụ thể khác nhau hoàn toàn giữa hai lĩnh vực pháp luật.",
+      "Mức độ nguy hiểm cho xã hội của hành vi (giá trị tài sản, hậu quả, tiền sự...).",
+      "Hình thức lỗi vì tội phạm chỉ có lỗi cố ý còn vi phạm hành chính chỉ có lỗi vô ý."
     ],
-    "answer": 0,
-    "explanation": "Theo Luật Cán bộ, công chức, cả cán bộ và công chức đều là công dân Việt Nam, làm việc trong cơ quan nhà nước và hưởng lương từ ngân sách; điểm khác biệt nổi bật là cán bộ được bầu cử, phê chuẩn hoặc bổ nhiệm giữ chức vụ, chức danh theo nhiệm kỳ."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Bài 4 (mục 4.2 và mục \"Dễ nhầm\", tr. 10), VPHC và tội phạm không khác nhau ở loại hành vi mà khác ở mức độ nguy hiểm cho xã hội (ví dụ lấy trộm tài sản giá trị từ 2 triệu đồng trở lên hoặc dưới mức đó nhưng đã bị xử phạt mà còn vi phạm thì có thể là tội phạm)."
   },
   {
     "id": 40,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "Con đường chủ yếu để một người trở thành công chức là",
+    "topic": "Phần 4 (Bài 4): Vi phạm hành chính & Cấu thành vi phạm hành chính",
+    "question": "Một người điều khiển xe máy vượt đèn đỏ vào lúc đường vắng và không gây ra bất kỳ vụ tai nạn nào. Nhận định nào sau đây là đúng?",
     "options": [
-      "ký hợp đồng lao động.",
-      "tuyển dụng.",
-      "được giới thiệu theo nhiệm kỳ.",
-      "bầu cử."
+      "Vẫn cấu thành VPHC vì phần lớn VPHC không bắt buộc phải có hậu quả xảy ra.",
+      "Chỉ bị nhắc nhở bằng lời nói vì không có quan hệ nhân quả với thiệt hại.",
+      "Không cấu thành VPHC vì chưa phát sinh hậu quả thiệt hại thực tế cho xã hội.",
+      "Chỉ cấu thành VPHC nếu người lái xe gây ùn tắc giao thông kéo dài trên 30 phút."
     ],
-    "answer": 1,
-    "explanation": "Theo Luật Cán bộ, công chức, công chức là công dân Việt Nam được tuyển dụng (thông qua thi tuyển hoặc xét tuyển vào vị trí việc làm), bổ nhiệm vào ngạch, chức vụ, chức danh trong cơ quan của Đảng, Nhà nước, tổ chức chính trị – xã hội."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Bài 4 (mục 4.3a, tr. 10), trong mặt khách quan của VPHC, hành vi trái pháp luật là dấu hiệu bắt buộc còn phần lớn VPHC không cần có hậu quả; do đó vượt đèn đỏ dù không gây tai nạn vẫn bị xử phạt."
   },
   {
     "id": 41,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "Giáo viên dạy tại một trường THPT công lập là",
+    "topic": "Phần 4 (Bài 4): Vi phạm hành chính & Cấu thành vi phạm hành chính",
+    "question": "Trong mặt chủ quan của vi phạm hành chính, lỗi của tổ chức được xác định thông qua yếu tố nào?",
     "options": [
-      "người lao động làm việc theo hợp đồng lao động.",
-      "công chức.",
-      "viên chức.",
-      "cán bộ."
+      "Lỗi của người đại diện hoặc người thuộc tổ chức khi thực hiện nhiệm vụ của tổ chức.",
+      "Tổng doanh thu hằng năm và quy mô vốn điều lệ ghi trong giấy phép kinh doanh.",
+      "Số lượng nhân viên đang làm việc tại trụ sở chính của tổ chức vào ngày vi phạm.",
+      "Bản cam kết tuân thủ pháp luật mà tổ chức nộp khi đăng ký thành lập ban đầu."
     ],
-    "answer": 2,
-    "explanation": "Theo Điều 2 Luật Viên chức, viên chức là công dân Việt Nam được tuyển dụng theo vị trí việc làm, làm việc tại đơn vị sự nghiệp công lập theo chế độ hợp đồng làm việc. Trường THPT công lập là đơn vị sự nghiệp công lập nên giáo viên thuộc biên chế tại đây là viên chức."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Bài 4 (mục 4.3b, tr. 11), lỗi của tổ chức được xác định thông qua lỗi của người đại diện, người thuộc tổ chức khi làm nhiệm vụ của tổ chức."
   },
   {
     "id": 42,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "(luật mới) Theo Luật Cán bộ, công chức 2025, hình thức nào không còn là hình thức kỷ luật đối với công chức?",
+    "topic": "Phần 4 (Bài 4): Vi phạm hành chính & Cấu thành vi phạm hành chính",
+    "question": "Chị C (25 tuổi, nhận thức bình thường) thấy biển cấm đổ rác nhưng vẫn mang túi rác sinh hoạt ra đổ ngay trên vỉa hè. Phân tích đúng bốn yếu tố cấu thành VPHC trong vụ việc này là gì?",
     "options": [
-      "Cảnh cáo.",
-      "Buộc thôi việc.",
-      "Khiển trách.",
-      "Hạ bậc lương."
+      "Khách quan: túi rác sinh hoạt; Chủ quan: lỗi vô ý; Chủ thể: công nhân vệ sinh; Khách thể: phần vỉa hè có biển cấm.",
+      "Khách quan: biển cấm đổ rác; Chủ quan: động cơ tiết kiệm giờ; Chủ thể: UBND phường; Khách thể: ý thức của chị C.",
+      "Khách quan: đổ rác sai nơi quy định; Chủ quan: lỗi cố ý; Chủ thể: chị C; Khách thể: trật tự vệ sinh môi trường.",
+      "Khách quan: mùi hôi khó chịu; Chủ quan: lỗi hỗn hợp; Chủ thể: chị C và khu phố; Khách thể: hợp đồng thu gom rác thải."
     ],
-    "answer": 3,
-    "explanation": "Luật Cán bộ, công chức năm 2025 (hiệu lực từ 01/7/2025) đã bãi bỏ hai hình thức kỷ luật công chức là \"Hạ bậc lương\" và \"Giáng chức\" để đồng bộ với quy định kỷ luật Đảng và tinh gọn hệ thống kỷ luật hành chính."
+    "answer": 2,
+    "explanation": "[Vận dụng] Theo ví dụ phân tích trọn vẹn ở Bài 4 (mục 4.3, tr. 11), vụ việc của chị C gồm: Mặt khách quan là hành vi đổ rác sai nơi quy định; Mặt chủ quan là lỗi cố ý (thấy biển cấm vẫn đổ); Chủ thể là cá nhân 25 tuổi đủ năng lực TNHC; Khách thể là trật tự quản lý về vệ sinh môi trường."
   },
   {
     "id": 43,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "(luật mới) Theo Luật Cán bộ, công chức 2025, công chức có bao nhiêu hình thức kỷ luật?",
+    "topic": "Phần 4 (Bài 4): Vi phạm hành chính & Cấu thành vi phạm hành chính",
+    "question": "Khi kiểm tra một vụ trộm cắp tài sản trị giá 5 triệu đồng tại khu trọ, người có thẩm quyền phát hiện vụ việc có đủ dấu hiệu tội phạm. Cách xử lý đúng pháp luật là gì?",
     "options": [
-      "3.",
-      "6.",
-      "4.",
-      "5."
+      "Chỉ xử phạt cảnh cáo vì người vi phạm mới thực hiện hành vi lần đầu tiên trong năm.",
+      "Vừa ra quyết định phạt tiền hành chính, vừa đề nghị hai bên tự hòa giải bồi thường.",
+      "Chuyển ngay hồ sơ vụ việc cho cơ quan tiến hành tố tụng hình sự để giải quyết.",
+      "Giữ lại xử phạt hành chính ở mức tối đa để giải quyết nhanh gọn, tiết kiệm chi phí."
     ],
     "answer": 2,
-    "explanation": "Theo Luật Cán bộ, công chức năm 2025, công chức chỉ còn 4 hình thức kỷ luật gồm: Khiển trách, Cảnh cáo, Cách chức (áp dụng đối với công chức giữ chức vụ lãnh đạo, quản lý) và Buộc thôi việc (giảm từ 6 hình thức so với Luật 2008)."
+    "explanation": "[Vận dụng] Theo Bài 4 (mục 4.2, tr. 10) và Bài 6 (Đ.12, tr. 16), tài sản trộm cắp từ 2 triệu đồng trở lên có dấu hiệu tội phạm; pháp luật nghiêm cấm giữ lại vụ vi phạm có dấu hiệu tội phạm để xử lý hành chính mà bắt buộc phải chuyển cho cơ quan tiến hành tố tụng."
   },
   {
     "id": 44,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "Hình thức kỷ luật nào chỉ áp dụng đối với cán bộ, không áp dụng đối với công chức?",
+    "topic": "Phần 5 (Bài 5): Trách nhiệm hành chính & Độ tuổi, chủ thể chịu trách nhiệm",
+    "question": "Trách nhiệm hành chính được áp dụng theo trình tự, thủ tục nào sau đây?",
     "options": [
-      "Bãi nhiệm.",
-      "Buộc thôi việc.",
-      "Cảnh cáo.",
-      "Khiển trách."
+      "Theo thủ tục hòa giải dân sự có sự chứng kiến của công chứng viên.",
+      "Theo thủ tục tố tụng hình sự do Tòa án xét xử công khai.",
+      "Theo thủ tục trọng tài thương mại do hai bên tự lựa chọn.",
+      "Theo thủ tục hành chính, nằm ngoài trình tự tư pháp."
     ],
-    "answer": 0,
-    "explanation": "Theo Luật Cán bộ, công chức, hình thức kỷ luật \"Bãi nhiệm\" chỉ áp dụng đối với cán bộ giữ chức vụ do bầu cử, không áp dụng đối với công chức; ngược lại, \"Buộc thôi việc\" áp dụng đối với công chức chứ không áp dụng đối với cán bộ."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Bài 5 (mục 5.2 đặc điểm [3] và mục \"Dễ nhầm\", tr. 12), trách nhiệm hành chính được áp dụng theo thủ tục hành chính, nằm ngoài trình tự tư pháp — đây là điểm phân biệt quan trọng với trách nhiệm hình sự."
   },
   {
     "id": 45,
-    "topic": "Phần C. Cơ quan hành chính nhà nước; cán bộ, công chức",
-    "question": "Công chức thi hành quyết định của cấp trên mà phát hiện quyết định đó trái pháp luật thì",
+    "topic": "Phần 5 (Bài 5): Trách nhiệm hành chính & Độ tuổi, chủ thể chịu trách nhiệm",
+    "question": "Các biện pháp cưỡng chế hành chính trong Luật Hành chính được chia thành ba nhóm nào?",
     "options": [
-      "phải báo cáo ngay với người ra quyết định; nếu người đó vẫn quyết định việc thi hành thì phải chấp hành và không chịu trách nhiệm về hậu quả.",
-      "được tự ý không thi hành.",
-      "phải khởi kiện ra Tòa án trước khi thi hành.",
-      "phải thi hành và chịu toàn bộ trách nhiệm về hậu quả."
+      "Ngăn chặn và bảo đảm xử lý; Xử phạt; Xử lý hành chính khác.",
+      "Khiển trách nội bộ; Giáng chức lãnh đạo; Buộc thôi việc hành chính.",
+      "Hòa giải tại cơ sở; Trọng tài kinh tế; Khởi kiện tại Tòa dân sự.",
+      "Phạt tù có thời hạn; Cải tạo không giam giữ; Bồi thường thiệt hại."
     ],
     "answer": 0,
-    "explanation": "Theo quy định về nghĩa vụ thi hành công vụ trong Luật Cán bộ, công chức, khi có căn cứ cho rằng quyết định của cấp trên là trái pháp luật, công chức phải kịp thời báo cáo bằng văn bản với người ra quyết định; nếu người đó vẫn yêu cầu thi hành thì công chức phải chấp hành (và báo cáo cấp trên trực tiếp của người ra quyết định) nhưng không phải chịu trách nhiệm về hậu quả."
+    "explanation": "[Nhận biết] Theo Bài 5 (mục 5.3, tr. 12–13), ba nhóm biện pháp cưỡng chế hành chính theo thứ tự thời gian gồm: (1) Ngăn chặn và bảo đảm xử lý (tạm giữ người, tạm giữ xe, khám người/phương tiện), (2) Xử phạt (cảnh cáo, phạt tiền, tước giấy phép...), và (3) Xử lý hành chính khác (giáo dục tại xã, trường giáo dưỡng...)."
   },
   {
     "id": 46,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Vi phạm hành chính là hành vi có lỗi do cá nhân, tổ chức thực hiện, vi phạm quy định của pháp luật về quản lý nhà nước mà",
+    "topic": "Phần 5 (Bài 5): Trách nhiệm hành chính & Độ tuổi, chủ thể chịu trách nhiệm",
+    "question": "Theo Luật Xử lý vi phạm hành chính, người từ đủ 14 tuổi đến dưới 16 tuổi bị xử phạt vi phạm hành chính trong trường hợp nào?",
     "options": [
-      "vi phạm nội quy của cơ quan, đơn vị.",
-      "gây thiệt hại về tài sản cho người khác.",
-      "không phải là tội phạm và theo quy định của pháp luật phải bị xử phạt vi phạm hành chính.",
-      "là tội phạm ít nghiêm trọng."
+      "Không bị xử phạt hành chính mà chuyển sang xử lý hình sự.",
+      "Chỉ về vi phạm hành chính được thực hiện do lỗi vô ý.",
+      "Về mọi vi phạm hành chính kể cả lỗi cố ý và lỗi vô ý.",
+      "Chỉ về vi phạm hành chính được thực hiện do lỗi cố ý."
     ],
-    "answer": 2,
-    "explanation": "Theo khoản 1 Điều 2 Luật Xử lý vi phạm hành chính năm 2012, vi phạm hành chính là hành vi có lỗi do cá nhân, tổ chức thực hiện, vi phạm quy định của pháp luật về quản lý nhà nước mà không phải là tội phạm và theo quy định của pháp luật phải bị xử phạt vi phạm hành chính."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Điều 5 Luật XLVPHC (Bài 5, mục 5.4, tr. 13), người dưới 14 tuổi không bị xử phạt VPHC; người từ đủ 14 đến dưới 16 tuổi chỉ bị xử phạt VPHC do lỗi cố ý (và không áp dụng phạt tiền, hình thức áp dụng là cảnh cáo)."
   },
   {
     "id": 47,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Dấu hiệu bắt buộc trong mặt khách quan của vi phạm hành chính là",
+    "topic": "Phần 5 (Bài 5): Trách nhiệm hành chính & Độ tuổi, chủ thể chịu trách nhiệm",
+    "question": "Công dân từ đủ bao nhiêu tuổi trở lên bị xử phạt vi phạm hành chính về mọi vi phạm hành chính (cả cố ý và vô ý)?",
     "options": [
-      "động cơ, mục đích vi phạm.",
-      "hậu quả nghiêm trọng.",
-      "hành vi vi phạm các quy tắc quản lý nhà nước.",
-      "công cụ, phương tiện vi phạm."
+      "Từ đủ 14 tuổi trở lên.",
+      "Từ đủ 15 tuổi trở lên.",
+      "Từ đủ 16 tuổi trở lên.",
+      "Từ đủ 18 tuổi trở lên."
     ],
     "answer": 2,
-    "explanation": "Trong cấu thành vi phạm hành chính, hành vi trái pháp luật (xâm phạm quy tắc quản lý nhà nước) là dấu hiệu bắt buộc của mặt khách quan; còn hậu quả hay công cụ, phương tiện chỉ là dấu hiệu bắt buộc trong một số hành vi cụ thể, còn động cơ, mục đích thuộc mặt chủ quan."
+    "explanation": "[Nhận biết] Theo Điều 5 Luật XLVPHC (Bài 5, mục 5.4, tr. 13–14), người từ đủ 16 tuổi trở lên bị xử phạt về mọi VPHC do mình gây ra (bao gồm cả lỗi cố ý và lỗi vô ý)."
   },
   {
     "id": 48,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Vi phạm hành chính được thực hiện với lỗi",
+    "topic": "Phần 5 (Bài 5): Trách nhiệm hành chính & Độ tuổi, chủ thể chịu trách nhiệm",
+    "question": "Khi người từ đủ 16 tuổi đến dưới 18 tuổi vi phạm hành chính bị áp dụng hình thức phạt tiền, mức tiền phạt tối đa được quy định như thế nào?",
     "options": [
-      "cố ý hoặc vô ý.",
-      "chỉ cố ý.",
-      "không cần xét đến lỗi.",
-      "chỉ vô ý."
+      "Không áp dụng phạt tiền mà chỉ áp dụng hình thức cảnh cáo.",
+      "Không quá 1/2 mức tiền phạt áp dụng đối với người thành niên.",
+      "Không quá 1/3 mức tiền phạt áp dụng đối với người thành niên.",
+      "Bằng 100% mức tiền phạt áp dụng đối với người thành niên."
     ],
-    "answer": 0,
-    "explanation": "Lỗi là yếu tố bắt buộc trong mặt chủ quan của vi phạm hành chính và có thể tồn tại dưới cả hai hình thức là lỗi cố ý hoặc lỗi vô ý (trừ trường hợp người từ đủ 14 đến dưới 16 tuổi chỉ bị xử phạt về vi phạm hành chính do cố ý)."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo điểm a khoản 3 Điều 134 Luật XLVPHC, trường hợp người từ đủ 16 tuổi đến dưới 18 tuổi bị phạt tiền thì mức tiền phạt không quá 1/2 mức tiền phạt áp dụng đối với người thành niên (nếu không có tiền nộp phạt thì cha mẹ hoặc người giám hộ nộp thay)."
   },
   {
     "id": 49,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Chủ thể của vi phạm hành chính có thể là",
+    "topic": "Phần 5 (Bài 5): Trách nhiệm hành chính & Độ tuổi, chủ thể chịu trách nhiệm",
+    "question": "So sánh giữa trách nhiệm hành chính và trách nhiệm hình sự, nội dung nào sau đây là ĐÚNG?",
     "options": [
-      "chỉ cán bộ, công chức.",
-      "chỉ cá nhân.",
-      "cá nhân và tổ chức.",
-      "chỉ tổ chức có tư cách pháp nhân."
+      "Trách nhiệm hành chính chỉ do Tòa án tuyên; trách nhiệm hình sự do UBND quyết định.",
+      "Trách nhiệm hành chính áp dụng để phạt phòng ngừa trước khi vi phạm; trách nhiệm hình sự áp dụng sau vi phạm.",
+      "Cả trách nhiệm hành chính và trách nhiệm hình sự đều được giải quyết theo trình tự tố tụng tư pháp.",
+      "Trách nhiệm hành chính có cơ sở là VPHC, không để lại án tích; trách nhiệm hình sự có cơ sở là tội phạm."
     ],
-    "answer": 2,
-    "explanation": "Theo Điều 5 Luật Xử lý vi phạm hành chính, đối tượng bị xử phạt vi phạm hành chính bao gồm cả cá nhân (đủ tuổi và có năng lực trách nhiệm hành chính) và tổ chức (kể cả tổ chức có hoặc không có tư cách pháp nhân theo quy định pháp luật)."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo bảng so sánh Bài 5 (mục 5.2, tr. 12), trách nhiệm hành chính có cơ sở là VPHC (không có chuyện phạt phòng ngừa), chủ yếu do cơ quan hành chính/người có thẩm quyền áp dụng ngoài trình tự tư pháp (hậu quả điển hình là cảnh cáo, phạt tiền); trách nhiệm hình sự có cơ sở là tội phạm, chỉ Tòa án kết tội theo tố tụng hình sự (phạt tù, án tích)."
   },
   {
     "id": 50,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Tiêu chí cơ bản để phân biệt vi phạm hành chính với tội phạm là",
+    "topic": "Phần 5 (Bài 5): Trách nhiệm hành chính & Độ tuổi, chủ thể chịu trách nhiệm",
+    "question": "Điểm phân biệt rõ nhất giữa trách nhiệm kỷ luật và trách nhiệm hành chính là gì?",
     "options": [
-      "độ tuổi người vi phạm.",
-      "mức độ nguy hiểm cho xã hội của hành vi.",
-      "nơi xảy ra vi phạm.",
-      "hình thức lỗi."
+      "Trách nhiệm kỷ luật do Tòa án áp dụng rộng rãi cho toàn bộ công dân cư trú.",
+      "Trách nhiệm hành chính chỉ áp dụng với cán bộ, công chức trong cùng cơ quan.",
+      "Trách nhiệm kỷ luật phát sinh trong quan hệ trực thuộc nội bộ về mặt tổ chức.",
+      "Trách nhiệm kỷ luật có hình thức chủ yếu là phạt tiền sung công quỹ nhà nước."
     ],
-    "answer": 1,
-    "explanation": "Tiêu chí cơ bản nhất để phân biệt vi phạm hành chính với tội phạm là mức độ nguy hiểm cho xã hội của hành vi: vi phạm hành chính có mức độ nguy hiểm thấp hơn, chưa đến mức phải truy cứu trách nhiệm hình sự theo Bộ luật Hình sự."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Trách nhiệm kỷ luật phát sinh trong nội bộ cơ quan, tổ chức giữa người đứng đầu (cấp trên) với cán bộ, công chức, viên chức trực thuộc về tổ chức; còn trách nhiệm hành chính (Bài 5, tr. 12) phát sinh giữa cơ quan quản lý nhà nước có thẩm quyền với cá nhân, tổ chức nói chung không có quan hệ trực thuộc tổ chức."
   },
   {
     "id": 51,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Người từ đủ 14 tuổi đến dưới 16 tuổi bị xử phạt vi phạm hành chính về",
+    "topic": "Phần 5 (Bài 5): Trách nhiệm hành chính & Độ tuổi, chủ thể chịu trách nhiệm",
+    "question": "Trong trường hợp nào sau đây một cơ quan nhà nước vẫn bị xử phạt vi phạm hành chính như một tổ chức thông thường?",
     "options": [
-      "mọi vi phạm hành chính.",
-      "vi phạm hành chính do vô ý.",
-      "vi phạm hành chính do cố ý.",
-      "không bị xử phạt trong mọi trường hợp."
+      "Khi cơ quan đó vi phạm hành chính ngoài nhiệm vụ quản lý nhà nước được giao.",
+      "Khi công chức của cơ quan đó gây tai nạn giao thông cá nhân vào ngày nghỉ cuối tuần.",
+      "Cơ quan nhà nước được miễn trách nhiệm hành chính đối với mọi hành vi vi phạm.",
+      "Khi cơ quan đó vi phạm pháp luật trong lúc đang thực thi nhiệm vụ quản lý nhà nước."
     ],
-    "answer": 2,
-    "explanation": "Theo điểm a khoản 1 Điều 5 Luật Xử lý vi phạm hành chính, người từ đủ 14 tuổi đến dưới 16 tuổi chỉ bị xử phạt vi phạm hành chính về hành vi vi phạm hành chính do cố ý."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Bài 5 (mục 5.4, tr. 13), tổ chức bị xử phạt mọi VPHC do mình gây ra, kể cả cơ quan nhà nước khi vi phạm ngoài nhiệm vụ quản lý nhà nước được giao (ví dụ một sở xây trụ sở không phép). Nếu cơ quan nhà nước vi phạm khi đang làm nhiệm vụ quản lý thì xử lý theo luật khác, không phạt hành chính."
   },
   {
     "id": 52,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Người từ đủ bao nhiêu tuổi trở lên bị xử phạt về mọi vi phạm hành chính do mình gây ra?",
+    "topic": "Phần 5 (Bài 5): Trách nhiệm hành chính & Độ tuổi, chủ thể chịu trách nhiệm",
+    "question": "Quy định xử lý vi phạm hành chính đối với quân nhân, công an nhân dân và cá nhân, tổ chức nước ngoài được thực hiện như thế nào?",
     "options": [
-      "Đủ 16 tuổi.",
-      "Đủ 15 tuổi.",
-      "Đủ 14 tuổi.",
-      "Đủ 18 tuổi."
+      "Quân nhân, công an do Tòa án quân sự xử phạt; người nước ngoài trên tàu bay VN áp dụng pháp luật nước họ.",
+      "Quân nhân vi phạm được miễn phạt hành chính; người nước ngoài chỉ áp dụng hình thức trục xuất.",
+      "Quân nhân, công an xử lý như công dân (trừ tước giấy phép QP–AN); người nước ngoài theo luật VN trừ ĐƯQT.",
+      "Cả quân nhân, công an lẫn người nước ngoài đều thuộc thẩm quyền xử lý riêng của Bộ Ngoại giao Việt Nam."
     ],
-    "answer": 0,
-    "explanation": "Theo điểm a khoản 1 Điều 5 Luật Xử lý vi phạm hành chính, người từ đủ 16 tuổi trở lên bị xử phạt vi phạm hành chính về mọi vi phạm hành chính (bao gồm cả lỗi cố ý và lỗi vô ý)."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Bài 5 (mục 5.4, tr. 13), quân nhân, công an vi phạm thì xử lý như công dân khác, riêng nếu cần tước giấy phép liên quan quốc phòng, an ninh thì đề nghị đơn vị quản lý xử lý kỷ luật; cá nhân, tổ chức nước ngoài vi phạm trên lãnh thổ, vùng biển, tàu bay, tàu biển Việt Nam bị xử phạt theo luật Việt Nam trừ khi điều ước quốc tế quy định khác."
   },
   {
     "id": 53,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Người từ đủ 14 tuổi đến dưới 16 tuổi vi phạm hành chính thì bị áp dụng hình thức xử phạt",
+    "topic": "Phần 5 (Bài 5): Trách nhiệm hành chính & Độ tuổi, chủ thể chịu trách nhiệm",
+    "question": "Em Nam (15 tuổi) đá bóng ngoài sân công cộng và vô ý sút bóng làm vỡ biển báo giao thông. Trường hợp này em Nam bị xử lý hành chính như thế nào?",
     "options": [
-      "phạt tiền, cha mẹ nộp thay.",
-      "cảnh cáo.",
-      "phạt tiền bằng một nửa người thành niên.",
-      "tịch thu tang vật."
+      "Bị xử phạt cảnh cáo bằng văn bản vì đã đủ 14 tuổi trở lên.",
+      "Bị đưa ngay vào trường giáo dưỡng với thời hạn từ 6 đến 24 tháng.",
+      "Không bị xử phạt VPHC vì từ đủ 14 đến dưới 16 tuổi chỉ phạt lỗi cố ý.",
+      "Bị phạt tiền bằng 1/2 mức người thành niên và cha mẹ phải nộp thay."
     ],
-    "answer": 1,
-    "explanation": "Theo khoản 1 Điều 134 Luật Xử lý vi phạm hành chính, không áp dụng hình thức phạt tiền đối với người từ đủ 14 tuổi đến dưới 16 tuổi vi phạm hành chính; hình thức xử phạt chính áp dụng đối với họ là cảnh cáo."
+    "answer": 2,
+    "explanation": "[Vận dụng] Theo ví dụ tại Bài 5 (mục 5.4, tr. 13) và Đ.5 Luật XLVPHC, người từ đủ 14 đến dưới 16 tuổi chỉ bị xử phạt VPHC khi thực hiện hành vi do lỗi cố ý. Em Nam (15 tuổi) làm vỡ biển báo do lỗi vô ý nên không bị xử phạt VPHC."
   },
   {
     "id": 54,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Người từ đủ 16 tuổi đến dưới 18 tuổi vi phạm hành chính bị phạt tiền thì mức tiền phạt",
+    "topic": "Phần 5 (Bài 5): Trách nhiệm hành chính & Độ tuổi, chủ thể chịu trách nhiệm",
+    "question": "Em Bình (15 tuổi) cố ý ném đá làm hỏng đèn chiếu sáng công cộng (chưa đến mức tội phạm). Hình thức xử phạt chính áp dụng đối với em Bình là gì?",
     "options": [
-      "không quá 1/2 mức tiền phạt áp dụng đối với người thành niên.",
-      "không quá 1/3 mức tiền phạt áp dụng đối với người thành niên.",
-      "bằng người thành niên.",
-      "gấp đôi người thành niên."
+      "Không bị xử phạt vì em Bình chưa đủ 16 tuổi theo luật định.",
+      "Phạt cảnh cáo bằng văn bản, không áp dụng hình thức phạt tiền.",
+      "Phạt tiền bằng 1/2 mức của người thành niên, cha mẹ nộp thay.",
+      "Phạt tiền ở mức tối thiểu của khung hình phạt dành cho cá nhân."
     ],
-    "answer": 0,
-    "explanation": "Theo điểm a khoản 3 Điều 134 Luật Xử lý vi phạm hành chính, trường hợp người từ đủ 16 tuổi đến dưới 18 tuổi vi phạm hành chính bị phạt tiền thì mức tiền phạt không quá 1/2 mức tiền phạt áp dụng đối với người thành niên."
+    "answer": 1,
+    "explanation": "[Vận dụng] Theo Bài 5 (mục 5.4, tr. 13), Bài 7 (Đ.22, tr. 18) và khoản 1 Điều 134 Luật XLVPHC, em Bình từ đủ 14 đến dưới 16 tuổi thực hiện hành vi do lỗi cố ý nên bị xử phạt VPHC; tuy nhiên không áp dụng phạt tiền ở lứa tuổi này mà áp dụng hình thức cảnh cáo bằng văn bản."
   },
   {
     "id": 55,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Trách nhiệm hành chính là",
+    "topic": "Phần 5 (Bài 5): Trách nhiệm hành chính & Độ tuổi, chủ thể chịu trách nhiệm",
+    "question": "Em Quân (17 tuổi) thực hiện một hành vi VPHC có khung phạt tiền đối với cá nhân thành niên là 4.000.000 – 8.000.000 đồng, không có tình tiết tăng nặng hay giảm nhẹ. Em Quân không có tiền nộp phạt. Mức tiền phạt tối đa có thể áp dụng với em Quân và người nộp thay là phương án nào?",
     "options": [
-      "biện pháp kỷ luật trong nội bộ cơ quan.",
-      "hậu quả bất lợi mà chủ thể vi phạm hành chính phải gánh chịu trước Nhà nước.",
-      "nghĩa vụ bồi thường cho người bị thiệt hại theo thỏa thuận.",
-      "hình phạt do Tòa án tuyên."
+      "Tối đa 2.000.000 đồng; được miễn nộp phạt do chưa có thu nhập riêng.",
+      "Tối đa 3.000.000 đồng; cha mẹ hoặc người giám hộ của em Quân nộp thay.",
+      "Tối đa 4.000.000 đồng; chuyển hình thức phạt tiền sang phạt cảnh cáo.",
+      "Tối đa 6.000.000 đồng; cha mẹ hoặc người giám hộ của em Quân nộp thay."
     ],
     "answer": 1,
-    "explanation": "Trách nhiệm hành chính là một dạng trách nhiệm pháp lý, thể hiện ở việc cá nhân, tổ chức vi phạm hành chính phải gánh chịu những hậu quả pháp lý bất lợi (hình thức xử phạt, biện pháp khắc phục hậu quả) trước Nhà nước."
+    "explanation": "[Vận dụng cao] Tính toán từng bước: (1) Mức trung bình khung người thành niên theo Đ.23 (Bài 7, tr. 19) = (4.000.000 + 8.000.000) / 2 = 6.000.000 đồng (không có tình tiết tăng nặng, giảm nhẹ). (2) Em Quân 17 tuổi (từ đủ 16 đến dưới 18 tuổi) nên theo điểm a khoản 3 Đ.134 Luật XLVPHC, mức phạt tiền không quá 1/2 mức người thành niên: 6.000.000 / 2 = 3.000.000 đồng. (3) Vì em Quân không có tiền nộp phạt nên cha mẹ hoặc người giám hộ phải nộp thay."
   },
   {
     "id": 56,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Trách nhiệm hành chính chủ yếu được áp dụng bởi",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Theo Điều 3 Luật Xử lý vi phạm hành chính, đối với cùng một hành vi vi phạm hành chính, mức phạt tiền đối với tổ chức so với cá nhân được quy định như thế nào?",
     "options": [
-      "người bị thiệt hại.",
-      "Tòa án theo thủ tục tố tụng hình sự.",
-      "trọng tài.",
-      "cơ quan, người có thẩm quyền theo thủ tục hành chính."
+      "Bằng 1/2 mức phạt tiền đối với cá nhân.",
+      "Bằng 1 lần mức phạt tiền đối với cá nhân.",
+      "Bằng 2 lần mức phạt tiền đối với cá nhân.",
+      "Bằng 3 lần mức phạt tiền đối với cá nhân."
     ],
-    "answer": 3,
-    "explanation": "Trách nhiệm hành chính chủ yếu do các cơ quan hành chính nhà nước và người có thẩm quyền (UBND, Công an, Thanh tra, Hải quan, Thuế...) áp dụng ngoài trình tự xét xử tư pháp, theo thủ tục hành chính do Luật Xử lý vi phạm hành chính quy định."
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo nguyên tắc thứ 6 tại Điều 3 Luật XLVPHC (Bài 6, mục 6.2, tr. 15), đối với cùng một hành vi VPHC thì mức phạt tiền đối với tổ chức bằng 2 lần mức phạt tiền đối với cá nhân."
   },
   {
     "id": 57,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Điểm khác biệt của trách nhiệm kỷ luật so với trách nhiệm hành chính là",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Thủ tục xử phạt không lập biên bản (xử phạt tại chỗ) được áp dụng đối với hình thức cảnh cáo hoặc phạt tiền đến mức tối đa bao nhiêu?",
     "options": [
-      "hình thức chủ yếu của trách nhiệm kỷ luật là phạt tiền.",
-      "giữa người áp dụng và người bị áp dụng trách nhiệm kỷ luật thường có quan hệ trực thuộc về tổ chức.",
-      "trách nhiệm kỷ luật áp dụng với mọi công dân.",
-      "trách nhiệm kỷ luật do Tòa án áp dụng."
+      "Đến 100.000 đồng (cá nhân) và 200.000 đồng (tổ chức).",
+      "Đến 250.000 đồng (cá nhân) và 500.000 đồng (tổ chức).",
+      "Đến 500.000 đồng (cá nhân) và 1.000.000 đồng (tổ chức).",
+      "Đến 1.000.000 đồng (cá nhân) và 2.000.000 đồng (tổ chức)."
     ],
     "answer": 1,
-    "explanation": "Trách nhiệm kỷ luật phát sinh trong nội bộ cơ quan, tổ chức giữa thủ trưởng (cấp trên) với cán bộ, công chức, viên chức, người lao động trực thuộc; trong khi trách nhiệm hành chính thường phát sinh giữa cơ quan quản lý nhà nước với cá nhân, tổ chức không có quan hệ trực thuộc về tổ chức."
+    "explanation": "[Nhận biết] Theo Điều 56 Luật XLVPHC (Bài 6, mục 6.3, tr. 15), xử phạt không lập biên bản áp dụng khi phạt cảnh cáo hoặc phạt tiền đến 250.000 đồng đối với cá nhân, 500.000 đồng đối với tổ chức (trừ trường hợp phát hiện bằng phương tiện, thiết bị kỹ thuật nghiệp vụ)."
   },
   {
     "id": 58,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Trường hợp nào sau đây không bị xử phạt vi phạm hành chính?",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Đối với vụ việc vi phạm hành chính có lập biên bản và không thuộc trường hợp phức tạp, thời hạn ra quyết định xử phạt là bao lâu kể từ ngày lập biên bản?",
     "options": [
-      "Tái phạm.",
-      "Thực hiện hành vi trong trường hợp phòng vệ chính đáng.",
-      "Vi phạm hành chính có tổ chức.",
-      "Vi phạm trong tình trạng say rượu do tự mình uống."
+      "7 ngày.",
+      "10 ngày.",
+      "15 ngày.",
+      "30 ngày."
     ],
-    "answer": 1,
-    "explanation": "Theo Điều 11 Luật Xử lý vi phạm hành chính, không xử phạt vi phạm hành chính đối với hành vi thực hiện trong tình thế cấp thiết, phòng vệ chính đáng, sự kiện bất ngờ, sự kiện bất khả kháng hoặc người thực hiện không có năng lực trách nhiệm hành chính / chưa đủ tuổi bị xử phạt."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Bài 6 (mục 6.3, tr. 15) và Bài 8 (mục 8.2, tr. 21), thời hạn ra quyết định xử phạt đối với vụ việc thông thường có lập biên bản là 7 ngày kể từ ngày lập biên bản (vụ phức tạp là 30 ngày, gia hạn thêm tối đa 30 ngày)."
   },
   {
     "id": 59,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Tình tiết nào sau đây là tình tiết tăng nặng?",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Bốn biện pháp xử lý hành chính trong Luật Xử lý vi phạm hành chính KHÔNG áp dụng đối với đối tượng nào sau đây?",
     "options": [
-      "Người vi phạm là phụ nữ mang thai.",
-      "Vi phạm do bị ép buộc.",
-      "Xúi giục, lôi kéo người chưa thành niên vi phạm.",
-      "Người vi phạm tự nguyện khai báo, thành thật hối lỗi."
+      "Tổ chức và cá nhân là người nước ngoài vi phạm tại Việt Nam.",
+      "Người nghiện ma túy là công dân Việt Nam theo luật định.",
+      "Cá nhân Việt Nam từ đủ 12 đến dưới 18 tuổi vi phạm lặp lại.",
+      "Cá nhân là công dân Việt Nam từ đủ 18 tuổi trở lên."
     ],
-    "answer": 2,
-    "explanation": "Theo Điều 10 Luật Xử lý vi phạm hành chính, hành vi xúi giục, lôi kéo, sử dụng người chưa thành niên vi phạm là tình tiết tăng nặng; còn phụ nữ mang thai, bị ép buộc hay tự nguyện khai báo, thành thật hối lỗi đều là tình tiết giảm nhẹ (Điều 9)."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Bài 6 (mục 6.1, tr. 14 và Ghi nhớ Bài 6, tr. 17), bốn biện pháp xử lý hành chính (giáo dục tại xã, đưa vào trường giáo dưỡng, cơ sở giáo dục bắt buộc, cơ sở cai nghiện bắt buộc) chỉ áp dụng cho cá nhân, không áp dụng đối với tổ chức và không áp dụng với người nước ngoài."
   },
   {
     "id": 60,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Tình tiết nào sau đây là tình tiết giảm nhẹ?",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Trong bốn biện pháp xử lý hành chính, biện pháp nào do Chủ tịch UBND cấp xã quyết định áp dụng?",
     "options": [
-      "Vi phạm nhiều lần.",
-      "Vi phạm trong thời gian thiên tai.",
-      "Người vi phạm đã tự nguyện khắc phục hậu quả, bồi thường thiệt hại.",
-      "Lợi dụng chức vụ, quyền hạn để vi phạm."
+      "Đưa vào trường giáo dưỡng với thời hạn từ 6 đến 24 tháng.",
+      "Đưa vào cơ sở cai nghiện bắt buộc với thời hạn từ 12 đến 24 tháng.",
+      "Đưa vào cơ sở giáo dục bắt buộc với thời hạn từ 6 đến 24 tháng.",
+      "Giáo dục tại xã, phường với thời hạn từ 3 đến 6 tháng."
     ],
-    "answer": 2,
-    "explanation": "Theo khoản 1 Điều 9 Luật Xử lý vi phạm hành chính, người vi phạm đã tự nguyện khắc phục hậu quả, bồi thường thiệt hại là tình tiết giảm nhẹ. Các phương án A, B, D đều là tình tiết tăng nặng theo Điều 10."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo bảng tại Bài 6 (mục 6.4, tr. 16), ba biện pháp \"đưa vào\" (trường giáo dưỡng, cơ sở giáo dục bắt buộc, cơ sở cai nghiện bắt buộc) làm hạn chế tự do nên do Tòa án quyết định; chỉ biện pháp Giáo dục tại xã, phường (3–6 tháng) do Chủ tịch UBND cấp xã quyết định."
   },
   {
     "id": 61,
-    "topic": "Phần D. Vi phạm hành chính và trách nhiệm hành chính",
-    "question": "Tái phạm trong xử lý vi phạm hành chính là việc",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Ba biện pháp thay thế xử lý vi phạm hành chính dành riêng cho người chưa thành niên gồm những biện pháp nào?",
     "options": [
-      "vi phạm lại sau khi đã bị kết án.",
-      "vi phạm cùng với người khác.",
-      "thực hiện nhiều hành vi vi phạm khác nhau trong một lần.",
-      "lặp lại hành vi vi phạm đã bị xử phạt khi chưa hết thời hạn được coi là chưa bị xử lý vi phạm hành chính về hành vi đó."
+      "Nhắc nhở, quản lý tại gia đình và giáo dục dựa vào cộng đồng.",
+      "Tạm giữ hành chính, cảnh cáo bằng văn bản và đưa vào trường giáo dưỡng.",
+      "Cảnh cáo, phạt tiền giảm một nửa và tịch thu tang vật.",
+      "Giáo dục tại xã, quản lý tại trường học và phạt lao động công ích."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 5 Điều 2 Luật Xử lý vi phạm hành chính, tái phạm là việc cá nhân, tổ chức đã bị ra quyết định xử phạt vi phạm hành chính nhưng chưa hết thời hạn được coi là chưa bị xử phạt vi phạm hành chính mà lại thực hiện hành vi vi phạm hành chính đã bị xử phạt."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Bài 6 (mục 6.5, tr. 16), ba biện pháp thay thế cho người chưa thành niên gồm: Nhắc nhở (thay cho xử phạt), Quản lý tại gia đình (thay cho giáo dục tại xã, phường) và Giáo dục dựa vào cộng đồng (bổ sung năm 2020, thay cho đưa vào trường giáo dưỡng)."
   },
   {
     "id": 62,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Theo Luật Xử lý vi phạm hành chính, có bao nhiêu hình thức xử phạt vi phạm hành chính?",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Theo nguyên tắc thứ 5 tại Điều 3 Luật Xử lý vi phạm hành chính, trách nhiệm chứng minh hành vi vi phạm hành chính thuộc về ai?",
     "options": [
-      "4.",
-      "5.",
-      "3.",
-      "6."
+      "Người bị nghi vi phạm có nghĩa vụ tự chứng minh mình vô tội trước cơ quan chức năng.",
+      "Tòa án nhân dân cấp tỉnh có trách nhiệm thu thập chứng cứ trước khi lập biên bản phạt.",
+      "Người làm chứng tại hiện trường chịu trách nhiệm chứng minh thay cho cán bộ xử phạt.",
+      "Người xử phạt phải chứng minh VPHC; người bị phạt có quyền chứng minh không vi phạm."
     ],
-    "answer": 1,
-    "explanation": "Theo khoản 1 Điều 21 Luật Xử lý vi phạm hành chính, có 5 hình thức xử phạt vi phạm hành chính: Cảnh cáo; Phạt tiền; Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn; Tịch thu tang vật, phương tiện vi phạm hành chính; Trục xuất."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Bài 6 (mục 6.2, nguyên tắc 5, tr. 15), gánh nặng chứng minh thuộc về Nhà nước (người có thẩm quyền xử phạt phải chứng minh VPHC); cá nhân, tổ chức bị xử phạt có quyền tự mình hoặc thông qua người đại diện hợp pháp chứng minh mình không vi phạm."
   },
   {
     "id": 63,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Hình thức xử phạt nào chỉ được quy định và áp dụng là hình thức xử phạt chính?",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Áp dụng nguyên tắc thứ 4 tại Điều 3 Luật Xử lý vi phạm hành chính, phương án nào diễn giải ĐÚNG khi nhiều người cùng vi phạm hoặc một người thực hiện nhiều hành vi?",
     "options": [
-      "Cảnh cáo và phạt tiền.",
-      "Trục xuất.",
-      "Tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn.",
-      "Tịch thu tang vật, phương tiện vi phạm hành chính."
+      "Nhiều người cùng vi phạm thì chỉ xử phạt người lớn tuổi nhất hoặc người khởi xướng chính.",
+      "Nhiều người cùng vi phạm thì phạt từng người; một người nhiều hành vi thì phạt từng hành vi.",
+      "Một hành vi có thể bị phạt hai lần nếu có hai lực lượng chức năng khác nhau cùng phát hiện.",
+      "Nhiều người cùng vi phạm thì chia đều một mức phạt; một người nhiều hành vi chỉ phạt hành vi nặng nhất."
     ],
-    "answer": 0,
-    "explanation": "Theo khoản 2 Điều 21 Luật Xử lý vi phạm hành chính, cảnh cáo và phạt tiền chỉ được quy định và áp dụng là hình thức xử phạt chính; ba hình thức còn lại có thể là hình thức xử phạt chính hoặc hình thức xử phạt bổ sung."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Bài 6 (mục 6.2, nguyên tắc 4, tr. 15), một hành vi chỉ bị xử phạt một lần; nhiều người cùng thực hiện một hành vi thì mỗi người đều bị xử phạt về hành vi đó; một người thực hiện nhiều hành vi hoặc vi phạm nhiều lần thì bị xử phạt về từng hành vi."
   },
   {
     "id": 64,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Hình thức trục xuất",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Điểm phân biệt chính xác giữa \"nhắc nhở\" và \"cảnh cáo\" theo Luật Xử lý vi phạm hành chính là gì?",
     "options": [
-      "chỉ là hình thức xử phạt chính.",
-      "chỉ là hình thức xử phạt bổ sung.",
-      "là biện pháp khắc phục hậu quả.",
-      "có thể là hình thức xử phạt chính hoặc hình thức xử phạt bổ sung."
+      "Nhắc nhở áp dụng cho cả tổ chức và cá nhân vi phạm; cảnh cáo chỉ áp dụng cho người dưới 16 tuổi.",
+      "Nhắc nhở do Tòa án nhân dân quyết định áp dụng; cảnh cáo do mọi công dân thực hiện ngay tại chỗ.",
+      "Nhắc nhở là biện pháp thay thế cho người chưa thành niên; cảnh cáo là hình thức phạt bằng văn bản.",
+      "Nhắc nhở là hình thức phạt nhẹ nhất bằng văn bản; cảnh cáo là biện pháp thay thế bằng lời nói."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 2 Điều 21 Luật Xử lý vi phạm hành chính, trục xuất (cùng với tước quyền sử dụng giấy phép/đình chỉ hoạt động có thời hạn và tịch thu tang vật, phương tiện) có thể được quy định là hình thức xử phạt bổ sung hoặc hình thức xử phạt chính."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo mục \"Dễ nhầm\" tại Bài 6 (mục 6.5, tr. 17) và Bài 7 (Đ.22, tr. 18), nhắc nhở không phải cảnh cáo: nhắc nhở là biện pháp thay thế xử phạt dành cho người chưa thành niên (khi có tình tiết giảm nhẹ, tự nguyện khai báo, thành thật hối lỗi), còn cảnh cáo là hình thức xử phạt nhẹ nhất và bắt buộc quyết định bằng văn bản."
   },
   {
     "id": 65,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Hình thức trục xuất được áp dụng đối với",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Ghép đúng độ tuổi và thời hạn áp dụng đối với biện pháp \"Đưa vào trường giáo dưỡng\" và \"Đưa vào cơ sở giáo dục bắt buộc\" là phương án nào?",
     "options": [
-      "công dân Việt Nam vi phạm nhiều lần.",
-      "người nước ngoài vi phạm hành chính.",
-      "tổ chức nước ngoài.",
-      "người chưa thành niên."
+      "Trường giáo dưỡng: từ đủ 12 đến dưới 18 tuổi (6–24 tháng); Cơ sở giáo dục bắt buộc: từ đủ 18 tuổi trở lên (6–24 tháng).",
+      "Cả hai biện pháp đều áp dụng chung cho người từ đủ 16 tuổi trở lên với thời hạn từ 3 đến 12 tháng.",
+      "Trường giáo dưỡng: từ đủ 12 đến dưới 18 tuổi (12–24 tháng); Cơ sở giáo dục bắt buộc: từ đủ 18 tuổi trở lên (3–6 tháng).",
+      "Trường giáo dưỡng: từ đủ 14 đến dưới 16 tuổi (3–6 tháng); Cơ sở giáo dục bắt buộc: từ đủ 16 tuổi trở lên (12–24 tháng)."
     ],
-    "answer": 1,
-    "explanation": "Theo Điều 27 Luật Xử lý vi phạm hành chính, trục xuất là hình thức xử phạt buộc người nước ngoài có hành vi vi phạm hành chính tại Việt Nam phải rời khỏi lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo bảng tại Bài 6 (mục 6.4, tr. 16), Đưa vào trường giáo dưỡng áp dụng cho người từ đủ 12 đến dưới 18 tuổi (thời hạn 6–24 tháng, Tòa án quyết định); Đưa vào cơ sở giáo dục bắt buộc áp dụng cho người từ đủ 18 tuổi trở lên đã bị giáo dục tại xã mà tái phạm (thời hạn 6–24 tháng, Tòa án quyết định)."
   },
   {
     "id": 66,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Đối với mỗi vi phạm hành chính, cá nhân, tổ chức vi phạm",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Theo Điều 12 Luật Xử lý vi phạm hành chính và quy định về thẩm quyền xử phạt, hành vi nào sau đây của người có thẩm quyền là trái pháp luật?",
     "options": [
-      "chỉ bị áp dụng một hình thức xử phạt chính; có thể bị áp dụng một hoặc nhiều hình thức xử phạt bổ sung.",
-      "có thể bị áp dụng nhiều hình thức xử phạt chính.",
-      "chỉ bị áp dụng hình thức xử phạt bổ sung.",
-      "bắt buộc bị áp dụng cả hình thức chính và hình thức bổ sung."
+      "Chuyển hồ sơ vụ việc có dấu hiệu tội phạm sang cơ quan điều tra hình sự xử lý.",
+      "Lập biên bản và ra quyết định xử phạt đúng lĩnh vực, đúng hạn mức trong 7 ngày.",
+      "Công khai quyết định xử phạt và tạo điều kiện cho người vi phạm chứng minh.",
+      "Cảnh sát giao thông tự ý ra quyết định xử phạt hành vi vi phạm hành chính về thuế."
     ],
-    "answer": 0,
-    "explanation": "Theo khoản 3 Điều 21 Luật Xử lý vi phạm hành chính, đối với mỗi vi phạm hành chính, cá nhân, tổ chức vi phạm chỉ bị áp dụng một hình thức xử phạt chính; có thể bị áp dụng một hoặc nhiều hình thức xử phạt bổ sung kèm theo (không áp dụng độc lập hình thức bổ sung)."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Bài 6 (mục 6.3 và Đ.12, tr. 15–16), mỗi chủ thể có thẩm quyền chỉ được xử phạt trong lĩnh vực và hạn mức luật định (cảnh sát giao thông không phạt vi phạm về thuế); Đ.12 nghiêm cấm xử phạt sai thẩm quyền, sai hình thức, sai mức, sách nhiễu, dung túng, bao che hoặc giữ lại vụ có dấu hiệu tội phạm."
   },
   {
     "id": 67,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Nguyên tắc nào sau đây là đúng trong xử phạt vi phạm hành chính?",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Biên bản vi phạm hành chính đối với anh Đức được lập ngày 05/4/2026. Vụ việc đơn giản, không thuộc diện phức tạp hay gia hạn. Quyết định xử phạt phải được ban hành chậm nhất vào ngày nào?",
     "options": [
-      "Một hành vi vi phạm hành chính có thể bị xử phạt nhiều lần.",
-      "Nhiều người cùng thực hiện một hành vi thì chỉ xử phạt người cầm đầu.",
-      "Người vi phạm phải tự chứng minh mình không vi phạm.",
-      "Một hành vi vi phạm hành chính chỉ bị xử phạt một lần."
+      "Ngày 10/4/2026.",
+      "Ngày 12/4/2026.",
+      "Ngày 15/4/2026.",
+      "Ngày 05/5/2026."
     ],
-    "answer": 3,
-    "explanation": "Theo điểm d khoản 1 Điều 3 Luật Xử lý vi phạm hành chính, một hành vi vi phạm hành chính chỉ bị xử phạt một lần; nhiều người cùng thực hiện một hành vi thì mỗi người đều bị xử phạt, và nghĩa vụ chứng minh vi phạm thuộc về người có thẩm quyền xử phạt."
+    "answer": 1,
+    "explanation": "[Vận dụng] Theo Bài 6 (mục 6.3, tr. 15), đối với vụ việc thông thường có lập biên bản, thời hạn ra quyết định xử phạt là 7 ngày kể từ ngày lập biên bản. Tính toán: 05/4/2026 + 7 ngày = ngày 12/4/2026."
   },
   {
     "id": 68,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Trong xử phạt vi phạm hành chính, ai có nghĩa vụ chứng minh vi phạm hành chính?",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Một vụ vi phạm hành chính rất phức tạp cần xác minh nhiều tình tiết được lập biên bản ngày 01/5/2026 và được cấp có thẩm quyền gia hạn thêm mức tối đa theo luật. Tổng thời hạn tối đa để ra quyết định xử phạt kể từ ngày lập biên bản là bao nhiêu ngày?",
     "options": [
-      "Người có thẩm quyền xử phạt.",
-      "Tòa án.",
-      "Người vi phạm.",
-      "Người làm chứng."
+      "30 ngày.",
+      "45 ngày.",
+      "60 ngày.",
+      "90 ngày."
     ],
-    "answer": 0,
-    "explanation": "Theo điểm đ khoản 1 Điều 3 Luật Xử lý vi phạm hành chính, người có thẩm quyền xử phạt có trách nhiệm chứng minh vi phạm hành chính; cá nhân, tổ chức bị xử phạt có quyền tự mình hoặc thông qua người đại diện hợp pháp chứng minh mình không vi phạm."
+    "answer": 2,
+    "explanation": "[Vận dụng] Theo Bài 6 (mục 6.3, tr. 15) và Bài 8 (mục 8.2, tr. 21), vụ việc phức tạp có thời hạn ra quyết định xử phạt là 30 ngày kể từ ngày lập biên bản và được gia hạn thêm tối đa 30 ngày. Tổng thời hạn tối đa = 30 + 30 = 60 ngày."
   },
   {
     "id": 69,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Thời hiệu xử phạt vi phạm hành chính nói chung là",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Em Hải (16 tuổi) thuộc diện xem xét áp dụng biện pháp đưa vào trường giáo dưỡng nhưng có đủ điều kiện áp dụng biện pháp thay thế được bổ sung năm 2020 để giữ em sinh hoạt tại địa phương. Biện pháp thay thế tương ứng là gì?",
     "options": [
-      "2 năm.",
-      "6 tháng.",
-      "1 năm.",
-      "5 năm."
+      "Quản lý tại gia đình do cha mẹ trực tiếp cam kết.",
+      "Phạt cảnh cáo bằng văn bản của Chủ tịch UBND cấp xã.",
+      "Nhắc nhở tại chỗ trước sự chứng kiến của cha mẹ.",
+      "Giáo dục dựa vào cộng đồng thay cho trường giáo dưỡng."
     ],
-    "answer": 2,
-    "explanation": "Theo điểm a khoản 1 Điều 6 Luật Xử lý vi phạm hành chính, thời hiệu xử phạt vi phạm hành chính nói chung là 01 năm (riêng một số lĩnh vực đặc thù như kế toán, thuế, xây dựng, đất đai, môi trường, sở hữu trí tuệ... là 02 năm)."
+    "answer": 3,
+    "explanation": "[Vận dụng] Theo bảng tại Bài 6 (mục 6.5, tr. 16), trong ba biện pháp thay thế dành cho người chưa thành niên: Nhắc nhở thay cho xử phạt; Quản lý tại gia đình thay cho giáo dục tại xã, phường; và Giáo dục dựa vào cộng đồng (bổ sung năm 2020) thay cho đưa vào trường giáo dưỡng."
   },
   {
     "id": 70,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Với vi phạm hành chính đang được thực hiện, thời hiệu xử phạt được tính từ",
+    "topic": "Phần 6 (Bài 6): Nguyên tắc, thủ tục xử phạt, biện pháp xử lý hành chính & biện pháp thay thế",
+    "question": "Một doanh nghiệp vận tải (tổ chức) thực hiện hành vi vi phạm có mức phạt tiền 400.000 đồng và hành vi này được phát hiện thông qua hệ thống camera giám sát giao thông. Nhận định nào sau đây là ĐÚNG về thủ tục xử phạt?",
     "options": [
-      "thời điểm người có thẩm quyền thi hành công vụ phát hiện hành vi vi phạm.",
-      "thời điểm hành vi gây ra hậu quả.",
-      "thời điểm bắt đầu thực hiện hành vi.",
-      "thời điểm ra quyết định xử phạt."
+      "Vẫn phải lập biên bản do phát hiện qua thiết bị kỹ thuật; thời hạn ra quyết định thông thường là 7 ngày.",
+      "Không được xử phạt tổ chức bằng dữ liệu camera mà phải bắt quả tang trực tiếp mới đủ căn cứ chứng minh.",
+      "Phải lập biên bản VPHC và chuyển hồ sơ sang Tòa án nhân dân cấp tỉnh ra quyết định phạt trong 10 ngày.",
+      "Được xử phạt tại chỗ không lập biên bản vì 400.000 đồng không vượt ngưỡng 500.000 đồng của tổ chức."
     ],
     "answer": 0,
-    "explanation": "Theo điểm b khoản 1 Điều 6 Luật Xử lý vi phạm hành chính, đối với vi phạm hành chính đang được thực hiện thì thời hiệu được tính từ thời điểm người có thẩm quyền thi hành công vụ phát hiện hành vi vi phạm (còn vi phạm đã kết thúc tính từ thời điểm chấm dứt hành vi)."
+    "explanation": "[Vận dụng cao] Theo Bài 6 (mục 6.3, tr. 15) và Điều 56 Luật XLVPHC, tuy mức phạt 400.000 đồng ≤ 500.000 đồng (ngưỡng không lập biên bản đối với tổ chức), nhưng trường hợp vi phạm được phát hiện bằng phương tiện, thiết bị kỹ thuật nghiệp vụ (camera...) thì BẮT BUỘC phải lập biên bản; vụ việc thông thường có thời hạn ra quyết định xử phạt là 7 ngày kể từ ngày lập biên bản."
   },
   {
     "id": 71,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Khi không có tình tiết tăng nặng, giảm nhẹ, mức tiền phạt cụ thể đối với một hành vi là",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Trong cấu trúc \"ba tầng\" của một quyết định xử phạt vi phạm hành chính, quy định về số lượng hình thức xử phạt chính cho mỗi hành vi là gì?",
     "options": [
-      "mức do người vi phạm tự đề xuất.",
-      "mức trung bình của khung tiền phạt.",
-      "mức tối thiểu của khung tiền phạt.",
-      "mức tối đa của khung tiền phạt."
+      "Có thể áp dụng đồng thời từ hai đến ba hình thức xử phạt chính.",
+      "Bắt buộc áp dụng đúng một hình thức xử phạt chính cho mỗi hành vi.",
+      "Không bắt buộc có hình thức chính nếu đã áp dụng hình thức bổ sung.",
+      "Chỉ áp dụng hình thức xử phạt chính khi có hậu quả thiệt hại lớn."
     ],
     "answer": 1,
-    "explanation": "Theo khoản 4 Điều 23 Luật Xử lý vi phạm hành chính, mức tiền phạt cụ thể đối với một hành vi vi phạm hành chính là mức trung bình của khung tiền phạt được quy định đối với hành vi đó nếu không có tình tiết tăng nặng hoặc giảm nhẹ."
+    "explanation": "[Nhận biết] Theo Bài 7 (mục 7.1, tr. 17), mỗi hành vi VPHC bắt buộc áp dụng đúng một hình thức xử phạt chính; hình thức xử phạt bổ sung chỉ có thể đi kèm hình thức chính (một hoặc nhiều); biện pháp khắc phục hậu quả có thể có một hoặc nhiều (hoặc áp dụng độc lập trong các trường hợp luật định)."
   },
   {
     "id": 72,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Cùng một hành vi vi phạm hành chính, mức phạt tiền đối với tổ chức bằng",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Theo Điều 21 Luật Xử lý vi phạm hành chính, hai hình thức xử phạt nào CHỈ được quy định là hình thức xử phạt chính (không thể là bổ sung)?",
     "options": [
-      "3 lần mức phạt đối với cá nhân.",
-      "1,5 lần mức phạt đối với cá nhân.",
-      "2 lần mức phạt đối với cá nhân.",
-      "mức phạt đối với cá nhân."
+      "Tước quyền sử dụng giấy phép và Trục xuất.",
+      "Phạt tiền và Tịch thu tang vật, phương tiện.",
+      "Cảnh cáo và Phạt tiền.",
+      "Cảnh cáo và Đình chỉ hoạt động có thời hạn."
     ],
     "answer": 2,
-    "explanation": "Theo điểm e khoản 1 Điều 3 Luật Xử lý vi phạm hành chính, đối với cùng một hành vi vi phạm hành chính thì mức phạt tiền đối với tổ chức bằng 02 lần mức phạt tiền đối với cá nhân."
+    "explanation": "[Nhận biết] Theo bảng Điều 21 ở Bài 7 (mục 7.2, tr. 18), Cảnh cáo và Phạt tiền chỉ là hình thức xử phạt chính; ba hình thức còn lại (Tước quyền sử dụng giấy phép/đình chỉ hoạt động có thời hạn; Tịch thu tang vật, phương tiện VPHC; Trục xuất) vừa có thể là hình thức chính vừa có thể là hình thức bổ sung."
   },
   {
     "id": 73,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Người có thẩm quyền được xử phạt vi phạm hành chính không lập biên bản trong trường hợp",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Thời hạn áp dụng hình thức xử phạt tước quyền sử dụng giấy phép, chứng chỉ hành nghề hoặc đình chỉ hoạt động có thời hạn nằm trong khoảng nào?",
     "options": [
-      "mọi trường hợp phạt tiền.",
-      "phạt tiền đến 1.000.000 đồng đối với cá nhân.",
-      "mọi trường hợp có tịch thu tang vật.",
-      "phạt cảnh cáo hoặc phạt tiền đến 250.000 đồng đối với cá nhân, 500.000 đồng đối với tổ chức."
+      "Từ 1 tháng đến 12 tháng.",
+      "Từ 1 tháng đến 24 tháng.",
+      "Từ 3 tháng đến 36 tháng.",
+      "Từ 6 tháng đến 48 tháng."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 1 Điều 56 Luật Xử lý vi phạm hành chính năm 2012, xử phạt không lập biên bản áp dụng đối với trường hợp phạt cảnh cáo hoặc phạt tiền đến 250.000 đồng đối với cá nhân, 500.000 đồng đối với tổ chức (lưu ý: Luật sửa đổi năm 2025 đã nâng mức này lên đến 500.000 đồng đối với cá nhân, 1.000.000 đồng đối với tổ chức)."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Điều 21 Luật XLVPHC (Bài 7, mục 7.2, tr. 18), thời hạn tước quyền sử dụng giấy phép, chứng chỉ hành nghề có thời hạn hoặc đình chỉ hoạt động có thời hạn là từ 1 đến 24 tháng."
   },
   {
     "id": 74,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Trong trường hợp thông thường (có lập biên bản, vụ việc không phức tạp), thời hạn ra quyết định xử phạt là",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Hình thức xử phạt nào theo Điều 21 và Điều 27 Luật Xử lý vi phạm hành chính CHỈ áp dụng đối với người nước ngoài vi phạm tại Việt Nam?",
     "options": [
-      "30 ngày kể từ ngày lập biên bản.",
-      "3 ngày kể từ ngày lập biên bản.",
-      "7 ngày kể từ ngày lập biên bản.",
-      "10 ngày kể từ ngày lập biên bản."
+      "Trục xuất khỏi lãnh thổ Việt Nam.",
+      "Tịch thu tang vật, phương tiện vi phạm.",
+      "Buộc nộp lại số lợi bất hợp pháp đã thu.",
+      "Đình chỉ hoạt động kinh doanh có thời hạn."
     ],
-    "answer": 2,
-    "explanation": "Theo khoản 1 Điều 66 Luật Xử lý vi phạm hành chính, đối với vụ việc thông thường (không thuộc trường hợp giải trình hoặc vụ việc phức tạp cần gia hạn), thời hạn ra quyết định xử phạt là 07 ngày (theo luật sửa đổi năm 2020 là 07 ngày làm việc) kể từ ngày lập biên bản vi phạm hành chính."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Điều 21 và Điều 27 Luật XLVPHC (Bài 7, mục 7.2, tr. 18), Trục xuất là hình thức xử phạt (có thể là chính hoặc bổ sung) chỉ áp dụng đối với người nước ngoài vi phạm hành chính tại Việt Nam, không áp dụng với công dân Việt Nam."
   },
   {
     "id": 75,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Cá nhân, tổ chức bị xử phạt phải chấp hành quyết định xử phạt trong thời hạn",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Theo Điều 24 Luật Xử lý vi phạm hành chính, khung phạt tiền chung đối với cá nhân và tổ chức lần lượt là bao nhiêu?",
     "options": [
-      "30 ngày kể từ ngày nhận quyết định.",
-      "10 ngày kể từ ngày nhận quyết định.",
-      "7 ngày kể từ ngày nhận quyết định.",
-      "5 ngày kể từ ngày nhận quyết định."
+      "Cá nhân: 50.000 đồng – 500 triệu đồng; Tổ chức: 100.000 đồng – 1 tỷ đồng.",
+      "Cá nhân: 50.000 đồng – 1 tỷ đồng; Tổ chức: 100.000 đồng – 2 tỷ đồng.",
+      "Cá nhân: 250.000 đồng – 1 tỷ đồng; Tổ chức: 500.000 đồng – 2 tỷ đồng.",
+      "Cá nhân: 100.000 đồng – 500 triệu đồng; Tổ chức: 200.000 đồng – 1 tỷ đồng."
     ],
     "answer": 1,
-    "explanation": "Theo khoản 1 Điều 73 Luật Xử lý vi phạm hành chính, cá nhân, tổ chức bị xử phạt vi phạm hành chính phải chấp hành quyết định xử phạt trong thời hạn 10 ngày kể từ ngày nhận quyết định xử phạt (trừ trường hợp quyết định ghi thời hạn thi hành nhiều hơn 10 ngày)."
+    "explanation": "[Nhận biết] Theo Điều 24 Luật XLVPHC (Bài 7, mục 7.3, tr. 18), khung phạt tiền chung đối với cá nhân là từ 50.000 đồng đến 1 tỷ đồng, đối với tổ chức là từ 100.000 đồng đến 2 tỷ đồng."
   },
   {
     "id": 76,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Cá nhân bị xử phạt cảnh cáo, nếu trong thời hạn bao lâu kể từ ngày chấp hành xong quyết định mà không tái phạm thì được coi là chưa bị xử lý vi phạm hành chính?",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Theo Điều 23 Luật Xử lý vi phạm hành chính, khi một hành vi không có tình tiết tăng nặng và không có tình tiết giảm nhẹ, mức phạt tiền cụ thể được xác định như thế nào?",
     "options": [
-      "2 năm.",
-      "1 năm.",
-      "3 tháng.",
-      "6 tháng."
+      "Bằng mức tối thiểu của khung tiền phạt đã quy định cho hành vi đó.",
+      "Bằng mức tối đa của khung tiền phạt để bảo đảm tính răn đe cao nhất.",
+      "Bằng 2/3 mức tối đa của khung tiền phạt do người lập biên bản quyết.",
+      "Bằng mức trung bình của khung: (mức tối thiểu + mức tối đa) / 2."
     ],
     "answer": 3,
-    "explanation": "Theo khoản 1 Điều 7 Luật Xử lý vi phạm hành chính, cá nhân bị xử phạt cảnh cáo nếu trong thời hạn 06 tháng kể từ ngày chấp hành xong quyết định xử phạt mà không tái phạm thì được coi là chưa bị xử phạt vi phạm hành chính (các hình thức khác là 01 năm)."
+    "explanation": "[Nhận biết] Theo Điều 23 Luật XLVPHC (Bài 7, mục 7.3, tr. 19), mức phạt tiền cụ thể của một hành vi không có tình tiết tăng nặng, giảm nhẹ là mức trung bình của khung tiền phạt: (mức tối thiểu + mức tối đa) / 2."
   },
   {
     "id": 77,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Biện pháp nào sau đây không phải là biện pháp xử lý hành chính?",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Tại khu vực nội thành của thành phố trực thuộc trung ương, mức phạt tiền đối với một số lĩnh vực như giao thông đường bộ, môi trường, an ninh trật tự có thể được quy định như thế nào?",
     "options": [
-      "Giáo dục tại xã, phường, đặc khu.",
-      "Phạt tiền.",
-      "Đưa vào cơ sở giáo dục bắt buộc.",
-      "Đưa vào trường giáo dưỡng."
+      "Cao hơn mức chung cả nước nhưng không quá 2 lần mức phạt chung.",
+      "Cao hơn mức chung cả nước từ 3 lần đến tối đa 5 lần mức phạt chung.",
+      "Giảm đi một nửa so với mức chung để phù hợp mật độ dân cư đô thị.",
+      "Giữ nguyên bằng đúng mức chung, không được phép quy định cao hơn."
     ],
-    "answer": 1,
-    "explanation": "Phạt tiền là hình thức xử phạt vi phạm hành chính, không phải biện pháp xử lý hành chính. Theo Luật Xử lý vi phạm hành chính, có 4 biện pháp xử lý hành chính: giáo dục tại xã, phường, đặc khu (trước đây là xã, phường, thị trấn); đưa vào trường giáo dưỡng; đưa vào cơ sở giáo dục bắt buộc; và đưa vào cơ sở cai nghiện bắt buộc."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Bài 7 (mục 7.3, tr. 18), ở khu vực nội thành thành phố trực thuộc trung ương, mức phạt tiền đối với một số lĩnh vực (giao thông đường bộ, môi trường, an ninh trật tự...) có thể được quy định cao hơn nhưng không quá 2 lần mức phạt chung."
   },
   {
     "id": 78,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Biện pháp đưa vào trường giáo dưỡng áp dụng đối với",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Biện pháp nào sau đây là hình thức xử phạt vi phạm hành chính chứ KHÔNG phải là biện pháp khắc phục hậu quả theo Điều 28?",
     "options": [
-      "người chưa thành niên thuộc các trường hợp luật quy định.",
-      "người nước ngoài.",
-      "người từ đủ 18 tuổi trở lên.",
-      "tổ chức vi phạm."
+      "Buộc tháo dỡ công trình xây dựng không phép hoặc sai giấy phép.",
+      "Buộc nộp lại số lợi bất hợp pháp có được do thực hiện vi phạm.",
+      "Buộc tiêu hủy hàng hóa gây hại cho sức khỏe con người và môi trường.",
+      "Tịch thu tang vật, phương tiện vi phạm hành chính sung ngân sách."
     ],
-    "answer": 0,
-    "explanation": "Theo Điều 91 và Điều 92 Luật Xử lý vi phạm hành chính, đưa vào trường giáo dưỡng là biện pháp xử lý hành chính chỉ áp dụng đối với người chưa thành niên (từ đủ 12 tuổi đến dưới 18 tuổi) thực hiện hành vi vi phạm thuộc các trường hợp luật quy định."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo mục \"Dễ nhầm\" ở Bài 7 (mục 7.4, tr. 20), Tịch thu tang vật, phương tiện VPHC là hình thức xử phạt (Đ.21); còn các biện pháp bắt đầu bằng chữ \"buộc\" (buộc nộp lại số lợi bất hợp pháp, buộc tháo dỡ, buộc tiêu hủy...) là biện pháp khắc phục hậu quả theo Điều 28."
   },
   {
     "id": 79,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Cơ quan có thẩm quyền quyết định áp dụng biện pháp đưa vào trường giáo dưỡng, đưa vào cơ sở giáo dục bắt buộc là",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Trong trường hợp nào sau đây biện pháp khắc phục hậu quả vẫn có thể được áp dụng ĐỘC LẬP mà không kèm theo quyết định xử phạt?",
     "options": [
-      "Chủ tịch UBND cấp xã.",
-      "Viện kiểm sát nhân dân.",
-      "Tòa án nhân dân.",
-      "Công an cấp tỉnh."
+      "Khi người vi phạm có một tình tiết giảm nhẹ và đã tự nguyện nộp xong toàn bộ tiền phạt.",
+      "Khi mức phạt tiền dưới 250.000 đồng đối với cá nhân và được xử phạt ngay tại chỗ.",
+      "Khi đã hết thời hiệu xử phạt, không xác định được người vi phạm hoặc người vi phạm đã chết.",
+      "Khi cơ quan xử phạt muốn thay thế hoàn toàn hình thức phạt tiền cho tổ chức vi phạm."
     ],
     "answer": 2,
-    "explanation": "Theo Điều 105 Luật Xử lý vi phạm hành chính, Tòa án nhân dân có thẩm quyền xem xét, quyết định áp dụng các biện pháp đưa vào trường giáo dưỡng, đưa vào cơ sở giáo dục bắt buộc và đưa vào cơ sở cai nghiện bắt buộc (Chủ tịch UBND cấp xã chỉ có thẩm quyền áp dụng biện pháp giáo dục tại xã, phường, đặc khu)."
+    "explanation": "[Thông hiểu] Theo Bài 7 (mục 7.4, tr. 19–20), biện pháp khắc phục hậu quả nhằm \"sửa lại\" hậu quả vi phạm nên có thể áp dụng độc lập không kèm xử phạt khi đã hết thời hiệu xử phạt, không xác định được người vi phạm, người vi phạm đã chết, hoặc thuộc trường hợp không xử phạt."
   },
   {
     "id": 80,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "\"Buộc tháo dỡ công trình xây dựng không có giấy phép\" là",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Nhận định nào sau đây về hình thức phạt cảnh cáo và điều chỉnh mức phạt tiền theo tình tiết là CHÍNH XÁC?",
     "options": [
-      "biện pháp xử lý hành chính.",
-      "biện pháp khắc phục hậu quả.",
-      "hình thức xử phạt chính.",
-      "hình thức xử phạt bổ sung."
+      "Cảnh cáo có thể thực hiện bằng lời nói; khi có tình tiết giảm nhẹ được phạt thấp hơn mức tối thiểu khung.",
+      "Cảnh cáo chỉ áp dụng cho tổ chức vi phạm lần đầu; mức phạt tiền do người lập biên bản tự ấn định mức cụ thể.",
+      "Cảnh cáo có thể áp dụng làm hình thức bổ sung; khi có nhiều tình tiết tăng nặng được phạt gấp đôi tối đa.",
+      "Cảnh cáo phải quyết định bằng văn bản; giảm nhẹ không dưới tối thiểu và tăng nặng không vượt mức tối đa."
     ],
-    "answer": 1,
-    "explanation": "Theo điểm b khoản 1 Điều 28 Luật Xử lý vi phạm hành chính, buộc tháo dỡ công trình, phần công trình xây dựng không có giấy phép hoặc xây dựng không đúng với giấy phép là một trong các biện pháp khắc phục hậu quả."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Bài 7 (mục 7.2 Đ.22 & mục 7.3 Đ.23, tr. 18–19), cảnh cáo phải được quyết định bằng văn bản (không chỉ nói miệng); khi tính mức tiền phạt cụ thể, có tình tiết giảm nhẹ có thể giảm nhưng không thấp hơn mức tối thiểu của khung, có tình tiết tăng nặng có thể tăng nhưng không vượt quá mức tối đa của khung."
   },
   {
     "id": 81,
-    "topic": "Phần E. Xử phạt vi phạm hành chính và các biện pháp xử lý hành chính",
-    "question": "Thời hạn tạm giữ người theo thủ tục hành chính, trong trường hợp thông thường, không được quá",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Nghị định quy định khung phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng đối với cá nhân thực hiện hành vi X. Anh Minh (25 tuổi) thực hiện hành vi X, không có tình tiết tăng nặng hay giảm nhẹ. Mức phạt tiền cụ thể đối với anh Minh là bao nhiêu?",
     "options": [
-      "48 giờ.",
-      "6 giờ.",
-      "12 giờ.",
-      "24 giờ."
+      "3.000.000 đồng.",
+      "4.000.000 đồng.",
+      "5.000.000 đồng.",
+      "8.000.000 đồng."
     ],
-    "answer": 2,
-    "explanation": "Theo khoản 3 Điều 122 Luật Xử lý vi phạm hành chính, thời hạn tạm giữ người theo thủ tục hành chính trong trường hợp thông thường không được quá 12 giờ; trong trường hợp cần thiết có thể kéo dài nhưng không quá 24 giờ (và tối đa 48 giờ ở vùng rừng núi xa xôi, biên giới, hải đảo)."
+    "answer": 1,
+    "explanation": "[Vận dụng] Theo Điều 23 Luật XLVPHC (Bài 7, mục 7.3, tr. 19), do không có tình tiết tăng nặng hay giảm nhẹ nên mức phạt tiền cụ thể bằng mức trung bình của khung: (3.000.000 + 5.000.000) / 2 = 4.000.000 đồng."
   },
   {
     "id": 82,
-    "topic": "Phần F. Câu hỏi tình huống",
-    "question": "Em B (15 tuổi) cố ý ném đá làm vỡ kính cửa sổ nhà hàng xóm; hành vi chưa đến mức phải truy cứu trách nhiệm hình sự. Hình thức xử phạt có thể áp dụng với B là",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Nghị định quy định khung phạt tiền đối với cá nhân là 2.000.000 – 4.000.000 đồng. Công ty TNHH Z (tổ chức) thực hiện hành vi đó, không có tình tiết tăng nặng hay giảm nhẹ. Mức phạt tiền cụ thể áp dụng đối với Công ty TNHH Z là bao nhiêu?",
     "options": [
-      "không xử phạt vì B chưa đủ 16 tuổi.",
-      "phạt tiền.",
-      "trục xuất.",
-      "cảnh cáo."
+      "3.000.000 đồng.",
+      "4.000.000 đồng.",
+      "6.000.000 đồng.",
+      "8.000.000 đồng."
     ],
-    "answer": 3,
-    "explanation": "Em B từ đủ 14 đến dưới 16 tuổi và thực hiện hành vi do lỗi cố ý nên vẫn bị xử phạt vi phạm hành chính (Điều 5 Luật Xử lý vi phạm hành chính). Tuy nhiên, theo khoản 1 Điều 134, không áp dụng phạt tiền với độ tuổi này mà chỉ áp dụng hình thức cảnh cáo."
+    "answer": 2,
+    "explanation": "[Vận dụng] Tính toán từng bước theo Đ.3 (Bài 6) và Đ.23 (Bài 7, bảng ví dụ tr. 19): (1) Mức trung bình cá nhân = (2.000.000 + 4.000.000) / 2 = 3.000.000 đồng. (2) Tổ chức chịu mức phạt gấp 2 lần cá nhân nên khung tổ chức là 4.000.000 – 8.000.000 đồng; mức trung bình tổ chức = 3.000.000 × 2 = 6.000.000 đồng."
   },
   {
     "id": 83,
-    "topic": "Phần F. Câu hỏi tình huống",
-    "question": "M (17 tuổi) bị phạt tiền vì vi phạm hành chính nhưng không có tiền nộp phạt. Khi đó",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Khung phạt tiền đối với cá nhân là 6.000.000 – 10.000.000 đồng. Doanh nghiệp X (tổ chức) vi phạm hành vi này và có tình tiết giảm nhẹ (tự nguyện khai báo, thành thật hối lỗi), không có tình tiết tăng nặng. Khoảng mức phạt tiền hợp pháp đối với Doanh nghiệp X là bao nhiêu?",
     "options": [
-      "cha mẹ hoặc người giám hộ của M phải nộp thay.",
-      "M được miễn nộp phạt.",
-      "hình thức phạt tiền được chuyển thành cảnh cáo.",
-      "M bị tạm giữ cho đến khi nộp đủ."
+      "Từ 6.000.000 đồng đến dưới 8.000.000 đồng.",
+      "Từ 8.000.000 đồng đến dưới 12.000.000 đồng.",
+      "Từ 12.000.000 đồng đến dưới 16.000.000 đồng.",
+      "Trên 16.000.000 đồng đến 20.000.000 đồng."
     ],
-    "answer": 0,
-    "explanation": "Theo điểm a khoản 3 Điều 134 Luật Xử lý vi phạm hành chính, trường hợp người từ đủ 16 tuổi đến dưới 18 tuổi bị phạt tiền mà không có tiền nộp phạt hoặc không có khả năng thực hiện biện pháp khắc phục hậu quả thì cha mẹ hoặc người giám hộ phải thực hiện thay."
+    "answer": 2,
+    "explanation": "[Vận dụng] Tính toán từng bước: (1) Khung cá nhân là 6.000.000 – 10.000.000 đồng → Khung tổ chức (gấp 2 lần theo Đ.3) là 12.000.000 – 20.000.000 đồng. (2) Mức trung bình của tổ chức = (12.000.000 + 20.000.000) / 2 = 16.000.000 đồng. (3) Có tình tiết giảm nhẹ (Đ.9) nên mức phạt giảm xuống dưới mức trung bình nhưng không thấp hơn mức tối thiểu (Đ.23, Bài 7 tr. 19): từ 12.000.000 đồng đến dưới 16.000.000 đồng."
   },
   {
     "id": 84,
-    "topic": "Phần F. Câu hỏi tình huống",
-    "question": "Anh C đỗ xe sai quy định và bị người có thẩm quyền phạt 200.000 đồng ngay tại chỗ. Việc xử phạt này",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Em Khánh (17 tuổi) thực hiện một hành vi VPHC có khung phạt tiền đối với cá nhân thành niên là 1.000.000 – 2.000.000 đồng, không có tình tiết tăng nặng hay giảm nhẹ. Mức tiền phạt tối đa có thể áp dụng đối với em Khánh là bao nhiêu?",
     "options": [
-      "có thể áp dụng thủ tục xử phạt không lập biên bản.",
-      "phải do Tòa án quyết định.",
-      "bắt buộc phải lập biên bản.",
-      "chỉ hợp pháp nếu anh C đồng ý."
+      "500.000 đồng.",
+      "750.000 đồng.",
+      "1.000.000 đồng.",
+      "1.500.000 đồng."
     ],
-    "answer": 0,
-    "explanation": "Theo Điều 56 Luật Xử lý vi phạm hành chính, hành vi bị phạt tiền 200.000 đồng đối với cá nhân (và không phát hiện bằng phương tiện, thiết bị kỹ thuật nghiệp vụ) nằm trong hạn mức cho phép áp dụng thủ tục xử phạt tại chỗ không lập biên bản."
+    "answer": 1,
+    "explanation": "[Vận dụng] Tính toán từng bước: (1) Mức phạt trung bình áp dụng cho cá nhân thành niên (Đ.23) = (1.000.000 + 2.000.000) / 2 = 1.500.000 đồng. (2) Vì em Khánh 17 tuổi (từ đủ 16 đến dưới 18 tuổi), theo điểm a khoản 3 Điều 134 Luật XLVPHC, mức tiền phạt không quá 1/2 mức của người thành niên: 1.500.000 / 2 = 750.000 đồng."
   },
   {
     "id": 85,
-    "topic": "Phần F. Câu hỏi tình huống",
-    "question": "Biên bản vi phạm hành chính đối với ông D được lập ngày 03/3. Vụ việc đơn giản, không thuộc trường hợp được gia hạn. Quyết định xử phạt phải được ban hành chậm nhất vào ngày",
+    "topic": "Phần 7 (Bài 7): Hình thức xử phạt, cách tính tiền phạt & Biện pháp khắc phục hậu quả",
+    "question": "Anh Tuấn (22 tuổi) cùng lúc thực hiện hai hành vi VPHC: Hành vi 1 có khung phạt cá nhân 400.000 – 600.000 đồng (không có tình tiết); Hành vi 2 có khung phạt cá nhân 2.000.000 – 4.000.000 đồng (có tình tiết tăng nặng, không có giảm nhẹ). Tổng mức phạt tiền hợp pháp đối với anh Tuấn nằm trong khoảng nào?",
     "options": [
-      "06/3.",
-      "13/3.",
-      "10/3.",
-      "02/4."
+      "Từ 2.500.000 đồng đến 3.500.000 đồng.",
+      "Bằng đúng 3.500.000 đồng cho hai hành vi.",
+      "Trên 3.500.000 đồng đến 4.500.000 đồng.",
+      "Trên 4.500.000 đồng đến 6.000.000 đồng."
     ],
     "answer": 2,
-    "explanation": "Theo quy định về thời hạn ra quyết định xử phạt trong vụ việc thông thường (7 ngày kể từ ngày lập biên bản theo cách tính thông thường trong bộ đề), biên bản lập ngày 03/3 thì hạn chót ban hành quyết định xử phạt là ngày 10/3."
+    "explanation": "[Vận dụng cao] Tính toán từng bước: (1) Theo nguyên tắc Đ.3 (Bài 6, tr. 15), một người thực hiện nhiều hành vi thì phạt từng hành vi và cộng tổng mức phạt. (2) Hành vi 1 (không tình tiết): (400.000 + 600.000) / 2 = 500.000 đồng. (3) Hành vi 2 (trung bình = (2.000.000 + 4.000.000) / 2 = 3.000.000 đồng; có tình tiết tăng nặng → trên 3.000.000 đồng đến tối đa 4.000.000 đồng). (4) Tổng mức phạt = 500.000 + (trên 3.000.000 đến 4.000.000) = trên 3.500.000 đồng đến 4.500.000 đồng."
   },
   {
     "id": 86,
-    "topic": "Phần F. Câu hỏi tình huống",
-    "question": "Bà E nhận được quyết định phạt tiền ngày 10/5. Quyết định không ghi thời hạn thi hành dài hơn thời hạn luật định. Bà E phải chấp hành chậm nhất vào ngày",
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Thời hiệu xử phạt vi phạm hành chính mức chung và mức áp dụng cho các lĩnh vực đặc thù (xây dựng, đất đai, môi trường, kế toán, hàng giả...) lần lượt là bao lâu?",
     "options": [
-      "17/5.",
-      "20/5.",
-      "15/5.",
-      "09/6."
+      "1 năm (chung) và 2 năm (lĩnh vực đặc thù).",
+      "6 tháng (chung) và 1 năm (lĩnh vực đặc thù).",
+      "2 năm (chung) và 5 năm (lĩnh vực đặc thù).",
+      "1 năm (chung) và 3 năm (lĩnh vực đặc thù)."
     ],
-    "answer": 1,
-    "explanation": "Theo khoản 1 Điều 73 Luật Xử lý vi phạm hành chính, thời hạn chấp hành quyết định xử phạt là 10 ngày kể từ ngày nhận được quyết định; nhận ngày 10/5 nên bà E phải chấp hành chậm nhất vào ngày 20/5."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Bài 8 (mục 8.1, tr. 20), thời hiệu xử phạt VPHC có mức chung là 1 năm; riêng các lĩnh vực đặc thù do luật liệt kê (kế toán, hóa đơn, phí và lệ phí, chứng khoán, sở hữu trí tuệ, xây dựng, đất đai, môi trường, khoáng sản, báo chí, xuất bản, hàng cấm, hàng giả... — mở rộng năm 2025) là 2 năm; thuế theo luật quản lý thuế."
   },
   {
     "id": 87,
-    "topic": "Phần F. Câu hỏi tình huống",
-    "question": "Nghị định quy định phạt tiền từ 2.000.000 đồng đến 4.000.000 đồng đối với cá nhân có hành vi X. Công ty Y (tổ chức) thực hiện hành vi X, không có tình tiết tăng nặng hay giảm nhẹ. Mức phạt cụ thể đối với công ty Y là",
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Nếu quyết định xử phạt không ghi thời hạn dài hơn, người bị xử phạt phải chấp hành quyết định trong thời hạn bao lâu kể từ ngày nhận được quyết định?",
     "options": [
-      "4.000.000 đồng.",
-      "3.000.000 đồng.",
-      "8.000.000 đồng.",
-      "6.000.000 đồng."
+      "7 ngày.",
+      "10 ngày.",
+      "15 ngày.",
+      "30 ngày."
     ],
-    "answer": 3,
-    "explanation": "Khung phạt đối với cá nhân là 2–4 triệu đồng nên mức trung bình là 3.000.000 đồng. Do mức phạt đối với tổ chức gấp 2 lần mức phạt cá nhân (Điều 3 Luật Xử lý vi phạm hành chính) và không có tình tiết tăng nặng, giảm nhẹ, mức phạt cụ thể đối với công ty Y là 6.000.000 đồng."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Điều 73 Luật XLVPHC và bảng dòng thời gian ở Bài 8 (mục 8.2, tr. 21), thời hạn người bị phạt phải tự nguyện chấp hành quyết định xử phạt là 10 ngày kể từ ngày nhận quyết định (nếu không tự nguyện sẽ bị cưỡng chế thi hành)."
   },
   {
     "id": 88,
-    "topic": "Phần F. Câu hỏi tình huống",
-    "question": "Thấy lửa từ nhà bên cạnh sắp cháy lan sang khu dân cư, anh G phá hàng rào của một hộ khác để đưa vòi nước vào dập lửa. Thiệt hại gây ra nhỏ hơn thiệt hại cần ngăn ngừa. Anh G không bị xử phạt vì thuộc trường hợp",
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Thời hạn để cá nhân, tổ chức được coi là chưa bị xử lý vi phạm hành chính (nếu không tái phạm) tính từ ngày chấp hành xong lần lượt đối với cảnh cáo, hình thức xử phạt khác và biện pháp xử lý hành chính là bao lâu?",
     "options": [
-      "sự kiện bất khả kháng.",
-      "phòng vệ chính đáng.",
-      "sự kiện bất ngờ.",
-      "tình thế cấp thiết."
+      "Cảnh cáo: 3 tháng; Hình thức khác: 6 tháng; Biện pháp XLHC: 1 năm.",
+      "Cảnh cáo: 6 tháng; Hình thức khác: 1 năm; Biện pháp XLHC: 2 năm.",
+      "Cảnh cáo: 6 tháng; Hình thức khác: 2 năm; Biện pháp XLHC: 3 năm.",
+      "Cảnh cáo: 1 năm; Hình thức khác: 2 năm; Biện pháp XLHC: 5 năm."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 1 Điều 11 Luật Xử lý vi phạm hành chính, vì muốn tránh một nguy cơ thực tế đe dọa lợi ích cộng đồng mà không còn cách nào khác phải gây ra một thiệt hại nhỏ hơn thiệt hại cần ngăn ngừa là tình thế cấp thiết, nên anh G không bị xử phạt."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Điều 7 Luật XLVPHC và Bài 8 (mục 8.2, tr. 21), kể từ ngày chấp hành xong nếu không tái phạm, thời hạn coi như chưa bị xử phạt là: 6 tháng (với cảnh cáo), 1 năm (với hình thức xử phạt khác) và 2 năm (với biện pháp xử lý hành chính)."
   },
   {
     "id": 89,
-    "topic": "Phần F. Câu hỏi tình huống",
-    "question": "Ông H thực hiện hành vi vi phạm trật tự công cộng trong lúc mắc bệnh tâm thần làm mất khả năng nhận thức và điều khiển hành vi. Ông H",
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Trong Luật Xử lý vi phạm hành chính, khung giờ \"ban đêm\" (ví dụ hạn chế khám chỗ ở cất giấu tang vật trừ trường hợp khẩn cấp) được tính từ mấy giờ đến mấy giờ?",
     "options": [
-      "bị phạt tiền, người giám hộ nộp thay.",
-      "bị phạt tiền ở mức tối thiểu của khung.",
-      "không bị xử phạt vì không có năng lực trách nhiệm hành chính.",
-      "bị phạt cảnh cáo."
+      "Từ 20 giờ đến 5 giờ sáng hôm sau.",
+      "Từ 21 giờ đến 6 giờ sáng hôm sau.",
+      "Từ 22 giờ đến 6 giờ sáng hôm sau.",
+      "Từ 23 giờ đến 5 giờ sáng hôm sau."
     ],
     "answer": 2,
-    "explanation": "Theo khoản 5 Điều 11 Luật Xử lý vi phạm hành chính, người thực hiện hành vi vi phạm hành chính trong khi đang mắc bệnh tâm thần hoặc bệnh khác làm mất khả năng nhận thức hoặc điều khiển hành vi là không có năng lực trách nhiệm hành chính nên không bị xử phạt."
+    "explanation": "[Nhận biết] Theo Bài 8 (mục 8.2, tr. 21), ban đêm trong Luật XLVPHC được tính từ 22 giờ đến 6 giờ sáng — ví dụ không được khám nơi cất giấu tang vật là chỗ ở vào ban đêm, trừ trường hợp khẩn cấp và phải ghi rõ lý do."
   },
   {
     "id": 90,
-    "topic": "Phần F. Câu hỏi tình huống",
-    "question": "Anh K đi xe máy không đội mũ bảo hiểm và vượt đèn đỏ trong cùng một lần bị dừng xe. Anh K sẽ",
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Nhóm nào sau đây liệt kê đúng các trường hợp KHÔNG xử phạt vi phạm hành chính theo Điều 11 Luật Xử lý vi phạm hành chính?",
     "options": [
-      "bị xử phạt một lần với mức phạt gấp đôi.",
-      "chỉ bị xử phạt về hành vi nặng hơn.",
-      "bị xử phạt về từng hành vi vi phạm.",
-      "chỉ bị cảnh cáo vì là vi phạm lần đầu."
+      "Vượt quá giới hạn phòng vệ chính đáng, vi phạm lần đầu, phụ nữ mang thai, người già yếu, hoàn cảnh khó khăn, thành thật hối lỗi.",
+      "Vi phạm trong lúc say rượu tự uống, tự nguyện bồi thường thiệt hại, trình độ lạc hậu, chưa có tiền nộp phạt, đã xin lỗi công khai.",
+      "Vi phạm không gây hậu quả vật chất, hành vi diễn ra vào ban đêm, bị bạn bè rủ rê, công chức đang làm nhiệm vụ, người nước ngoài.",
+      "Tình thế cấp thiết, phòng vệ chính đáng, sự kiện bất ngờ, sự kiện bất khả kháng, không có năng lực TNHC, chưa đủ tuổi."
     ],
-    "answer": 2,
-    "explanation": "Theo điểm d khoản 1 Điều 3 Luật Xử lý vi phạm hành chính, một người thực hiện nhiều hành vi vi phạm hành chính thì bị xử phạt về từng hành vi vi phạm (mức phạt tiền được cộng lại khi ra quyết định xử phạt chung)."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Điều 11 Luật XLVPHC (Bài 8, mục 8.3, tr. 22), có đúng 6 trường hợp không xử phạt VPHC: tình thế cấp thiết; phòng vệ chính đáng; sự kiện bất ngờ; sự kiện bất khả kháng; không có năng lực TNHC; chưa đủ tuổi bị xử phạt."
   },
   {
     "id": 91,
-    "topic": "Phần F. Câu hỏi tình huống",
-    "question": "Ba thanh niên cùng đánh bạc trái phép (chưa đến mức tội phạm). Việc xử phạt được thực hiện như thế nào?",
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Cách tính thời điểm bắt đầu chạy thời hiệu xử phạt vi phạm hành chính được quy định đúng ở phương án nào?",
     "options": [
-      "Xử phạt chung một lần, ba người chia nhau tiền phạt.",
-      "Mỗi người đều bị xử phạt về hành vi vi phạm đó.",
-      "Chỉ xử phạt người lớn tuổi nhất.",
-      "Chỉ xử phạt người rủ rê."
+      "Vi phạm đã kết thúc tính từ lúc phát hiện; vi phạm đang thực hiện tính từ ngày bắt đầu làm.",
+      "Nếu người vi phạm cố tình trốn tránh thì vẫn giữ nguyên mốc thời hiệu ban đầu không tính lại.",
+      "Cả vi phạm đã kết thúc và vi phạm đang thực hiện đều tính từ ngày lập biên bản xử phạt.",
+      "Vi phạm đã kết thúc tính từ lúc chấm dứt hành vi; vi phạm đang thực hiện tính từ lúc phát hiện."
     ],
-    "answer": 1,
-    "explanation": "Theo điểm d khoản 1 Điều 3 Luật Xử lý vi phạm hành chính, nhiều người cùng thực hiện một hành vi vi phạm hành chính thì mỗi người vi phạm đều bị xử phạt về hành vi vi phạm hành chính đó."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Bài 8 (mục 8.1, tr. 20–21), vi phạm đã kết thúc tính thời hiệu từ lúc chấm dứt hành vi; vi phạm đang thực hiện (kéo dài) tính từ lúc phát hiện. Ngoài ra, nếu người vi phạm cố tình trốn tránh, cản trở việc xử phạt thì thời hiệu tính lại từ lúc chấm dứt hành vi trốn tránh."
   },
   {
     "id": 92,
-    "topic": "Phần F. Câu hỏi tình huống",
-    "question": "Ông L bị phạt cảnh cáo và chấp hành xong quyết định ngày 01/01/2026. Ngày 01/9/2026, ông L thực hiện lại đúng hành vi đó. Nhận định nào đúng?",
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Nhận định nào sau đây là ĐÚNG về thời hiệu thi hành quyết định xử phạt (1 năm) và vụ việc do cơ quan tố tụng chuyển sang?",
     "options": [
-      "Ông L không bị xử phạt vì đã bị xử phạt về hành vi này.",
-      "Ông L bị truy cứu trách nhiệm hình sự.",
-      "Ông L tái phạm, bị áp dụng tình tiết tăng nặng.",
-      "Ông L không bị coi là tái phạm vì đã quá thời hạn được coi là chưa bị xử lý."
+      "Quá 1 năm thì không thi hành nữa, trừ tịch thu và khắc phục hậu quả; thời gian tố tụng tính vào thời hiệu phạt.",
+      "Thời hiệu thi hành quyết định chỉ áp dụng cho tổ chức; cá nhân phải chấp hành vô thời hạn cho đến khi nộp xong tiền.",
+      "Thời hiệu thi hành quyết định là 2 năm kể từ ngày lập biên bản; thời gian cơ quan tố tụng giải quyết không tính vào.",
+      "Quá 1 năm từ ngày ra quyết định thì hủy bỏ toàn bộ quyết định, gồm cả tịch thu tang vật và khắc phục hậu quả."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 1 Điều 7 Luật Xử lý vi phạm hành chính, thời hạn được coi là chưa bị xử phạt đối với hình thức cảnh cáo là 06 tháng kể từ ngày chấp hành xong (hết hạn vào 01/7/2026). Ngày 01/9/2026 đã quá 06 tháng nên ông L không bị coi là tái phạm."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Bài 8 (mục 8.1 & 8.2, tr. 21), thời hiệu thi hành quyết định xử phạt là 1 năm từ ngày ra quyết định — quá hạn không thi hành nữa nhưng TRỪ phần tịch thu và biện pháp khắc phục hậu quả. Với vụ việc cơ quan tố tụng chuyển sang (do không đủ yếu tố tội phạm), thời gian cơ quan tố tụng giải quyết được tính vào thời hiệu."
   },
   {
     "id": 93,
-    "topic": "Phần F. Câu hỏi tình huống",
-    "question": "Ông N, người nước ngoài, vi phạm hành chính tại Việt Nam. Hình thức xử phạt nào có thể áp dụng với ông N nhưng không áp dụng với công dân Việt Nam?",
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Khi một người thực hiện hành vi \"vượt quá giới hạn phòng vệ chính đáng\" hoặc \"vượt quá yêu cầu của tình thế cấp thiết\" (chưa đến mức tội phạm), pháp luật xử lý như thế nào?",
     "options": [
-      "Cảnh cáo.",
-      "Tịch thu tang vật, phương tiện vi phạm hành chính.",
-      "Trục xuất.",
-      "Phạt tiền."
+      "Không bị xử phạt hành chính vì thuộc 6 trường hợp tại Điều 11.",
+      "Vẫn bị xử phạt hành chính nhưng được xem xét là tình tiết giảm nhẹ.",
+      "Bị coi là tình tiết tăng nặng vì gây thiệt hại vượt mức cho phép.",
+      "Tự động chuyển sang truy cứu trách nhiệm hình sự trong vụ việc đó."
     ],
-    "answer": 2,
-    "explanation": "Theo Điều 27 Luật Xử lý vi phạm hành chính, trục xuất là hình thức xử phạt chỉ áp dụng đối với người nước ngoài vi phạm hành chính tại Việt Nam, không áp dụng đối với công dân Việt Nam."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo mục \"Dễ nhầm\" ở Bài 8 (mục 8.3 & bảng 8.4, tr. 22–23), vượt quá giới hạn phòng vệ chính đáng hoặc vượt quá yêu cầu của tình thế cấp thiết không thuộc diện miễn phạt tại Đ.11 mà vẫn bị xử phạt, chỉ được tính là tình tiết giảm nhẹ theo Điều 9."
   },
   {
     "id": 94,
-    "topic": "Phần F. Câu hỏi tình huống",
-    "question": "Ông P là Chủ tịch UBND xã, được HĐND xã bầu. Ông P vi phạm nghiêm trọng và bị xem xét kỷ luật. Hình thức nào có thể áp dụng với ông P nhưng không áp dụng với công chức?",
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Cặp tình tiết nào sau đây đều là tình tiết TĂNG NẶNG trách nhiệm hành chính theo Điều 10 Luật Xử lý vi phạm hành chính?",
     "options": [
-      "Bãi nhiệm.",
-      "Buộc thôi việc.",
-      "Khiển trách.",
-      "Cảnh cáo."
+      "Tự nguyện khắc phục hậu quả; hoàn cảnh đặc biệt khó khăn do nguyên nhân khách quan.",
+      "Xúi giục người chưa thành niên vi phạm; lợi dụng thiên tai, dịch bệnh để vi phạm.",
+      "Phụ nữ mang thai vi phạm; bị kích động tinh thần do hành vi trái luật của người khác.",
+      "Thành thật hối lỗi, khai báo; vượt quá yêu cầu của tình thế cấp thiết khi hành động."
     ],
-    "answer": 0,
-    "explanation": "Chủ tịch UBND xã do HĐND xã bầu ra theo nhiệm kỳ là cán bộ. Theo Luật Cán bộ, công chức, hình thức kỷ luật \"Bãi nhiệm\" chỉ áp dụng đối với cán bộ giữ chức vụ do bầu cử, không áp dụng đối với công chức."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo bảng Điều 9 và Điều 10 tại Bài 8 (mục 8.4, tr. 22–23), xúi giục/lôi kéo người chưa thành niên và lợi dụng thiên tai, dịch bệnh (cùng với có tổ chức, nhiều lần, tái phạm, lợi dụng chức vụ, tiếp tục vi phạm/trốn tránh, quy mô lớn, vi phạm đối với trẻ em/người già/phụ nữ mang thai...) là các tình tiết tăng nặng."
+  },
+  {
+    "id": 95,
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Vì sao pháp luật quy định tình tiết đã được dùng để xác định khung phạt tiền thì không được tính thêm làm tình tiết tăng nặng khi ấn định mức phạt cụ thể?",
+    "options": [
+      "Vì mức phạt cụ thể được tính độc lập mà không phụ thuộc vào khung phạt của nghị định.",
+      "Vì tình tiết tăng nặng chỉ áp dụng đối với tổ chức chứ không áp dụng với cá nhân.",
+      "Vì tránh việc \"phạt hai lần\" cho cùng một tình tiết bất lợi trong một hành vi vi phạm.",
+      "Vì tình tiết tăng nặng chỉ có ý nghĩa khi chuyển vụ việc sang cơ quan điều tra hình sự."
+    ],
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo lưu ý tại Bài 8 (mục 8.4, tr. 23), tình tiết đã dùng để xác định khung phạt thì không tính thêm làm tình tiết tăng nặng nhằm bảo đảm công bằng, không \"phạt hai lần\" cho cùng một điểm."
+  },
+  {
+    "id": 96,
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Anh Hoàng nhận được quyết định phạt tiền vào ngày 12/6/2026 (quyết định không ghi thời hạn thi hành dài hơn luật định). Hạn chót anh Hoàng phải tự nguyện chấp hành nộp phạt là ngày nào?",
+    "options": [
+      "Ngày 19/6/2026.",
+      "Ngày 22/6/2026.",
+      "Ngày 27/6/2026.",
+      "Ngày 12/7/2026."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng] Theo Điều 73 Luật XLVPHC (Bài 8, mục 8.2, tr. 21), người bị phạt phải chấp hành trong 10 ngày kể từ ngày nhận quyết định. Tính toán: 12/6/2026 + 10 ngày = ngày 22/6/2026 (nếu quá hạn không tự nguyện sẽ bị cưỡng chế thi hành)."
+  },
+  {
+    "id": 97,
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Chị Phương bị phạt cảnh cáo và chấp hành xong ngày 10/02/2026. Đến ngày 25/09/2026, chị Phương thực hiện lại đúng hành vi đó. Nhận định nào sau đây là ĐÚNG?",
+    "options": [
+      "Chị Phương bị coi là tái phạm vì chưa hết thời hạn 1 năm kể từ ngày chấp hành xong.",
+      "Chị Phương không bị xử phạt nữa vì cùng một hành vi đã từng bị xử phạt cảnh cáo trước đó.",
+      "Chị Phương không bị coi là tái phạm vì đã quá thời hạn 6 tháng coi như chưa bị xử phạt.",
+      "Chị Phương bị áp dụng biện pháp giáo dục tại xã vì vi phạm hai lần trong cùng một năm."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng] Theo Điều 7 Luật XLVPHC (Bài 8, mục 8.2, tr. 21), thời hạn được coi là chưa bị xử phạt đối với hình thức cảnh cáo là 6 tháng từ ngày chấp hành xong (10/02/2026 + 6 tháng = 10/08/2026). Ngày 25/09/2026 đã quá mốc 10/08/2026 nên chị Phương được coi là chưa bị xử phạt và không bị coi là tái phạm (vẫn bị xử phạt về hành vi mới này nhưng không tính tình tiết tăng nặng tái phạm)."
+  },
+  {
+    "id": 98,
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Khi xảy ra cháy lớn tại kho hàng liền kề có nguy cơ lan sang cả khu dân cư, anh Long phá khóa cửa nhà hàng xóm đang vắng chủ để kéo vòi nước dập lửa; thiệt hại cánh cửa nhỏ hơn rất nhiều thiệt hại ngăn ngừa được. Anh Long không bị xử phạt vì thuộc trường hợp nào?",
+    "options": [
+      "Phòng vệ chính đáng trước hành vi đang tấn công trái pháp luật.",
+      "Sự kiện bất khả kháng do yếu tố thiên tai khách quan trực tiếp gây ra.",
+      "Sự kiện bất ngờ do người thực hiện không thể thấy trước hậu quả.",
+      "Tình thế cấp thiết nhằm tránh thiệt hại lớn hơn cho cộng đồng."
+    ],
+    "answer": 3,
+    "explanation": "[Vận dụng] Theo bảng Điều 11 tại Bài 8 (mục 8.3, tr. 22), hành vi phá cửa nhà hàng xóm để dập lửa, chấp nhận gây thiệt hại nhỏ hơn để tránh thiệt hại lớn hơn là tình thế cấp thiết — thuộc một trong 6 trường hợp không xử phạt VPHC."
+  },
+  {
+    "id": 99,
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Ông Lâm xây dựng một công trình không phép và hoàn thành xong vào tháng 03/2024. Đến tháng 05/2026, cơ quan chức năng mới phát hiện (ông Lâm không có hành vi trốn tránh, cản trở). Cách xử lý đúng pháp luật đối với vụ việc này là gì?",
+    "options": [
+      "Vẫn ra quyết định phạt tiền vì thời hiệu lĩnh vực xây dựng tính từ tháng 05/2026 (lúc phát hiện).",
+      "Không ra quyết định xử phạt và cũng không được phép buộc tháo dỡ do đã quá thời hiệu 2 năm.",
+      "Vẫn ra quyết định phạt tiền ở mức tối thiểu kèm cảnh cáo vì công trình không phép vẫn đang tồn tại.",
+      "Không ra quyết định xử phạt do hết thời hiệu 2 năm, nhưng vẫn có thể buộc tháo dỡ công trình."
+    ],
+    "answer": 3,
+    "explanation": "[Vận dụng cao] Phân tích từng bước: (1) Lĩnh vực xây dựng có thời hiệu xử phạt là 2 năm (Bài 8, mục 8.1, tr. 20). (2) Công trình đã xây xong vào tháng 03/2024 là hành vi đã kết thúc → thời hiệu tính từ lúc chấm dứt (03/2024) và hết hạn vào 03/2026. (3) Phát hiện tháng 05/2026 (sau 26 tháng > 24 tháng) nên đã hết thời hiệu xử phạt → không ra quyết định xử phạt. (4) Tuy nhiên theo Bài 7 (mục 7.4 Đ.28, tr. 19–20), vẫn có thể áp dụng độc lập biện pháp khắc phục hậu quả là buộc tháo dỡ công trình xây dựng không phép."
+  },
+  {
+    "id": 100,
+    "topic": "Phần 8 (Bài 8 & Tổng kết): Thời hiệu, thời hạn, trường hợp không xử phạt, tình tiết & Tình huống tổng hợp",
+    "question": "Công ty CP M (tổ chức) từng bị phạt tiền về hành vi xả nước thải gây ô nhiễm và chấp hành xong ngày 01/02/2026. Từ tháng 04/2026 đến tháng 10/2026, công ty lại tiếp tục xả nước thải chưa xử lý ra sông và bị thanh tra phát hiện vào tháng 10/2026 khi đang xả thải. Biết khung phạt cá nhân là 10.000.000 – 20.000.000 đồng, không có tình tiết giảm nhẹ. Nhận định nào sau đây là ĐÚNG hoàn toàn?",
+    "options": [
+      "Thời hiệu 2 năm tính từ tháng 10/2026; không tái phạm vì quá 6 tháng; phạt từ 20 đến 30 triệu đồng và buộc khắc phục.",
+      "Thời hiệu 2 năm tính từ tháng 10/2026; tái phạm (tăng nặng); phạt trên 30 đến 40 triệu đồng và buộc khắc phục ô nhiễm.",
+      "Thời hiệu 1 năm tính từ tháng 04/2026; không tái phạm; phạt đúng 30.000.000 đồng và không buộc khắc phục ô nhiễm.",
+      "Thời hiệu 2 năm tính từ tháng 04/2026; tái phạm (tăng nặng); phạt trên 15 đến 20 triệu đồng và miễn khắc phục hậu quả."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng cao] Phân tích tổng hợp theo Tổng kết (tr. 24–25) và Bài 6, 7, 8: (1) Thời hiệu: lĩnh vực môi trường là 2 năm; hành vi đang diễn ra khi bị phát hiện nên tính từ lúc phát hiện là tháng 10/2026. (2) Tái phạm: lần trước bị phạt tiền (hình thức khác cảnh cáo) nên thời hạn coi như chưa bị xử phạt là 1 năm (từ 01/02/2026 đến 01/02/2027); vi phạm lại cùng hành vi trong năm 2026 là tái phạm (tình tiết tăng nặng theo Đ.10). (3) Tính tiền phạt: khung cá nhân 10–20 triệu → khung tổ chức (gấp 2 lần theo Đ.3) là 20–40 triệu; mức trung bình = (20 + 40) / 2 = 30.000.000 đồng; có tình tiết tăng nặng (tái phạm) và không có giảm nhẹ → phạt trên 30.000.000 đồng đến 40.000.000 đồng (Đ.23), kèm biện pháp khắc phục hậu quả là buộc khắc phục tình trạng ô nhiễm môi trường (Đ.28)."
   }
 ]

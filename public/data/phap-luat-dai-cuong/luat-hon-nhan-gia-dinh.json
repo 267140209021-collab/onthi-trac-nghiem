@@ -1,1042 +1,1107 @@
 [
   {
     "id": 1,
-    "topic": "Phần A. Khái niệm, đối tượng và nguyên tắc",
-    "question": "Đối tượng điều chỉnh của Luật Hôn nhân và gia đình là",
+    "topic": "Chủ đề 1: Khái niệm, đối tượng, phương pháp điều chỉnh và nguyên tắc cơ bản",
+    "question": "Theo khoản 1 Điều 3 Luật Hôn nhân và gia đình 2014, hôn nhân được định nghĩa là",
     "options": [
-      "mọi quan hệ tài sản trong xã hội.",
-      "quan hệ giữa cơ quan hộ tịch với công dân.",
-      "quan hệ giữa người lao động và người sử dụng lao động.",
-      "quan hệ nhân thân và quan hệ tài sản giữa vợ và chồng, giữa cha mẹ và con, giữa các thành viên khác trong gia đình."
+      "quan hệ giữa vợ và chồng sau khi đã kết hôn.",
+      "quan hệ chung sống lâu dài giữa nam và nữ.",
+      "sự gắn bó thân thích giữa hai bên thông gia.",
+      "việc nam và nữ tổ chức lễ cưới theo phong tục."
     ],
-    "answer": 3,
-    "explanation": "Theo Điều 1 Luật Hôn nhân và gia đình 2014, đối tượng điều chỉnh của luật là các quan hệ nhân thân và quan hệ tài sản phát sinh từ hôn nhân, huyết thống hoặc nuôi dưỡng giữa vợ và chồng, cha mẹ và con, cùng các thành viên khác trong gia đình."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Mục 1.1 (Đ.3 Luật HN&GĐ 2014), hôn nhân là quan hệ giữa vợ và chồng sau khi đã kết hôn. Tổ chức lễ cưới hay chung sống không đăng ký chưa tạo lập quan hệ hôn nhân hợp pháp."
   },
   {
     "id": 2,
-    "topic": "Phần A. Khái niệm, đối tượng và nguyên tắc",
-    "question": "Phương pháp điều chỉnh của Luật Hôn nhân và gia đình có đặc điểm",
+    "topic": "Chủ đề 1: Khái niệm, đối tượng, phương pháp điều chỉnh và nguyên tắc cơ bản",
+    "question": "Theo Luật Hôn nhân và gia đình 2014, gia đình được hình thành trên ba mối liên kết nào?",
     "options": [
-      "chủ yếu dùng hình phạt.",
-      "bình đẳng, thỏa thuận, mềm dẻo và gắn với yếu tố tình cảm.",
-      "do cơ quan nhà nước đơn phương quyết định.",
-      "mệnh lệnh – phục tùng."
+      "Hôn nhân, đăng ký thường trú hoặc quan hệ lao động.",
+      "Quan hệ huyết thống, cùng hộ khẩu hoặc cùng nghề nghiệp.",
+      "Quan hệ tài sản chung, nuôi dưỡng hoặc cùng chỗ ở.",
+      "Hôn nhân, quan hệ huyết thống hoặc quan hệ nuôi dưỡng."
     ],
-    "answer": 1,
-    "explanation": "Do điều chỉnh các quan hệ gia đình mang đậm yếu tố tình cảm và đạo đức, Luật Hôn nhân và gia đình sử dụng phương pháp bình đẳng, tự nguyện, thỏa thuận, mềm dẻo và đề cao hòa giải."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Mục 1.1 (Đ.3 Luật HN&GĐ 2014), gia đình là tập hợp những người gắn bó với nhau do hôn nhân, quan hệ huyết thống hoặc quan hệ nuôi dưỡng, làm phát sinh quyền và nghĩa vụ giữa họ với nhau."
   },
   {
     "id": 3,
-    "topic": "Phần A. Khái niệm, đối tượng và nguyên tắc",
-    "question": "Nguyên tắc cơ bản của chế độ hôn nhân và gia đình là hôn nhân",
+    "topic": "Chủ đề 1: Khái niệm, đối tượng, phương pháp điều chỉnh và nguyên tắc cơ bản",
+    "question": "Đối tượng điều chỉnh của Luật Hôn nhân và gia đình gồm hai nhóm quan hệ xã hội nào?",
     "options": [
-      "tự nguyện, tiến bộ, một vợ một chồng, vợ chồng bình đẳng.",
-      "chỉ cần tổ chức lễ cưới theo phong tục.",
-      "cho phép một người có nhiều vợ nếu được vợ đầu đồng ý.",
-      "do cha mẹ hai bên quyết định."
+      "Quan hệ lao động gia đình và quan hệ thuế thu nhập của cá nhân.",
+      "Quan hệ nhân thân và quan hệ tài sản giữa các thành viên gia đình.",
+      "Quan hệ hợp đồng mua bán và quan hệ bồi thường thiệt hại ngoài hợp đồng.",
+      "Quan hệ hành chính hộ tịch và quan hệ tố tụng dân sự tại Tòa án."
     ],
-    "answer": 0,
-    "explanation": "Khoản 1 Điều 2 Luật Hôn nhân và gia đình 2014 quy định nguyên tắc cơ bản đầu tiên của chế độ hôn nhân và gia đình là hôn nhân tự nguyện, tiến bộ, một vợ một chồng, vợ chồng bình đẳng."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Mục 1.2, đối tượng điều chỉnh của Luật HN&GĐ gồm hai nhóm quan hệ giữa các thành viên trong gia đình là quan hệ nhân thân (nhóm chủ yếu, quan trọng hơn) và quan hệ tài sản."
   },
   {
     "id": 4,
-    "topic": "Phần A. Khái niệm, đối tượng và nguyên tắc",
-    "question": "Theo Luật Hôn nhân và gia đình 2014, hôn nhân là",
+    "topic": "Chủ đề 1: Khái niệm, đối tượng, phương pháp điều chỉnh và nguyên tắc cơ bản",
+    "question": "Trong đối tượng điều chỉnh của Luật Hôn nhân và gia đình, nhóm quan hệ nào giữ vai trò chủ yếu và quan trọng hơn?",
     "options": [
-      "quan hệ giữa vợ và chồng sau khi kết hôn.",
-      "việc nam và nữ chung sống với nhau.",
-      "quan hệ giữa hai gia đình thông gia.",
-      "việc nam và nữ tổ chức lễ cưới."
+      "Quan hệ hợp đồng vay mượn tài sản giữa các thành viên trong gia đình.",
+      "Quan hệ tài sản về lợi ích vật chất, có thể quy đổi trị giá bằng tiền.",
+      "Quan hệ nhân thân về lợi ích tinh thần, không trị giá bằng tiền.",
+      "Quan hệ phân chia di sản thừa kế có giá trị kinh tế lớn trong gia đình."
     ],
-    "answer": 0,
-    "explanation": "Theo khoản 1 Điều 3 Luật Hôn nhân và gia đình 2014, hôn nhân được định nghĩa là quan hệ giữa vợ và chồng sau khi kết hôn."
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo bảng phân loại tại Mục 1.2, quan hệ nhân thân (về lợi ích tinh thần, gắn với nhân thân mỗi người, không trị giá được bằng tiền) là nhóm quan hệ chủ yếu và quan trọng hơn so với quan hệ tài sản."
   },
   {
     "id": 5,
-    "topic": "Phần A. Khái niệm, đối tượng và nguyên tắc",
-    "question": "Gia đình là tập hợp những người gắn bó với nhau do",
+    "topic": "Chủ đề 1: Khái niệm, đối tượng, phương pháp điều chỉnh và nguyên tắc cơ bản",
+    "question": "Phương pháp điều chỉnh cơ bản của Luật Hôn nhân và gia đình có nền tảng giống Luật Dân sự là",
     "options": [
-      "cùng sống trong một ngôi nhà.",
-      "cùng một hộ khẩu.",
-      "cùng làm chung một công việc.",
-      "hôn nhân, quan hệ huyết thống hoặc quan hệ nuôi dưỡng."
+      "áp dụng chế tài hình sự kết hợp cải tạo bắt buộc.",
+      "bình đẳng và thỏa thuận giữa các chủ thể tham gia.",
+      "quyết định đơn phương của cơ quan đăng ký hộ tịch.",
+      "mệnh lệnh hành chính và phục tùng theo thứ bậc."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 2 Điều 3 Luật Hôn nhân và gia đình 2014, gia đình là tập hợp những người gắn bó với nhau do hôn nhân, quan hệ huyết thống hoặc quan hệ nuôi dưỡng, làm phát sinh các quyền và nghĩa vụ giữa họ theo quy định pháp luật."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Mục 1.3, cũng như Luật Dân sự, phương pháp điều chỉnh cơ bản của Luật HN&GĐ là bình đẳng, thỏa thuận nhưng có thêm năm nét riêng như đề cao lợi ích chung của gia đình và kết hợp tính bắt buộc."
   },
   {
     "id": 6,
-    "topic": "Phần A. Khái niệm, đối tượng và nguyên tắc",
-    "question": "Thời kỳ hôn nhân là khoảng thời gian tồn tại quan hệ vợ chồng, được tính từ",
+    "topic": "Chủ đề 1: Khái niệm, đối tượng, phương pháp điều chỉnh và nguyên tắc cơ bản",
+    "question": "Theo Điều 3 Luật Hôn nhân và gia đình 2014, \"thời kỳ hôn nhân\" được xác định là khoảng thời gian",
     "options": [
-      "ngày đăng ký kết hôn đến ngày chấm dứt hôn nhân.",
-      "ngày bắt đầu chung sống đến ngày một bên chết.",
-      "ngày tổ chức lễ cưới đến ngày ly thân.",
-      "ngày ăn hỏi đến ngày ly hôn."
+      "từ ngày nam nữ bắt đầu sống chung đến ngày nộp đơn ly hôn.",
+      "từ ngày hai bên đính hôn đến ngày bản án sơ thẩm được tuyên.",
+      "từ ngày đăng ký kết hôn đến ngày chấm dứt hôn nhân.",
+      "từ ngày tổ chức lễ cưới đến ngày hai bên sống ly thân."
     ],
-    "answer": 0,
-    "explanation": "Theo khoản 13 Điều 3 Luật Hôn nhân và gia đình 2014, thời kỳ hôn nhân là khoảng thời gian tồn tại quan hệ vợ chồng, được tính từ ngày đăng ký kết hôn đến ngày chấm dứt hôn nhân."
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo bảng các khái niệm hay hỏi (Đ.3 Luật HN&GĐ 2014, tr. 4), thời kỳ hôn nhân là khoảng thời gian tồn tại quan hệ vợ chồng, tính từ ngày đăng ký kết hôn đến ngày chấm dứt hôn nhân."
   },
   {
     "id": 7,
-    "topic": "Phần A. Khái niệm, đối tượng và nguyên tắc",
-    "question": "Người thân thích là người có quan hệ",
+    "topic": "Chủ đề 1: Khái niệm, đối tượng, phương pháp điều chỉnh và nguyên tắc cơ bản",
+    "question": "Việc cha mẹ nuôi dưỡng con cái không nhằm đòi con hoàn trả khoản tiền tương đương thể hiện đặc điểm nào của đối tượng điều chỉnh Luật Hôn nhân và gia đình?",
     "options": [
-      "cùng quê quán.",
-      "hôn nhân, nuôi dưỡng, cùng dòng máu về trực hệ hoặc có họ trong phạm vi ba đời.",
-      "hàng xóm sống lâu năm.",
-      "bạn bè thân thiết lâu năm."
+      "Quan hệ cha mẹ và con chấm dứt ngay khi cha mẹ ly hôn.",
+      "Quan hệ gia đình phát sinh chủ yếu vì mục tiêu kinh tế.",
+      "Quyền và nghĩa vụ được phép chuyển nhượng theo hợp đồng.",
+      "Quyền và nghĩa vụ không mang tính đền bù ngang giá."
     ],
-    "answer": 1,
-    "explanation": "Theo khoản 19 Điều 3 Luật Hôn nhân và gia đình 2014, người thân thích là người có quan hệ hôn nhân, nuôi dưỡng, người có cùng dòng máu về trực hệ và người có họ trong phạm vi ba đời."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Mục 1.2 (đặc điểm 3), quyền và nghĩa vụ trong quan hệ hôn nhân và gia đình không mang tính đền bù ngang giá như quan hệ mua bán dân sự; cha mẹ nuôi con dựa trên tình thương chứ không đòi con trả lại khoản tương đương."
   },
   {
     "id": 8,
-    "topic": "Phần A. Khái niệm, đối tượng và nguyên tắc",
-    "question": "Trong phạm vi ba đời, tính cha mẹ là đời thứ nhất, thì anh chị em con chú, con bác, con cô, con cậu, con dì thuộc đời thứ",
+    "topic": "Chủ đề 1: Khái niệm, đối tượng, phương pháp điều chỉnh và nguyên tắc cơ bản",
+    "question": "Vì sao người cha đang có nghĩa vụ cấp dưỡng cho con chưa thành niên không thể ký hợp đồng chuyển nghĩa vụ đó sang cho người hàng xóm?",
     "options": [
-      "bốn.",
-      "hai.",
-      "ba.",
-      "nhất."
+      "Người hàng xóm không thuộc đối tượng có năng lực hành vi dân sự.",
+      "Hợp đồng chuyển giao nghĩa vụ phải có xác nhận của UBND cấp xã.",
+      "Nghĩa vụ cấp dưỡng chỉ phát sinh khi hai bên còn đang chung sống.",
+      "Quyền và nghĩa vụ gắn liền với nhân thân, không thể chuyển giao."
     ],
-    "answer": 2,
-    "explanation": "Theo khoản 18 Điều 3 Luật Hôn nhân và gia đình 2014, cha mẹ là đời thứ nhất; anh, chị, em cùng cha mẹ, cùng cha khác mẹ, cùng mẹ khác cha là đời thứ hai; anh, chị, em con chú, con bác, con cô, con cậu, con dì là đời thứ ba."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Mục 1.2 (đặc điểm 2) và Mục Cấp dưỡng (tr. 12), quyền và nghĩa vụ hôn nhân và gia đình gắn liền với nhân thân chủ thể, không thể thay thế bằng nghĩa vụ khác và không thể chuyển giao cho người khác."
   },
   {
     "id": 9,
-    "topic": "Phần A. Khái niệm, đối tượng và nguyên tắc",
-    "question": "Những người cùng dòng máu về trực hệ là",
+    "topic": "Chủ đề 1: Khái niệm, đối tượng, phương pháp điều chỉnh và nguyên tắc cơ bản",
+    "question": "Điểm khác biệt quan trọng giữa phương pháp điều chỉnh của Luật Hôn nhân và gia đình với Luật Dân sự là chủ thể trong quan hệ gia đình",
     "options": [
-      "vợ và chồng.",
-      "anh và em ruột.",
-      "anh em họ.",
-      "những người có quan hệ huyết thống, trong đó người này sinh ra người kia kế tiếp nhau (ví dụ: ông – cha – con)."
+      "chịu sự điều chỉnh hoàn toàn bằng quy phạm mệnh lệnh, không được thỏa thuận.",
+      "không được tự thỏa thuận thay đổi quyền, nghĩa vụ luật đã quy định.",
+      "được tự do thỏa thuận miễn trừ toàn bộ nghĩa vụ chung thủy và nuôi con.",
+      "có thể đặt lợi ích vật chất cá nhân lên trên lợi ích chung của gia đình."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 17 Điều 3 Luật Hôn nhân và gia đình 2014, những người cùng dòng máu về trực hệ là những người có quan hệ huyết thống, trong đó người này sinh ra người kia kế tiếp nhau."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Mục 1.3 (nét riêng thứ 2), dù dựa trên nền tảng bình đẳng, thỏa thuận như Luật Dân sự, các chủ thể trong Luật HN&GĐ không được tự thỏa thuận làm thay đổi quyền, nghĩa vụ mà pháp luật đã quy định (ví dụ không thể thỏa thuận miễn nghĩa vụ với con hoặc không chung thủy)."
   },
   {
     "id": 10,
-    "topic": "Phần A. Khái niệm, đối tượng và nguyên tắc",
-    "question": "Đối với việc kết hôn giữa những người cùng giới tính, Luật Hôn nhân và gia đình 2014 quy định",
+    "topic": "Chủ đề 1: Khái niệm, đối tượng, phương pháp điều chỉnh và nguyên tắc cơ bản",
+    "question": "Theo Điều 7 Luật Hôn nhân và gia đình 2014, tập quán về hôn nhân và gia đình được áp dụng khi đáp ứng điều kiện nào?",
     "options": [
-      "được công nhận nếu đăng ký tại UBND cấp xã.",
-      "Nhà nước không thừa nhận hôn nhân giữa những người cùng giới tính.",
-      "được công nhận nếu có con nuôi chung.",
-      "bị cấm và bị truy cứu trách nhiệm hình sự."
+      "Pháp luật không quy định, các bên không thỏa thuận và không trái nguyên tắc luật.",
+      "UBND cấp xã ra quyết định cho phép áp dụng thay thế quy định bắt buộc về độ tuổi.",
+      "Tập quán đó đã tồn tại lâu đời tại địa phương nên ưu tiên áp dụng trước đạo luật.",
+      "Các bên có thỏa thuận bằng văn bản dù nội dung trái với quy định của pháp luật."
     ],
-    "answer": 1,
-    "explanation": "Theo khoản 2 Điều 8 Luật Hôn nhân và gia đình 2014, Nhà nước không thừa nhận hôn nhân giữa những người cùng giới tính (không còn quy định là hành vi bị cấm như Luật năm 2000 nhưng không công nhận giá trị pháp lý của hôn nhân)."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Mục 1.3 (nét riêng thứ 5, Đ.7 Luật HN&GĐ 2014), khi pháp luật không quy định và các bên không có thỏa thuận thì được áp dụng tập quán tốt đẹp, miễn là không trái với các nguyên tắc cơ bản của luật."
   },
   {
     "id": 11,
-    "topic": "Phần B. Kết hôn",
-    "question": "Theo Luật Hôn nhân và gia đình 2014, tuổi kết hôn là",
+    "topic": "Chủ đề 1: Khái niệm, đối tượng, phương pháp điều chỉnh và nguyên tắc cơ bản",
+    "question": "Nội dung nào sau đây phản ánh đúng nguyên tắc cơ bản của chế độ hôn nhân và gia đình tại Điều 2 Luật Hôn nhân và gia đình 2014?",
     "options": [
-      "nam từ đủ 21 tuổi, nữ từ đủ 19 tuổi.",
-      "nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên.",
-      "nam từ đủ 18 tuổi, nữ từ đủ 18 tuổi.",
-      "nam từ 20 tuổi, nữ từ 18 tuổi (không cần đủ tuổi)."
+      "Công dân Việt Nam chỉ được kết hôn với người có cùng dân tộc và cùng tín ngưỡng.",
+      "Con nuôi có quyền và nghĩa vụ hạn chế hơn so với con đẻ sinh ra trong giá thú.",
+      "Hôn nhân giữa công dân Việt Nam khác tôn giáo hoặc với người nước ngoài được bảo vệ.",
+      "Cha mẹ có quyền ưu tiên chăm sóc con trai hơn con gái theo tập quán truyền thống."
     ],
-    "answer": 1,
-    "explanation": "Theo điểm a khoản 1 Điều 8 Luật Hôn nhân và gia đình 2014, điều kiện về độ tuổi kết hôn là nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Khoản 2 Điều 2 Luật HN&GĐ 2014 (tr. 3) quy định hôn nhân giữa công dân Việt Nam thuộc các dân tộc, tôn giáo khác nhau, giữa người theo và không theo tôn giáo, giữa công dân Việt Nam với người nước ngoài được tôn trọng và bảo vệ; đồng thời nghiêm cấm phân biệt đối xử giữa các con."
   },
   {
     "id": 12,
-    "topic": "Phần B. Kết hôn",
-    "question": "Điều nào sau đây không phải là điều kiện kết hôn?",
+    "topic": "Chủ đề 1: Khái niệm, đối tượng, phương pháp điều chỉnh và nguyên tắc cơ bản",
+    "question": "Trước khi cưới, anh Minh và chị Lan ký giấy tay thỏa thuận rằng sau khi kết hôn mỗi người được tự do có thêm mối quan hệ tình cảm riêng và nếu ly hôn thì anh Minh không phải nuôi dưỡng hay cấp dưỡng cho con chung. Thỏa thuận này có hiệu lực pháp luật không?",
     "options": [
-      "Việc kết hôn do nam và nữ tự nguyện quyết định.",
-      "Đủ tuổi kết hôn theo luật định.",
-      "Không bị mất năng lực hành vi dân sự.",
-      "Phải có sự đồng ý của cha mẹ hai bên."
+      "Có hiệu lực nếu được đem đi công chứng tại văn phòng công chứng.",
+      "Không có hiệu lực vì trái với quyền, nghĩa vụ mà luật đã quy định.",
+      "Có hiệu lực nếu được cả hai bên tự nguyện ký tên trước khi cưới.",
+      "Có hiệu lực đối với phần chung thủy, vô hiệu đối với phần cấp dưỡng."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 1 Điều 8 Luật Hôn nhân và gia đình 2014, điều kiện kết hôn gồm đủ tuổi, tự nguyện, không mất năng lực hành vi dân sự và không thuộc trường hợp cấm kết hôn; pháp luật không bắt buộc phải có sự đồng ý của cha mẹ hai bên."
+    "answer": 1,
+    "explanation": "[Vận dụng] Theo Mục 1.3 (nét riêng thứ 2), trong phương pháp điều chỉnh của Luật HN&GĐ, các chủ thể không được tự thỏa thuận làm thay đổi quyền, nghĩa vụ mà pháp luật đã quy định (như nghĩa vụ chung thủy tại Đ.19 và nghĩa vụ nuôi dưỡng, cấp dưỡng con sau ly hôn). Do đó cả hai nội dung thỏa thuận đều không có hiệu lực pháp luật."
   },
   {
     "id": 13,
-    "topic": "Phần B. Kết hôn",
-    "question": "Tảo hôn là việc",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Theo Điều 8 Luật Hôn nhân và gia đình 2014, độ tuổi kết hôn hợp pháp của nam và nữ là",
     "options": [
-      "kết hôn khi chưa tổ chức lễ cưới.",
-      "lấy vợ, lấy chồng khi một bên hoặc cả hai bên chưa đủ tuổi kết hôn.",
-      "kết hôn với người nước ngoài.",
-      "kết hôn khi chưa có việc làm ổn định."
+      "nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên.",
+      "nam từ đủ 18 tuổi trở lên, nữ từ đủ 18 tuổi trở lên.",
+      "nam bước sang tuổi 20 trở lên, nữ bước sang tuổi 18 trở lên.",
+      "nam trên 20 tuổi trở lên, nữ trên 18 tuổi trở lên."
     ],
-    "answer": 1,
-    "explanation": "Theo khoản 8 Điều 3 Luật Hôn nhân và gia đình 2014, tảo hôn là việc lấy vợ, lấy chồng khi một bên hoặc cả hai bên chưa đủ tuổi kết hôn theo quy định tại điểm a khoản 1 Điều 8."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Mục 2.1.b (Đ.8 Luật HN&GĐ 2014), điều kiện về tuổi kết hôn là nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên (tính tròn tuổi theo ngày sinh, không phải 'bước sang' hay 'trên')."
   },
   {
     "id": 14,
-    "topic": "Phần B. Kết hôn",
-    "question": "Kết hôn giả tạo là việc",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Quan điểm của Luật Hôn nhân và gia đình 2014 đối với hôn nhân giữa những người cùng giới tính là",
     "options": [
-      "kết hôn mà không tổ chức cưới.",
-      "kết hôn với người khác dân tộc.",
-      "lợi dụng việc kết hôn để xuất cảnh, nhập cảnh, cư trú, nhập quốc tịch, hưởng chế độ ưu đãi… hoặc để đạt mục đích khác mà không nhằm xây dựng gia đình.",
-      "kết hôn khi một bên chưa đủ tuổi."
+      "Nhà nước không thừa nhận hôn nhân giữa những người cùng giới tính.",
+      "Nhà nước công nhận hôn nhân cùng giới nếu đã chung sống trên năm năm.",
+      "Nhà nước cho phép đăng ký kết hôn cùng giới nhưng không chia tài sản.",
+      "Nhà nước đưa hôn nhân cùng giới tính vào danh mục hành vi bị cấm."
     ],
-    "answer": 2,
-    "explanation": "Theo khoản 11 Điều 3 Luật Hôn nhân và gia đình 2014, kết hôn giả tạo là việc lợi dụng kết hôn để xuất cảnh, nhập cảnh, cư trú, nhập quốc tịch, hưởng chế độ ưu đãi của Nhà nước hoặc đạt mục đích khác mà không nhằm mục đích xây dựng gia đình."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo khoản 2 Điều 8 Luật HN&GĐ 2014 (Mục 2.1.b, tr. 5), Nhà nước không thừa nhận hôn nhân giữa những người cùng giới tính. Luật 2014 đã bỏ quy định 'cấm' của luật cũ, chuyển sang 'không cấm nhưng không thừa nhận' (không được đăng ký và không phát sinh quan hệ vợ chồng)."
   },
   {
     "id": 15,
-    "topic": "Phần B. Kết hôn",
-    "question": "Trường hợp nào sau đây bị cấm kết hôn?",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Theo điểm a khoản 2 Điều 5 Luật Hôn nhân và gia đình 2014, việc lợi dụng kết hôn để xuất cảnh, nhập quốc tịch mà không nhằm xây dựng gia đình là hành vi bị cấm nào?",
     "options": [
-      "Hai người khác dân tộc, khác tôn giáo.",
-      "Cha dượng với con riêng của vợ.",
-      "Anh trai của chồng với em gái của vợ.",
-      "Hai người từng là bạn học cùng lớp."
+      "Cưỡng ép kết hôn.",
+      "Cản trở kết hôn.",
+      "Lừa dối kết hôn.",
+      "Kết hôn giả tạo."
     ],
-    "answer": 1,
-    "explanation": "Theo điểm d khoản 2 Điều 5 Luật Hôn nhân và gia đình 2014, pháp luật nghiêm cấm kết hôn hoặc chung sống như vợ chồng giữa cha dượng với con riêng của vợ, mẹ kế với con riêng của chồng."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Đ.3 và Đ.5 k.2 điểm a (tr. 4–5), kết hôn giả tạo là việc lợi dụng kết hôn để xuất cảnh, nhập cảnh, cư trú, nhập quốc tịch, hưởng chế độ ưu đãi... mà không nhằm mục đích xây dựng gia đình."
   },
   {
     "id": 16,
-    "topic": "Phần B. Kết hôn",
-    "question": "A và B là con chú, con bác ruột của nhau. A và B",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Từ ngày 01/7/2025 (theo Nghị định 120/2025/NĐ-CP), cơ quan có thẩm quyền đăng ký kết hôn có yếu tố nước ngoài tại Việt Nam là",
     "options": [
-      "được kết hôn nếu cha mẹ hai bên đồng ý.",
-      "không được kết hôn vì có họ trong phạm vi ba đời.",
-      "được kết hôn nếu hai bên tự nguyện.",
-      "chỉ được kết hôn khi cả hai đã đủ 25 tuổi."
+      "UBND cấp tỉnh.",
+      "Tòa án nhân dân khu vực.",
+      "UBND cấp xã.",
+      "UBND cấp huyện."
     ],
-    "answer": 1,
-    "explanation": "Theo khoản 18 Điều 3 và điểm d khoản 2 Điều 5 Luật Hôn nhân và gia đình 2014, anh chị em con chú, con bác ruột thuộc đời thứ ba (có họ trong phạm vi ba đời) nên bị cấm kết hôn với nhau."
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo cập nhật 2025 tại trang 1 và bảng thẩm quyền tại Mục 2.1.d (tr. 6), trước ngày 01/7/2025 kết hôn có yếu tố nước ngoài do UBND cấp huyện thực hiện; từ ngày 01/7/2025 (Nghị định 120/2025/NĐ-CP), không còn cấp huyện nên mọi việc đăng ký kết hôn tại Việt Nam (kể cả có yếu tố nước ngoài) đều do UBND cấp xã thực hiện."
   },
   {
     "id": 17,
-    "topic": "Phần B. Kết hôn",
-    "question": "Người đang có vợ mà chung sống như vợ chồng với người khác là vi phạm nguyên tắc",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Theo Điều 9 Luật Hôn nhân và gia đình 2014, công dân Việt Nam đang ở nước ngoài kết hôn với nhau hoặc với người nước ngoài đăng ký tại cơ quan nào?",
     "options": [
-      "một vợ một chồng.",
-      "bình đẳng giữa các dân tộc.",
-      "hôn nhân tự nguyện.",
-      "vợ chồng bình đẳng."
+      "Cơ quan đại diện ngoại giao, lãnh sự của Việt Nam ở nước ngoài.",
+      "Bộ Tư pháp Việt Nam thông qua cổng dịch vụ công trực tuyến.",
+      "UBND cấp tỉnh nơi công dân Việt Nam từng đăng ký khai sinh.",
+      "Tòa án nhân dân khu vực nơi cư trú cuối cùng tại Việt Nam."
     ],
     "answer": 0,
-    "explanation": "Theo khoản 1 Điều 2 và điểm c khoản 2 Điều 5 Luật Hôn nhân và gia đình 2014, người đang có vợ, có chồng mà chung sống như vợ chồng với người khác là hành vi bị cấm, vi phạm trực tiếp nguyên tắc hôn nhân một vợ một chồng."
+    "explanation": "[Nhận biết] Theo bảng thẩm quyền đăng ký kết hôn tại Mục 2.1.d (tr. 6), công dân Việt Nam đang ở nước ngoài kết hôn với nhau hoặc với người nước ngoài thực hiện đăng ký tại Cơ quan đại diện ngoại giao, lãnh sự của Việt Nam ở nước ngoài."
   },
   {
     "id": 18,
-    "topic": "Phần B. Kết hôn",
-    "question": "Việc kết hôn giữa hai công dân Việt Nam cư trú ở trong nước được đăng ký tại",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Theo ngoại lệ lịch sử của pháp luật hôn nhân và gia đình Việt Nam, nam nữ chung sống như vợ chồng mà không đăng ký vẫn được công nhận là vợ chồng nếu bắt đầu chung sống trước ngày nào?",
     "options": [
-      "Công an xã.",
-      "nhà thờ, chùa hoặc từ đường họ.",
-      "UBND cấp xã nơi cư trú của một trong hai bên.",
-      "Tòa án nhân dân."
+      "Trước ngày 03/01/1987.",
+      "Trước ngày 01/01/1995.",
+      "Trước ngày 01/01/2001.",
+      "Trước ngày 01/01/2015."
     ],
-    "answer": 2,
-    "explanation": "Theo Điều 9 Luật Hôn nhân và gia đình 2014 và khoản 1 Điều 17 Luật Hộ tịch 2014, UBND cấp xã nơi cư trú của một trong hai bên nam, nữ có thẩm quyền thực hiện đăng ký kết hôn cho công dân Việt Nam cư trú trong nước."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Mục 2.1.e (tr. 7) và bảng mốc thời gian (tr. 16), các cặp nam nữ chung sống như vợ chồng trước ngày 03/01/1987 (ngày Luật HN&GĐ 1986 có hiệu lực) mà không đăng ký kết hôn vẫn được công nhận là vợ chồng."
   },
   {
     "id": 19,
-    "topic": "Phần B. Kết hôn",
-    "question": "Quan hệ hôn nhân được pháp luật công nhận khi",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Theo Điều 3 Luật Hôn nhân và gia đình 2014, trong cách tính \"những người có họ trong phạm vi ba đời\", đời thứ nhất là",
     "options": [
-      "hai bên đã có con chung.",
-      "hai bên đăng ký kết hôn tại cơ quan nhà nước có thẩm quyền.",
-      "hai bên tổ chức lễ cưới có họ hàng chứng kiến.",
-      "hai bên đã sống chung từ 2 năm trở lên."
+      "ông bà nội và ông bà ngoại của hai người kết hôn.",
+      "cha mẹ sinh ra các anh chị em cùng một gốc.",
+      "anh chị em con chú, con bác, con cô, con cậu, con dì.",
+      "anh chị em cùng cha mẹ hoặc cùng cha khác mẹ."
     ],
     "answer": 1,
-    "explanation": "Theo khoản 1 Điều 9 Luật Hôn nhân và gia đình 2014, việc kết hôn phải được đăng ký và do cơ quan nhà nước có thẩm quyền thực hiện; việc kết hôn không được đăng ký thì không có giá trị pháp lý."
+    "explanation": "[Nhận biết] Theo Đ.3 (tr. 4), những người có họ trong phạm vi ba đời là những người cùng một gốc sinh ra: cha mẹ là đời thứ nhất; anh chị em cùng cha mẹ, cùng cha khác mẹ, cùng mẹ khác cha là đời thứ hai; anh chị em con chú, con bác, con cô, con cậu, con dì là đời thứ ba."
   },
   {
     "id": 20,
-    "topic": "Phần B. Kết hôn",
-    "question": "Nam, nữ có đủ điều kiện kết hôn chung sống với nhau như vợ chồng mà không đăng ký kết hôn thì",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Theo Điều 8 Luật Hôn nhân và gia đình 2014, chủ thể nào sau đây vẫn đáp ứng điều kiện về năng lực hành vi dân sự để được đăng ký kết hôn?",
     "options": [
-      "trở thành vợ chồng sau 3 năm chung sống.",
-      "bị truy cứu trách nhiệm hình sự.",
-      "không làm phát sinh quyền, nghĩa vụ giữa vợ và chồng.",
-      "đương nhiên là vợ chồng hợp pháp."
+      "Người bị Tòa án tuyên bố hạn chế năng lực hành vi dân sự do nghiện ma túy.",
+      "Người đã bị Tòa án ra quyết định tuyên bố mất năng lực hành vi dân sự.",
+      "Người mất năng lực hành vi dân sự dù được người giám hộ đồng ý thay.",
+      "Người bị bệnh tâm thần đã có quyết định của Tòa tuyên mất khả năng nhận thức."
     ],
-    "answer": 2,
-    "explanation": "Theo khoản 1 Điều 14 Luật Hôn nhân và gia đình 2014, nam, nữ có đủ điều kiện kết hôn chung sống với nhau như vợ chồng mà không đăng ký kết hôn thì không làm phát sinh quyền, nghĩa vụ giữa vợ và chồng."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Mục 2.1.b (Đ.8) và bảng các cặp dễ nhầm (tr. 17), pháp luật chỉ không cho phép người bị mất năng lực hành vi dân sự kết hôn. Người bị 'hạn chế NLHVDS' (như nghiện ma túy phá tán tài sản) hoặc 'khó khăn trong nhận thức, làm chủ hành vi' vẫn được kết hôn."
   },
   {
     "id": 21,
-    "topic": "Phần B. Kết hôn",
-    "question": "Kết hôn trái pháp luật là việc",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Hành vi nào sau đây thuộc nhóm vi phạm chế độ một vợ một chồng bị cấm tại điểm c khoản 2 Điều 5 Luật Hôn nhân và gia đình 2014?",
     "options": [
-      "kết hôn không đúng ngày đã hẹn.",
-      "nam, nữ đã đăng ký kết hôn tại cơ quan nhà nước có thẩm quyền nhưng một bên hoặc cả hai bên vi phạm điều kiện kết hôn.",
-      "nam nữ chung sống mà không đăng ký kết hôn.",
-      "kết hôn không tổ chức cưới."
+      "Người chưa có vợ nhưng chung sống như vợ chồng với người đang có chồng.",
+      "Người vợ có chồng đã qua đời kết hôn hợp pháp với một người đàn ông khác.",
+      "Người đã ly hôn theo bản án có hiệu lực kết hôn lại với người yêu cũ.",
+      "Người chưa có vợ chung sống như vợ chồng với người phụ nữ độc thân."
     ],
-    "answer": 1,
-    "explanation": "Theo khoản 6 Điều 3 Luật Hôn nhân và gia đình 2014, kết hôn trái pháp luật là việc nam, nữ đã đăng ký kết hôn tại cơ quan nhà nước có thẩm quyền nhưng một bên hoặc cả hai bên vi phạm điều kiện kết hôn quy định tại Điều 8."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Mục 2.1.c (Đ.5 k.2 điểm c), vi phạm chế độ một vợ một chồng bao gồm cả trường hợp người đang có vợ/chồng mà kết hôn hoặc chung sống như vợ chồng với người khác, VÀ trường hợp người chưa có vợ/chồng mà kết hôn hoặc chung sống như vợ chồng với người đang có chồng/vợ."
   },
   {
     "id": 22,
-    "topic": "Phần B. Kết hôn",
-    "question": "Cơ quan có thẩm quyền hủy việc kết hôn trái pháp luật là",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Nhóm quan hệ nào sau đây bị cấm kết hôn hoặc chung sống như vợ chồng vì lý do đạo đức và thứ bậc gia đình dù không cùng huyết thống?",
     "options": [
-      "Tòa án nhân dân.",
-      "UBND cấp xã nơi đã đăng ký kết hôn.",
-      "Công an cấp tỉnh.",
-      "Hội Liên hiệp Phụ nữ."
+      "Con trai của anh họ đời thứ ba với con gái của em họ đời thứ ba.",
+      "Anh trai của người chồng với em gái ruột của người vợ cùng một gia đình.",
+      "Cha chồng với con dâu; mẹ vợ với con rể; cha dượng với con riêng của vợ.",
+      "Con riêng của chồng với con riêng của vợ không có quan hệ huyết thống."
     ],
-    "answer": 0,
-    "explanation": "Theo khoản 1 Điều 11 Luật Hôn nhân và gia đình 2014, chỉ có Tòa án nhân dân mới có thẩm quyền xử lý và ra quyết định hủy việc kết hôn trái pháp luật."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Mục 2.1.c (Đ.5 k.2 điểm d, tr. 5–6), luật cấm kết hôn hoặc chung sống như vợ chồng vì đạo đức, thứ bậc gia đình giữa: cha, mẹ nuôi với con nuôi (kể cả đã từng); cha chồng với con dâu; mẹ vợ với con rể; cha dượng với con riêng của vợ; mẹ kế với con riêng của chồng."
   },
   {
     "id": 23,
-    "topic": "Phần B. Kết hôn",
-    "question": "Người đã bị Tòa án tuyên bố mất năng lực hành vi dân sự",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Vợ chồng đã ly hôn theo bản án có hiệu lực pháp luật, sau đó muốn quay lại xác lập quan hệ vợ chồng thì phải thực hiện thủ tục gì?",
     "options": [
-      "được kết hôn nếu người giám hộ đồng ý.",
-      "được kết hôn nếu có người làm chứng.",
-      "không đủ điều kiện kết hôn.",
-      "được kết hôn nếu đủ tuổi."
+      "Chỉ cần về sống chung và thông báo cho UBND cấp xã xác nhận.",
+      "Chỉ cần tổ chức lễ cưới lại với sự chứng kiến của hai bên gia đình.",
+      "Phải đăng ký kết hôn lại tại cơ quan nhà nước có thẩm quyền.",
+      "Chỉ cần gửi đơn xin rút lại bản án ly hôn đến Tòa án đã xét xử."
     ],
     "answer": 2,
-    "explanation": "Theo điểm c khoản 1 Điều 8 Luật Hôn nhân và gia đình 2014, một trong các điều kiện bắt buộc để kết hôn là không bị mất năng lực hành vi dân sự."
+    "explanation": "[Thông hiểu] Theo Mục 2.1.d (Đ.9, tr. 6) và Mục 2.3.e (tr. 14), sau khi bản án ly hôn có hiệu lực thì quan hệ hôn nhân đã chấm dứt; nếu hai người muốn quay lại với nhau thì bắt buộc phải đăng ký kết hôn lại."
   },
   {
     "id": 24,
-    "topic": "Phần B. Kết hôn",
-    "question": "Hành vi đe dọa, uy hiếp tinh thần, hành hạ, ngược đãi… để buộc người khác phải kết hôn trái với ý muốn của họ là",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Theo khoản 25 Điều 3 Luật Hôn nhân và gia đình 2014, quan hệ nào sau đây được xác định là quan hệ hôn nhân và gia đình \"có yếu tố nước ngoài\"?",
     "options": [
-      "cưỡng ép kết hôn.",
-      "yêu sách của cải trong kết hôn.",
-      "tảo hôn.",
-      "kết hôn giả tạo."
+      "Hai công dân Việt Nam kết hôn theo pháp luật nước ngoài hoặc có tài sản ở nước ngoài.",
+      "Công dân Việt Nam có hai quốc tịch trong đó kết hôn với công dân Việt Nam tại xã.",
+      "Hai công dân Việt Nam cư trú tại hai tỉnh khác nhau đăng ký kết hôn trong nước.",
+      "Hai công dân Việt Nam đi du lịch ngắn ngày tại nước ngoài sau khi đã cưới ở quê."
     ],
     "answer": 0,
-    "explanation": "Theo khoản 9 Điều 3 Luật Hôn nhân và gia đình 2014, cưỡng ép kết hôn là việc đe dọa, uy hiếp tinh thần, hành hạ, ngược đãi, yêu sách của cải hoặc hành vi khác để buộc người khác phải kết hôn trái với ý muốn của họ."
+    "explanation": "[Thông hiểu] Theo Đ.3 k.25 (Mục 2.1.d, tr. 6), quan hệ HN&GĐ có yếu tố nước ngoài gồm: giữa công dân VN với người nước ngoài; giữa người nước ngoài với nhau thường trú tại VN; hoặc giữa công dân VN với nhau nhưng căn cứ xác lập, thay đổi, chấm dứt theo pháp luật nước ngoài, phát sinh tại nước ngoài hoặc tài sản ở nước ngoài."
   },
   {
     "id": 25,
-    "topic": "Phần B. Kết hôn",
-    "question": "Gia đình nhà gái đòi nhà trai phải nộp 200 triệu đồng và một chiếc xe máy mới thì mới cho cưới. Đây là hành vi",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Khi nam nữ đủ điều kiện kết hôn nhưng chung sống như vợ chồng từ năm 2020 không đăng ký, sau đó xảy ra tranh chấp và yêu cầu Tòa án giải quyết, Tòa án xử lý thế nào?",
     "options": [
-      "yêu sách của cải trong kết hôn, bị nghiêm cấm.",
-      "thỏa thuận tài sản hợp pháp.",
-      "phong tục được pháp luật khuyến khích.",
-      "tặng cho tài sản có điều kiện hợp pháp."
+      "Xử cho ly hôn theo thủ tục đơn phương và chia đôi toàn bộ tài sản chung vợ chồng.",
+      "Tuyên hủy việc kết hôn trái pháp luật và tước quyền nuôi con chung của cả hai bên.",
+      "Công nhận hôn nhân hợp pháp nếu hai bên đã tổ chức lễ cưới công khai và có con chung.",
+      "Tuyên không công nhận vợ chồng; con chung được bảo vệ; tài sản chia theo BLDS."
     ],
-    "answer": 0,
-    "explanation": "Theo khoản 12 Điều 3 và điểm đ khoản 2 Điều 5 Luật Hôn nhân và gia đình 2014, việc đòi hỏi vật chất quá đáng và coi đó là điều kiện để kết hôn là hành vi yêu sách của cải trong kết hôn và bị pháp luật nghiêm cấm."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Mục 2.1.e (Đ.14–16, tr. 6), nam nữ chung sống như vợ chồng không đăng ký (từ 03/01/1987 trở về sau) không làm phát sinh quyền, nghĩa vụ vợ chồng; ra Tòa thì Tòa tuyên 'không công nhận họ là vợ chồng' (chứ không xử ly hôn); con chung vẫn được bảo vệ như con vợ chồng; tài sản giải quyết theo thỏa thuận, nếu không thỏa thuận được thì theo Bộ luật Dân sự, có bảo vệ phụ nữ và con."
   },
   {
     "id": 26,
-    "topic": "Phần B. Kết hôn",
-    "question": "Hai người đã từng là cha nuôi và con nuôi, nay việc nuôi con nuôi đã chấm dứt. Họ",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Anh Nam sinh ngày 10/5/2006 và chị Mai sinh ngày 15/3/2008. Nếu đáp ứng đủ các điều kiện khác, ngày sớm nhất cả hai được đăng ký kết hôn hợp pháp là ngày nào?",
     "options": [
-      "được kết hôn nếu UBND cấp xã cho phép.",
-      "không được kết hôn với nhau.",
-      "được kết hôn vì không có quan hệ huyết thống.",
-      "được kết hôn sau 5 năm kể từ ngày chấm dứt nuôi con nuôi."
+      "Ngày 01/01/2026.",
+      "Ngày 15/3/2026.",
+      "Ngày 10/5/2026.",
+      "Ngày 11/5/2026."
     ],
-    "answer": 1,
-    "explanation": "Theo điểm d khoản 2 Điều 5 Luật Hôn nhân và gia đình 2014, pháp luật cấm kết hôn giữa người đã từng là cha, mẹ nuôi với con nuôi ngay cả khi quan hệ nuôi con nuôi đã chấm dứt."
+    "answer": 2,
+    "explanation": "[Vận dụng] Theo Mục 2.1.b (Đ.8 Luật HN&GĐ 2014), nam phải từ đủ 20 tuổi và nữ phải từ đủ 18 tuổi (tính tròn theo ngày sinh). Tính cụ thể: chị Mai (nữ) tròn 18 tuổi vào ngày 15/3/2008 + 18 năm = 15/3/2026; anh Nam (nam) tròn 20 tuổi vào ngày 10/5/2006 + 20 năm = 10/5/2026. Để cả hai cùng đủ tuổi, ngày sớm nhất là ngày 10/5/2026."
   },
   {
     "id": 27,
-    "topic": "Phần B. Kết hôn",
-    "question": "Người đã ly hôn theo bản án có hiệu lực pháp luật muốn kết hôn với người khác thì",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Bà Lan và bà Hoa là hai chị em ruột. Anh Minh là con trai bà Lan, còn chị Mai là con gái bà Hoa. Theo Luật Hôn nhân và gia đình 2014, anh Minh và chị Mai có được kết hôn với nhau không?",
     "options": [
-      "được kết hôn nếu đáp ứng các điều kiện kết hôn.",
-      "không được kết hôn lại.",
-      "phải được vợ hoặc chồng cũ đồng ý.",
-      "phải chờ ít nhất 300 ngày."
+      "Bị cấm vì cả hai là anh chị em con dì thuộc đời thứ ba.",
+      "Được phép vì khoảng cách giữa hai người đã đến đời thứ tư.",
+      "Được phép vì cả hai không mang cùng họ của bên nội.",
+      "Bị cấm vì cả hai là những người cùng dòng máu về trực hệ."
     ],
     "answer": 0,
-    "explanation": "Theo khoản 1 Điều 57 Luật Hôn nhân và gia đình 2014, quan hệ hôn nhân cũ chấm dứt từ ngày bản án, quyết định ly hôn có hiệu lực pháp luật, nên các bên có quyền kết hôn mới ngay khi đáp ứng đủ điều kiện kết hôn tại Điều 8."
+    "explanation": "[Vận dụng] Cách xác định đời theo Đ.3 (tr. 4) và Mục 2.1.c (Đ.5 k.2 điểm d): Cha mẹ của bà Lan và bà Hoa (ông bà ngoại) là đời thứ 1; bà Lan và bà Hoa (hai chị em ruột) là đời thứ 2; anh Minh và chị Mai (anh chị em con dì) là đời thứ 3. Do nằm trong phạm vi ba đời nên anh Minh và chị Mai bị cấm kết hôn."
   },
   {
     "id": 28,
-    "topic": "Phần B. Kết hôn",
-    "question": "Khi Tòa án hủy việc kết hôn trái pháp luật thì",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Ông Hùng và ông Dũng là hai anh em con chú con bác ruột. Anh Tuấn (23 tuổi, con trai ông Hùng) và chị Hương (21 tuổi, con gái ông Dũng) tự nguyện muốn đăng ký kết hôn. Việc kết hôn này được pháp luật giải quyết thế nào?",
     "options": [
-      "hai bên phải chấm dứt quan hệ như vợ chồng; quyền, nghĩa vụ đối với con được giải quyết như khi ly hôn.",
-      "con chung không được cha mẹ cấp dưỡng.",
-      "hai bên vẫn được coi là vợ chồng cho đến khi ly hôn.",
-      "toàn bộ tài sản thuộc về bên không có lỗi."
+      "Bị cấm kết hôn vì Tuấn và Hương còn trong phạm vi ba đời.",
+      "Bị cấm kết hôn vì cả hai mang cùng họ nội và cùng một gốc.",
+      "Được phép kết hôn vì Tuấn và Hương thuộc đời thứ tư.",
+      "Chỉ được phép kết hôn nếu có văn bản đồng ý của dòng họ."
     ],
-    "answer": 0,
-    "explanation": "Theo khoản 1 và khoản 2 Điều 12 Luật Hôn nhân và gia đình 2014, khi việc kết hôn trái pháp luật bị hủy thì hai bên phải chấm dứt quan hệ như vợ chồng, còn quyền và nghĩa vụ của cha, mẹ, con được giải quyết như khi ly hôn."
+    "answer": 2,
+    "explanation": "[Vận dụng] Xác định theo Đ.3 (tr. 4) và ví dụ tại Mục 2.1.c (tr. 6): Cụ nội (cha mẹ của chú và bác) là đời thứ 1; hai anh em ruột (chú và bác) là đời thứ 2; ông Hùng và ông Dũng (con chú con bác ruột) là đời thứ 3; anh Tuấn và chị Hương (con của hai anh em họ) là đời thứ 4. Vì đã ra ngoài phạm vi ba đời nên không bị cấm kết hôn."
   },
   {
     "id": 29,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Chế độ tài sản của vợ chồng gồm",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Ông Phúc sinh ra bà Nga, bà Nga sinh ra ông Sơn, ông Sơn sinh ra chị Vy (giữa ông Phúc và chị Vy cách nhau bốn thế hệ). Theo Luật Hôn nhân và gia đình 2014, quan hệ này thuộc trường hợp nào?",
     "options": [
-      "chỉ chế độ tài sản theo thỏa thuận.",
-      "chế độ tài sản do gia đình hai bên quyết định.",
-      "chế độ tài sản theo luật định hoặc theo thỏa thuận.",
-      "chỉ chế độ tài sản theo luật định."
+      "Chỉ bị cấm khi hai người vẫn đang sống chung trong cùng một hộ gia đình.",
+      "Bị cấm kết hôn vì cùng dòng máu về trực hệ, không giới hạn số đời.",
+      "Không bị cấm nếu cả hai đều đã trên tuổi thành niên và hoàn toàn tự nguyện.",
+      "Không bị cấm kết hôn vì khoảng cách giữa hai người đã sang đời thứ tư."
     ],
-    "answer": 2,
-    "explanation": "Theo khoản 1 Điều 28 Luật Hôn nhân và gia đình 2014, vợ chồng có quyền lựa chọn áp dụng chế độ tài sản theo luật định hoặc chế độ tài sản theo thỏa thuận."
+    "answer": 1,
+    "explanation": "[Vận dụng] Theo Đ.3 (tr. 4) và Đ.5 k.2 điểm d (Mục 2.1.c), những người cùng dòng máu về trực hệ là người này sinh ra người kia kế tiếp nhau (ông -> cha/mẹ -> con -> cháu -> chắt). Quy định cấm đối với người cùng dòng máu về trực hệ không giới hạn số đời; mốc ba đời chỉ dùng để xác định họ hàng bàng hệ."
   },
   {
     "id": 30,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Thỏa thuận về chế độ tài sản của vợ chồng phải được lập",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Trước đây ông Nam từng nhận chị Thảo làm con nuôi hợp pháp; sau mười năm quan hệ nuôi con nuôi đã chấm dứt theo quyết định của Tòa án. Nay chị Thảo 24 tuổi và cả hai muốn kết hôn. Pháp luật quy định thế nào?",
     "options": [
-      "trước khi kết hôn, bằng văn bản có công chứng hoặc chứng thực.",
-      "bằng lời nói, sau khi kết hôn.",
-      "bằng văn bản, vào bất cứ lúc nào.",
-      "trước Tòa án."
+      "Chỉ bị cấm nếu chị Thảo chưa đủ 25 tuổi tại thời điểm đi đăng ký.",
+      "Được phép kết hôn vì hai người không có quan hệ huyết thống với nhau.",
+      "Vẫn bị cấm vì luật cấm cả người đã từng là cha nuôi với con nuôi.",
+      "Được phép kết hôn vì quan hệ nuôi con nuôi đã chấm dứt trước đó."
     ],
-    "answer": 0,
-    "explanation": "Theo Điều 47 Luật Hôn nhân và gia đình 2014, trường hợp hai bên kết hôn lựa chọn chế độ tài sản theo thỏa thuận thì thỏa thuận này phải được lập trước khi kết hôn, bằng hình thức văn bản có công chứng hoặc chứng thực."
+    "answer": 2,
+    "explanation": "[Vận dụng] Theo Đ.5 k.2 điểm d (Mục 2.1.c, tr. 5), pháp luật cấm kết hôn hoặc chung sống như vợ chồng giữa cha, mẹ nuôi với con nuôi và cả giữa 'người đã từng là cha, mẹ nuôi với con nuôi'. Vì vậy dù quan hệ nuôi con nuôi đã chấm dứt, ông Nam và chị Thảo vẫn bị cấm kết hôn."
   },
   {
     "id": 31,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Tài sản nào sau đây là TÀI SẢN CHUNG của vợ chồng (theo chế độ luật định)?",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Ông Bình và bà Yến chung sống như vợ chồng từ tháng 10/1986 không đăng ký; còn anh Khoa và chị Linh chung sống từ tháng 5/2018 đến năm 2022 mới đi đăng ký kết hôn. Nhận định nào sau đây đúng?",
     "options": [
-      "Chiếc đồng hồ đeo tay của người chồng.",
-      "Căn nhà người vợ mua trước khi kết hôn.",
-      "Số vàng người vợ được bố mẹ đẻ tặng cho riêng.",
-      "Tiền lương của người chồng trong thời kỳ hôn nhân."
+      "Bình và Yến được công nhận vợ chồng; hôn nhân của Khoa và Linh tính từ 2022.",
+      "Bình và Yến phải đi đăng ký bổ sung mới được công nhận quan hệ vợ chồng.",
+      "Hôn nhân của Khoa và Linh được tính lùi về tháng 5/2018 khi bắt đầu sống chung.",
+      "Cả hai cặp đều không được công nhận vợ chồng trong thời gian sống chung."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 1 Điều 33 Luật Hôn nhân và gia đình 2014, thu nhập do lao động (như tiền lương) trong thời kỳ hôn nhân là tài sản chung của vợ chồng, còn tư trang cá nhân, tài sản có trước khi kết hôn hay được tặng cho riêng là tài sản riêng."
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo Mục 2.1.e (tr. 6–7): (1) Ông Bình và bà Yến chung sống trước ngày 03/01/1987 nên thuộc ngoại lệ lịch sử, vẫn được công nhận là vợ chồng dù không đăng ký; (2) Anh Khoa và chị Linh chung sống sau mốc 03/01/1987 rồi mới đăng ký vào năm 2022 thì quan hệ hôn nhân chỉ phát sinh từ thời điểm đăng ký năm 2022, không tính ngược về năm 2018."
   },
   {
     "id": 32,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Tài sản nào sau đây là TÀI SẢN RIÊNG của vợ hoặc chồng?",
+    "topic": "Chủ đề 2: Kết hôn, điều kiện kết hôn, phạm vi ba đời và đăng ký kết hôn",
+    "question": "Ngày 01/9/2025, anh Quang (công dân Việt Nam, sinh 02/02/2005, đang bị Tòa tuyên hạn chế năng lực hành vi dân sự do nghiện ma túy) và chị Trang (quốc tịch Pháp, sinh 20/8/2007) tự nguyện muốn đăng ký kết hôn tại Việt Nam. Biết bố anh Quang và mẹ chị Trang là hai anh em con chú con bác ruột. Khẳng định nào đúng?",
     "options": [
-      "Thu nhập từ cửa hàng hai vợ chồng cùng kinh doanh.",
-      "Mảnh đất người chồng được thừa kế riêng trong thời kỳ hôn nhân.",
-      "Ô tô hai vợ chồng mua bằng tiền tiết kiệm chung.",
-      "Tiền thưởng của người vợ trong thời kỳ hôn nhân."
+      "Đủ điều kiện kết hôn; thẩm quyền đăng ký thuộc UBND cấp huyện nơi Quang cư trú.",
+      "Không đủ điều kiện kết hôn vì anh Quang đang bị hạn chế năng lực hành vi.",
+      "Không đủ điều kiện kết hôn vì anh Quang và chị Trang có họ trong ba đời.",
+      "Đủ điều kiện kết hôn; thẩm quyền đăng ký thuộc UBND cấp xã nơi Quang cư trú."
     ],
-    "answer": 1,
-    "explanation": "Theo khoản 1 Điều 43 Luật Hôn nhân và gia đình 2014, tài sản được thừa kế riêng hoặc được tặng cho riêng trong thời kỳ hôn nhân thuộc tài sản riêng của vợ hoặc chồng."
+    "answer": 3,
+    "explanation": "[Vận dụng cao] Kiểm tra từng điều kiện tại ngày 01/9/2025: (1) Tuổi (Đ.8): anh Quang sinh 02/02/2005 -> tròn 20 tuổi từ 02/02/2025 (đủ); chị Trang sinh 20/8/2007 -> tròn 18 tuổi từ 20/8/2025 (đủ). (2) Năng lực hành vi (Đ.8): hạn chế NLHVDS không bị cấm kết hôn (chỉ mất NLHVDS mới không đủ điều kiện). (3) Họ hàng (Đ.3, Đ.5): cụ nội = đời 1; ông nội Quang và ông ngoại Trang (hai anh em ruột) = đời 2; bố Quang và mẹ Trang = đời 3; Quang và Trang = đời 4 -> ngoài phạm vi ba đời, không bị cấm. (4) Thẩm quyền từ 01/7/2025 (NĐ 120/2025/NĐ-CP): kết hôn có yếu tố nước ngoài do UBND cấp xã nơi cư trú của công dân Việt Nam thực hiện."
   },
   {
     "id": 33,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Tiền cho thuê căn nhà là tài sản riêng của người vợ, thu được trong thời kỳ hôn nhân (vợ chồng chưa chia tài sản chung), là",
+    "topic": "Chủ đề 3: Kết hôn trái pháp luật và đăng ký sai thẩm quyền",
+    "question": "Theo Luật Hôn nhân và gia đình 2014, \"kết hôn trái pháp luật\" phải có đồng thời hai dấu hiệu nào?",
     "options": [
-      "tài sản chung của vợ chồng.",
-      "tài sản riêng của người chồng.",
-      "tài sản riêng của người vợ.",
-      "tài sản của cha mẹ người vợ."
+      "Đã đăng ký kết hôn tại cơ quan có thẩm quyền và vi phạm điều kiện kết hôn.",
+      "Chưa đủ tuổi kết hôn theo luật định và sống chung không làm giấy tờ.",
+      "Đủ mọi điều kiện nội dung kết hôn nhưng nộp hồ sơ sai cơ quan hộ tịch.",
+      "Đã tổ chức lễ cưới công khai theo phong tục và chưa làm thủ tục đăng ký."
     ],
     "answer": 0,
-    "explanation": "Theo khoản 1 Điều 33 Luật Hôn nhân và gia đình 2014, hoa lợi, lợi tức phát sinh từ tài sản riêng trong thời kỳ hôn nhân (như tiền cho thuê nhà) là tài sản chung của vợ chồng, trừ trường hợp đã chia tài sản chung theo khoản 1 Điều 40."
+    "explanation": "[Nhận biết] Theo Mục 2.2.a (tr. 7), kết hôn trái pháp luật phải có đồng thời hai dấu hiệu: (1) đã đăng ký kết hôn tại cơ quan nhà nước có thẩm quyền; và (2) một bên hoặc cả hai bên vi phạm ít nhất một điều kiện kết hôn tại Đ.8."
   },
   {
     "id": 34,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Trường hợp không có căn cứ chứng minh tài sản mà vợ, chồng đang có tranh chấp là tài sản riêng của mỗi bên thì tài sản đó được coi là",
+    "topic": "Chủ đề 3: Kết hôn trái pháp luật và đăng ký sai thẩm quyền",
+    "question": "Theo Điều 10 Luật Hôn nhân và gia đình 2014, cơ quan nào có thẩm quyền hủy việc kết hôn trái pháp luật?",
     "options": [
-      "tài sản riêng của người đang quản lý.",
-      "tài sản riêng của người đứng tên.",
-      "tài sản của Nhà nước.",
-      "tài sản chung của vợ chồng."
+      "Sở Tư pháp cấp tỉnh.",
+      "UBND cấp xã nơi đã cấp giấy.",
+      "Hội Liên hiệp phụ nữ địa phương.",
+      "Tòa án nhân dân."
     ],
     "answer": 3,
-    "explanation": "Theo khoản 3 Điều 33 Luật Hôn nhân và gia đình 2014, trong trường hợp không có căn cứ để chứng minh tài sản mà vợ, chồng đang có tranh chấp là tài sản riêng của mỗi bên thì tài sản đó được coi là tài sản chung."
+    "explanation": "[Nhận biết] Theo Mục 2.2.b (Đ.10, tr. 7), chỉ Tòa án mới có quyền hủy việc kết hôn trái pháp luật; sau đó quyết định của Tòa được gửi cho cơ quan đã đăng ký kết hôn để ghi vào sổ hộ tịch (Đ.11)."
   },
   {
     "id": 35,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Quyền sử dụng đất mà vợ chồng có được sau khi kết hôn là",
+    "topic": "Chủ đề 3: Kết hôn trái pháp luật và đăng ký sai thẩm quyền",
+    "question": "Trong trường hợp việc kết hôn trái pháp luật do vi phạm điều kiện tự nguyện (bị cưỡng ép hoặc lừa dối), ai có quyền trực tiếp yêu cầu Tòa án hủy?",
     "options": [
-      "tài sản của hộ gia đình bên chồng.",
-      "tài sản riêng của người vợ.",
-      "luôn là tài sản riêng của người đứng tên.",
-      "tài sản chung, trừ trường hợp được thừa kế riêng, được tặng cho riêng hoặc có được thông qua giao dịch bằng tài sản riêng."
+      "Bất kỳ người hàng xóm nào phát hiện ra sự việc.",
+      "Chủ tịch UBND cấp xã nơi đã cấp giấy chứng nhận.",
+      "Cha mẹ của bên đã thực hiện hành vi cưỡng ép.",
+      "Chính người bị cưỡng ép hoặc bị lừa dối kết hôn."
     ],
     "answer": 3,
-    "explanation": "Theo khoản 1 Điều 33 Luật Hôn nhân và gia đình 2014, quyền sử dụng đất mà vợ, chồng có được sau khi kết hôn là tài sản chung của vợ chồng, trừ trường hợp vợ hoặc chồng được thừa kế riêng, được tặng cho riêng hoặc có được thông qua giao dịch bằng tài sản riêng."
+    "explanation": "[Nhận biết] Theo bảng tại Mục 2.2.b (Đ.10, tr. 7–8), khi vi phạm điều kiện tự nguyện (bị cưỡng ép, lừa dối), chính người bị cưỡng ép, bị lừa dối tự mình yêu cầu Tòa hủy (hoặc đề nghị cơ quan, tổ chức có thẩm quyền yêu cầu thay), vì tự nguyện là vấn đề ý chí riêng của họ."
   },
   {
     "id": 36,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Việc định đoạt tài sản chung là bất động sản, động sản phải đăng ký quyền sở hữu, hoặc tài sản đang là nguồn tạo ra thu nhập chủ yếu của gia đình",
+    "topic": "Chủ đề 3: Kết hôn trái pháp luật và đăng ký sai thẩm quyền",
+    "question": "Theo Điều 13 Luật Hôn nhân và gia đình 2014, khi hai người đủ điều kiện kết hôn nhưng đăng ký không đúng cơ quan có thẩm quyền và sau đó làm thủ tục đăng ký lại, quan hệ hôn nhân được tính từ ngày nào?",
     "options": [
-      "do người đứng tên tự quyết định.",
-      "phải có sự thỏa thuận bằng văn bản của vợ chồng.",
-      "phải được UBND cấp xã cho phép.",
-      "do người chồng quyết định."
+      "Từ ngày đăng ký kết hôn trước đó.",
+      "Từ ngày được cấp giấy chứng nhận đăng ký lại.",
+      "Từ ngày bản án của Tòa án có hiệu lực pháp luật.",
+      "Từ ngày cơ quan có thẩm quyền thu hồi giấy cũ."
     ],
-    "answer": 1,
-    "explanation": "Theo khoản 2 Điều 35 Luật Hôn nhân và gia đình 2014, việc định đoạt bất động sản, động sản phải đăng ký quyền sở hữu và tài sản đang là nguồn tạo ra thu nhập chủ yếu của gia đình bắt buộc phải có sự thỏa thuận bằng văn bản của vợ chồng."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Mục 2.2.e (Đ.13, tr. 8), đăng ký kết hôn sai thẩm quyền không phải kết hôn trái pháp luật; cơ quan có thẩm quyền thu hồi, hủy giấy chứng nhận kết hôn cũ và yêu cầu đăng ký lại, còn quan hệ hôn nhân vẫn được tính từ ngày đăng ký trước đó."
   },
   {
     "id": 37,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Căn nhà là tài sản chung của vợ chồng nhưng giấy chứng nhận chỉ ghi tên người chồng. Người chồng muốn bán căn nhà thì",
+    "topic": "Chủ đề 3: Kết hôn trái pháp luật và đăng ký sai thẩm quyền",
+    "question": "Khi phát hiện một cặp vợ chồng đã đăng ký kết hôn dù có họ trong phạm vi ba đời, người hàng xóm không có quan hệ thân thích được thực hiện quyền nào theo Điều 10?",
     "options": [
-      "phải có sự thỏa thuận bằng văn bản của người vợ.",
-      "được tự bán vì mình là người đứng tên.",
-      "người vợ không có quyền gì vì không đứng tên.",
-      "chỉ cần thông báo cho UBND cấp xã."
+      "Yêu cầu UBND cấp xã tự ra quyết định hủy giấy chứng nhận kết hôn.",
+      "Trực tiếp nộp đơn khởi kiện đến Tòa án yêu cầu hủy việc kết hôn đó.",
+      "Không có quyền kiến nghị hay thông báo cho bất kỳ cơ quan nào.",
+      "Đề nghị cơ quan về gia đình, trẻ em hoặc Hội Phụ nữ yêu cầu Tòa hủy."
     ],
-    "answer": 0,
-    "explanation": "Theo điểm a khoản 2 Điều 35 Luật Hôn nhân và gia đình 2014, vì căn nhà là bất động sản thuộc tài sản chung của vợ chồng nên dù chỉ ghi tên chồng trên giấy chứng nhận, việc bán vẫn phải có sự thỏa thuận bằng văn bản của người vợ."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo dòng cuối của bảng tại Mục 2.2.b (Đ.10, tr. 7), cá nhân, cơ quan, tổ chức khác khi phát hiện kết hôn trái pháp luật không tự yêu cầu Tòa án, mà có quyền đề nghị các cơ quan, tổ chức có thẩm quyền (cơ quan quản lý nhà nước về gia đình, về trẻ em, Hội Liên hiệp phụ nữ...) yêu cầu Tòa hủy."
   },
   {
     "id": 38,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Tài sản nào sau đây là tài sản riêng của vợ hoặc chồng?",
+    "topic": "Chủ đề 3: Kết hôn trái pháp luật và đăng ký sai thẩm quyền",
+    "question": "Khi Tòa án quyết định hủy việc kết hôn trái pháp luật theo Điều 12, hậu quả pháp lý đối với tài sản và con chung được giải quyết như thế nào?",
     "options": [
-      "Căn nhà mua bằng tiền chung.",
-      "Đồ dùng, tư trang cá nhân.",
-      "Tiền lương của người chồng.",
-      "Xe máy mua trong thời kỳ hôn nhân bằng thu nhập chung."
+      "Cả con chung và tài sản chung đều chia giống hệt như khi giải quyết ly hôn thông thường.",
+      "Tài sản chia đôi theo chế độ vợ chồng; con chung buộc giao toàn bộ cho bên không có lỗi.",
+      "Con giải quyết như ly hôn; tài sản giải quyết theo BLDS như sống chung không đăng ký.",
+      "Tài sản bị tịch thu sung công quỹ; con chung không được hưởng quyền nuôi dưỡng, cấp dưỡng."
     ],
-    "answer": 1,
-    "explanation": "Theo khoản 1 Điều 43 Luật Hôn nhân và gia đình 2014, tài sản phục vụ nhu cầu thiết yếu của vợ, chồng (như đồ dùng, tư trang cá nhân) là tài sản riêng của người đó."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Mục 2.2.d (Đ.12, tr. 8) và bảng so sánh trang 17, khi hủy kết hôn trái pháp luật: (1) nhân thân chấm dứt, coi như chưa từng có hôn nhân hợp pháp; (2) con giải quyết như khi ly hôn; (3) tài sản, nghĩa vụ, hợp đồng giải quyết như nam nữ chung sống không đăng ký (Đ.16: theo thỏa thuận, không được thì theo BLDS, bảo đảm quyền lợi chính đáng của phụ nữ và con; không chia theo chế độ tài sản chung vợ chồng)."
   },
   {
     "id": 39,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Người chồng vay tiền để mua sữa và đóng học phí cho con, nhằm đáp ứng nhu cầu thiết yếu của gia đình. Khoản nợ này là",
+    "topic": "Chủ đề 3: Kết hôn trái pháp luật và đăng ký sai thẩm quyền",
+    "question": "Điểm khác biệt cốt lõi giữa \"kết hôn trái pháp luật\" và \"đăng ký kết hôn không đúng thẩm quyền\" là",
     "options": [
-      "không ai phải trả vì người vợ không ký.",
-      "nghĩa vụ riêng của người chồng.",
-      "nghĩa vụ của người con.",
-      "nghĩa vụ chung về tài sản của vợ chồng."
+      "đăng ký sai thẩm quyền có hậu quả nặng hơn và không được công nhận từ ngày đăng ký cũ.",
+      "cả hai trường hợp đều do UBND cấp xã tự thu hồi giấy và chấm dứt quan hệ vợ chồng.",
+      "kết hôn trái pháp luật là không có giấy đăng ký; sai thẩm quyền là có giấy nhưng chưa đủ tuổi.",
+      "kết hôn trái pháp luật vi phạm điều kiện nội dung và do Tòa hủy; sai thẩm quyền thì đăng ký lại."
     ],
     "answer": 3,
-    "explanation": "Theo khoản 2 Điều 37 Luật Hôn nhân và gia đình 2014, nghĩa vụ do một bên vợ hoặc chồng thực hiện nhằm đáp ứng nhu cầu thiết yếu của gia đình là nghĩa vụ chung về tài sản của vợ chồng."
+    "explanation": "[Thông hiểu] Theo bảng các cặp dễ nhầm (tr. 17) và Mục 2.2.e (Đ.13), kết hôn trái pháp luật là vi phạm điều kiện nội dung (Đ.8) và do Tòa án hủy; còn đăng ký sai thẩm quyền là hai bên đủ điều kiện nhưng sai cơ quan, được thu hồi giấy để đăng ký lại và quan hệ hôn nhân vẫn tính từ ngày đăng ký trước."
   },
   {
     "id": 40,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Nơi cư trú của vợ chồng",
+    "topic": "Chủ đề 3: Kết hôn trái pháp luật và đăng ký sai thẩm quyền",
+    "question": "Theo Điều 11 Luật Hôn nhân và gia đình 2014, trong trường hợp nào Tòa án sẽ công nhận quan hệ hôn nhân thay vì hủy việc kết hôn trái pháp luật?",
     "options": [
-      "do vợ chồng thỏa thuận, không bị ràng buộc bởi phong tục, tập quán, địa giới hành chính.",
-      "bắt buộc theo nơi cư trú của gia đình nhà vợ.",
-      "bắt buộc theo nơi cư trú của gia đình nhà chồng.",
-      "do cha mẹ hai bên quyết định."
+      "Tại thời điểm Tòa giải quyết, cả hai đã đủ điều kiện kết hôn và cùng yêu cầu công nhận.",
+      "Hai bên đã sống chung ổn định trên ba năm dù thuộc diện có họ trong phạm vi ba đời.",
+      "Chỉ cần một bên mong muốn duy trì hôn nhân sau khi cả hai đã đạt đủ độ tuổi luật định.",
+      "Tại thời điểm Tòa giải quyết, hai bên đã có con chung dù một bên vẫn đang có vợ."
     ],
     "answer": 0,
-    "explanation": "Theo Điều 20 Luật Hôn nhân và gia đình 2014, việc lựa chọn nơi cư trú của vợ chồng do vợ chồng thỏa thuận, không bị ràng buộc bởi phong tục, tập quán, địa giới hành chính."
+    "explanation": "[Thông hiểu] Theo Mục 2.2.c (Đ.11, tr. 8), Tòa án công nhận quan hệ hôn nhân nếu đến lúc Tòa giải quyết, cả hai bên đã đủ các điều kiện kết hôn theo Đ.8 VÀ cả hai bên cùng yêu cầu công nhận quan hệ hôn nhân."
   },
   {
     "id": 41,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Người chồng ép vợ phải bỏ tôn giáo của mình để theo tôn giáo của chồng. Hành vi này vi phạm nghĩa vụ",
+    "topic": "Chủ đề 3: Kết hôn trái pháp luật và đăng ký sai thẩm quyền",
+    "question": "Anh Hải (21 tuổi) và chị Ngọc (sinh ngày 10/6/2006) đã đăng ký kết hôn vào ngày 10/4/2024 (khi chị Ngọc mới 17 tuổi 10 tháng). Đến tháng 8/2025, khi Tòa án giải quyết yêu cầu hủy kết hôn trái pháp luật, cả hai đều mong muốn tiếp tục sống chung và cùng yêu cầu công nhận hôn nhân. Tòa án xử lý thế nào?",
     "options": [
-      "cấp dưỡng giữa vợ và chồng.",
-      "chung thủy của vợ chồng.",
-      "tôn trọng quyền tự do tín ngưỡng, tôn giáo của nhau.",
-      "chia tài sản chung."
+      "Công nhận hôn nhân; quan hệ vợ chồng tính từ ngày 10/4/2024.",
+      "Công nhận hôn nhân; quan hệ vợ chồng tính từ tháng 8/2025.",
+      "Công nhận hôn nhân; quan hệ vợ chồng tính từ ngày 10/6/2024.",
+      "Bắt buộc hủy việc kết hôn trái pháp luật vì đã vi phạm tảo hôn."
     ],
     "answer": 2,
-    "explanation": "Theo Điều 22 Luật Hôn nhân và gia đình 2014, vợ, chồng có nghĩa vụ tôn trọng quyền tự do tín ngưỡng, tôn giáo của nhau."
+    "explanation": "[Vận dụng] Theo Mục 2.2.c (Đ.11, tr. 8) và Câu tự kiểm tra số 3 (tr. 17–18): Chị Ngọc sinh 10/6/2006 nên đủ 18 tuổi vào ngày 10/6/2024. Đến tháng 8/2025 (khi Tòa giải quyết), cả hai đã đủ điều kiện kết hôn và cùng yêu cầu công nhận, nên Tòa công nhận hôn nhân; thời điểm xác lập quan hệ hôn nhân được tính từ ngày các bên đủ điều kiện kết hôn là ngày 10/6/2024 (không phải ngày đăng ký 10/4/2024)."
   },
   {
     "id": 42,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Trong thời kỳ hôn nhân, vợ chồng có được chia tài sản chung không?",
+    "topic": "Chủ đề 3: Kết hôn trái pháp luật và đăng ký sai thẩm quyền",
+    "question": "Anh Sơn đang có vợ hợp pháp là chị Hà nhưng lại làm giả giấy xác nhận tình trạng hôn nhân để đăng ký kết hôn với chị Vy tại một xã khác. Ngoài chị Hà, chủ thể nào sau đây có quyền trực tiếp yêu cầu Tòa án hủy cuộc hôn nhân giữa anh Sơn và chị Vy?",
     "options": [
-      "Chỉ được chia khi có con đã thành niên.",
-      "Không, chỉ được chia khi ly hôn.",
-      "Được, bằng thỏa thuận hoặc yêu cầu Tòa án giải quyết, trừ trường hợp việc chia nhằm trốn tránh nghĩa vụ về tài sản.",
-      "Chỉ được chia khi một bên chết."
+      "Cha, mẹ, con của anh Sơn hoặc chị Vy; cơ quan về gia đình, trẻ em; Hội Phụ nữ.",
+      "Chỉ một mình chị Hà mới có quyền yêu cầu Tòa án hủy cuộc hôn nhân trái luật này.",
+      "Chỉ một mình chị Vy với tư cách người bị lừa dối mới được nộp đơn yêu cầu hủy.",
+      "Chủ tịch UBND cấp xã nơi đã cấp nhầm giấy đăng ký kết hôn tự quyền ra quyết định hủy."
     ],
-    "answer": 2,
-    "explanation": "Theo Điều 38 và Điều 42 Luật Hôn nhân và gia đình 2014, trong thời kỳ hôn nhân vợ chồng có quyền thỏa thuận chia tài sản chung hoặc yêu cầu Tòa án giải quyết, trừ trường hợp việc chia nhằm trốn tránh nghĩa vụ tài sản hoặc ảnh hưởng nghiêm trọng đến lợi ích gia đình."
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo bảng tại Mục 2.2.b (Đ.10, tr. 7), anh Sơn vi phạm trường hợp cấm (vi phạm chế độ một vợ một chồng tại Đ.5 k.2 điểm c). Do đó các chủ thể có quyền trực tiếp yêu cầu Tòa án hủy gồm: vợ/chồng của người đang có vợ/chồng (chị Hà); cha, mẹ, con, người giám hộ hoặc đại diện theo pháp luật của người kết hôn trái pháp luật; cơ quan quản lý nhà nước về gia đình; cơ quan quản lý nhà nước về trẻ em; Hội Liên hiệp phụ nữ."
   },
   {
     "id": 43,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Vợ, chồng có thể ủy quyền cho nhau xác lập, thực hiện giao dịch mà theo luật phải có sự đồng ý của cả hai vợ chồng không?",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Theo Điều 20 Luật Hôn nhân và gia đình 2014, việc lựa chọn nơi cư trú của vợ chồng được xác định trên cơ sở nào?",
     "options": [
-      "Chỉ khi Tòa án cho phép.",
-      "Chỉ khi đã có con chung.",
-      "Không.",
-      "Có."
+      "Phải ưu tiên cư trú tại nhà cha mẹ chồng theo tập quán truyền thống.",
+      "Do vợ chồng thỏa thuận, không bị ràng buộc bởi phong tục hay địa giới.",
+      "Do người chồng quyết định dựa trên nơi đăng ký thường trú trước cưới.",
+      "Phải đăng ký cùng nơi cư trú với cơ quan nơi người có thu nhập chính làm việc."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 2 Điều 24 Luật Hôn nhân và gia đình 2014, vợ, chồng có thể ủy quyền cho nhau xác lập, thực hiện và chấm dứt giao dịch mà theo quy định pháp luật phải có sự đồng ý của cả hai vợ chồng."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Mục Quyền và nghĩa vụ nhân thân (Đ.20, tr. 9), việc lựa chọn nơi cư trú của vợ chồng do vợ chồng thỏa thuận, không bị ràng buộc bởi phong tục, tập quán, địa giới hành chính (ví dụ không bắt buộc vợ phải về ở nhà chồng)."
   },
   {
     "id": 44,
-    "topic": "Phần C. Quan hệ vợ chồng và chế độ tài sản",
-    "question": "Giao dịch do một bên vợ hoặc chồng thực hiện nhằm đáp ứng nhu cầu thiết yếu của gia đình thì",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Theo Điều 47 Luật Hôn nhân và gia đình 2014, thỏa thuận xác lập chế độ tài sản của vợ chồng (\"hợp đồng tiền hôn nhân\") phải đáp ứng điều kiện hình thức và thời điểm nào?",
     "options": [
-      "giao dịch vô hiệu nếu bên kia không biết.",
-      "chỉ người xác lập giao dịch chịu trách nhiệm.",
-      "bên kia được quyền từ chối mọi nghĩa vụ.",
-      "vợ chồng liên đới chịu trách nhiệm."
+      "Lập trước khi tổ chức lễ cưới và có chữ ký xác nhận của cha mẹ hai bên.",
+      "Lập trong vòng ba mươi ngày sau khi đăng ký kết hôn bằng giấy viết tay.",
+      "Lập bất cứ lúc nào trong thời kỳ hôn nhân chỉ cần hai bên ký tên.",
+      "Lập trước khi kết hôn, bằng văn bản có công chứng hoặc chứng thực."
     ],
     "answer": 3,
-    "explanation": "Theo khoản 1 Điều 27 và khoản 2 Điều 30 Luật Hôn nhân và gia đình 2014, vợ, chồng chịu trách nhiệm liên đới đối với giao dịch do một bên thực hiện nhằm đáp ứng nhu cầu thiết yếu của gia đình."
+    "explanation": "[Nhận biết] Theo Mục Quan hệ tài sản (Đ.28 và Đ.47, tr. 9), chế độ tài sản theo thỏa thuận phải được lập trước khi kết hôn, bằng hình thức văn bản có công chứng hoặc chứng thực, và có hiệu lực kể từ ngày đăng ký kết hôn."
   },
   {
     "id": 45,
-    "topic": "Phần D. Cha mẹ và con, cấp dưỡng, mang thai hộ",
-    "question": "Con chung của vợ chồng là",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Theo Điều 33 Luật Hôn nhân và gia đình 2014, tài sản chung của vợ chồng thuộc hình thức sở hữu nào?",
     "options": [
-      "chỉ con được đăng ký khai sinh mang họ cha.",
-      "con được gia đình nội thừa nhận.",
-      "con sinh ra trong thời kỳ hôn nhân hoặc do người vợ có thai trong thời kỳ hôn nhân.",
-      "chỉ con sinh ra sau khi tổ chức lễ cưới."
+      "Sở hữu chung hợp nhất, không chia phần trước.",
+      "Sở hữu chung theo phần có chia sẵn tỷ lệ cố định.",
+      "Sở hữu chung theo phần tương ứng mức lương mỗi bên.",
+      "Sở hữu riêng đứng tên người trực tiếp tạo lập tài sản."
     ],
-    "answer": 2,
-    "explanation": "Theo khoản 1 Điều 88 Luật Hôn nhân và gia đình 2014, con sinh ra trong thời kỳ hôn nhân hoặc do người vợ có thai trong thời kỳ hôn nhân là con chung của vợ chồng."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo bảng so sánh tại trang 10 (Đ.33 Luật HN&GĐ 2014), tài sản chung của vợ chồng thuộc hình thức sở hữu chung hợp nhất (không xác định phần quyền sở hữu trước)."
   },
   {
     "id": 46,
-    "topic": "Phần D. Cha mẹ và con, cấp dưỡng, mang thai hộ",
-    "question": "Con sinh ra trong thời hạn bao lâu kể từ thời điểm chấm dứt hôn nhân thì được coi là con do người vợ có thai trong thời kỳ hôn nhân?",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Theo Điều 35 Luật Hôn nhân và gia đình 2014, việc định đoạt nhóm tài sản chung nào sau đây bắt buộc phải có sự thỏa thuận bằng văn bản của vợ chồng?",
     "options": [
-      "270 ngày.",
-      "100 ngày.",
-      "200 ngày.",
-      "300 ngày."
+      "Tiền chi tiêu ăn uống hằng tháng và học phí phổ thông của con chung.",
+      "Bất động sản, động sản phải đăng ký sở hữu và nguồn thu nhập chủ yếu.",
+      "Đồ dùng, tư trang cá nhân phục vụ nhu cầu riêng của từng người.",
+      "Mọi vật dụng sinh hoạt thường ngày có giá trị từ hai triệu đồng trở lên."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 1 Điều 88 Luật Hôn nhân và gia đình 2014, con được sinh ra trong thời hạn 300 ngày kể từ thời điểm chấm dứt hôn nhân được coi là con do người vợ có thai trong thời kỳ hôn nhân."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo bảng so sánh tại trang 10 (Đ.35 Luật HN&GĐ 2014), bắt buộc phải có thỏa thuận bằng văn bản của vợ chồng khi định đoạt: bất động sản; động sản phải đăng ký quyền sở hữu (ô tô, xe máy...); và tài sản đang là nguồn thu nhập chủ yếu của gia đình."
   },
   {
     "id": 47,
-    "topic": "Phần D. Cha mẹ và con, cấp dưỡng, mang thai hộ",
-    "question": "Con sinh ra trước ngày đăng ký kết hôn và được cha mẹ thừa nhận thì là",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Theo Điều 43 Luật Hôn nhân và gia đình 2014, tài sản nào sau đây thuộc tài sản riêng của vợ hoặc chồng?",
     "options": [
-      "con riêng của người mẹ.",
-      "không được xác định cha.",
-      "con chung của vợ chồng.",
-      "con nuôi của vợ chồng."
+      "Tài sản có trước khi kết hôn và tài sản được thừa kế, tặng cho riêng.",
+      "Tiền cho thuê ngôi nhà riêng phát sinh trong suốt thời kỳ hôn nhân.",
+      "Quyền sử dụng đất mua bằng thu nhập kinh doanh sau khi đăng ký kết hôn.",
+      "Tiền lương hằng tháng của một bên trực tiếp đi làm trong thời kỳ hôn nhân."
     ],
-    "answer": 2,
-    "explanation": "Theo khoản 1 Điều 88 Luật Hôn nhân và gia đình 2014, con sinh ra trước ngày đăng ký kết hôn và được cha mẹ thừa nhận là con chung của vợ chồng."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Đ.43 (tr. 10), tài sản riêng gồm: tài sản có trước khi kết hôn; tài sản được thừa kế riêng, tặng cho riêng trong thời kỳ hôn nhân; tài sản được chia riêng từ tài sản chung; đồ dùng, tư trang cá nhân; tài sản hình thành từ tài sản riêng. Tiền lương và hoa lợi/lợi tức từ tài sản riêng phát sinh trong thời kỳ hôn nhân đều là tài sản chung (Đ.33)."
   },
   {
     "id": 48,
-    "topic": "Phần D. Cha mẹ và con, cấp dưỡng, mang thai hộ",
-    "question": "Khi có tranh chấp về việc xác định cha, mẹ, con, cơ quan có thẩm quyền giải quyết là",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Theo nguyên tắc suy đoán tại khoản 3 Điều 33 Luật Hôn nhân và gia đình 2014, tài sản đang có tranh chấp mà không có căn cứ chứng minh là tài sản riêng thì được coi là",
     "options": [
-      "Tòa án nhân dân.",
-      "Công an cấp xã.",
-      "Bệnh viện nơi sinh con.",
-      "UBND cấp xã."
+      "tài sản riêng của người đứng tên.",
+      "tài sản chung của vợ chồng.",
+      "tài sản của người có thu nhập cao hơn.",
+      "tài sản riêng của người giữ hóa đơn."
     ],
-    "answer": 0,
-    "explanation": "Theo khoản 2 Điều 101 Luật Hôn nhân và gia đình 2014, Tòa án có thẩm quyền giải quyết việc xác định cha, mẹ, con trong trường hợp có tranh chấp (cơ quan đăng ký hộ tịch chỉ giải quyết khi không có tranh chấp)."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Mục Ba điểm dễ sai (Đ.33 k.3, tr. 10), tài sản đang có tranh chấp mà không có căn cứ chứng minh là tài sản riêng của mỗi bên thì được coi là tài sản chung của vợ chồng; người khẳng định là tài sản riêng có nghĩa vụ chứng minh."
   },
   {
     "id": 49,
-    "topic": "Phần D. Cha mẹ và con, cấp dưỡng, mang thai hộ",
-    "question": "Theo Luật Hôn nhân và gia đình 2014, mang thai hộ",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Theo Điều 19 Luật Hôn nhân và gia đình 2014, vợ chồng có nghĩa vụ sống chung với nhau, ngoại trừ trường hợp nào sau đây?",
     "options": [
-      "được phép dưới mọi hình thức nếu các bên tự nguyện.",
-      "bị cấm trong mọi trường hợp.",
-      "vì mục đích nhân đạo thì được phép; vì mục đích thương mại thì bị cấm.",
-      "chỉ được phép với người nước ngoài."
+      "Hai bên đã chia tài sản chung trong thời kỳ hôn nhân nên chấm dứt nghĩa vụ ở chung.",
+      "Một bên muốn chuyển về sống gần cha mẹ đẻ dù người còn lại không đồng ý thỏa thuận.",
+      "Có thỏa thuận khác hoặc vì nghề nghiệp, công tác, học tập, lý do chính đáng.",
+      "Một bên tự ý chuyển ra ở riêng mà không cần thông báo hay giải thích cho bên kia."
     ],
     "answer": 2,
-    "explanation": "Theo điểm g khoản 2 Điều 5 và Điều 95 Luật Hôn nhân và gia đình 2014, pháp luật cho phép mang thai hộ vì mục đích nhân đạo khi đáp ứng đủ điều kiện luật định và nghiêm cấm mang thai hộ vì mục đích thương mại."
+    "explanation": "[Thông hiểu] Theo Mục Quyền và nghĩa vụ nhân thân (Đ.19, tr. 9), vợ chồng có nghĩa vụ sống chung, trừ khi có thỏa thuận khác hoặc vì yêu cầu nghề nghiệp, công tác, học tập, tham gia hoạt động chính trị, kinh tế, văn hóa, xã hội hoặc lý do chính đáng khác."
   },
   {
     "id": 50,
-    "topic": "Phần D. Cha mẹ và con, cấp dưỡng, mang thai hộ",
-    "question": "Người được nhờ mang thai hộ vì mục đích nhân đạo phải là",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Điểm khác nhau cốt lõi giữa \"hoa lợi, lợi tức phát sinh từ tài sản riêng\" và \"tài sản hình thành từ tài sản riêng\" trong thời kỳ hôn nhân (chế độ luật định) là",
     "options": [
-      "người có thể mang thai hộ nhiều lần.",
-      "phụ nữ chưa từng sinh con.",
-      "bất kỳ phụ nữ nào đủ 18 tuổi.",
-      "người thân thích cùng hàng của bên vợ hoặc bên chồng nhờ mang thai hộ, đã từng sinh con và chỉ được mang thai hộ một lần."
+      "hoa lợi, lợi tức là tài sản riêng; tài sản hình thành từ bán tài sản riêng trở thành tài sản chung.",
+      "hoa lợi, lợi tức là tài sản chung; tài sản hình thành từ bán tài sản riêng vẫn là tài sản riêng.",
+      "cả hai loại đều là tài sản riêng nếu giấy tờ chứng nhận chỉ đứng tên một người.",
+      "cả hoa lợi, lợi tức và tài sản mua lại từ tiền bán nhà riêng đều chuyển thành tài sản chung."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 3 Điều 95 Luật Hôn nhân và gia đình 2014, người được nhờ mang thai hộ phải là người thân thích cùng hàng của bên vợ hoặc bên chồng nhờ mang thai hộ, đã từng sinh con và chỉ được mang thai hộ một lần."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo bảng các cặp dễ nhầm (tr. 17) và Đ.33, Đ.43 (tr. 10): tiền thuê nhà, tiền lãi tiết kiệm (hoa lợi, lợi tức từ tài sản riêng trong thời kỳ hôn nhân) là tài sản chung; còn bán nhà riêng để mua nhà khác (tài sản hình thành từ tài sản riêng) thì căn nhà mới vẫn là tài sản riêng."
   },
   {
     "id": 51,
-    "topic": "Phần D. Cha mẹ và con, cấp dưỡng, mang thai hộ",
-    "question": "Con sinh ra do mang thai hộ vì mục đích nhân đạo là",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Theo Điều 31 Luật Hôn nhân và gia đình 2014, người chồng sở hữu một căn nhà riêng có trước khi cưới nhưng đã đưa vào làm chỗ ở chung không có chỗ ở thay thế của hai vợ chồng. Khi muốn bán căn nhà đó, người chồng phải tuân thủ điều kiện gì?",
     "options": [
-      "con nuôi của vợ chồng nhờ mang thai hộ.",
-      "con chung của người mang thai hộ và chồng của người đó.",
-      "con chung của vợ chồng nhờ mang thai hộ kể từ thời điểm con được sinh ra.",
-      "con của người mang thai hộ."
+      "Bắt buộc chuyển căn nhà đó thành tài sản chung rồi mới được bán.",
+      "Phải bảo đảm chỗ ở cho vợ chồng theo quy định của pháp luật.",
+      "Được toàn quyền bán mà không cần quan tâm chỗ ở của người vợ.",
+      "Không được phép bán căn nhà trong suốt thời kỳ tồn tại hôn nhân."
     ],
-    "answer": 2,
-    "explanation": "Theo Điều 94 Luật Hôn nhân và gia đình 2014, con sinh ra trong trường hợp mang thai hộ vì mục đích nhân đạo là con chung của vợ chồng nhờ mang thai hộ kể từ thời điểm con được sinh ra."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo bảng Đ.43 và ngoại lệ tại Đ.31 (tr. 10), chủ sở hữu tài sản riêng được tự quyết định tài sản riêng, ngoại trừ trường hợp nhà riêng là nơi ở duy nhất của vợ chồng thì khi bán, cho thuê... phải bảo đảm chỗ ở cho vợ chồng."
   },
   {
     "id": 52,
-    "topic": "Phần D. Cha mẹ và con, cấp dưỡng, mang thai hộ",
-    "question": "Hành vi nào sau đây cha mẹ không được làm?",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Theo Điều 38 và Điều 42 Luật Hôn nhân và gia đình 2014, việc vợ chồng thỏa thuận chia tài sản chung trong thời kỳ hôn nhân sẽ bị coi là vô hiệu trong trường hợp nào?",
     "options": [
-      "Nuôi dưỡng, chăm sóc con.",
-      "Giáo dục con.",
-      "Phân biệt đối xử với con trên cơ sở giới hoặc theo tình trạng hôn nhân của cha mẹ.",
-      "Đại diện cho con chưa thành niên."
+      "Hai bên thỏa thuận chia theo tỷ lệ chênh lệch chứ không chia đôi.",
+      "Thực hiện khi hai bên vẫn đang sống chung hòa thuận và chưa ly hôn.",
+      "Nhằm trốn tránh thực hiện nghĩa vụ trả nợ hoặc nghĩa vụ cấp dưỡng.",
+      "Một bên dùng phần tài sản được chia để đầu tư kinh doanh riêng."
     ],
     "answer": 2,
-    "explanation": "Theo khoản 5 Điều 69 Luật Hôn nhân và gia đình 2014, cha mẹ không được phân biệt đối xử với con trên cơ sở giới hoặc theo tình trạng hôn nhân của cha mẹ, không được lạm dụng sức lao động hay xúi giục con làm việc trái pháp luật."
+    "explanation": "[Thông hiểu] Theo Mục Chia tài sản chung trong thời kỳ hôn nhân (Đ.38 và Đ.42, tr. 10), vợ chồng có thể thỏa thuận chia tài sản chung bằng văn bản (hoặc yêu cầu Tòa nếu không thỏa thuận được), nhưng việc chia bị vô hiệu nếu nhằm trốn tránh nghĩa vụ (như trốn nợ, trốn nghĩa vụ cấp dưỡng)."
   },
   {
     "id": 53,
-    "topic": "Phần D. Cha mẹ và con, cấp dưỡng, mang thai hộ",
-    "question": "Cấp dưỡng là việc một người có nghĩa vụ đóng góp tiền hoặc tài sản khác để đáp ứng nhu cầu thiết yếu của người",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Trong giao dịch dân sự do một bên vợ hoặc chồng tự mình xác lập nhằm đáp ứng nhu cầu thiết yếu của gia đình (ăn, mặc, ở, học tập, khám chữa bệnh), nghĩa vụ thanh toán được xác định thế nào?",
     "options": [
-      "làm việc cho mình.",
-      "đang sống chung với mình.",
-      "bất kỳ ai gặp khó khăn.",
-      "không sống chung với mình mà có quan hệ hôn nhân, huyết thống hoặc nuôi dưỡng, trong các trường hợp luật định."
+      "Chỉ phát sinh trách nhiệm chung nếu bên kia ký ủy quyền trước.",
+      "Vợ và chồng chịu trách nhiệm liên đới với giao dịch đó.",
+      "Chỉ áp dụng trách nhiệm liên đới đối với giao dịch mua bất động sản.",
+      "Chỉ bên trực tiếp ký kết giao dịch phải tự chịu trách nhiệm."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 24 Điều 3 Luật Hôn nhân và gia đình 2014, cấp dưỡng là nghĩa vụ đóng góp tiền hoặc tài sản khác để đáp ứng nhu cầu thiết yếu của người không sống chung với mình mà có quan hệ hôn nhân, huyết thống hoặc nuôi dưỡng trong các trường hợp luật định."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Mục Quan hệ nhân thân (Đ.24–27, tr. 9), vợ chồng chịu trách nhiệm liên đới đối với giao dịch do một bên thực hiện nhằm đáp ứng nhu cầu thiết yếu của gia đình (ăn, mặc, ở, học tập, khám chữa bệnh...)."
   },
   {
     "id": 54,
-    "topic": "Phần D. Cha mẹ và con, cấp dưỡng, mang thai hộ",
-    "question": "Nghĩa vụ cấp dưỡng",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Phân biệt nghĩa vụ tài sản chung và nghĩa vụ tài sản riêng của vợ chồng, nhận định nào sau đây chính xác?",
     "options": [
-      "không thể thay thế bằng nghĩa vụ khác và không thể chuyển giao cho người khác.",
-      "có thể chuyển giao cho người khác.",
-      "có thể thay bằng nghĩa vụ lao động công ích.",
-      "chấm dứt khi người cấp dưỡng kết hôn lại."
+      "Mọi khoản nợ phát sinh trong thời kỳ hôn nhân đều tự động trở thành nghĩa vụ chung.",
+      "Khoản nợ chung của vợ chồng tự động chấm dứt hiệu lực ngay khi bản án ly hôn có hiệu lực.",
+      "Khoản vay phục vụ nhu cầu ăn ở gia đình là nghĩa vụ riêng nếu chỉ một người đứng tên vay.",
+      "Khoản vay mua thuốc chữa bệnh cho con là nghĩa vụ chung; nợ đánh bạc riêng là nghĩa vụ riêng."
     ],
-    "answer": 0,
-    "explanation": "Theo khoản 1 Điều 107 Luật Hôn nhân và gia đình 2014, nghĩa vụ cấp dưỡng mang tính gắn liền với nhân thân nên không thể thay thế bằng nghĩa vụ khác và không thể chuyển giao cho người khác."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Đ.24–27 (tr. 9) và Đ.60 (tr. 14): giao dịch do một bên thực hiện nhằm đáp ứng nhu cầu thiết yếu của gia đình (khám chữa bệnh, học tập, ăn ở...) tạo thành nghĩa vụ liên đới (nghĩa vụ chung) và quyền, nghĩa vụ với người thứ ba vẫn có hiệu lực sau ly hôn (trừ khi có thỏa thuận khác với người thứ ba). Ngược lại, khoản nợ phát sinh từ mục đích cá nhân trái luật như đánh bạc riêng không nhằm đáp ứng nhu cầu gia đình là nghĩa vụ riêng của bên gây ra."
   },
   {
     "id": 55,
-    "topic": "Phần D. Cha mẹ và con, cấp dưỡng, mang thai hộ",
-    "question": "Mức cấp dưỡng được xác định",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Trong suốt tám năm hôn nhân (áp dụng chế độ tài sản theo luật định), anh Dũng là kỹ sư đi làm nhận tổng tiền lương 1,6 tỷ đồng, còn chị Thảo ở nhà nội trợ và chăm sóc hai con nhỏ nên không có thu nhập trực tiếp. Khoản tiền lương 1,6 tỷ đồng này thuộc quyền sở hữu của ai?",
     "options": [
-      "bằng một nửa thu nhập của người cấp dưỡng.",
-      "do các bên thỏa thuận, căn cứ vào thu nhập, khả năng thực tế của người cấp dưỡng và nhu cầu thiết yếu của người được cấp dưỡng; không thỏa thuận được thì yêu cầu Tòa án giải quyết.",
-      "bằng mức lương tối thiểu vùng.",
-      "do UBND cấp xã quyết định."
+      "Là tài sản riêng của anh Dũng vì chỉ một mình anh trực tiếp đi làm.",
+      "Là tài sản chung của cả hai vợ chồng anh Dũng và chị Thảo.",
+      "Là tài sản riêng của anh Dũng cho đến khi anh tự nguyện nhập vào tài sản chung.",
+      "Anh Dũng sở hữu phần lớn vì tiền được chuyển vào tài khoản cá nhân anh."
     ],
     "answer": 1,
-    "explanation": "Theo khoản 1 Điều 116 Luật Hôn nhân và gia đình 2014, mức cấp dưỡng do các bên thỏa thuận căn cứ vào thu nhập, khả năng thực tế của người cấp dưỡng và nhu cầu thiết yếu của người được cấp dưỡng; nếu không thỏa thuận được thì yêu cầu Tòa án giải quyết."
+    "explanation": "[Vận dụng] Theo Đ.33 và Mục Ba điểm dễ sai (tr. 10), tiền lương là thu nhập do lao động trong thời kỳ hôn nhân nên là tài sản chung của vợ chồng, dù chỉ một người đi làm và tiền được trả vào tài khoản mang tên người đó."
   },
   {
     "id": 56,
-    "topic": "Phần D. Cha mẹ và con, cấp dưỡng, mang thai hộ",
-    "question": "Con đã thành niên không sống chung với cha mẹ có nghĩa vụ cấp dưỡng cho cha mẹ khi",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Trước khi kết hôn, anh Thành có căn nhà trị giá 2,4 tỷ đồng, sổ tiết kiệm 600 triệu đồng và mảnh đất riêng. Trong thời kỳ hôn nhân, anh cho thuê căn nhà thu được 180 triệu đồng, nhận 72 triệu đồng tiền lãi tiết kiệm, đồng thời bán mảnh đất riêng được 1,5 tỷ đồng rồi dùng đúng số tiền đó mua một căn hộ mới. Giả sử chưa tiêu dùng khoản nào, tổng tài sản chung và tài sản riêng của anh Thành lần lượt là",
     "options": [
-      "con có thu nhập trên 20 triệu đồng/tháng.",
-      "con đã kết hôn.",
-      "cha mẹ không có khả năng lao động và không có tài sản để tự nuôi mình.",
-      "cha mẹ yêu cầu trong mọi trường hợp."
+      "72 triệu đồng tài sản chung và 4,68 tỷ đồng tài sản riêng.",
+      "180 triệu đồng tài sản chung và 4,572 tỷ đồng tài sản riêng.",
+      "252 triệu đồng tài sản chung và 4,5 tỷ đồng tài sản riêng.",
+      "1,752 tỷ đồng tài sản chung và 3,0 tỷ đồng tài sản riêng."
     ],
     "answer": 2,
-    "explanation": "Theo Điều 111 Luật Hôn nhân và gia đình 2014, con đã thành niên không sống chung với cha, mẹ có nghĩa vụ cấp dưỡng cho cha, mẹ trong trường hợp cha, mẹ không có khả năng lao động và không có tài sản để tự nuôi mình."
+    "explanation": "[Vận dụng] Áp dụng Đ.33 và Đ.43 (tr. 10, 17): (1) Tài sản chung gồm hoa lợi, lợi tức phát sinh từ tài sản riêng trong thời kỳ hôn nhân = 180 triệu (tiền thuê nhà) + 72 triệu (lãi tiết kiệm) = 252 triệu đồng. (2) Tài sản riêng của anh Thành gồm tài sản có trước kết hôn và tài sản hình thành từ tài sản riêng = 2,4 tỷ (nhà) + 0,6 tỷ (gốc tiết kiệm) + 1,5 tỷ (căn hộ mua từ tiền bán đất riêng) = 4,5 tỷ đồng."
   },
   {
     "id": 57,
-    "topic": "Phần D. Cha mẹ và con, cấp dưỡng, mang thai hộ",
-    "question": "Anh, chị, em có nghĩa vụ cấp dưỡng cho nhau không?",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Trong thời kỳ hôn nhân, vợ chồng anh Khoa và chị Linh mua chung một chiếc ô tô trị giá 850 triệu đồng và đăng ký đứng tên một mình anh Khoa. Do cần vốn đầu tư chứng khoán, anh Khoa tự ý ký hợp đồng bán chiếc ô tô mà không có sự đồng ý bằng văn bản của chị Linh. Việc định đoạt này đúng hay sai?",
     "options": [
-      "Không bao giờ.",
-      "Chỉ khi Tòa án ra quyết định.",
-      "Chỉ anh trai cấp dưỡng cho em gái.",
-      "Có, khi không còn cha mẹ hoặc cha mẹ không có điều kiện nuôi dưỡng, đối với anh, chị, em chưa thành niên hoặc đã thành niên nhưng không có khả năng lao động và không có tài sản để tự nuôi mình."
+      "Đúng nếu anh Khoa hứa sẽ hoàn trả lại một nửa tiền bán xe cho chị Linh.",
+      "Sai chỉ khi chiếc ô tô có giá trị từ một tỷ đồng trở lên theo quy định luật.",
+      "Đúng vì anh Khoa là người đứng tên trên giấy đăng ký xe nên có quyền tự bán.",
+      "Sai vì ô tô là động sản chung phải đăng ký nên bắt buộc thỏa thuận bằng văn bản."
     ],
     "answer": 3,
-    "explanation": "Theo Điều 112 Luật Hôn nhân và gia đình 2014, khi không còn cha mẹ hoặc cha mẹ không có khả năng lao động và không có tài sản để cấp dưỡng, anh, chị, em đã thành niên không sống chung có nghĩa vụ cấp dưỡng cho nhau nếu bên kia chưa thành niên hoặc đã thành niên nhưng không có khả năng lao động và không có tài sản để tự nuôi mình."
+    "explanation": "[Vận dụng] Theo Đ.33 và Đ.35 (tr. 10), ô tô mua trong thời kỳ hôn nhân bằng nguồn tiền chung là tài sản chung dù chỉ đứng tên một người. Vì ô tô là động sản phải đăng ký quyền sở hữu nên khi định đoạt (bán), Đ.35 bắt buộc phải có sự thỏa thuận bằng văn bản của cả hai vợ chồng."
   },
   {
     "id": 58,
-    "topic": "Phần D. Cha mẹ và con, cấp dưỡng, mang thai hộ",
-    "question": "Cha, mẹ có hành vi phá tán tài sản của con hoặc xúi giục, ép buộc con làm việc trái pháp luật thì có thể bị",
+    "topic": "Chủ đề 4: Quyền, nghĩa vụ nhân thân và chế độ tài sản của vợ chồng",
+    "question": "Trong thời kỳ hôn nhân (chế độ luật định), vợ chồng anh Phong và chị Hà có các khoản sau: chị Hà được mẹ tặng riêng 500 triệu đồng (có văn bản tặng cho riêng), gửi ngân hàng sinh lãi 40 triệu đồng; anh Phong có tiền lương tích góp 800 triệu đồng; một khoản vàng trị giá 300 triệu đồng anh Phong nói của riêng nhưng không có chứng cứ chứng minh; chị Hà vay 120 triệu đồng đóng học phí và viện phí cấp cứu cho con chung; anh Phong tự vay riêng 200 triệu đồng để đánh bạc trực tuyến. Tổng tài sản chung và nghĩa vụ nợ chung của vợ chồng lần lượt là",
     "options": [
-      "tước quốc tịch.",
-      "Tòa án ra quyết định hạn chế quyền của cha, mẹ đối với con chưa thành niên.",
-      "buộc phải ly hôn.",
-      "mất quyền thừa kế của cha mẹ mình."
+      "840 triệu đồng tài sản chung và 320 triệu đồng nợ chung.",
+      "1.100 triệu đồng tài sản chung và 120 triệu đồng nợ chung.",
+      "1.140 triệu đồng tài sản chung và 120 triệu đồng nợ chung.",
+      "1.640 triệu đồng tài sản chung và 320 triệu đồng nợ chung."
     ],
-    "answer": 1,
-    "explanation": "Theo khoản 1 Điều 85 Luật Hôn nhân và gia đình 2014, cha, mẹ có hành vi phá tán tài sản của con hoặc xúi giục, ép buộc con làm những việc trái pháp luật, trái đạo đức xã hội thì bị Tòa án hạn chế quyền đối với con chưa thành niên."
+    "answer": 2,
+    "explanation": "[Vận dụng cao] Phân tích từng khoản theo Đ.24–27, Đ.33 và Đ.43: (1) 500 triệu tặng cho riêng là tài sản riêng của chị Hà (Đ.43), nhưng tiền lãi 40 triệu sinh ra trong thời kỳ hôn nhân là tài sản chung (Đ.33). (2) Tiền lương 800 triệu là tài sản chung (Đ.33). (3) Khoản vàng 300 triệu không chứng minh được là tài sản riêng nên suy đoán là tài sản chung (Đ.33 k.3). Tổng tài sản chung = 40 + 800 + 300 = 1.140 triệu đồng. (4) Khoản vay 120 triệu đóng học phí, viện phí cho con là giao dịch đáp ứng nhu cầu thiết yếu gia đình nên là nợ chung liên đới (Đ.24–27); khoản vay 200 triệu đánh bạc là nghĩa vụ riêng của anh Phong. Vậy nợ chung = 120 triệu đồng."
   },
   {
     "id": 59,
-    "topic": "Phần E. Chấm dứt hôn nhân và ly hôn",
-    "question": "Hôn nhân chấm dứt khi",
+    "topic": "Chủ đề 5: Quan hệ cha mẹ – con và nghĩa vụ cấp dưỡng",
+    "question": "Theo Điều 88 Luật Hôn nhân và gia đình 2014, con sinh ra trong thời hạn bao nhiêu ngày kể từ ngày chấm dứt hôn nhân được coi là con do người vợ có thai trong thời kỳ hôn nhân?",
     "options": [
-      "một bên đi lao động ở nước ngoài.",
-      "vợ chồng sống ly thân từ 1 năm trở lên.",
-      "một bên vợ, chồng chết hoặc bị Tòa án tuyên bố là đã chết, hoặc khi ly hôn.",
-      "hai bên viết giấy thỏa thuận ly hôn với nhau."
+      "Trong vòng 180 ngày.",
+      "Trong vòng 270 ngày.",
+      "Trong vòng 300 ngày.",
+      "Trong vòng 365 ngày."
     ],
     "answer": 2,
-    "explanation": "Theo Điều 57 và Điều 65 Luật Hôn nhân và gia đình 2014, hôn nhân chỉ chấm dứt trong hai trường hợp: khi ly hôn theo bản án, quyết định có hiệu lực pháp luật của Tòa án hoặc khi một bên vợ, chồng chết hay bị Tòa án tuyên bố là đã chết."
+    "explanation": "[Nhận biết] Theo Mục Xác định con chung (Đ.88, tr. 11) và bảng con số cần nhớ (tr. 16), con sinh ra trong vòng 300 ngày kể từ ngày hôn nhân chấm dứt được coi là con do người vợ có thai trong thời kỳ hôn nhân."
   },
   {
     "id": 60,
-    "topic": "Phần E. Chấm dứt hôn nhân và ly hôn",
-    "question": "Ly hôn là việc chấm dứt quan hệ vợ chồng theo",
+    "topic": "Chủ đề 5: Quan hệ cha mẹ – con và nghĩa vụ cấp dưỡng",
+    "question": "Về kỹ thuật hỗ trợ sinh sản và mang thai hộ, Luật Hôn nhân và gia đình 2014 quy định như thế nào?",
     "options": [
-      "quyết định của UBND cấp xã.",
-      "biên bản hòa giải ở cơ sở.",
-      "thỏa thuận của hai gia đình.",
-      "bản án, quyết định có hiệu lực pháp luật của Tòa án."
+      "Cho phép mang thai hộ vì mục đích thương mại nếu có hợp đồng công chứng.",
+      "Cho phép mang thai hộ vì mục đích nhân đạo, cấm vì mục đích thương mại.",
+      "Chỉ cho phép sinh con tự nhiên, chưa quy định về kỹ thuật hỗ trợ sinh sản.",
+      "Cấm mọi hình thức mang thai hộ kể cả giữa những người thân thích."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 14 Điều 3 Luật Hôn nhân và gia đình 2014, ly hôn là việc chấm dứt quan hệ vợ chồng theo bản án, quyết định có hiệu lực pháp luật của Tòa án."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Mục Quyền, nghĩa vụ giữa cha mẹ và con (tr. 11), Luật HN&GĐ 2014 cho phép sinh con bằng kỹ thuật hỗ trợ sinh sản và mang thai hộ vì mục đích nhân đạo, đồng thời cấm mang thai hộ vì mục đích thương mại."
   },
   {
     "id": 61,
-    "topic": "Phần E. Chấm dứt hôn nhân và ly hôn",
-    "question": "Các hình thức ly hôn theo Luật Hôn nhân và gia đình 2014 gồm",
+    "topic": "Chủ đề 5: Quan hệ cha mẹ – con và nghĩa vụ cấp dưỡng",
+    "question": "Theo các điều từ 107 đến 120 Luật Hôn nhân và gia đình 2014, nhóm chủ thể nào sau đây có thể phát sinh nghĩa vụ cấp dưỡng với nhau?",
     "options": [
-      "thuận tình ly hôn và ly hôn theo yêu cầu của một bên.",
-      "ly hôn tạm thời và ly hôn vĩnh viễn.",
-      "ly hôn tại Tòa án và ly hôn tại UBND.",
-      "ly hôn có lỗi và ly hôn không lỗi."
+      "Mọi thành viên đăng ký thường trú trong cùng một hộ gia đình dù không có huyết thống.",
+      "Chỉ giữa cha mẹ với con chưa thành niên và giữa vợ chồng sau khi có bản án ly hôn.",
+      "Cha mẹ và con; vợ chồng; anh chị em con chú con bác; cha mẹ vợ với con rể sống riêng.",
+      "Cha mẹ và con; anh chị em; ông bà và cháu; cô dì chú cậu bác ruột với cháu; vợ chồng."
     ],
-    "answer": 0,
-    "explanation": "Theo Điều 55 và Điều 56 Luật Hôn nhân và gia đình 2014, pháp luật quy định hai hình thức ly hôn là thuận tình ly hôn và ly hôn theo yêu cầu của một bên (ly hôn đơn phương)."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Mục Cấp dưỡng (Đ.107–120, tr. 11), nghĩa vụ cấp dưỡng được thực hiện giữa năm nhóm chủ thể: cha mẹ và con; anh chị em với nhau; ông bà nội, ngoại và cháu; cô, dì, chú, cậu, bác ruột và cháu ruột; vợ và chồng."
   },
   {
     "id": 62,
-    "topic": "Phần E. Chấm dứt hôn nhân và ly hôn",
-    "question": "Ai có quyền yêu cầu Tòa án giải quyết ly hôn?",
+    "topic": "Chủ đề 5: Quan hệ cha mẹ – con và nghĩa vụ cấp dưỡng",
+    "question": "Theo cập nhật mới nhất trong tài liệu, hành vi không thực hiện nghĩa vụ cấp dưỡng có thể bị xử phạt vi phạm hành chính theo văn bản nào áp dụng từ ngày 15/12/2025?",
     "options": [
-      "Chỉ người chồng.",
-      "Chỉ người vợ.",
-      "Bất kỳ người nào trong gia đình.",
-      "Vợ, chồng hoặc cả hai; cha, mẹ, người thân thích khác khi một bên vợ, chồng mất năng lực hành vi dân sự và là nạn nhân của bạo lực gia đình do người kia gây ra."
+      "Nghị định 282/2025/NĐ-CP.",
+      "Luật số 81/2025/QH15.",
+      "Luật Hộ tịch năm 2014.",
+      "Nghị định 120/2025/NĐ-CP."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 1 và khoản 2 Điều 51 Luật Hôn nhân và gia đình 2014, vợ, chồng hoặc cả hai người có quyền yêu cầu ly hôn; ngoài ra cha, mẹ, người thân thích khác cũng có quyền yêu cầu khi một bên bị bệnh tâm thần hoặc bệnh khác không thể nhận thức, làm chủ hành vi và là nạn nhân của bạo lực gia đình do người kia gây ra."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Mục Cấp dưỡng (tr. 12), hành vi không thực hiện nghĩa vụ cấp dưỡng có thể bị xử phạt vi phạm hành chính, hiện áp dụng theo Nghị định 282/2025/NĐ-CP (có hiệu lực từ ngày 15/12/2025). (Nghị định 120/2025/NĐ-CP là về thẩm quyền đăng ký kết hôn của UBND cấp xã; Luật 81/2025/QH15 là về TAND khu vực.)"
   },
   {
     "id": 63,
-    "topic": "Phần E. Chấm dứt hôn nhân và ly hôn",
-    "question": "Người chồng không có quyền yêu cầu ly hôn trong trường hợp",
+    "topic": "Chủ đề 5: Quan hệ cha mẹ – con và nghĩa vụ cấp dưỡng",
+    "question": "Trong trường hợp nào cha mẹ vẫn có nghĩa vụ trông nom, nuôi dưỡng đối với người con đã thành niên (từ đủ 18 tuổi trở lên)?",
     "options": [
-      "vợ không có việc làm.",
-      "vợ đang đi làm xa.",
-      "vợ đang nuôi con dưới 36 tháng tuổi.",
-      "vợ đang có thai, sinh con hoặc đang nuôi con dưới 12 tháng tuổi."
+      "Con đã tốt nghiệp đại học, khỏe mạnh nhưng chưa tìm được việc làm có thu nhập ổn định.",
+      "Con đã kết hôn, sống riêng nhưng có thu nhập thấp hơn mức thu nhập bình quân của cha mẹ.",
+      "Con đang học sau đại học dù đã có tài sản riêng đủ khả năng tự trang trải mọi chi phí.",
+      "Con mất NLHVDS hoặc không có khả năng lao động và không có tài sản tự nuôi mình."
     ],
     "answer": 3,
-    "explanation": "Theo khoản 3 Điều 51 Luật Hôn nhân và gia đình 2014, chồng không có quyền yêu cầu ly hôn trong trường hợp vợ đang có thai, sinh con hoặc đang nuôi con dưới 12 tháng tuổi nhằm bảo vệ quyền lợi của phụ nữ và trẻ em."
+    "explanation": "[Thông hiểu] Theo bảng quyền, nghĩa vụ giữa cha mẹ và con (Đ.69–71, tr. 11), cha mẹ có nghĩa vụ trông nom, nuôi dưỡng con chưa thành niên, và con đã thành niên nhưng mất NLHVDS hoặc không có khả năng lao động và không có tài sản tự nuôi mình."
   },
   {
     "id": 64,
-    "topic": "Phần E. Chấm dứt hôn nhân và ly hôn",
-    "question": "Khi người vợ đang nuôi con dưới 12 tháng tuổi thì",
+    "topic": "Chủ đề 5: Quan hệ cha mẹ – con và nghĩa vụ cấp dưỡng",
+    "question": "Quan hệ pháp lý giữa cha mẹ và con bị ảnh hưởng như thế nào khi cha mẹ ly hôn, bị hủy kết hôn trái pháp luật hoặc chưa từng đăng ký kết hôn?",
     "options": [
-      "chỉ được thuận tình ly hôn.",
-      "người vợ vẫn có quyền yêu cầu ly hôn; người chồng thì không.",
-      "chỉ người chồng được yêu cầu ly hôn.",
-      "cả vợ và chồng đều không được yêu cầu ly hôn."
+      "Con sinh ra ngoài giá thú có quyền và nghĩa vụ pháp lý thấp hơn con trong giá thú.",
+      "Tự động chấm dứt nghĩa vụ nuôi dưỡng đối với bên không trực tiếp sống cùng con.",
+      "Chỉ giữ nguyên khi cha mẹ ly hôn hợp pháp, còn hủy kết hôn trái pháp luật thì chấm dứt.",
+      "Vẫn giữ nguyên quyền và nghĩa vụ, không phụ thuộc tình trạng hôn nhân của cha mẹ."
     ],
-    "answer": 1,
-    "explanation": "Khoản 3 Điều 51 Luật Hôn nhân và gia đình 2014 chỉ hạn chế quyền yêu cầu ly hôn của người chồng khi vợ đang có thai, sinh con hoặc nuôi con dưới 12 tháng tuổi, còn người vợ vẫn có đầy đủ quyền yêu cầu ly hôn."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo trang 11 (Đ.69–71), quan hệ cha mẹ – con không phụ thuộc tình trạng hôn nhân của cha mẹ (ly hôn, hủy kết hôn trái pháp luật hay chưa từng đăng ký kết hôn thì quan hệ này vẫn giữ nguyên) và không phân biệt đối xử giữa các con."
   },
   {
     "id": 65,
-    "topic": "Phần E. Chấm dứt hôn nhân và ly hôn",
-    "question": "Quan hệ hôn nhân chấm dứt do ly hôn kể từ",
+    "topic": "Chủ đề 5: Quan hệ cha mẹ – con và nghĩa vụ cấp dưỡng",
+    "question": "Nghĩa vụ cấp dưỡng phát sinh khi đáp ứng điều kiện cốt lõi nào về tình trạng sinh sống giữa người cấp dưỡng và người được cấp dưỡng?",
     "options": [
-      "ngày bản án, quyết định ly hôn của Tòa án có hiệu lực pháp luật.",
-      "ngày nộp đơn ly hôn.",
-      "ngày hai bên bắt đầu sống ly thân.",
-      "ngày Tòa án thụ lý đơn."
+      "Người được cấp dưỡng vẫn đang sống chung một nhà với người có nghĩa vụ trực tiếp nuôi.",
+      "Người được cấp dưỡng không sống chung với người có nghĩa vụ và thuộc diện luật định.",
+      "Hai bên đã ký hợp đồng dân sự cam kết hoàn trả lại toàn bộ số tiền khi con trưởng thành.",
+      "Người có nghĩa vụ cấp dưỡng có mức thu nhập thực tế cao hơn mức lương tối thiểu vùng."
     ],
-    "answer": 0,
-    "explanation": "Theo khoản 1 Điều 57 Luật Hôn nhân và gia đình 2014, quan hệ hôn nhân chấm dứt kể từ ngày bản án, quyết định ly hôn của Tòa án có hiệu lực pháp luật."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Đ.3 (tr. 4) và Mục Cấp dưỡng (tr. 12), nghĩa vụ cấp dưỡng phát sinh khi người được cấp dưỡng không sống chung với người có nghĩa vụ, và đang chưa thành niên, hoặc đã thành niên nhưng không có khả năng lao động và không có tài sản tự nuôi mình, hoặc gặp khó khăn, túng thiếu."
   },
   {
     "id": 66,
-    "topic": "Phần E. Chấm dứt hôn nhân và ly hôn",
-    "question": "Sau khi ly hôn, con dưới 36 tháng tuổi",
+    "topic": "Chủ đề 5: Quan hệ cha mẹ – con và nghĩa vụ cấp dưỡng",
+    "question": "Trường hợp nào sau đây làm chấm dứt nghĩa vụ cấp dưỡng theo quy định của Luật Hôn nhân và gia đình 2014?",
     "options": [
-      "do Tòa án bốc thăm quyết định.",
-      "được giao cho ông bà nội nuôi.",
-      "được giao cho cha trực tiếp nuôi.",
-      "được giao cho mẹ trực tiếp nuôi, trừ trường hợp người mẹ không đủ điều kiện hoặc cha mẹ có thỏa thuận khác phù hợp với lợi ích của con."
+      "Người có nghĩa vụ cấp dưỡng kết hôn mới và sinh thêm con chung với người vợ sau này.",
+      "Người được cấp dưỡng thành niên có khả năng lao động hoặc được nhận làm con nuôi.",
+      "Hai bên phát sinh mâu thuẫn cá nhân sau khi bản án ly hôn đã có hiệu lực trên hai năm.",
+      "Người đang trực tiếp nuôi con không đồng ý cho bên cấp dưỡng thay đổi nơi công tác."
     ],
-    "answer": 3,
-    "explanation": "Theo khoản 3 Điều 81 Luật Hôn nhân và gia đình 2014, con dưới 36 tháng tuổi được giao cho mẹ trực tiếp nuôi, trừ trường hợp người mẹ không đủ điều kiện để trực tiếp trông nom, chăm sóc, nuôi dưỡng, giáo dục con hoặc cha mẹ có thỏa thuận khác phù hợp với lợi ích của con."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Mục Cấp dưỡng (tr. 12), nghĩa vụ cấp dưỡng chấm dứt khi: người được cấp dưỡng đã thành niên và có khả năng lao động hoặc có tài sản tự nuôi mình; được nhận làm con nuôi; người cấp dưỡng đã trực tiếp nuôi dưỡng; một bên chết; hoặc bên được cấp dưỡng sau ly hôn đã kết hôn với người khác."
   },
   {
     "id": 67,
-    "topic": "Phần E. Chấm dứt hôn nhân và ly hôn",
-    "question": "Khi giải quyết việc nuôi con sau ly hôn, nếu con từ đủ bao nhiêu tuổi trở lên thì phải xem xét nguyện vọng của con?",
+    "topic": "Chủ đề 5: Quan hệ cha mẹ – con và nghĩa vụ cấp dưỡng",
+    "question": "Bản án ly hôn giữa anh Long và chị Yến có hiệu lực pháp luật ngày 01/3/2025. Đến ngày 10/11/2025 (254 ngày sau khi hôn nhân chấm dứt), chị Yến sinh một bé trai. Theo Điều 88 Luật Hôn nhân và gia đình 2014, việc xác định cha cho bé trai được giải quyết thế nào?",
     "options": [
-      "Đủ 7 tuổi.",
-      "Đủ 12 tuổi.",
-      "Đủ 9 tuổi.",
-      "Đủ 15 tuổi."
+      "Anh Long có quyền tự viết giấy phủ nhận quan hệ cha con gửi UBND cấp xã.",
+      "Chỉ được công nhận là con chung nếu anh Long ký văn bản thừa nhận tại phường.",
+      "Là con chung của hai người; muốn phủ nhận phải có chứng cứ và do Tòa án xác định.",
+      "Không phải con chung vì bé được sinh ra sau khi bản án ly hôn đã có hiệu lực."
     ],
-    "answer": 0,
-    "explanation": "Theo khoản 2 Điều 81 Luật Hôn nhân và gia đình 2014, khi cha mẹ không thỏa thuận được về người trực tiếp nuôi con sau ly hôn, nếu con từ đủ 07 tuổi trở lên thì Tòa án phải xem xét nguyện vọng của con."
+    "answer": 2,
+    "explanation": "[Vận dụng] Theo Đ.88 (tr. 11), khoảng thời gian từ 01/3/2025 đến 10/11/2025 là 254 ngày (≤ 300 ngày kể từ ngày hôn nhân chấm dứt). Vì vậy bé trai được pháp luật xác định là con chung do người vợ có thai trong thời kỳ hôn nhân; nếu anh Long muốn phủ nhận thì phải có chứng cứ và do Tòa án xác định."
   },
   {
     "id": 68,
-    "topic": "Phần E. Chấm dứt hôn nhân và ly hôn",
-    "question": "Sau ly hôn, người không trực tiếp nuôi con",
+    "topic": "Chủ đề 5: Quan hệ cha mẹ – con và nghĩa vụ cấp dưỡng",
+    "question": "Sau khi ly hôn, anh Nam phải cấp dưỡng hằng tháng cho vợ cũ là chị Mai do chị gặp khó khăn, túng thiếu; đồng thời cấp dưỡng cho con chung 10 tuổi đang ở với chị Mai. Một năm sau, chị Mai kết hôn hợp pháp với người đàn ông khác (người này không nhận con của chị Mai làm con nuôi). Nghĩa vụ cấp dưỡng của anh Nam thay đổi thế nào?",
     "options": [
-      "phải đổi họ cho con.",
-      "chỉ được thăm con khi người nuôi con đồng ý.",
-      "có nghĩa vụ cấp dưỡng cho con và có quyền thăm nom con, không ai được cản trở.",
-      "không còn quyền và nghĩa vụ gì với con."
+      "Vẫn phải tiếp tục cấp dưỡng cho cả chị Mai và con chung đến khi con đủ 18 tuổi.",
+      "Chấm dứt đồng thời cả nghĩa vụ cấp dưỡng cho chị Mai và cho con chung.",
+      "Chuyển toàn bộ nghĩa vụ cấp dưỡng cho con chung sang người chồng mới của chị Mai.",
+      "Chấm dứt cấp dưỡng cho chị Mai; vẫn phải tiếp tục cấp dưỡng cho con chung."
     ],
-    "answer": 2,
-    "explanation": "Theo khoản 2 và khoản 3 Điều 82 Luật Hôn nhân và gia đình 2014, cha, mẹ không trực tiếp nuôi con sau ly hôn có nghĩa vụ cấp dưỡng cho con và có quyền, nghĩa vụ thăm nom con mà không ai được cản trở."
+    "answer": 3,
+    "explanation": "[Vận dụng] Theo Mục Cấp dưỡng (tr. 12): (1) Bên được cấp dưỡng sau ly hôn (chị Mai) đã kết hôn với người khác -> nghĩa vụ cấp dưỡng của anh Nam đối với chị Mai chấm dứt; (2) Con chung mới 10 tuổi (chưa thành niên) và chưa được ai nhận làm con nuôi -> nghĩa vụ cấp dưỡng của anh Nam đối với con chung vẫn tiếp tục."
   },
   {
     "id": 69,
-    "topic": "Phần E. Chấm dứt hôn nhân và ly hôn",
-    "question": "Khi ly hôn, tài sản chung của vợ chồng (theo chế độ luật định) được chia theo nguyên tắc",
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Theo cập nhật năm 2025 (Luật số 81/2025/QH15), cơ quan có thẩm quyền giải quyết ly hôn sơ thẩm hiện nay là",
     "options": [
-      "chia đôi nhưng có tính đến hoàn cảnh của gia đình và của vợ, chồng; công sức đóng góp; bảo vệ lợi ích chính đáng của mỗi bên; lỗi của mỗi bên.",
-      "thuộc về người đứng tên.",
-      "người nuôi con được hưởng toàn bộ.",
-      "người có thu nhập cao hơn được hưởng nhiều hơn trong mọi trường hợp."
+      "UBND cấp xã nơi vợ chồng cư trú.",
+      "Trung tâm hòa giải ở cơ sở.",
+      "Tòa án nhân dân khu vực.",
+      "Tòa án nhân dân cấp huyện."
     ],
-    "answer": 0,
-    "explanation": "Theo khoản 2 Điều 59 Luật Hôn nhân và gia đình 2014, tài sản chung của vợ chồng về nguyên tắc được chia đôi nhưng có tính đến hoàn cảnh gia đình và vợ chồng, công sức đóng góp, bảo vệ lợi ích chính đáng trong sản xuất kinh doanh và lỗi của mỗi bên."
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo cập nhật 2025 tại trang 1 và Mục 2.3.a (tr. 12), chỉ Tòa án mới có quyền cho ly hôn; Tòa án nhân dân cấp huyện trước đây nay đã được tổ chức lại thành Tòa án nhân dân khu vực (theo Luật số 81/2025/QH15, hợp nhất tại VBHN 121/VBHN-VPQH năm 2025)."
   },
   {
     "id": 70,
-    "topic": "Phần E. Chấm dứt hôn nhân và ly hôn",
-    "question": "Người vợ ở nhà nội trợ, chăm con, không có thu nhập. Khi chia tài sản chung lúc ly hôn, lao động của người vợ trong gia đình",
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Theo Điều 57 Luật Hôn nhân và gia đình 2014, quan hệ hôn nhân chấm dứt trong trường hợp ly hôn kể từ thời điểm nào?",
     "options": [
-      "chỉ được tính bằng một nửa lao động có thu nhập.",
-      "chỉ được tính nếu người chồng đồng ý.",
-      "được coi như lao động có thu nhập.",
-      "không được tính vì không tạo ra thu nhập."
+      "Ngày buổi hòa giải tại Tòa án lập biên bản ghi nhận hòa giải không thành.",
+      "Ngày vợ chồng ký vào giấy thỏa thuận ly hôn viết tay và ra ở riêng.",
+      "Ngày Tòa án thụ lý đơn xin ly hôn và ra thông báo nộp tạm ứng án phí.",
+      "Ngày bản án, quyết định ly hôn của Tòa án có hiệu lực pháp luật."
     ],
-    "answer": 2,
-    "explanation": "Theo điểm b khoản 2 Điều 59 Luật Hôn nhân và gia đình 2014, khi xác định công sức đóng góp vào tài sản chung, lao động của vợ, chồng trong gia đình (như nội trợ, chăm sóc con cái) được coi như lao động có thu nhập."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Mục 2.3.a (Đ.57, tr. 12), quan hệ hôn nhân chấm dứt kể từ ngày bản án, quyết định ly hôn của Tòa án có hiệu lực pháp luật, không phải từ ngày nộp đơn hay ngày hai bên sống ly thân."
   },
   {
     "id": 71,
-    "topic": "Phần E. Chấm dứt hôn nhân và ly hôn",
-    "question": "Trong trường hợp vợ chồng cùng yêu cầu ly hôn, Tòa án công nhận thuận tình ly hôn khi",
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Theo khoản 3 Điều 51 Luật Hôn nhân và gia đình 2014, người chồng không có quyền yêu cầu ly hôn trong trường hợp người vợ đang có thai, sinh con hoặc đang nuôi con dưới bao nhiêu tháng tuổi?",
     "options": [
-      "xét thấy hai bên thật sự tự nguyện ly hôn và đã thỏa thuận về việc chia tài sản, việc trông nom, nuôi dưỡng, chăm sóc, giáo dục con trên cơ sở bảo đảm quyền lợi chính đáng của vợ và con.",
-      "có xác nhận của cha mẹ hai bên.",
-      "hai bên đã sống ly thân ít nhất 3 năm.",
-      "hai bên chưa có con chung."
+      "Dưới 06 tháng tuổi.",
+      "Dưới 12 tháng tuổi.",
+      "Dưới 24 tháng tuổi.",
+      "Dưới 36 tháng tuổi."
     ],
-    "answer": 0,
-    "explanation": "Theo Điều 55 Luật Hôn nhân và gia đình 2014, Tòa án công nhận thuận tình ly hôn nếu xét thấy hai bên thật sự tự nguyện ly hôn và đã thỏa thuận được về chia tài sản, việc trông nom, nuôi dưỡng, chăm sóc, giáo dục con bảo đảm quyền lợi chính đáng của vợ và con."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Mục 2.3.b (Đ.51 k.3, tr. 13) và bảng con số cần nhớ (tr. 15), chồng không có quyền yêu cầu ly hôn khi vợ đang có thai, sinh con hoặc đang nuôi con dưới 12 tháng tuổi (quy định này chỉ hạn chế người chồng, không hạn chế người vợ)."
   },
   {
     "id": 72,
-    "topic": "Phần E. Chấm dứt hôn nhân và ly hôn",
-    "question": "Khi một bên yêu cầu ly hôn mà hòa giải tại Tòa án không thành, Tòa án giải quyết cho ly hôn nếu có căn cứ về việc",
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Theo Điều 63 Luật Hôn nhân và gia đình 2014, khi ly hôn mà ngôi nhà thuộc sở hữu riêng của một bên đã đưa vào sử dụng chung, bên kia gặp khó khăn về chỗ ở được quyền lưu cư trong thời hạn bao lâu (nếu không có thỏa thuận khác)?",
     "options": [
-      "vợ, chồng có hành vi bạo lực gia đình hoặc vi phạm nghiêm trọng quyền, nghĩa vụ của vợ, chồng làm cho hôn nhân lâm vào tình trạng trầm trọng, đời sống chung không thể kéo dài, mục đích của hôn nhân không đạt được.",
-      "hai bên thường xuyên cãi nhau về việc nhỏ.",
-      "một bên không có việc làm.",
-      "cha mẹ một bên không đồng ý cuộc hôn nhân."
+      "03 tháng kể từ ngày hôn nhân chấm dứt.",
+      "06 tháng kể từ ngày hôn nhân chấm dứt.",
+      "12 tháng kể từ ngày hôn nhân chấm dứt.",
+      "24 tháng kể từ ngày hôn nhân chấm dứt."
     ],
-    "answer": 0,
-    "explanation": "Theo khoản 1 Điều 56 Luật Hôn nhân và gia đình 2014, căn cứ cho ly hôn theo yêu cầu một bên là vợ, chồng có hành vi bạo lực gia đình hoặc vi phạm nghiêm trọng quyền, nghĩa vụ làm hôn nhân lâm vào tình trạng trầm trọng, đời sống chung không thể kéo dài, mục đích hôn nhân không đạt được."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Mục 2.3.e (Đ.63, tr. 14) và bảng con số cần nhớ (tr. 16), bên gặp khó khăn về chỗ ở được quyền lưu cư trong thời hạn 06 tháng kể từ ngày quan hệ hôn nhân chấm dứt, trừ trường hợp các bên có thỏa thuận khác."
   },
   {
     "id": 73,
-    "topic": "Phần F. Tình huống",
-    "question": "Anh A (19 tuổi 6 tháng) và chị B (18 tuổi) tự nguyện đến UBND xã xin đăng ký kết hôn. Việc đăng ký này",
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Theo Điều 81 Luật Hôn nhân và gia đình 2014, khi cha mẹ ly hôn không thỏa thuận được người nuôi con, con dưới bao nhiêu tháng tuổi được giao cho mẹ trực tiếp nuôi (trừ trường hợp ngoại lệ)?",
     "options": [
-      "được chấp nhận nếu cha mẹ hai bên đồng ý.",
-      "được chấp nhận vì cả hai đều đã thành niên.",
-      "không được chấp nhận vì chị B chưa đủ 20 tuổi.",
-      "không được chấp nhận vì anh A chưa đủ 20 tuổi."
+      "Dưới 12 tháng tuổi.",
+      "Dưới 24 tháng tuổi.",
+      "Dưới 36 tháng tuổi.",
+      "Dưới 60 tháng tuổi."
     ],
-    "answer": 3,
-    "explanation": "Theo điểm a khoản 1 Điều 8 Luật Hôn nhân và gia đình 2014, điều kiện độ tuổi kết hôn là nam từ đủ 20 tuổi trở lên và nữ từ đủ 18 tuổi trở lên; do anh A mới 19 tuổi 6 tháng (chưa đủ 20 tuổi) nên không được chấp nhận đăng ký kết hôn."
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Mục 2.3.e (Đ.81, tr. 15), con dưới 36 tháng tuổi được giao cho mẹ trực tiếp nuôi, trừ trường hợp người mẹ không đủ điều kiện để trực tiếp trông nom, chăm sóc, nuôi dưỡng, giáo dục con hoặc cha mẹ có thỏa thuận khác phù hợp với lợi ích của con."
   },
   {
     "id": 74,
-    "topic": "Phần F. Tình huống",
-    "question": "Anh H và chị L đủ điều kiện kết hôn, chung sống với nhau từ năm 2018 nhưng không đăng ký kết hôn; nay hai người tranh chấp về tài sản mua chung. Theo Luật Hôn nhân và gia đình 2014",
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Theo Luật Hôn nhân và gia đình 2014 (Điều 81), khi quyết định giao con cho một bên trực tiếp nuôi sau ly hôn, Tòa án phải xem xét nguyện vọng của con từ đủ mấy tuổi trở lên?",
     "options": [
-      "Tòa án giải quyết như một vụ ly hôn.",
-      "hai người là vợ chồng vì đã sống chung trên 5 năm.",
-      "hai người không được công nhận là vợ chồng; quan hệ tài sản được giải quyết theo thỏa thuận, không có thỏa thuận thì theo Bộ luật Dân sự và quy định khác có liên quan.",
-      "toàn bộ tài sản thuộc về người đứng tên."
+      "Từ đủ 06 tuổi trở lên.",
+      "Từ đủ 07 tuổi trở lên.",
+      "Từ đủ 09 tuổi trở lên.",
+      "Từ đủ 12 tuổi trở lên."
     ],
-    "answer": 2,
-    "explanation": "Theo Điều 14 và khoản 1 Điều 16 Luật Hôn nhân và gia đình 2014, chung sống như vợ chồng mà không đăng ký kết hôn thì không được công nhận là vợ chồng; tranh chấp tài sản được giải quyết theo thỏa thuận, nếu không có thỏa thuận thì áp dụng Bộ luật Dân sự và các quy định liên quan."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Mục 2.3.e (Đ.81, tr. 15), con từ đủ 07 tuổi trở lên thì phải xem xét nguyện vọng của con (lưu ý luật cũ là 09 tuổi; và việc xem xét nguyện vọng không đồng nghĩa bắt buộc phải làm theo)."
   },
   {
     "id": 75,
-    "topic": "Phần F. Tình huống",
-    "question": "Vợ chồng anh C ly hôn, có một con chung 2 tuổi. Người mẹ đủ điều kiện nuôi con; hai bên không thỏa thuận được người nuôi con. Tòa án sẽ",
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Hình thức văn bản giải quyết của Tòa án khi công nhận thuận tình ly hôn (Đ.55) và khi xét xử ly hôn theo yêu cầu một bên (Đ.56) lần lượt là",
     "options": [
-      "giao con cho ông bà nội.",
-      "hỏi ý kiến của con.",
-      "giao con cho mẹ trực tiếp nuôi.",
-      "giao con cho cha vì cha có thu nhập cao hơn."
+      "giấy xác nhận ly hôn của xã và bản án ly hôn của Tòa án.",
+      "quyết định công nhận thuận tình ly hôn và bản án ly hôn.",
+      "quyết định đình chỉ vụ án và quyết định hủy kết hôn.",
+      "bản án thuận tình ly hôn và quyết định ly hôn đơn phương."
     ],
-    "answer": 2,
-    "explanation": "Theo khoản 3 Điều 81 Luật Hôn nhân và gia đình 2014, con 2 tuổi (dưới 36 tháng tuổi) được giao cho mẹ trực tiếp nuôi vì người mẹ đủ điều kiện và hai bên không có thỏa thuận khác."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo bảng so sánh tại Mục 2.3.d (tr. 14) và trang 17, trong thuận tình ly hôn (Đ.55) Tòa ra quyết định công nhận thuận tình ly hôn và sự thỏa thuận của các bên; trong ly hôn theo yêu cầu một bên (Đ.56) Tòa xét xử và ra bản án ly hôn."
   },
   {
     "id": 76,
-    "topic": "Phần F. Tình huống",
-    "question": "Trong thời kỳ hôn nhân, chị M được thừa kế riêng từ bố 1 tỷ đồng và gửi tiết kiệm, mỗi năm được 60 triệu đồng tiền lãi. Vợ chồng chị M áp dụng chế độ tài sản theo luật định và chưa chia tài sản chung. Nhận định nào đúng?",
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Theo khoản 2 Điều 51 Luật Hôn nhân và gia đình 2014, cha mẹ hoặc người thân thích khác có quyền yêu cầu Tòa án giải quyết ly hôn thay cho vợ hoặc chồng khi đủ đồng thời hai điều kiện nào?",
     "options": [
-      "1 tỷ đồng là tài sản chung; tiền lãi là tài sản riêng của chị M.",
-      "1 tỷ đồng là tài sản riêng của chị M; tiền lãi phát sinh trong thời kỳ hôn nhân là tài sản chung.",
-      "Cả 1 tỷ đồng và tiền lãi đều là tài sản chung.",
-      "Cả 1 tỷ đồng và tiền lãi đều là tài sản riêng của chị M."
+      "Bị Tòa tuyên hạn chế năng lực hành vi dân sự và không còn nguồn thu nhập ổn định.",
+      "Đi làm ăn xa không rõ tin tức trên một năm và có mâu thuẫn với gia đình bên kia.",
+      "Bị bệnh tâm thần không nhận thức được và là nạn nhân bạo lực gia đình nghiêm trọng.",
+      "Bị bệnh nặng phải điều trị dài ngày và cha mẹ hai bên không còn muốn duy trì hôn nhân."
     ],
-    "answer": 1,
-    "explanation": "Theo khoản 1 Điều 43 và khoản 1 Điều 33 Luật Hôn nhân và gia đình 2014, 1 tỷ đồng được thừa kế riêng là tài sản riêng của chị M, còn 60 triệu đồng tiền lãi tiết kiệm mỗi năm là lợi tức phát sinh từ tài sản riêng trong thời kỳ hôn nhân nên là tài sản chung của vợ chồng."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Mục 2.3.b (Đ.51 k.2, tr. 12), cha, mẹ, người thân thích khác có quyền yêu cầu Tòa giải quyết ly hôn khi một bên vợ/chồng đủ cả hai điều kiện: (a) do bệnh tâm thần hoặc bệnh khác mà không thể nhận thức, làm chủ hành vi; đồng thời (b) là nạn nhân của bạo lực gia đình do chồng/vợ gây ra, ảnh hưởng nghiêm trọng đến tính mạng, sức khỏe, tinh thần."
   },
   {
     "id": 77,
-    "topic": "Phần F. Tình huống",
-    "question": "Vợ anh D đang mang thai tháng thứ 5. Anh D nộp đơn xin ly hôn đơn phương. Tòa án sẽ",
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Trong trường hợp cả hai vợ chồng cùng tự nguyện yêu cầu ly hôn nhưng không thỏa thuận được việc chia tài sản chung, Tòa án giải quyết thế nào theo Điều 55?",
     "options": [
-      "chuyển hồ sơ sang UBND xã hòa giải rồi cho ly hôn.",
-      "thụ lý và cho ly hôn ngay.",
-      "không chấp nhận yêu cầu, vì người chồng không có quyền yêu cầu ly hôn khi vợ đang có thai.",
-      "thụ lý nếu người vợ có lỗi."
+      "Vẫn ra quyết định công nhận thuận tình ly hôn và bỏ qua yêu cầu chia tài sản.",
+      "Không ra quyết định công nhận thuận tình mà giải quyết như một vụ án ly hôn.",
+      "Trả lại đơn yêu cầu và buộc hai bên quay về tiếp tục chung sống thêm một năm.",
+      "Chuyển hồ sơ về UBND cấp xã để tự tiến hành phân chia tài sản chung."
     ],
-    "answer": 2,
-    "explanation": "Theo khoản 3 Điều 51 Luật Hôn nhân và gia đình 2014, người chồng không có quyền yêu cầu ly hôn khi vợ đang có thai, sinh con hoặc đang nuôi con dưới 12 tháng tuổi nên Tòa án sẽ không chấp nhận yêu cầu ly hôn của anh D."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo bảng Mục 2.3.d (Đ.55, tr. 13–14), điều kiện để Tòa ra quyết định công nhận thuận tình ly hôn là hai bên thật sự tự nguyện VÀ đã thỏa thuận được về chia tài sản và việc trông nom, nuôi dưỡng, chăm sóc, giáo dục con bảo đảm quyền lợi chính đáng của vợ và con. Nếu không thỏa thuận được hoặc thỏa thuận không bảo đảm quyền lợi vợ con thì Tòa giải quyết việc ly hôn (như một vụ án)."
   },
   {
     "id": 78,
-    "topic": "Phần F. Tình huống",
-    "question": "Ông T đang có vợ nhưng giấu tình trạng hôn nhân để đăng ký kết hôn với bà Q. Việc kết hôn giữa ông T và bà Q là",
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Khi Tòa án chia tài sản chung của vợ chồng theo nguyên tắc chia đôi có tính đến bốn yếu tố (Điều 59), công sức của người vợ ở nhà nội trợ, chăm sóc con cái được đánh giá như thế nào?",
     "options": [
-      "hợp pháp vì đã được đăng ký.",
-      "kết hôn giả tạo.",
-      "kết hôn trái pháp luật do vi phạm chế độ một vợ một chồng; có thể bị Tòa án hủy.",
-      "hợp pháp nếu người vợ trước đồng ý."
+      "Chỉ được xem xét tính công sức nếu thời kỳ hôn nhân kéo dài trên mười năm.",
+      "Không được tính là công sức đóng góp vì không trực tiếp tạo ra dòng tiền.",
+      "Chỉ được tính bằng một nửa giá trị công sức của người trực tiếp đi làm.",
+      "Được coi như lao động có thu nhập trong việc tạo lập, duy trì tài sản chung."
     ],
-    "answer": 2,
-    "explanation": "Theo khoản 6 Điều 3, điểm c khoản 2 Điều 5 và Điều 11 Luật Hôn nhân và gia đình 2014, người đang có vợ mà kết hôn với người khác là hành vi vi phạm điều kiện kết hôn (chế độ một vợ một chồng), cấu thành kết hôn trái pháp luật và có thể bị Tòa án hủy."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Mục 2.3.e (Đ.59, tr. 14), trong bốn yếu tố xét chia tài sản chung (hoàn cảnh; công sức đóng góp; lợi ích chính đáng trong sản xuất, kinh doanh, nghề nghiệp; lỗi của mỗi bên), lao động của vợ, chồng trong gia đình (nội trợ, chăm con) được coi như lao động có thu nhập."
   },
   {
     "id": 79,
-    "topic": "Phần F. Tình huống",
-    "question": "Anh K tự ý bán chiếc ô tô là tài sản chung của vợ chồng (đăng ký đứng tên anh K) mà vợ không biết và không đồng ý. Người vợ",
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Khi giải quyết tranh chấp quyền nuôi con 9 tuổi sau ly hôn, quy định \"phải xem xét nguyện vọng của con\" theo Điều 81 được hiểu chính xác là",
     "options": [
-      "không có quyền gì vì xe đứng tên chồng.",
-      "có quyền yêu cầu Tòa án tuyên bố giao dịch vô hiệu.",
-      "chỉ được đòi một nửa tiền bán xe từ người mua.",
-      "phải chờ đến khi ly hôn mới được yêu cầu."
+      "Nếu đứa trẻ không chọn ai thì Tòa án mặc định giao con cho người mẹ trực tiếp nuôi.",
+      "Tòa án chỉ cần hỏi ý kiến của con nếu cả cha và mẹ đều có mức thu nhập bằng nhau.",
+      "Tòa án bắt buộc phải giao con cho đúng người mà đứa trẻ viết tên trong bản tự khai.",
+      "Tòa án lắng nghe ý kiến của con nhưng vẫn quyết định theo quyền lợi mọi mặt của con."
     ],
-    "answer": 1,
-    "explanation": "Theo điểm b khoản 2 Điều 35 Luật Hôn nhân và gia đình 2014, ô tô là động sản phải đăng ký quyền sở hữu thuộc tài sản chung nên việc định đoạt phải có thỏa thuận bằng văn bản của hai vợ chồng; việc anh K tự ý bán vi phạm quy định này nên người vợ có quyền yêu cầu Tòa án tuyên bố giao dịch vô hiệu."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Mục 2.3.e (Đ.81, tr. 15), với con từ đủ 07 tuổi trở lên, Tòa án phải xem xét nguyện vọng của con (xem xét, không bắt buộc làm theo), đồng thời quyết định giao con căn cứ vào quyền lợi về mọi mặt của con."
   },
   {
     "id": 80,
-    "topic": "Phần F. Tình huống",
-    "question": "Bà X kết hôn với ông Y. Ông Y có con riêng là Z (14 tuổi) sống chung với hai vợ chồng. Đối với Z, bà X",
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Về quyền thăm nom và thay đổi người trực tiếp nuôi con sau ly hôn (Điều 82 và Điều 84), nhận định nào sau đây là chính xác?",
     "options": [
-      "không có bất kỳ quyền, nghĩa vụ nào.",
-      "trở thành mẹ nuôi hợp pháp của Z mà không cần thủ tục gì.",
-      "có quyền và nghĩa vụ trông nom, nuôi dưỡng, chăm sóc, giáo dục Z.",
-      "được quyền quyết định thay đổi họ của Z."
+      "Người không trực tiếp nuôi có quyền thăm nom; chỉ bị hạn chế khi lạm dụng gây hại cho con.",
+      "Chỉ khi người đang nuôi con qua đời thì Tòa án mới được quyết định thay đổi người nuôi.",
+      "Sau khi bản án ly hôn có hiệu lực, không được phép thay đổi người trực tiếp nuôi con.",
+      "Người đang trực tiếp nuôi con có toàn quyền cấm bên kia đến thăm nom nếu họ chậm cấp dưỡng."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Mục 2.3.e (Đ.82 và Đ.84, tr. 15), người không trực tiếp nuôi con có quyền, nghĩa vụ thăm nom con mà không ai được cản trở (trừ khi Tòa hạn chế vì lạm dụng việc thăm nom để gây ảnh hưởng xấu cho con); đồng thời có thể thay đổi người trực tiếp nuôi con khi cha mẹ thỏa thuận phù hợp lợi ích của con hoặc người đang nuôi không còn đủ điều kiện."
+  },
+  {
+    "id": 81,
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Chị Mai đang nuôi con chung 8 tháng tuổi thì phát hiện anh Nam thường xuyên bạo lực gia đình. Trong thời điểm này, ai có quyền nộp đơn yêu cầu Tòa án giải quyết ly hôn đơn phương?",
+    "options": [
+      "Cả anh Nam và chị Mai đều không có quyền yêu cầu ly hôn cho đến khi con 12 tháng.",
+      "Cả anh Nam và chị Mai đều có quyền nộp đơn ly hôn đơn phương bình đẳng nhau.",
+      "Chị Mai có quyền yêu cầu ly hôn; anh Nam không có quyền yêu cầu ly hôn.",
+      "Chỉ khi con đủ 36 tháng tuổi thì chị Mai mới được quyền nộp đơn yêu cầu ly hôn."
     ],
     "answer": 2,
-    "explanation": "Theo khoản 1 Điều 79 Luật Hôn nhân và gia đình 2014, cha dượng, mẹ kế có quyền và nghĩa vụ trông nom, nuôi dưỡng, chăm sóc, giáo dục con riêng của bên kia cùng sống chung với mình."
+    "explanation": "[Vận dụng] Theo Đ.51 k.3 (tr. 13) và Câu tự kiểm tra số 6 (tr. 18), quy định hạn chế quyền yêu cầu ly hôn khi vợ đang có thai, sinh con hoặc nuôi con dưới 12 tháng tuổi chỉ áp dụng đối với người chồng (nhằm bảo vệ bà mẹ và trẻ sơ sinh). Người vợ (chị Mai) vẫn có quyền yêu cầu ly hôn bình thường."
+  },
+  {
+    "id": 82,
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Khi ly hôn, anh Tuấn và chị Hương không thỏa thuận được người nuôi hai con chung: bé Minh 2 tuổi (24 tháng) và bé Lan 9 tuổi. Biết cả hai vợ chồng đều có đủ điều kiện kinh tế và nhân thân để chăm sóc con. Tòa án áp dụng Điều 81 như thế nào?",
+    "options": [
+      "Giao bé Minh cho chị Hương trực tiếp nuôi; với bé Lan phải xem xét nguyện vọng cháu.",
+      "Giao cả bé Minh và bé Lan cho chị Hương trực tiếp nuôi mà không cần hỏi ý kiến bé Lan.",
+      "Hỏi nguyện vọng trực tiếp của cả bé Minh lẫn bé Lan để quyết định giao cho cha hay mẹ.",
+      "Chia đều mỗi người trực tiếp nuôi một con, bắt buộc giao bé Lan cho anh Tuấn nuôi dưỡng."
+    ],
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo Đ.81 (tr. 15) và Câu tự kiểm tra số 8 (tr. 18): bé Minh 2 tuổi (dưới 36 tháng tuổi) và người mẹ đủ điều kiện nuôi dạy nên giao cho mẹ (chị Hương) trực tiếp nuôi; bé Lan 9 tuổi (từ đủ 07 tuổi trở lên) nên Tòa án phải xem xét nguyện vọng của cháu và quyết định theo quyền lợi mọi mặt của con."
+  },
+  {
+    "id": 83,
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Khi ly hôn (đóng góp ngang nhau, không bên nào có lỗi), vợ chồng anh Đức và chị Tâm có: căn nhà chung trị giá 2,6 tỷ đồng (giao anh Đức nhận hiện vật), sổ tiết kiệm chung 400 triệu đồng (giao chị Tâm giữ) và khoản nợ chung 200 triệu đồng anh Đức nhận trả toàn bộ (chủ nợ đồng ý). Ngoài ra chị Tâm có mảnh đất thừa kế riêng trị giá 900 triệu đồng. Anh Đức phải thanh toán phần chênh lệch tài sản chung cho chị Tâm là bao nhiêu?",
+    "options": [
+      "900 triệu đồng.",
+      "1.000 triệu đồng.",
+      "1.100 triệu đồng.",
+      "1.200 triệu đồng."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng] Áp dụng Đ.59 và Đ.60 (tr. 14): Mảnh đất thừa kế riêng 900 triệu thuộc riêng chị Tâm (Đ.43), không đưa vào chia. Tổng tài sản chung = 2.600 + 400 = 3.000 triệu đồng. Sau khi trừ nợ chung 200 triệu đồng, giá trị tài sản chung ròng = 3.000 - 200 = 2.800 triệu đồng -> chia đôi mỗi bên hưởng 2.800 / 2 = 1.400 triệu đồng. Anh Đức nhận nhà 2.600 triệu và trả nợ chung 200 triệu nên đang nắm giá trị ròng 2.600 - 200 = 2.400 triệu đồng. Do đó anh Đức phải thanh toán phần chênh lệch cho chị Tâm = 2.400 - 1.400 = 1.000 triệu đồng (khi đó chị Tâm có 400 + 1.000 = 1.400 triệu đồng)."
+  },
+  {
+    "id": 84,
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Trước khi cưới, anh Phú có căn nhà riêng trị giá 3 tỷ đồng (đưa vào làm nơi ở chung của vợ chồng). Trong thời kỳ hôn nhân, anh cho thuê tầng một thu được 240 triệu đồng (chưa tiêu dùng) và hai vợ chồng tích lũy thêm 1,76 tỷ đồng từ kinh doanh (chị Châu ở nhà nội trợ, chăm con). Khi ly hôn, do anh Phú có lỗi nghiêm trọng (bạo lực gia đình, ngoại tình), Tòa chia tài sản chung theo tỷ lệ chị Châu hưởng 60%, anh Phú hưởng 40%. Tổng giá trị tài sản chị Châu nhận được và quyền chỗ ở của chị được giải quyết thế nào?",
+    "options": [
+      "Chị Châu nhận 1,2 tỷ đồng; được lưu cư 12 tháng tại căn nhà riêng của anh Phú.",
+      "Chị Châu nhận 3,0 tỷ đồng vì căn nhà đã sử dụng chung nên nhập thành tài sản chung.",
+      "Chị Châu nhận 1,056 tỷ đồng; phải rời khỏi nhà riêng anh Phú ngay khi bản án có hiệu lực.",
+      "Chị Châu nhận 1,2 tỷ đồng; nếu khó khăn chỗ ở được lưu cư 06 tháng tại nhà anh Phú."
+    ],
+    "answer": 3,
+    "explanation": "[Vận dụng cao] Áp dụng Đ.33, Đ.43, Đ.59 và Đ.63: (1) Căn nhà 3 tỷ có trước cưới là tài sản riêng nên vẫn thuộc anh Phú. (2) Tiền cho thuê nhà 240 triệu trong thời kỳ hôn nhân là hoa lợi từ tài sản riêng nên là tài sản chung (Đ.33). Tổng tài sản chung = 240 + 1.760 = 2.000 triệu đồng (2 tỷ đồng). (3) Chị Châu được hưởng 60% × 2.000 = 1.200 triệu đồng (1,2 tỷ đồng); anh Phú hưởng 40% × 2.000 = 800 triệu đồng. (4) Về chỗ ở (Đ.63): nhà riêng đã đưa vào sử dụng chung, nếu chị Châu gặp khó khăn về chỗ ở thì được lưu cư 06 tháng kể từ ngày hôn nhân chấm dứt (trừ khi thỏa thuận khác)."
+  },
+  {
+    "id": 85,
+    "topic": "Chủ đề 6: Ly hôn, chia tài sản và quyền nuôi con sau ly hôn",
+    "question": "Vợ chồng anh Hải và chị Phương có ba con chung: bé Bình (8 tuổi), bé An (24 tháng tuổi) và bé Cúc (7 tháng tuổi). Do anh Hải bạo lực gia đình, cả hai cùng nộp đơn ly hôn đơn phương riêng rẽ. Tài sản chung gồm căn hộ 2,4 tỷ đồng (Tòa giao chị Phương nhận để nuôi con) và ô tô 600 triệu đồng (Tòa giao anh Hải nhận); Tòa chia đôi tài sản chung. Khẳng định nào đúng đầy đủ theo Luật Hôn nhân và gia đình 2014?",
+    "options": [
+      "Tòa thụ lý đơn chị Phương; giao hai bé nhỏ cho mẹ, hỏi ý kiến bé Bình; chị Phương trả chênh lệch 900 triệu.",
+      "Tòa đình chỉ cả hai đơn vì có con 7 tháng tuổi; chưa giải quyết chia tài sản chung.",
+      "Tòa thụ lý đơn anh Hải; giao hai bé nhỏ cho mẹ, hỏi ý kiến bé Bình; chị Phương trả chênh lệch 1,2 tỷ.",
+      "Tòa thụ lý đơn chị Phương; giao cả ba con cho mẹ không cần hỏi bé Bình; chị Phương trả chênh lệch 900 triệu."
+    ],
+    "answer": 0,
+    "explanation": "[Vận dụng cao] Giải từng phần: (1) Quyền yêu cầu ly hôn (Đ.51 k.3): bé Cúc mới 7 tháng (< 12 tháng) nên anh Hải không có quyền yêu cầu ly hôn, nhưng chị Phương vẫn có quyền -> Tòa thụ lý theo đơn của chị Phương. (2) Nuôi con (Đ.81): bé Cúc (7 tháng) và bé An (24 tháng) đều dưới 36 tháng tuổi -> giao mẹ trực tiếp nuôi (trừ ngoại lệ); bé Bình (8 tuổi ≥ 7 tuổi) -> phải xem xét nguyện vọng của cháu. (3) Chia tài sản chung (Đ.59): Tổng tài sản chung = 2.400 + 600 = 3.000 triệu -> chia đôi mỗi bên 1.500 triệu. Chị Phương nhận căn hộ 2.400 triệu nên phải thanh toán chênh lệch cho anh Hải = 2.400 - 1.500 = 900 triệu đồng (anh Hải có 600 + 900 = 1.500 triệu)."
   }
 ]
