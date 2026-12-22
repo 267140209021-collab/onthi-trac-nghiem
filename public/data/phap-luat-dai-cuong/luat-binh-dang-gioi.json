@@ -1,717 +1,847 @@
 [
   {
     "id": 1,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Luật Bình đẳng giới đang có hiệu lực hiện nay là",
+    "topic": "Bài 8. Khái niệm, phạm vi, đối tượng và mục tiêu bình đẳng giới",
+    "question": "Luật Bình đẳng giới hiện hành của Việt Nam được ban hành vào năm nào và có hiệu lực thi hành từ ngày nào?",
     "options": [
-      "Luật Bình đẳng giới năm 2014.",
-      "Luật Bình đẳng giới năm 2010.",
-      "Luật Bình đẳng giới năm 2019.",
-      "Luật Bình đẳng giới số 73/2006/QH11 (đã được sửa đổi, bổ sung một số điều)."
+      "Ban hành năm 2005, có hiệu lực từ ngày 01/01/2006.",
+      "Ban hành năm 2006, có hiệu lực từ ngày 01/7/2007.",
+      "Ban hành năm 2007, có hiệu lực từ ngày 01/01/2008.",
+      "Ban hành năm 2008, có hiệu lực từ ngày 01/7/2009."
     ],
-    "answer": 3,
-    "explanation": "Luật Bình đẳng giới số 73/2006/QH11 được Quốc hội khóa XI thông qua ngày 29/11/2006 (và đã được sửa đổi, bổ sung một số điều) là đạo luật hiện hành điều chỉnh lĩnh vực bình đẳng giới."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo phần Căn cứ và Bảng ghi nhớ Bài giảng Luật Lao động và Bình đẳng giới (tr. 2, 34), Luật Bình đẳng giới hiện hành là Luật Bình đẳng giới năm 2006, có hiệu lực thi hành từ ngày 01/7/2007 (Luật sửa đổi thông qua ngày 21/11/2026 có hiệu lực từ 01/3/2027 chủ yếu sửa tổ chức quản lý nhà nước, không đổi kiến thức cốt lõi)."
   },
   {
     "id": 2,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Luật Bình đẳng giới năm 2006 có hiệu lực thi hành từ ngày",
+    "topic": "Bài 8. Khái niệm, phạm vi, đối tượng và mục tiêu bình đẳng giới",
+    "question": "Theo Điều 5 Luật Bình đẳng giới 2006, thuật ngữ \"giới tính\" dùng để chỉ nội dung nào sau đây?",
     "options": [
-      "01/01/2007.",
-      "29/11/2006.",
-      "01/7/2007.",
-      "01/7/2006."
+      "Các quan niệm văn hóa về nam và nữ.",
+      "Các đặc điểm sinh học của nam và nữ.",
+      "Các vai trò xã hội của nam và nữ.",
+      "Các tiêu chuẩn nghề nghiệp của nam, nữ."
     ],
-    "answer": 2,
-    "explanation": "Luật Bình đẳng giới số 73/2006/QH11 được thông qua ngày 29/11/2006 và chính thức có hiệu lực thi hành từ ngày 01/7/2007."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Mục 8.1 Bài 8 (Điều 5 Luật Bình đẳng giới 2006), \"giới tính\" chỉ các đặc điểm sinh học bẩm sinh của nam, nữ; còn vị trí, vai trò trong các quan hệ xã hội thuộc khái niệm \"giới\"."
   },
   {
     "id": 3,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Luật Bình đẳng giới năm 2006 gồm",
+    "topic": "Bài 8. Khái niệm, phạm vi, đối tượng và mục tiêu bình đẳng giới",
+    "question": "Theo Điều 5 Luật Bình đẳng giới 2006, thuật ngữ \"giới\" được định nghĩa là gì?",
     "options": [
-      "05 chương, 40 điều.",
-      "06 chương, 50 điều.",
-      "08 chương, 50 điều.",
-      "06 chương, 44 điều."
+      "Đặc điểm, vị trí, vai trò của nam và nữ trong tất cả các mối quan hệ xã hội.",
+      "Sự phân chia tỷ lệ dân số theo độ tuổi và nhóm nghề nghiệp của nam, nữ.",
+      "Mức thu nhập và trình độ học vấn bình quân giữa lao động nam với lao động nữ.",
+      "Đặc điểm sinh học bẩm sinh quy định chức năng sinh sản của nam và nữ."
     ],
-    "answer": 3,
-    "explanation": "Bố cục của Luật Bình đẳng giới năm 2006 bao gồm 06 chương với 44 điều luật."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Mục 8.1 Bài 8 (Điều 5 Luật Bình đẳng giới 2006), \"giới\" chỉ đặc điểm, vị trí, vai trò của nam và nữ trong các quan hệ xã hội; khái niệm này do xã hội hình thành và có thể thay đổi."
   },
   {
     "id": 4,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Theo Luật Bình đẳng giới, \"giới\" chỉ",
+    "topic": "Bài 8. Khái niệm, phạm vi, đối tượng và mục tiêu bình đẳng giới",
+    "question": "Theo Điều 5 Luật Bình đẳng giới 2006, Chỉ số phát triển giới (GDI) được tính dựa trên ba yếu tố nào của nam và nữ?",
     "options": [
-      "nghề nghiệp mà nam và nữ thường làm.",
-      "các đặc điểm sinh học của nam, nữ.",
-      "khả năng sinh sản của nam và nữ.",
-      "đặc điểm, vị trí, vai trò của nam và nữ trong tất cả các mối quan hệ xã hội."
+      "Chiều cao, cân nặng và tỷ lệ sinh con trung bình.",
+      "Tuổi thọ, trình độ giáo dục và thu nhập.",
+      "Tỷ lệ kết hôn, số con trung bình và độ tuổi hưu.",
+      "Tỷ lệ việc làm, mức lương và thời giờ nghỉ ngơi."
     ],
-    "answer": 3,
-    "explanation": "Khoản 1 Điều 5 Luật Bình đẳng giới quy định \"giới\" chỉ đặc điểm, vị trí, vai trò của nam và nữ trong tất cả các mối quan hệ xã hội (mang tính xã hội và có thể thay đổi)."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Mục 8.3 Bài 8 (Điều 5 Luật Bình đẳng giới 2006), Chỉ số phát triển giới (GDI) là con số tổng hợp phản ánh thực trạng bình đẳng giới, được tính trên cơ sở tuổi thọ, trình độ giáo dục và thu nhập của nam và nữ."
   },
   {
     "id": 5,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Theo Luật Bình đẳng giới, \"giới tính\" chỉ",
+    "topic": "Bài 8. Khái niệm, phạm vi, đối tượng và mục tiêu bình đẳng giới",
+    "question": "Phạm vi điều chỉnh của Luật Bình đẳng giới 2006 bao gồm ba nhóm nội dung cơ bản nào sau đây?",
     "options": [
-      "các đặc điểm sinh học của nam, nữ.",
-      "thói quen, sở thích của nam, nữ.",
-      "vị trí của nam, nữ trong gia đình.",
-      "vai trò xã hội của nam, nữ."
+      "Nguyên tắc BĐG trong các lĩnh vực; biện pháp bảo đảm BĐG; trách nhiệm cơ quan, tổ chức, gia đình, cá nhân.",
+      "Thẩm quyền xử phạt của công an; mức phạt tù hình sự; quy trình tố tụng tại Tòa án nhân dân các cấp.",
+      "Điều kiện kết hôn nam nữ; chia tài sản chung khi ly hôn; nghĩa vụ cấp dưỡng nuôi con sau khi ly hôn.",
+      "Hợp đồng lao động của nữ giới; chế độ bảo hiểm thai sản; trình tự giải quyết tranh chấp lao động tập thể."
     ],
     "answer": 0,
-    "explanation": "Khoản 2 Điều 5 Luật Bình đẳng giới quy định \"giới tính\" chỉ các đặc điểm sinh học bẩm sinh của nam và nữ."
+    "explanation": "[Nhận biết] Theo Mục 8.4 Bài 8, Luật Bình đẳng giới 2006 điều chỉnh ba nội dung: nguyên tắc bình đẳng giới trong các lĩnh vực; biện pháp bảo đảm bình đẳng giới; và trách nhiệm của cơ quan, tổ chức, gia đình, cá nhân."
   },
   {
     "id": 6,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Đặc điểm nào sau đây thuộc về giới tính (đặc điểm sinh học)?",
+    "topic": "Bài 8. Khái niệm, phạm vi, đối tượng và mục tiêu bình đẳng giới",
+    "question": "Trường hợp điều ước quốc tế mà Việt Nam là thành viên (như Công ước CEDAW) có quy định khác với Luật Bình đẳng giới 2006 thì áp dụng quy định nào?",
     "options": [
-      "Phụ nữ có khả năng mang thai, sinh con.",
-      "Nữ giới hợp với nghề giáo viên mầm non.",
-      "Phụ nữ là người phải làm nội trợ.",
-      "Nam giới là trụ cột kinh tế của gia đình."
+      "Tùy các bên liên quan tự thỏa thuận lựa chọn áp dụng một trong hai văn bản trên.",
+      "Tạm dừng thi hành cả hai văn bản để chờ Chính phủ ban hành hướng dẫn tạm thời.",
+      "Áp dụng quy định của Luật Bình đẳng giới 2006 để bảo đảm tính thống nhất trong nước.",
+      "Áp dụng quy định của điều ước quốc tế đó theo nguyên tắc ưu tiên điều ước quốc tế."
     ],
-    "answer": 0,
-    "explanation": "Khả năng mang thai và sinh con là chức năng sinh học bẩm sinh thuộc về giới tính; còn các quan niệm về nghề nghiệp hay việc nhà thuộc về giới (và định kiến giới)."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Mục 8.4 Bài 8, nếu điều ước quốc tế mà Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên (như Công ước CEDAW) có quy định khác với Luật Bình đẳng giới thì áp dụng quy định của điều ước quốc tế đó."
   },
   {
     "id": 7,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Đặc điểm nào sau đây thuộc về giới (do xã hội hình thành, có thể thay đổi)?",
+    "topic": "Bài 8. Khái niệm, phạm vi, đối tượng và mục tiêu bình đẳng giới",
+    "question": "Điểm khác biệt cốt lõi giữa \"giới tính\" và \"giới\", đồng thời là lý do Luật Bình đẳng giới tác động vào \"giới\", là gì?",
     "options": [
-      "Phụ nữ có thể cho con bú bằng sữa mẹ.",
-      "Nam giới có cơ quan sinh dục nam.",
-      "Phụ nữ có thể mang thai.",
-      "Quan niệm cho rằng việc nội trợ là việc của phụ nữ."
+      "Giới tính thay đổi nhanh theo phong tục văn hóa; còn giới là đặc điểm sinh học ổn định từ lúc sinh.",
+      "Giới tính chỉ dùng để phân loại độ tuổi lao động; còn giới chỉ dùng để tính mức lương cơ sở.",
+      "Giới tính mang tính bẩm sinh, cơ bản không đổi; còn giới do xã hội hình thành nên thay đổi được.",
+      "Giới tính chỉ xuất hiện trong quan hệ gia đình; còn giới chỉ xuất hiện trong cơ quan nhà nước."
     ],
-    "answer": 3,
-    "explanation": "Việc nội trợ là vai trò do xã hội phân công và hoàn toàn có thể thay đổi giữa nam và nữ, nên thuộc về phạm trù giới; ba phương án còn lại là đặc điểm sinh học (giới tính)."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Mục 8.1 Bài 8, giới tính là đặc điểm sinh học bẩm sinh, về cơ bản không đổi; còn giới là đặc điểm, vị trí, vai trò do xã hội hình thành, học hỏi mà có và thay đổi theo thời gian, văn hóa. Luật Bình đẳng giới nhắm vào giới vì phần do con người tạo ra mới thay đổi được cho công bằng hơn."
   },
   {
     "id": 8,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Bình đẳng giới là",
+    "topic": "Bài 8. Khái niệm, phạm vi, đối tượng và mục tiêu bình đẳng giới",
+    "question": "Theo khoản 3 Điều 5 Luật Bình đẳng giới 2006, ba yếu tố hợp thành khái niệm \"bình đẳng giới\" là gì?",
     "options": [
-      "việc nam và nữ phải làm mọi công việc giống hệt nhau.",
-      "việc số lượng nam và nữ phải bằng nhau trong mọi cơ quan, tổ chức.",
-      "việc nam, nữ có vị trí, vai trò ngang nhau, được tạo điều kiện và cơ hội phát huy năng lực cho sự phát triển của cộng đồng, của gia đình và thụ hưởng như nhau về thành quả của sự phát triển đó.",
-      "việc ưu tiên phụ nữ trong mọi lĩnh vực."
+      "Cùng tuổi nghỉ hưu; cùng thời gian nghỉ phép năm; cùng chế độ miễn giảm thuế thu nhập cá nhân hằng năm.",
+      "Không có khác biệt sinh học; không chia sẻ công việc nội trợ; không áp dụng biện pháp ưu tiên riêng nào.",
+      "Vị trí, vai trò ngang nhau; cơ hội phát huy năng lực như nhau; thụ hưởng như nhau về thành quả phát triển.",
+      "Tỷ lệ số lượng bằng nhau 50–50; làm cùng một nghề nghiệp; hưởng mức tiền lương bằng nhau trong xã hội."
     ],
     "answer": 2,
-    "explanation": "Theo Khoản 3 Điều 5 Luật Bình đẳng giới, bình đẳng giới là việc nam, nữ có vị trí, vai trò ngang nhau, có cơ hội phát huy năng lực và thụ hưởng như nhau về thành quả phát triển."
+    "explanation": "[Thông hiểu] Theo khoản 3 Điều 5 Luật Bình đẳng giới 2006 (Mục 8.2 Bài 8), bình đẳng giới gồm ba vế: nam, nữ có vị trí, vai trò ngang nhau; được tạo điều kiện và cơ hội phát huy năng lực; và thụ hưởng như nhau về thành quả của sự phát triển."
   },
   {
     "id": 9,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Định kiến giới là",
+    "topic": "Bài 8. Khái niệm, phạm vi, đối tượng và mục tiêu bình đẳng giới",
+    "question": "Vì sao bài giảng khẳng định mục tiêu của Luật Bình đẳng giới là \"bình đẳng thực chất\" chứ không phải \"đối xử giống hệt nhau\"?",
     "options": [
-      "số liệu thống kê tách biệt theo giới.",
-      "nhận thức, thái độ và đánh giá thiên lệch, tiêu cực về đặc điểm, vị trí, vai trò và năng lực của nam hoặc nữ.",
-      "sự khác biệt sinh học giữa nam và nữ.",
-      "biện pháp ưu tiên dành cho nữ."
+      "Vì nam và nữ có năng lực trí tuệ hoàn toàn khác nhau nên không thể áp dụng chung các quyền công dân.",
+      "Vì mỗi doanh nghiệp cần được tự do đặt ra chế độ lương và tuyển dụng riêng theo sở thích của mình.",
+      "Vì đôi khi cần đối xử khác đi (như cho lao động nữ nghỉ thai sản) để đạt kết quả công bằng ngang nhau.",
+      "Vì pháp luật chỉ bảo vệ quyền lợi của phụ nữ trong xã hội mà không cần điều chỉnh quyền của nam giới."
     ],
-    "answer": 1,
-    "explanation": "Theo Khoản 4 Điều 5 Luật Bình đẳng giới, định kiến giới là nhận thức, thái độ và đánh giá thiên lệch, tiêu cực về đặc điểm, vị trí, vai trò và năng lực của nam hoặc nữ."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Mục 8.2 Bài 8, bình đẳng không có nghĩa là giống hệt: nếu đối xử y hệt thì lao động nữ cũng không được nghỉ thai sản và kết quả lại bất công. Bình đẳng thực chất đòi hỏi đôi khi phải có quy định khác biệt phù hợp để nam và nữ đạt kết quả công bằng ngang nhau."
   },
   {
     "id": 10,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Phân biệt đối xử về giới là",
+    "topic": "Bài 8. Khái niệm, phạm vi, đối tượng và mục tiêu bình đẳng giới",
+    "question": "Điểm phân biệt rõ nhất giữa \"định kiến giới\" và \"phân biệt đối xử về giới\" theo Điều 5 Luật Bình đẳng giới 2006 là gì?",
     "options": [
-      "việc áp dụng biện pháp thúc đẩy bình đẳng giới.",
-      "việc hạn chế, loại trừ, không công nhận hoặc không coi trọng vai trò, vị trí của nam và nữ, gây bất bình đẳng giữa nam và nữ.",
-      "việc thống kê số liệu riêng cho nam và nữ.",
-      "chính sách bảo vệ, hỗ trợ người mẹ."
+      "Định kiến giới là hành động từ chối tuyển dụng; phân biệt đối xử về giới là suy nghĩ tiêu cực chưa bộc lộ.",
+      "Định kiến giới chỉ xảy ra ở cơ quan nhà nước; phân biệt đối xử về giới chỉ xảy ra trong nội bộ gia đình.",
+      "Định kiến giới luôn gây hậu quả hình sự ngay lập tức; phân biệt đối xử về giới chỉ bị nhắc nhở về mặt đạo đức.",
+      "Định kiến giới là nhận thức, thái độ thiên lệch trong suy nghĩ; phân biệt đối xử là hành động hạn chế, loại trừ."
     ],
-    "answer": 1,
-    "explanation": "Khoản 5 Điều 5 Luật Bình đẳng giới định nghĩa phân biệt đối xử về giới là việc hạn chế, loại trừ, không công nhận hoặc không coi trọng vai trò, vị trí của nam và nữ, gây bất bình đẳng trong các lĩnh vực đời sống."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Mục 8.3 Bài 8 (Điều 5), định kiến giới nằm \"trong đầu\" (nhận thức, thái độ, đánh giá thiên lệch, tiêu cực về nam hoặc nữ), còn phân biệt đối xử về giới là \"hành động\" ngoài đời (hạn chế, loại trừ, không công nhận hoặc không coi trọng vai trò, vị trí của nam, nữ)."
   },
   {
     "id": 11,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Biện pháp thúc đẩy bình đẳng giới được áp dụng khi",
+    "topic": "Bài 8. Khái niệm, phạm vi, đối tượng và mục tiêu bình đẳng giới",
+    "question": "Bản chất của \"lồng ghép vấn đề bình đẳng giới trong xây dựng văn bản quy phạm pháp luật\" theo Điều 5 là gì?",
     "options": [
-      "có sự chênh lệch lớn giữa nam và nữ mà việc áp dụng quy định như nhau giữa nam và nữ không làm giảm được sự chênh lệch đó.",
-      "bất kỳ lúc nào cơ quan, tổ chức muốn.",
-      "chỉ khi dân số nam nhiều hơn dân số nữ.",
-      "chỉ khi doanh nghiệp có yêu cầu."
+      "Mọi đạo luật ban hành đều phải dành riêng một chương quy định mức thưởng tiền mặt cho lao động nữ.",
+      "Khi soạn thảo văn bản pháp luật phải xác định vấn đề giới và dự báo tác động của quy định đến nam, nữ.",
+      "Chỉ áp dụng khi soạn thảo Luật Hôn nhân và gia đình, không cần xem xét ở các luật kinh tế hay giáo dục.",
+      "Bắt buộc số lượng đại biểu nam và nữ trong ban soạn thảo mọi văn bản quy phạm phải đúng bằng nhau."
     ],
-    "answer": 0,
-    "explanation": "Theo Khoản 6 Điều 5 Luật Bình đẳng giới, biện pháp thúc đẩy bình đẳng giới là biện pháp nhằm bảo đảm bình đẳng giới thực chất, được áp dụng khi có sự chênh lệch lớn mà quy định như nhau không khắc phục được."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Mục 8.3 Bài 8 (Điều 5), lồng ghép vấn đề bình đẳng giới trong xây dựng văn bản quy phạm pháp luật là việc khi soạn luật phải xác định vấn đề giới và dự báo tác động của văn bản đến nam và nữ."
   },
   {
     "id": 12,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Biện pháp thúc đẩy bình đẳng giới được thực hiện",
+    "topic": "Bài 8. Khái niệm, phạm vi, đối tượng và mục tiêu bình đẳng giới",
+    "question": "Xét hai phát biểu: (1) \"Phụ nữ có khả năng mang thai và cho con bú\"; (2) \"Phụ nữ phải đảm nhiệm việc bếp núc, nội trợ\". Cách phân loại nào đúng theo Luật Bình đẳng giới?",
     "options": [
-      "cho đến khi có luật mới thay thế.",
-      "đúng 01 năm rồi chấm dứt.",
-      "vĩnh viễn, không có thời hạn.",
-      "trong một thời gian nhất định và chấm dứt khi mục đích bình đẳng giới đã đạt được."
+      "Cả hai phát biểu (1) và (2) đều thuộc về giới vì đều có thể thay đổi theo tập quán xã hội.",
+      "Phát biểu (1) thuộc về giới (vai trò xã hội); phát biểu (2) thuộc về giới tính (sinh học).",
+      "Cả hai phát biểu (1) và (2) đều thuộc về giới tính vì đều nhắc trực tiếp đến phụ nữ.",
+      "Phát biểu (1) thuộc về giới tính (sinh học); phát biểu (2) thuộc về giới (vai trò xã hội)."
     ],
     "answer": 3,
-    "explanation": "Khoản 6 Điều 5 Luật Bình đẳng giới quy định biện pháp thúc đẩy bình đẳng giới mang tính tạm thời: chỉ thực hiện trong một thời gian nhất định và chấm dứt khi mục đích bình đẳng giới đã đạt được."
+    "explanation": "[Vận dụng] Theo Mục 8.1 Bài 8, mang thai và cho con bú là đặc điểm sinh học bẩm sinh đúng ở mọi nơi, mọi thời nên thuộc \"giới tính\"; còn quan niệm phụ nữ phải lo việc bếp núc do xã hội hình thành và thay đổi theo thời gian, văn hóa nên thuộc \"giới\"."
   },
   {
     "id": 13,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Chỉ số phát triển giới (GDI) được tính trên cơ sở",
+    "topic": "Bài 8. Khái niệm, phạm vi, đối tượng và mục tiêu bình đẳng giới",
+    "question": "Một giáo viên nghĩ rằng \"con gái học Toán kém hơn con trai\" và quyết định không chọn học sinh nữ vào đội tuyển thi học sinh giỏi Toán dù em đạt đủ điểm chuẩn. Hai biểu hiện này lần lượt là gì?",
     "options": [
-      "tỷ lệ nữ đại biểu Quốc hội.",
-      "tuổi thọ trung bình, trình độ giáo dục và thu nhập bình quân đầu người của nam và nữ.",
-      "tỷ số giới tính khi sinh.",
-      "số vụ bạo lực gia đình hằng năm."
+      "Cả suy nghĩ lẫn việc loại học sinh nữ đều là quyền tự do chuyên môn hợp pháp của giáo viên phụ trách.",
+      "Cả suy nghĩ lẫn việc loại học sinh nữ đều chỉ là định kiến giới, chưa phải hành vi phân biệt đối xử.",
+      "Suy nghĩ là phân biệt đối xử về giới; việc không cho vào đội tuyển là biện pháp thúc đẩy bình đẳng giới.",
+      "Suy nghĩ là định kiến giới; việc không cho vào đội tuyển dù đủ điểm là phân biệt đối xử về giới."
     ],
-    "answer": 1,
-    "explanation": "Theo Khoản 7 Điều 5 Luật Bình đẳng giới, Chỉ số phát triển giới (GDI) là số liệu tổng hợp phản ánh thực trạng bình đẳng giới được tính trên cơ sở tuổi thọ trung bình, trình độ giáo dục và thu nhập bình quân đầu người của nam và nữ."
+    "answer": 3,
+    "explanation": "[Vận dụng] Theo ví dụ trực tiếp tại Mục 8.3 Bài 8, suy nghĩ thiên lệch \"con gái học toán kém hơn con trai\" là định kiến giới (trong đầu); còn hành động loại học sinh nữ khỏi đội tuyển Toán dù đủ điểm là phân biệt đối xử về giới (hành động hạn chế, loại trừ)."
   },
   {
     "id": 14,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Lồng ghép vấn đề bình đẳng giới trong xây dựng văn bản quy phạm pháp luật là",
+    "topic": "Bài 8. Khái niệm, phạm vi, đối tượng và mục tiêu bình đẳng giới",
+    "question": "Một công ty có vốn đầu tư nước ngoài hoạt động tại Việt Nam và chuyên gia người nước ngoài cư trú tại Việt Nam có phải tuân thủ Luật Bình đẳng giới 2006 không?",
     "options": [
-      "việc lấy ý kiến của Hội Liên hiệp Phụ nữ về mọi văn bản.",
-      "việc bắt buộc ban soạn thảo phải có số nam và nữ bằng nhau.",
-      "biện pháp nhằm thực hiện mục tiêu bình đẳng giới bằng cách xác định vấn đề giới, dự báo tác động của văn bản đối với nam và nữ, trách nhiệm, nguồn lực để giải quyết vấn đề giới.",
-      "việc bắt buộc mọi văn bản phải có một điều riêng về phụ nữ."
+      "Không, vì Luật Bình đẳng giới 2006 chỉ điều chỉnh cơ quan nhà nước, doanh nghiệp và công dân mang quốc tịch Việt Nam.",
+      "Chỉ áp dụng cho công ty nước ngoài khi có trụ sở tại Hà Nội, không áp dụng cho chuyên gia nước ngoài cư trú cá nhân.",
+      "Chỉ áp dụng nếu công ty và chuyên gia nước ngoài tự nguyện ký bản cam kết thực hiện với cơ quan quản lý địa phương.",
+      "Có, vì tổ chức nước ngoài hoạt động tại Việt Nam và cá nhân nước ngoài cư trú đều thuộc luật."
     ],
-    "answer": 2,
-    "explanation": "Khoản 8 Điều 5 Luật Bình đẳng giới quy định lồng ghép vấn đề bình đẳng giới là việc xác định vấn đề giới, dự báo tác động giới của văn bản, xác định trách nhiệm và nguồn lực giải quyết trong phạm vi điều chỉnh của văn bản."
+    "answer": 3,
+    "explanation": "[Vận dụng] Theo Mục 8.4 Bài 8, đối tượng áp dụng của Luật Bình đẳng giới bao gồm cơ quan, tổ chức, đơn vị vũ trang, doanh nghiệp, gia đình, công dân Việt Nam; cơ quan, tổ chức nước ngoài và tổ chức quốc tế hoạt động tại Việt Nam; và cá nhân nước ngoài cư trú tại Việt Nam."
   },
   {
     "id": 15,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Mục tiêu bình đẳng giới là",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Điều 6 Luật Bình đẳng giới 2006 quy định bao nhiêu nguyên tắc cơ bản về bình đẳng giới?",
     "options": [
-      "xóa bỏ phân biệt đối xử về giới, tạo cơ hội như nhau cho nam và nữ trong phát triển kinh tế – xã hội và phát triển nguồn nhân lực, tiến tới bình đẳng giới thực chất.",
-      "nâng vị trí của nữ giới lên cao hơn nam giới.",
-      "bảo đảm số lượng nam và nữ bằng nhau trong mọi ngành nghề.",
-      "hạn chế vai trò của nam giới trong gia đình."
+      "4 nguyên tắc cơ bản.",
+      "5 nguyên tắc cơ bản.",
+      "6 nguyên tắc cơ bản.",
+      "8 nguyên tắc cơ bản."
     ],
-    "answer": 0,
-    "explanation": "Điều 4 Luật Bình đẳng giới xác định mục tiêu bình đẳng giới là xóa bỏ phân biệt đối xử về giới, tạo cơ hội như nhau cho nam và nữ trong phát triển kinh tế - xã hội, tiến tới bình đẳng giới thực chất."
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Mục 9.1 Bài 9 (Điều 6 Luật Bình đẳng giới 2006), có 6 nguyên tắc cơ bản về bình đẳng giới (bình đẳng trong XH và gia đình; không phân biệt đối xử; biện pháp thúc đẩy không là phân biệt đối xử; bảo vệ người mẹ không là phân biệt đối xử; lồng ghép BĐG; trách nhiệm chung)."
   },
   {
     "id": 16,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Nội dung nào sau đây là một nguyên tắc cơ bản về bình đẳng giới?",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Theo Điều 10 Luật Bình đẳng giới 2006, nhóm hành vi nào sau đây thuộc bốn nhóm hành vi bị nghiêm cấm?",
     "options": [
-      "Chỉ Nhà nước có trách nhiệm thực hiện bình đẳng giới.",
-      "Nữ giới được ưu tiên trong mọi trường hợp.",
-      "Chính sách hỗ trợ người mẹ là phân biệt đối xử với nam giới.",
-      "Biện pháp thúc đẩy bình đẳng giới không bị coi là phân biệt đối xử về giới."
+      "Phân công công việc theo năng lực; trả lương theo kết quả; áp dụng chế độ nghỉ thai sản theo luật.",
+      "Cản trở thực hiện BĐG; phân biệt đối xử về giới; bạo lực trên cơ sở giới; hành vi khác luật cấm.",
+      "Ban hành biện pháp thúc đẩy BĐG; hỗ trợ người mẹ sinh con; lồng ghép giới khi soạn văn bản luật.",
+      "Tổ chức tuyên truyền bình đẳng giới; khen thưởng tập thể tiêu biểu; hỗ trợ phụ nữ vùng khó khăn."
     ],
-    "answer": 3,
-    "explanation": "Điều 6 Luật Bình đẳng giới quy định 6 nguyên tắc cơ bản, trong đó khẳng định rõ biện pháp thúc đẩy bình đẳng giới không bị coi là phân biệt đối xử về giới."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Mục 9.3 Bài 9 (Điều 10 Luật Bình đẳng giới 2006), bốn nhóm hành vi bị nghiêm cấm gồm: cản trở nam, nữ thực hiện BĐG; phân biệt đối xử về giới dưới mọi hình thức; bạo lực trên cơ sở giới; và các hành vi khác bị pháp luật nghiêm cấm."
   },
   {
     "id": 17,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Thực hiện bình đẳng giới là trách nhiệm của",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Theo Bài 9, \"bạo lực trên cơ sở giới\" bị nghiêm cấm tại Điều 10 được hiểu như thế nào?",
     "options": [
-      "riêng các cơ quan nhà nước.",
-      "riêng phụ nữ.",
-      "riêng Hội Liên hiệp Phụ nữ Việt Nam.",
-      "cơ quan, tổ chức, gia đình và cá nhân."
+      "Việc cơ quan nhà nước áp dụng biện pháp cưỡng chế hành chính đối với người vi phạm giao thông.",
+      "Sự cạnh tranh điểm số giữa học sinh nam và học sinh nữ trong các kỳ thi tuyển sinh đại học.",
+      "Mọi tranh chấp hợp đồng kinh tế phát sinh giữa giám đốc nam và giám đốc nữ tại doanh nghiệp.",
+      "Bạo lực nhắm vào một người vì giới của họ, xuất phát từ định kiến (như đánh vợ)."
     ],
     "answer": 3,
-    "explanation": "Khoản 6 Điều 6 Luật Bình đẳng giới khẳng định thực hiện bình đẳng giới là trách nhiệm chung của cơ quan, tổ chức, gia đình và cá nhân."
+    "explanation": "[Nhận biết] Theo Mục 9.3 Bài 9, bạo lực trên cơ sở giới là hành vi bạo lực nhắm vào một người vì giới của họ, xuất phát từ định kiến giới (ví dụ điển hình trong bài giảng: đánh vợ vì sinh con gái)."
   },
   {
     "id": 18,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Chính sách bảo vệ và hỗ trợ người mẹ",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Trong chính sách của Nhà nước về bình đẳng giới, nhóm địa bàn nào được Nhà nước ưu tiên hỗ trợ?",
     "options": [
-      "là phân biệt đối xử về giới đối với nam.",
-      "không bị coi là phân biệt đối xử về giới.",
-      "trái với nguyên tắc bình đẳng giới.",
-      "chỉ được áp dụng trong lĩnh vực y tế."
+      "Các địa phương đã đạt tỷ lệ cân bằng đồng đều giữa nam và nữ trong các ngành nghề kinh tế.",
+      "Các khu công nghiệp có mật độ dân số đông và tỷ lệ lao động nam cao tại các đô thị lớn.",
+      "Các trung tâm thương mại và khu kinh tế cửa khẩu có tốc độ tăng trưởng xuất khẩu cao nhất cả nước.",
+      "Vùng sâu, vùng xa, vùng dân tộc thiểu số và nơi có chỉ số phát triển giới dưới trung bình."
     ],
-    "answer": 1,
-    "explanation": "Khoản 4 Điều 6 Luật Bình đẳng giới quy định chính sách bảo vệ và hỗ trợ người mẹ không bị coi là phân biệt đối xử về giới do xuất phát từ thiên chức sinh học đặc thù."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Mục 9.2 Bài 9, Nhà nước có chính sách hỗ trợ vùng sâu, vùng xa, đồng bào dân tộc thiểu số và những nơi có chỉ số phát triển giới thấp hơn trung bình cả nước."
   },
   {
     "id": 19,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Hành vi nào sau đây bị nghiêm cấm theo Luật Bình đẳng giới?",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Ngoài biện pháp thúc đẩy bình đẳng giới, pháp luật còn quy định các biện pháp bảo đảm bình đẳng giới nào sau đây?",
     "options": [
-      "Cản trở nam, nữ thực hiện bình đẳng giới.",
-      "Phân biệt đối xử về giới dưới mọi hình thức.",
-      "Bạo lực trên cơ sở giới.",
-      "Cả A, B và C."
+      "Giao toàn bộ quyền ban hành chính sách ưu đãi thuế cho các hiệp hội doanh nghiệp tự quyết định.",
+      "Lồng ghép BĐG khi soạn luật; thông tin, giáo dục về giới; nguồn tài chính bảo đảm.",
+      "Ấn định lương cố định giống nhau cho mọi ngành nghề; cấm thay đổi công việc giữa nam và nữ.",
+      "Miễn toàn bộ trách nhiệm kỷ luật cho người lao động khi xảy ra mâu thuẫn nội bộ tại đơn vị."
     ],
-    "answer": 3,
-    "explanation": "Điều 10 Luật Bình đẳng giới nghiêm cấm cả ba nhóm hành vi trên: cản trở thực hiện bình đẳng giới, phân biệt đối xử về giới dưới mọi hình thức và bạo lực trên cơ sở giới."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Mục 9.4 Bài 9, bên cạnh biện pháp thúc đẩy BĐG, còn có các biện pháp bảo đảm khác gồm: lồng ghép BĐG khi soạn luật (có thẩm tra); thông tin, giáo dục, truyền thông về giới; và nguồn tài chính từ ngân sách, đóng góp, tài trợ."
   },
   {
     "id": 20,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "Hiện nay, cơ quan giúp Chính phủ thống nhất quản lý nhà nước về bình đẳng giới là",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Nội dung nào sau đây thuộc bảy loại biện pháp thúc đẩy bình đẳng giới được Luật Bình đẳng giới 2006 cho phép?",
     "options": [
-      "Hội Liên hiệp Phụ nữ Việt Nam.",
-      "Bộ Văn hóa, Thể thao và Du lịch.",
-      "Bộ Tư pháp.",
-      "Bộ Nội vụ."
+      "Miễn yêu cầu về trình độ chuyên môn tối thiểu khi bổ nhiệm cán bộ để bảo đảm đủ số lượng chỉ tiêu.",
+      "Quy định tỷ lệ nam, nữ hoặc bảo đảm tỷ lệ nữ thích đáng; đào tạo, bồi dưỡng nâng cao năng lực cho nữ hoặc nam.",
+      "Cấm hoàn toàn một giới tham gia ứng tuyển vào các ngành nghề kỹ thuật dù họ có đủ bằng cấp chuyên môn.",
+      "Cho phép doanh nghiệp tự cắt giảm tiền lương của lao động nữ mới kết hôn để bù chi phí thai sản."
     ],
-    "answer": 3,
-    "explanation": "Sau khi sắp xếp tinh gọn tổ chức bộ máy (hợp nhất Bộ Lao động - Thương binh và Xã hội vào Bộ Nội vụ), Bộ Nội vụ là cơ quan đầu mối giúp Chính phủ thống nhất quản lý nhà nước về bình đẳng giới."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Mục 9.4 Bài 9, 7 loại biện pháp thúc đẩy BĐG gồm: quy định tỷ lệ nam, nữ hoặc bảo đảm tỷ lệ nữ thích đáng; đào tạo, bồi dưỡng nâng cao năng lực; hỗ trợ tạo điều kiện, cơ hội; quy định tiêu chuẩn, điều kiện đặc thù; nữ được quyền lựa chọn khi đủ điều kiện như nam; ưu tiên nữ khi đủ điều kiện như nam; và biện pháp khác do luật định."
   },
   {
     "id": 21,
-    "topic": "Phần I. Khái niệm, mục tiêu, nguyên tắc",
-    "question": "\"Tháng hành động vì bình đẳng giới và phòng ngừa, ứng phó với bạo lực trên cơ sở giới\" được tổ chức hằng năm",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Vì sao Điều 6 Luật Bình đẳng giới 2006 khẳng định biện pháp thúc đẩy BĐG và chính sách bảo vệ người mẹ không bị coi là phân biệt đối xử về giới?",
     "options": [
-      "từ ngày 08/3 đến ngày 08/4.",
-      "từ ngày 15/11 đến ngày 15/12.",
-      "từ ngày 01/6 đến ngày 30/6.",
-      "từ ngày 01/3 đến ngày 31/3."
+      "Vì biện pháp thúc đẩy nhằm bù khoảng cách bất lợi sẵn có, còn bảo vệ người mẹ đáp ứng khác biệt sinh học.",
+      "Vì các chính sách này do doanh nghiệp tự thỏa thuận với công đoàn nên không chịu điều chỉnh của Điều 6.",
+      "Vì Luật Bình đẳng giới chỉ cấm phân biệt đối xử với phụ nữ, không đặt ra giới hạn nào đối với nam giới.",
+      "Vì hai nhóm chính sách này chỉ mang tính khuyến nghị đạo đức, không có giá trị bắt buộc trong pháp luật."
     ],
-    "answer": 1,
-    "explanation": "Hằng năm tại Việt Nam, Tháng hành động vì bình đẳng giới và phòng ngừa, ứng phó với bạo lực trên cơ sở giới được triển khai từ ngày 15/11 đến ngày 15/12."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Mục 9.1 Bài 9 (nguyên tắc 3 và 4 Điều 6), biện pháp thúc đẩy giống như bù lại khoảng cách xuất phát 20 mét cho người từng bị cản trở để đạt bình đẳng thực chất, còn chính sách bảo vệ người mẹ đáp ứng khác biệt sinh học (mang thai, sinh con) nên đều không phải phân biệt đối xử về giới."
   },
   {
     "id": 22,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Trong lĩnh vực chính trị, nam và nữ bình đẳng về",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Chính sách của Nhà nước về bình đẳng giới thể hiện thái độ như thế nào đối với phong tục, tập quán lạc hậu và công việc gia đình?",
     "options": [
-      "việc nữ không cần đáp ứng tiêu chuẩn chuyên môn khi được bổ nhiệm.",
-      "việc chỉ nam được ứng cử vào chức danh lãnh đạo cao nhất.",
-      "việc nữ luôn được bổ nhiệm sớm hơn nam 05 tuổi.",
-      "tiêu chuẩn chuyên môn, độ tuổi khi được đề bạt, bổ nhiệm vào cùng vị trí quản lý, lãnh đạo."
+      "Không can thiệp vào công việc trong gia đình vì đây là quan hệ nội bộ ngoài phạm vi chính sách của Nhà nước.",
+      "Quy định việc chăm sóc con nhỏ và nội trợ là nghĩa vụ pháp lý chính của phụ nữ để nam giới tập trung làm kinh tế.",
+      "Bảo tồn nguyên trạng mọi phong tục truyền thống tại địa phương dù phong tục đó hạn chế quyền của phụ nữ.",
+      "Xóa bỏ phong tục, tập quán lạc hậu cản trở BĐG (như trọng nam khinh nữ) và tạo điều kiện nam, nữ chia sẻ việc nhà."
     ],
     "answer": 3,
-    "explanation": "Theo Khoản 4 Điều 11 Luật Bình đẳng giới, nam và nữ bình đẳng về tiêu chuẩn chuyên môn, độ tuổi khi được đề bạt, bổ nhiệm vào cùng vị trí quản lý, lãnh đạo của cơ quan, tổ chức."
+    "explanation": "[Thông hiểu] Theo Mục 9.2 Bài 9, Nhà nước có chính sách bảo vệ, hỗ trợ người mẹ khi mang thai, sinh con, nuôi con nhỏ; tạo điều kiện để nam, nữ chia sẻ việc nhà; và xóa bỏ phong tục, tập quán lạc hậu cản trở bình đẳng giới (ví dụ trọng nam khinh nữ)."
   },
   {
     "id": 23,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Biện pháp thúc đẩy bình đẳng giới trong lĩnh vực chính trị là",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Bốn đặc điểm cốt lõi cần nhớ của biện pháp thúc đẩy bình đẳng giới là gì?",
     "options": [
-      "hỗ trợ tín dụng cho lao động nữ ở nông thôn.",
-      "ưu đãi về thuế cho doanh nghiệp sử dụng nhiều lao động nữ.",
-      "bảo đảm tỷ lệ thích đáng nữ đại biểu Quốc hội, đại biểu Hội đồng nhân dân.",
-      "hỗ trợ nữ công chức đi học mang theo con nhỏ."
+      "Áp dụng ngay cả khi không có chênh lệch; do công đoàn cơ sở ban hành; chỉ áp dụng trong lĩnh vực gia đình.",
+      "Chỉ áp dụng khi chênh lệch lớn; do CQNN có thẩm quyền ban hành; có thời hạn; hướng tới nữ hoặc nam.",
+      "Áp dụng lâu dài không giới hạn thời gian; do mọi doanh nghiệp tự ban hành; chỉ hướng tới lao động nữ.",
+      "Chỉ áp dụng trong lĩnh vực y tế và văn hóa; do hiệp hội nghề nghiệp ban hành; chấm dứt sau đúng 1 năm."
     ],
-    "answer": 2,
-    "explanation": "Khoản 5 Điều 11 Luật Bình đẳng giới quy định biện pháp thúc đẩy bình đẳng giới trong lĩnh vực chính trị gồm bảo đảm tỷ lệ thích đáng nữ đại biểu Quốc hội, đại biểu HĐND và nữ tham gia quản lý, lãnh đạo."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Mục 9.4 Bài 9, biện pháp thúc đẩy BĐG có bốn đặc điểm cốt lõi: chỉ áp dụng khi có chênh lệch lớn; do cơ quan nhà nước có thẩm quyền ban hành; có thời hạn và chấm dứt khi đạt mục đích; hướng tới nữ hoặc nam (bên nào yếu thế thì hỗ trợ bên đó)."
   },
   {
     "id": 24,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Trong lĩnh vực kinh tế, doanh nghiệp sử dụng nhiều lao động nữ được",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Khi áp dụng biện pháp thúc đẩy \"ưu tiên nữ\" hoặc \"nữ được quyền lựa chọn\" trong tuyển dụng, bổ nhiệm, điều kiện tiên quyết theo luật là gì?",
     "options": [
-      "ưu đãi về thuế và tài chính theo quy định của pháp luật.",
-      "miễn thanh tra, kiểm tra.",
-      "miễn đóng bảo hiểm xã hội cho người lao động.",
-      "miễn toàn bộ nghĩa vụ nộp thuế."
+      "Nữ phải có đủ điều kiện, tiêu chuẩn như nam ở vị trí đang xem xét.",
+      "Cơ quan chỉ cần có dưới 50% nhân sự nữ là phải chọn ứng viên nữ trước.",
+      "Nữ được miễn toàn bộ tiêu chuẩn về bằng cấp và kinh nghiệm công tác.",
+      "Ứng viên nam tự nguyện viết đơn nhường suất tuyển dụng cho ứng viên nữ."
     ],
     "answer": 0,
-    "explanation": "Điểm a Khoản 2 Điều 12 Luật Bình đẳng giới quy định doanh nghiệp sử dụng nhiều lao động nữ được ưu đãi về thuế và tài chính theo quy định của pháp luật."
+    "explanation": "[Thông hiểu] Theo Mục 9.4 Bài 9 (biện pháp thứ 5 và thứ 6), nữ được quyền lựa chọn hoặc được ưu tiên khi có đủ điều kiện, tiêu chuẩn như nam — tức không hạ thấp hay bỏ qua tiêu chuẩn năng lực chuyên môn."
   },
   {
     "id": 25,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Lao động nữ khu vực nông thôn được hỗ trợ",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Nhận định nào sau đây đúng về đối tượng được hưởng lợi từ biện pháp thúc đẩy bình đẳng giới?",
     "options": [
-      "tín dụng, khuyến nông, khuyến lâm, khuyến ngư theo quy định của pháp luật.",
-      "miễn thuế thu nhập cá nhân.",
-      "nghỉ hưu sớm hơn 05 năm.",
-      "giao đất không thu tiền."
+      "Chỉ hướng tới cán bộ, công chức trong cơ quan nhà nước, không áp dụng với người học nghề.",
+      "Có thể hướng tới nữ hoặc nam, tùy giới nào đang yếu thế trong lĩnh vực có chênh lệch lớn.",
+      "Chỉ áp dụng cho người lao động ở khu vực đô thị nơi có nhiều doanh nghiệp quy mô lớn.",
+      "Chỉ hướng tới phụ nữ và trẻ em gái vì nam giới không thuộc phạm vi bảo vệ của luật này."
     ],
-    "answer": 0,
-    "explanation": "Điểm b Khoản 2 Điều 12 Luật Bình đẳng giới quy định biện pháp thúc đẩy trong lĩnh vực kinh tế là hỗ trợ tín dụng, khuyến nông, khuyến lâm, khuyến ngư cho lao động nữ khu vực nông thôn."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Mục 9.4 Bài 9, biện pháp thúc đẩy BĐG hướng tới nữ hoặc nam (bên nào yếu thế thì hỗ trợ bên đó). Ví dụ trong bài giảng: nếu ngành giáo dục mầm non gần như toàn nữ, Nhà nước có thể có chính sách khuyến khích nam theo học ngành này."
   },
   {
     "id": 26,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Trong lĩnh vực lao động, nam và nữ bình đẳng về",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Một công ty tư nhân tự ban hành quy chế nội bộ quy định \"chỉ tuyển nam vào vị trí trưởng nhóm kinh doanh\" và giải thích đây là \"biện pháp thúc đẩy bình đẳng giới\". Nhận xét nào đúng?",
     "options": [
-      "việc nữ được trả lương cao hơn nam khi làm cùng công việc.",
-      "việc nam được ưu tiên tuyển dụng trong mọi ngành nghề.",
-      "tiêu chuẩn, độ tuổi khi tuyển dụng; được đối xử bình đẳng về việc làm, tiền công, tiền thưởng, bảo hiểm xã hội, điều kiện lao động.",
-      "tiền lương nhưng không bình đẳng về tuyển dụng."
+      "Trái luật chỉ khi công ty chưa gửi bản sao quy chế nội bộ này đến Hội Liên hiệp Phụ nữ cấp tỉnh.",
+      "Đúng luật nếu ban giám đốc công ty đã thông báo công khai quy chế này trên trang tuyển dụng trực tuyến.",
+      "Trái luật, vì công ty không có thẩm quyền đặt biện pháp thúc đẩy và đây là phân biệt đối xử.",
+      "Đúng luật, vì doanh nghiệp tư nhân có quyền tự chủ ban hành biện pháp thúc đẩy bình đẳng giới trong nội bộ."
     ],
     "answer": 2,
-    "explanation": "Khoản 1 Điều 13 Luật Bình đẳng giới quy định nam, nữ bình đẳng về tiêu chuẩn, độ tuổi khi tuyển dụng, được đối xử bình đẳng tại nơi làm việc về việc làm, tiền công, tiền thưởng, bảo hiểm xã hội và điều kiện lao động."
+    "explanation": "[Vận dụng] Theo Mục 9.4 Bài 9, biện pháp thúc đẩy BĐG phải do cơ quan nhà nước có thẩm quyền ban hành — một công ty không được tự đặt ra \"biện pháp thúc đẩy\" theo ý mình; đồng thời quy định \"chỉ tuyển nam\" là hành vi phân biệt đối xử bị cấm theo Điều 10."
   },
   {
     "id": 27,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Biện pháp thúc đẩy bình đẳng giới trong lĩnh vực lao động là",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Cơ quan nhà nước có thẩm quyền ban hành một biện pháp thúc đẩy BĐG nhằm khắc phục chênh lệch lớn giữa nam và nữ trong một ngành đào tạo. Khi mục tiêu thu hẹp khoảng cách đã đạt được, biện pháp này được xử lý thế nào?",
     "options": [
-      "quy định tỷ lệ nam, nữ được tuyển dụng lao động.",
-      "quy định lao động nữ được trả lương cao hơn nam.",
-      "cấm lao động nữ làm việc trong mọi ngành công nghiệp.",
-      "không tuyển nam giới vào ngành giáo dục mầm non."
+      "Chấm dứt thực hiện biện pháp thúc đẩy vì biện pháp này có thời hạn và kết thúc khi đạt mục đích.",
+      "Giao lại cho các cơ sở đào tạo tư nhân tự quyết định gia hạn vĩnh viễn theo điều lệ của từng trường.",
+      "Tiếp tục duy trì vô thời hạn để bảo đảm giới từng được hỗ trợ luôn chiếm tỷ lệ vượt trội trong ngành.",
+      "Chuyển sang áp dụng bắt buộc cho toàn bộ tám lĩnh vực khác dù các lĩnh vực đó không có chênh lệch."
     ],
     "answer": 0,
-    "explanation": "Khoản 3 Điều 13 Luật Bình đẳng giới quy định các biện pháp thúc đẩy trong lĩnh vực lao động bao gồm quy định tỷ lệ nam, nữ được tuyển dụng lao động và đào tạo, bồi dưỡng nâng cao năng lực cho lao động nữ."
+    "explanation": "[Vận dụng] Theo Mục 9.4 Bài 9, một trong bốn đặc điểm cốt lõi của biện pháp thúc đẩy BĐG là có thời hạn và chấm dứt khi mục đích bình đẳng giới đã đạt được (\"bù xong khoảng cách thì thôi\")."
   },
   {
     "id": 28,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Trong lĩnh vực giáo dục và đào tạo, nam và nữ bình đẳng về",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Tại một cơ quan nhà nước có tỷ lệ lãnh đạo nữ rất thấp và đang áp dụng biện pháp thúc đẩy BĐG hợp pháp, ứng viên nam A và ứng viên nữ B có điều kiện, tiêu chuẩn và năng lực ngang nhau cho một chức danh bổ nhiệm. Việc ưu tiên bổ nhiệm chị B có hợp pháp không?",
     "options": [
-      "độ tuổi đi học, đào tạo, bồi dưỡng và lựa chọn ngành, nghề học tập.",
-      "việc nam được ưu tiên vào các ngành kỹ thuật.",
-      "việc nữ được đi học muộn hơn nam 02 tuổi.",
-      "việc nữ không được học các ngành quân sự, công an."
+      "Hợp pháp chỉ khi chị B có điểm đánh giá cao hơn anh A ít nhất 20% theo thang điểm của hội đồng xét tuyển.",
+      "Hợp pháp, vì ưu tiên nữ khi đủ tiêu chuẩn như nam là biện pháp thúc đẩy, không phân biệt.",
+      "Trái luật, trừ khi anh A tự nguyện ký biên bản từ chối nhận chức danh lãnh đạo để nhường cho chị B.",
+      "Trái luật, vì mọi hình thức ưu tiên theo giới tính đều vi phạm nguyên tắc không phân biệt đối xử tại Điều 6."
     ],
-    "answer": 0,
-    "explanation": "Điều 14 Luật Bình đẳng giới khẳng định nam, nữ bình đẳng về độ tuổi đi học, đào tạo, bồi dưỡng, trong việc lựa chọn ngành, nghề học tập và tiếp cận, hưởng thụ chính sách giáo dục."
+    "answer": 1,
+    "explanation": "[Vận dụng] Theo Nguyên tắc 3 Điều 6 và Mục 9.4 Bài 9, ưu tiên nữ khi có đủ điều kiện, tiêu chuẩn như nam là một trong 7 loại biện pháp thúc đẩy bình đẳng giới hợp pháp và không bị coi là phân biệt đối xử về giới."
   },
   {
     "id": 29,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Nữ cán bộ, công chức, viên chức khi tham gia đào tạo, bồi dưỡng mà mang theo con nhỏ được hỗ trợ theo quy định của Chính phủ nếu con",
+    "topic": "Bài 9. Nguyên tắc, chính sách, hành vi bị nghiêm cấm và biện pháp thúc đẩy",
+    "question": "Xét ba chính sách/quy định: (1) Nhà nước cho lao động nữ nghỉ thai sản 6 tháng; (2) Nhà nước có chính sách khuyến khích nam sinh theo học ngành giáo dục mầm non vốn gần như toàn nữ; (3) Doanh nghiệp tư nhân đặt quy định ưu tiên tăng lương sớm cho nhân viên nam. Phân loại pháp lý nào chính xác nhất?",
     "options": [
-      "dưới 12 tháng tuổi.",
-      "dưới 24 tháng tuổi.",
-      "dưới 36 tháng tuổi.",
-      "dưới 60 tháng tuổi."
+      "(1) Bảo vệ người mẹ (hợp pháp); (2) Biện pháp thúc đẩy hướng tới nam (hợp pháp); (3) Phân biệt đối xử về giới (bị cấm).",
+      "(1) Biện pháp thúc đẩy có thời hạn; (2) Phân biệt đối xử với nữ (bị cấm); (3) Chính sách đãi ngộ nội bộ (hợp pháp).",
+      "Cả ba quy định (1), (2) và (3) đều là biện pháp thúc đẩy bình đẳng giới hợp pháp theo Điều 6 Luật Bình đẳng giới.",
+      "(1) và (2) đều là phân biệt đối xử về giới; chỉ có (3) hợp pháp vì thuộc quyền tự chủ tiền lương của doanh nghiệp."
     ],
-    "answer": 2,
-    "explanation": "Điểm b Khoản 5 Điều 14 Luật Bình đẳng giới quy định nữ cán bộ, công chức, viên chức khi tham gia đào tạo, bồi dưỡng mang theo con dưới 36 tháng tuổi được hỗ trợ theo quy định của Chính phủ."
+    "answer": 0,
+    "explanation": "[Vận dụng cao] Theo Bài 9 (Điều 6, Điều 10 và Mục 9.4): (1) nghỉ thai sản là chính sách bảo vệ, hỗ trợ người mẹ nên không phải phân biệt đối xử (nguyên tắc 4 Đ.6); (2) chính sách của Nhà nước khuyến khích nam học giáo dục mầm non là biện pháp thúc đẩy hợp pháp hướng tới giới yếu thế (nguyên tắc 3 Đ.6); (3) doanh nghiệp tự ưu tiên tăng lương theo giới tính là hành vi phân biệt đối xử bị nghiêm cấm (Đ.10)."
   },
   {
     "id": 30,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Trong lĩnh vực khoa học và công nghệ, nhận định nào đúng?",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Luật Bình đẳng giới 2006 quy định bình đẳng giới trong tổng cộng bao nhiêu lĩnh vực và có mấy lĩnh vực áp dụng biện pháp thúc đẩy?",
     "options": [
-      "Nam, nữ bình đẳng trong tiếp cận, ứng dụng khoa học và công nghệ, các khóa đào tạo và phổ biến kết quả nghiên cứu, sáng chế.",
-      "Chỉ nam được làm chủ nhiệm đề tài khoa học cấp nhà nước.",
-      "Nữ được ưu tiên nhận mọi giải thưởng khoa học.",
-      "Nữ không được đứng tên tác giả sáng chế."
+      "6 lĩnh vực, trong đó có 3 lĩnh vực có biện pháp thúc đẩy.",
+      "8 lĩnh vực, trong đó có 4 lĩnh vực có biện pháp thúc đẩy.",
+      "8 lĩnh vực, trong đó cả 8 lĩnh vực đều có biện pháp thúc đẩy.",
+      "10 lĩnh vực, trong đó có 5 lĩnh vực có biện pháp thúc đẩy."
     ],
-    "answer": 0,
-    "explanation": "Điều 15 Luật Bình đẳng giới quy định nam, nữ bình đẳng trong tiếp cận, ứng dụng khoa học và công nghệ, tiếp cận các khóa đào tạo và phổ biến kết quả nghiên cứu khoa học, phát minh, sáng chế."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Bài 10 (tr. 25, 27, 34), Luật Bình đẳng giới 2006 quy định 8 lĩnh vực của đời sống xã hội và gia đình, trong đó chỉ có 4 lĩnh vực có biện pháp thúc đẩy bình đẳng giới."
   },
   {
     "id": 31,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Trong lĩnh vực văn hóa, thông tin, thể dục, thể thao, nhận định nào đúng?",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Bốn lĩnh vực nào sau đây có quy định biện pháp thúc đẩy bình đẳng giới trong Luật Bình đẳng giới 2006?",
     "options": [
-      "Báo chí chỉ được đưa tin về hoạt động của nam giới.",
-      "Nam, nữ bình đẳng trong hưởng thụ văn hóa, tiếp cận và sử dụng các nguồn thông tin.",
-      "Nữ không được tham gia các môn thể thao đối kháng.",
-      "Chỉ nam được biểu diễn các loại hình nghệ thuật truyền thống."
+      "Chính trị; Gia đình; Y tế; Giáo dục và đào tạo.",
+      "Kinh tế; Lao động; Khoa học – công nghệ; Y tế.",
+      "Chính trị; Kinh tế; Lao động; Giáo dục và đào tạo.",
+      "Gia đình; Khoa học – công nghệ; Văn hóa – thông tin – TDTT; Y tế."
     ],
-    "answer": 1,
-    "explanation": "Điều 16 Luật Bình đẳng giới bảo đảm nam, nữ bình đẳng trong tham gia hoạt động văn hóa, thông tin, thể dục thể thao, hưởng thụ văn hóa và tiếp cận các nguồn thông tin."
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Bài 10 (tr. 25, 27), bốn lĩnh vực có biện pháp thúc đẩy bình đẳng giới gồm: Chính trị, Kinh tế, Lao động, và Giáo dục và đào tạo — đây là bốn lĩnh vực có sự chênh lệch nam – nữ rõ nhất."
   },
   {
     "id": 32,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Trong lĩnh vực y tế, nam và nữ bình đẳng trong",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Trong tám lĩnh vực của Luật Bình đẳng giới 2006, nhóm nào chỉ quy định nội dung bình đẳng mà không đặt ra biện pháp thúc đẩy riêng?",
     "options": [
-      "việc chỉ nam được tư vấn sức khỏe sinh sản.",
-      "việc người chồng quyết định biện pháp tránh thai thay cho vợ.",
-      "lựa chọn, quyết định sử dụng biện pháp tránh thai, biện pháp an toàn tình dục, phòng, chống lây nhiễm HIV/AIDS và các bệnh lây truyền qua đường tình dục.",
-      "việc chỉ nữ có trách nhiệm thực hiện biện pháp tránh thai."
+      "Chính trị; Lao động; Gia đình; Y tế.",
+      "Gia đình; Khoa học – công nghệ; Văn hóa, thông tin, TDTT; Y tế.",
+      "Chính trị; Kinh tế; Khoa học – công nghệ; Văn hóa, thông tin, TDTT.",
+      "Lao động; Gia đình; Giáo dục và đào tạo; Văn hóa, thông tin, TDTT."
     ],
-    "answer": 2,
-    "explanation": "Khoản 2 Điều 17 Luật Bình đẳng giới quy định nam, nữ bình đẳng trong lựa chọn, quyết định sử dụng biện pháp tránh thai, biện pháp an toàn tình dục và phòng, chống HIV/AIDS cùng các bệnh lây truyền qua đường tình dục."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Bài 10 (Mục 10.5, 10.6 và Ghi nhớ Bài 10), bốn lĩnh vực không có biện pháp thúc đẩy riêng gồm: Gia đình; Khoa học – công nghệ; Văn hóa, thông tin, thể dục thể thao; và Y tế."
   },
   {
     "id": 33,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Trong gia đình, vợ chồng bình đẳng với nhau về",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Theo Luật Bình đẳng giới 2006, nữ cán bộ, công chức, viên chức khi tham gia đào tạo, bồi dưỡng mang theo con ở độ tuổi nào thì được hỗ trợ?",
     "options": [
-      "quyền, nghĩa vụ ngang nhau trong sở hữu tài sản chung, sử dụng nguồn thu nhập chung và quyết định các nguồn lực trong gia đình.",
-      "việc chồng là chủ hộ nên toàn quyền quyết định tài sản chung.",
-      "việc người có thu nhập cao hơn toàn quyền quyết định chi tiêu.",
-      "việc vợ quản lý tài sản, chồng không được tham gia ý kiến."
+      "Con dưới 12 tháng tuổi.",
+      "Con dưới 24 tháng tuổi.",
+      "Con dưới 36 tháng tuổi.",
+      "Con dưới 60 tháng tuổi."
     ],
-    "answer": 0,
-    "explanation": "Điều 18 Luật Bình đẳng giới khẳng định vợ, chồng bình đẳng với nhau trong quan hệ dân sự, có quyền và nghĩa vụ ngang nhau trong sở hữu tài sản chung, sử dụng thu nhập chung và quyết định nguồn lực gia đình."
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Mục 10.4 Bài 10 (tr. 26, 27, 34), trong lĩnh vực Giáo dục và đào tạo, nữ cán bộ, công chức, viên chức đi đào tạo, bồi dưỡng mang theo con dưới 36 tháng tuổi được hỗ trợ theo quy định của pháp luật."
   },
   {
     "id": 34,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Theo Luật Bình đẳng giới, con trai và con gái",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Biện pháp thúc đẩy bình đẳng giới trong lĩnh vực Chính trị là nội dung nào sau đây?",
     "options": [
-      "khác nhau về trách nhiệm: con gái phải làm việc nhà nhiều hơn.",
-      "được gia đình chăm sóc, giáo dục và tạo điều kiện như nhau để học tập, lao động, vui chơi, giải trí và phát triển.",
-      "được ưu tiên khác nhau: con trai được học cao hơn.",
-      "khác nhau về quyền: chỉ con trai trưởng được hưởng tài sản."
+      "Ưu đãi về thuế thu nhập doanh nghiệp và hỗ trợ vốn tín dụng cho các công ty sử dụng nhiều lao động nữ.",
+      "Tạo điều kiện vệ sinh an toàn lao động cho lao động nữ làm các nghề nặng nhọc, độc hại, nguy hiểm tại nhà máy.",
+      "Bảo đảm tỷ lệ thích đáng nữ đại biểu QH, HĐND và nữ được bổ nhiệm trong cơ quan nhà nước.",
+      "Hỗ trợ dạy nghề miễn phí cho lao động nữ khu vực nông thôn và hỗ trợ nữ viên chức mang theo con nhỏ đi học."
     ],
-    "answer": 1,
-    "explanation": "Khoản 5 Điều 18 Luật Bình đẳng giới quy định con trai, con gái được gia đình chăm sóc, giáo dục và tạo điều kiện như nhau để học tập, lao động, vui chơi, giải trí và phát triển."
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Mục 10.1 Bài 10, biện pháp thúc đẩy bình đẳng giới trong lĩnh vực Chính trị là bảo đảm tỷ lệ thích đáng nữ đại biểu Quốc hội, HĐND và tỷ lệ nữ thích đáng trong bổ nhiệm các chức danh trong cơ quan nhà nước."
   },
   {
     "id": 35,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Theo Luật Bình đẳng giới, công việc gia đình là trách nhiệm",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Trong lĩnh vực Kinh tế, biện pháp thúc đẩy bình đẳng giới áp dụng đối với doanh nghiệp sử dụng nhiều lao động nữ là gì?",
     "options": [
-      "của riêng người phụ nữ.",
-      "của người không đi làm.",
-      "của con cái trong gia đình.",
-      "chia sẻ của các thành viên nam, nữ trong gia đình."
+      "Được phép kéo dài thời gian thử việc lên gấp đôi so với quy định chung.",
+      "Được hưởng ưu đãi về thuế và tài chính theo quy định của pháp luật.",
+      "Được miễn toàn bộ nghĩa vụ đóng bảo hiểm xã hội cho người lao động.",
+      "Được miễn kiểm tra điều kiện an toàn, vệ sinh lao động định kỳ hằng năm."
     ],
-    "answer": 3,
-    "explanation": "Khoản 6 Điều 18 Luật Bình đẳng giới quy định các thành viên nam, nữ trong gia đình có trách nhiệm chia sẻ công việc gia đình."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Mục 10.2 Bài 10, biện pháp thúc đẩy bình đẳng giới trong lĩnh vực Kinh tế gồm: doanh nghiệp sử dụng nhiều lao động nữ được ưu đãi thuế, tài chính; lao động nữ nông thôn được hỗ trợ tín dụng, khuyến nông, khuyến lâm, khuyến ngư."
   },
   {
     "id": 36,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Việc sử dụng thời gian nghỉ chăm sóc con ốm theo quy định của pháp luật",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Nội dung bình đẳng giới trong lĩnh vực Y tế quy định chính sách hỗ trợ sinh con dành cho nhóm đối tượng nào?",
     "options": [
-      "vợ, chồng bình đẳng với nhau.",
-      "chỉ dành cho người cha khi con trên 03 tuổi.",
-      "chỉ dành cho người có thu nhập thấp hơn.",
-      "chỉ dành cho người mẹ."
+      "Toàn bộ nữ giám đốc doanh nghiệp tư nhân tại các thành phố trực thuộc trung ương.",
+      "Nữ vận động viên chuyên nghiệp tham dự các giải đấu thể thao quốc tế.",
+      "Nữ sinh viên đang theo học các chương trình đào tạo ngắn hạn tại nước ngoài.",
+      "Phụ nữ nghèo cư trú ở vùng sâu, vùng xa, vùng khó khăn khi sinh con."
     ],
-    "answer": 0,
-    "explanation": "Khoản 4 Điều 18 Luật Bình đẳng giới quy định vợ, chồng bình đẳng với nhau trong việc chăm sóc con và sử dụng thời gian nghỉ chăm sóc con ốm theo quy định của pháp luật."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Mục 10.6 Bài 10 (tr. 27), nội dung bình đẳng giới trong lĩnh vực Y tế gồm: tham gia giáo dục, truyền thông về sức khỏe sinh sản, sử dụng dịch vụ y tế; tự lựa chọn biện pháp tránh thai, an toàn tình dục; và phụ nữ nghèo ở vùng khó khăn được hỗ trợ khi sinh con."
   },
   {
     "id": 37,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Hành vi nào sau đây là vi phạm pháp luật về bình đẳng giới trong lĩnh vực lao động?",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Cùng hướng tới đối tượng \"lao động nữ nông thôn\", nhưng quy định hỗ trợ \"tín dụng, khuyến nông\" và hỗ trợ \"dạy nghề\" lần lượt thuộc lĩnh vực nào?",
     "options": [
-      "Từ chối tuyển dụng hoặc sa thải người lao động vì lý do giới tính, mang thai, sinh con, nuôi con nhỏ.",
-      "Quy định tỷ lệ nam, nữ được tuyển dụng lao động.",
-      "Đào tạo, bồi dưỡng nâng cao năng lực cho lao động nữ.",
-      "Tạo điều kiện vệ sinh an toàn lao động cho lao động nữ làm nghề độc hại."
+      "Hỗ trợ tín dụng, khuyến nông thuộc Lao động; hỗ trợ dạy nghề thuộc Kinh tế.",
+      "Cả hỗ trợ tín dụng, khuyến nông lẫn hỗ trợ dạy nghề đều thuộc lĩnh vực Lao động.",
+      "Hỗ trợ tín dụng, khuyến nông thuộc Giáo dục và đào tạo; hỗ trợ dạy nghề thuộc Lao động.",
+      "Hỗ trợ tín dụng, khuyến nông thuộc Kinh tế; hỗ trợ dạy nghề thuộc Giáo dục và đào tạo."
     ],
-    "answer": 0,
-    "explanation": "Khoản 3 Điều 40 Luật Bình đẳng giới xác định từ chối tuyển dụng hoặc tuyển dụng hạn chế, sa thải hoặc cho thôi việc vì lý do giới tính hoặc mang thai, sinh con, nuôi con nhỏ là hành vi vi phạm trong lĩnh vực lao động."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo mục \"Dễ nhầm\" tại Mục 10.4 Bài 10 (tr. 26), cùng là \"lao động nữ nông thôn\", nhưng hỗ trợ tín dụng, khuyến nông, khuyến lâm, khuyến ngư là biện pháp thúc đẩy thuộc lĩnh vực Kinh tế; còn hỗ trợ dạy nghề thuộc lĩnh vực Giáo dục và đào tạo."
   },
   {
     "id": 38,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Hành vi nào sau đây là vi phạm pháp luật về bình đẳng giới trong lĩnh vực giáo dục và đào tạo?",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Nội dung nào sau đây là BIỆN PHÁP THÚC ĐẨY bình đẳng giới trong lĩnh vực Lao động (phân biệt với nội dung bình đẳng chung)?",
     "options": [
-      "Hỗ trợ lao động nữ ở nông thôn học nghề.",
-      "Hỗ trợ nữ công chức đi học mang theo con dưới 36 tháng tuổi.",
-      "Đưa nội dung bình đẳng giới vào chương trình giáo dục.",
-      "Ép buộc người khác thôi học vì lý do giới tính."
+      "Quy định tỷ lệ tuyển dụng; đào tạo nâng cao năng lực cho nữ; bảo đảm an toàn nghề độc hại.",
+      "Nam, nữ bình đẳng trong tham gia xây dựng hương ước, quy ước của cộng đồng và ứng cử đại biểu HĐND các cấp.",
+      "Nam, nữ bình đẳng trong thành lập doanh nghiệp, tiếp cận thị trường, nguồn vốn và nguồn lao động sản xuất.",
+      "Nam, nữ bình đẳng về tiền công, tiền thưởng, bảo hiểm xã hội và các tiêu chuẩn khi đề bạt chức danh nghề nghiệp."
     ],
-    "answer": 3,
-    "explanation": "Theo Khoản 4 Điều 40 Luật Bình đẳng giới, vận động, ép buộc người khác nghỉ học hoặc từ chối tuyển sinh vì lý do giới tính là hành vi vi phạm pháp luật về bình đẳng giới trong giáo dục."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Mục 10.3 Bài 10, trong lĩnh vực Lao động, bình đẳng về tiền công, thưởng, BHXH, tiêu chuẩn đề bạt là nội dung bình đẳng (a); còn quy định tỷ lệ tuyển dụng, đào tạo nâng cao năng lực cho lao động nữ và tạo điều kiện vệ sinh an toàn lao động nghề nặng nhọc, độc hại là biện pháp thúc đẩy (b)."
   },
   {
     "id": 39,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Hành vi nào sau đây là vi phạm pháp luật về bình đẳng giới trong lĩnh vực y tế?",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Nội dung bình đẳng trong \"xây dựng và thực hiện hương ước, quy ước, quy chế\" và \"tiêu chuẩn chuyên môn, độ tuổi khi đề bạt vào cùng vị trí lãnh đạo\" thuộc lĩnh vực nào?",
     "options": [
-      "Tư vấn sức khỏe sinh sản cho cả nam và nữ.",
-      "Lựa chọn giới tính thai nhi dưới mọi hình thức hoặc xúi giục, ép buộc người khác phá thai vì giới tính của thai nhi.",
-      "Sàng lọc trước sinh để phát hiện dị tật thai nhi.",
-      "Khám thai định kỳ cho phụ nữ mang thai."
+      "Lĩnh vực Chính trị (quản lý nhà nước).",
+      "Lĩnh vực Khoa học, công nghệ, đào tạo.",
+      "Lĩnh vực Văn hóa, thông tin, thể thao.",
+      "Lĩnh vực Gia đình (hôn nhân, con cái)."
     ],
-    "answer": 1,
-    "explanation": "Khoản 7 Điều 40 Luật Bình đẳng giới nghiêm cấm và coi hành vi lựa chọn giới tính thai nhi dưới mọi hình thức hoặc xúi giục, ép buộc phá thai vì giới tính thai nhi là vi phạm trong lĩnh vực y tế."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Mục 10.1 Bài 10, lĩnh vực Chính trị bao gồm bình đẳng trong tham gia quản lý nhà nước, hoạt động xã hội; xây dựng và thực hiện hương ước, quy ước, quy chế; tự ứng cử, được giới thiệu ứng cử đại biểu QH, HĐND; tiêu chuẩn chuyên môn, độ tuổi khi đề bạt, bổ nhiệm vào cùng vị trí lãnh đạo."
   },
   {
     "id": 40,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Hành vi nào sau đây là vi phạm pháp luật về bình đẳng giới trong gia đình?",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Nội dung nào sau đây phản ánh đúng các quy định về bình đẳng giới trong lĩnh vực Gia đình theo Luật Bình đẳng giới 2006?",
     "options": [
-      "Vợ chồng cùng bàn bạc việc chi tiêu chung.",
-      "Cha mẹ tạo điều kiện học tập như nhau cho con trai và con gái.",
-      "Các thành viên nam, nữ cùng chia sẻ việc nhà.",
-      "Cản trở thành viên trong gia đình có đủ điều kiện tham gia sở hữu, định đoạt tài sản chung vì lý do giới tính."
+      "Người chồng có quyền ưu tiên quyết định tài sản chung giá trị lớn còn người vợ có quyền quyết định việc học của con cái.",
+      "Vợ, chồng bình đẳng về quyền sở hữu tài sản nhưng việc sử dụng biện pháp tránh thai chủ yếu do người vợ tự quyết định.",
+      "Vợ, chồng ngang nhau về tài sản chung, thu nhập chung; bàn bạc kế hoạch hóa gia đình, nghỉ chăm con ốm; chia sẻ việc nhà.",
+      "Nhà nước quy định tỷ lệ bắt buộc số giờ làm nội trợ hằng tuần giữa vợ và chồng như một biện pháp thúc đẩy riêng."
     ],
-    "answer": 3,
-    "explanation": "Khoản 8 Điều 40 Luật Bình đẳng giới quy định cản trở thành viên gia đình đủ điều kiện tham gia định đoạt tài sản chung của hộ gia đình vì lý do giới tính là hành vi vi phạm bình đẳng giới trong gia đình."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Mục 10.5 Bài 10, lĩnh vực Gia đình có 5 nội dung (không có biện pháp thúc đẩy riêng): bình đẳng trong quan hệ dân sự, hôn nhân gia đình; ngang nhau về tài sản chung, thu nhập chung, nguồn lực gia đình; bàn bạc kế hoạch hóa gia đình và nghỉ chăm con ốm; đối xử như nhau với con trai, con gái; chia sẻ công việc gia đình."
   },
   {
     "id": 41,
-    "topic": "Phần II. Bình đẳng giới trong các lĩnh vực đời sống",
-    "question": "Hành vi nào sau đây là vi phạm pháp luật về bình đẳng giới trong lĩnh vực chính trị?",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Nội dung bình đẳng giới trong lĩnh vực Khoa học – công nghệ tập trung vào các quyền nào của nam và nữ?",
     "options": [
-      "Đặt ra và thực hiện quy định có sự phân biệt đối xử về giới trong hương ước, quy ước của cộng đồng.",
-      "Bảo đảm tỷ lệ thích đáng nữ đại biểu Hội đồng nhân dân.",
-      "Bổ nhiệm người có đủ tiêu chuẩn vào vị trí lãnh đạo, không phân biệt giới.",
-      "Giới thiệu cả nam và nữ đủ tiêu chuẩn để ứng cử."
+      "Thành lập doanh nghiệp, tiếp cận nguồn vốn tín dụng ưu đãi, mở rộng thị trường tiêu thụ hàng hóa nông sản.",
+      "Tự ứng cử và được giới thiệu ứng cử vào cơ quan lãnh đạo của các tổ chức chính trị – xã hội ở trung ương.",
+      "Tham gia truyền thông về sức khỏe sinh sản, tự lựa chọn biện pháp tránh thai và thực hiện an toàn tình dục.",
+      "Tiếp cận, ứng dụng khoa học công nghệ; tiếp cận khóa đào tạo, phổ biến kết quả nghiên cứu, phát minh, sáng chế."
     ],
-    "answer": 0,
-    "explanation": "Theo Điểm c Khoản 1 Điều 40 Luật Bình đẳng giới, đặt ra và thực hiện quy định mang tính phân biệt đối xử về giới trong hương ước, quy ước cộng đồng là vi phạm trong lĩnh vực chính trị."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Mục 10.6 Bài 10 (tr. 26), nội dung bình đẳng giới trong lĩnh vực Khoa học – công nghệ là nam, nữ bình đẳng trong tiếp cận, ứng dụng khoa học công nghệ; tiếp cận khóa đào tạo, phổ biến kết quả nghiên cứu khoa học và phát minh, sáng chế."
   },
   {
     "id": 42,
-    "topic": "Phần III. Biện pháp bảo đảm, xử lý vi phạm và tình huống",
-    "question": "Cơ quan có thẩm quyền ban hành biện pháp thúc đẩy bình đẳng giới theo Luật Bình đẳng giới là",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Nội dung bình đẳng giới trong lĩnh vực Văn hóa, thông tin, thể dục thể thao bao gồm quyền nào sau đây?",
     "options": [
-      "mọi doanh nghiệp.",
-      "Quốc hội, Ủy ban Thường vụ Quốc hội, Chính phủ.",
-      "Hội Liên hiệp Phụ nữ Việt Nam.",
-      "Ủy ban nhân dân cấp tỉnh."
+      "Bình đẳng trong bàn bạc sử dụng thời gian nghỉ chăm con ốm và quyết định định đoạt tài sản chung vợ chồng.",
+      "Bình đẳng trong tham gia các hoạt động; hưởng thụ văn hóa; tiếp cận và sử dụng các nguồn thông tin.",
+      "Bình đẳng trong việc mang theo con dưới 36 tháng tuổi khi đi đào tạo, bồi dưỡng chuyên môn nghiệp vụ.",
+      "Bình đẳng trong vay vốn khuyến nông, khuyến lâm, khuyến ngư và hưởng ưu đãi thuế thu nhập doanh nghiệp."
     ],
     "answer": 1,
-    "explanation": "Điều 19 Luật Bình đẳng giới quy định chỉ Quốc hội, Ủy ban Thường vụ Quốc hội và Chính phủ mới có thẩm quyền quy định các biện pháp thúc đẩy bình đẳng giới."
+    "explanation": "[Thông hiểu] Theo Mục 10.6 Bài 10 (tr. 27), bình đẳng giới trong lĩnh vực Văn hóa, thông tin, thể dục thể thao gồm: nam, nữ bình đẳng trong tham gia hoạt động; hưởng thụ văn hóa; tiếp cận và sử dụng thông tin."
   },
   {
     "id": 43,
-    "topic": "Phần III. Biện pháp bảo đảm, xử lý vi phạm và tình huống",
-    "question": "Quy định \"nữ được quyền lựa chọn trong trường hợp nữ có đủ điều kiện, tiêu chuẩn như nam\" là",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Trong bài giảng, bình đẳng giới trong lĩnh vực Lao động kết nối trực tiếp với hai nhóm quy định trọng tâm nào của Bộ luật Lao động 2019?",
     "options": [
-      "định kiến giới.",
-      "phân biệt đối xử với nam giới.",
-      "một biện pháp thúc đẩy bình đẳng giới.",
-      "hành vi vi phạm pháp luật về bình đẳng giới."
+      "Trả lương bình đẳng không phân biệt giới cho việc cùng giá trị và quy định riêng bảo vệ lao động nữ.",
+      "Trách nhiệm vật chất bồi thường thiết bị hư hỏng và mức khấu trừ tối đa 30% tiền lương thực trả hằng tháng.",
+      "Thời hiệu giải quyết tranh chấp lao động tập thể về lợi ích và trình tự tổ chức đình công tại doanh nghiệp tư nhân.",
+      "Quy định về tuổi lao động của trẻ em dưới 13 tuổi trong nghệ thuật và thời giờ làm việc tối đa của người cao tuổi."
     ],
-    "answer": 2,
-    "explanation": "Theo Khoản 1 Điều 19 Luật Bình đẳng giới, quy định nữ được ưu tiên lựa chọn khi có đủ điều kiện, tiêu chuẩn ngang bằng nam là một trong các biện pháp thúc đẩy bình đẳng giới hợp pháp."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Mục 10.3 Bài 10 (tr. 26) và Lời mở đầu (tr. 1), lĩnh vực Lao động của Luật BĐG nối thẳng với Bài 5 (trả lương không phân biệt giới tính cho công việc có giá trị như nhau) và Bài 7 (các quy định riêng bảo vệ lao động nữ trong BLLĐ 2019)."
   },
   {
     "id": 44,
-    "topic": "Phần III. Biện pháp bảo đảm, xử lý vi phạm và tình huống",
-    "question": "Theo Luật Bình đẳng giới, thông tin, giáo dục, truyền thông về giới và bình đẳng giới",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Cô Minh (giáo viên Toán trường công lập, viên chức) có con 28 tháng tuổi và cô Thảo (cùng trường) có con 40 tháng tuổi, cả hai cùng được cử đi bồi dưỡng chuyên môn 3 tháng ở tỉnh khác và mang theo con. Theo Luật Bình đẳng giới 2006, ai thuộc diện được hỗ trợ?",
     "options": [
-      "không được đưa vào nhà trường.",
-      "chỉ dành cho học sinh nữ.",
-      "được đưa vào chương trình giáo dục trong nhà trường.",
-      "chỉ được dạy ở bậc đại học."
+      "Cả cô Minh và cô Thảo đều không được hỗ trợ vì quy định hỗ trợ chỉ áp dụng cho con dưới 12 tháng tuổi.",
+      "Chỉ cô Thảo được hỗ trợ vì con lớn hơn dễ thích nghi hơn khi theo mẹ đi học bồi dưỡng dài ngày xa nhà.",
+      "Cả cô Minh và cô Thảo đều được hỗ trợ vì cả hai con đều đang ở độ tuổi học bậc mầm non dưới 6 tuổi.",
+      "Cô Minh được hỗ trợ vì con 28 tháng (dưới 36 tháng tuổi); cô Thảo không thuộc diện này vì con 40 tháng."
     ],
-    "answer": 2,
-    "explanation": "Điều 23 Luật Bình đẳng giới quy định thông tin, giáo dục, truyền thông về giới và bình đẳng giới được đưa vào chương trình giáo dục trong nhà trường và các hoạt động của cơ quan, tổ chức, cộng đồng."
+    "answer": 3,
+    "explanation": "[Vận dụng] Theo Mục 10.4 Bài 10 (lĩnh vực Giáo dục và đào tạo), nữ cán bộ, công chức, viên chức đi đào tạo, bồi dưỡng mang theo con dưới 36 tháng tuổi được hỗ trợ. Con cô Minh 28 tháng (< 36 tháng) nên được hỗ trợ; con cô Thảo 40 tháng (>= 36 tháng) không thuộc diện hỗ trợ theo quy định này."
   },
   {
     "id": 45,
-    "topic": "Phần III. Biện pháp bảo đảm, xử lý vi phạm và tình huống",
-    "question": "Người có hành vi vi phạm pháp luật về bình đẳng giới thì, tùy tính chất, mức độ vi phạm,",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Tỉnh X triển khai hai chương trình cho phụ nữ nông thôn: (1) gói vay vốn tín dụng ưu đãi kết hợp tập huấn khuyến nông trồng cây ăn quả; (2) mở lớp dạy nghề kế toán – tin học văn phòng miễn phí. Hai chương trình này lần lượt là biện pháp thúc đẩy thuộc lĩnh vực nào?",
     "options": [
-      "chỉ bị xử phạt vi phạm hành chính.",
-      "bị xử lý kỷ luật, xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự; nếu gây thiệt hại thì phải bồi thường.",
-      "chỉ bị nhắc nhở.",
-      "chỉ bị xử lý kỷ luật."
+      "Chương trình (1) thuộc lĩnh vực Kinh tế; chương trình (2) thuộc lĩnh vực Giáo dục và đào tạo.",
+      "Cả hai chương trình (1) và (2) đều thuộc lĩnh vực Lao động vì đều hỗ trợ phụ nữ nông thôn.",
+      "Chương trình (1) thuộc lĩnh vực Gia đình; chương trình (2) thuộc lĩnh vực Kinh tế.",
+      "Chương trình (1) thuộc lĩnh vực Lao động; chương trình (2) thuộc lĩnh vực Khoa học – công nghệ."
     ],
-    "answer": 1,
-    "explanation": "Điều 42 Luật Bình đẳng giới quy định người vi phạm tùy tính chất, mức độ mà bị xử lý kỷ luật, xử phạt hành chính hoặc truy cứu trách nhiệm hình sự; nếu gây thiệt hại phải bồi thường theo pháp luật."
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo Mục 10.2 và 10.4 Bài 10, hỗ trợ tín dụng, khuyến nông/lâm/ngư cho lao động nữ nông thôn là biện pháp thúc đẩy thuộc lĩnh vực Kinh tế; còn hỗ trợ dạy nghề cho lao động nữ nông thôn là biện pháp thúc đẩy thuộc lĩnh vực Giáo dục và đào tạo."
   },
   {
     "id": 46,
-    "topic": "Phần III. Biện pháp bảo đảm, xử lý vi phạm và tình huống",
-    "question": "Công ty X đăng tin tuyển nhân viên kế toán \"chỉ tuyển nam\", trong khi công việc không đòi hỏi đặc thù về giới. Hành vi này",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Vợ chồng anh Nam và chị Hoa cùng bàn bạc sử dụng tiền tiết kiệm chung để mua xe, thay phiên nhau xin nghỉ phép chăm con khi con ốm, đồng thời đầu tư cho con gái và con trai học đại học ngang nhau. Các việc làm này thể hiện nội dung bình đẳng giới trong lĩnh vực nào?",
     "options": [
-      "là một biện pháp thúc đẩy bình đẳng giới.",
-      "hợp pháp vì đó là quyền tuyển dụng của người sử dụng lao động.",
-      "vi phạm pháp luật về bình đẳng giới trong lĩnh vực lao động.",
-      "chỉ trái đạo đức, không vi phạm pháp luật."
+      "Lĩnh vực Giáo dục và đào tạo — vì có liên quan đến việc cho hai con học đại học.",
+      "Lĩnh vực Kinh tế — vì vợ chồng cùng bàn bạc sử dụng khoản tiền tiết kiệm chung.",
+      "Lĩnh vực Gia đình — một trong bốn lĩnh vực có áp dụng biện pháp thúc đẩy riêng.",
+      "Lĩnh vực Gia đình — một trong bốn lĩnh vực không có biện pháp thúc đẩy riêng."
     ],
-    "answer": 2,
-    "explanation": "Phân biệt đối xử về giới trong tuyển dụng đối với công việc không có yêu cầu đặc thù về giới là hành vi vi phạm pháp luật về bình đẳng giới trong lĩnh vực lao động (Điều 13 và Điều 40)."
+    "answer": 3,
+    "explanation": "[Vận dụng] Theo Mục 10.5 Bài 10, quyền ngang nhau về tài sản chung/thu nhập chung, bàn bạc sử dụng thời gian nghỉ chăm con ốm, và chăm sóc, giáo dục con trai con gái như nhau đều là nội dung bình đẳng giới thuộc lĩnh vực Gia đình — và lĩnh vực này không có biện pháp thúc đẩy riêng."
   },
   {
     "id": 47,
-    "topic": "Phần III. Biện pháp bảo đảm, xử lý vi phạm và tình huống",
-    "question": "Chị A đang nuôi con 08 tháng tuổi thì bị công ty cho nghỉ việc với lý do \"phải chăm con, không tập trung làm việc\". Việc làm của công ty",
+    "topic": "Bài 10. Bình đẳng giới trong tám lĩnh vực của đời sống",
+    "question": "Xét bốn quy định trong Luật Bình đẳng giới 2006: (1) Ưu đãi thuế cho doanh nghiệp dùng nhiều lao động nữ; (2) Quy định tỷ lệ nam, nữ tham gia học tập, đào tạo; (3) Hỗ trợ phụ nữ nghèo ở vùng khó khăn khi sinh con; (4) Bình đẳng trong phổ biến phát minh, sáng chế. Cặp quy định nào thuộc NHÓM 4 LĨNH VỰC CÓ BIỆN PHÁP THÚC ĐẨY?",
     "options": [
-      "hợp pháp nếu công ty báo trước 30 ngày.",
-      "vi phạm pháp luật về bình đẳng giới và pháp luật lao động.",
-      "hợp pháp vì đó là quyền quản lý của công ty.",
-      "chỉ vi phạm nếu chị A có hợp đồng không xác định thời hạn."
+      "Quy định (3) thuộc lĩnh vực Y tế và quy định (4) thuộc Khoa học – công nghệ.",
+      "Quy định (2) thuộc Giáo dục và quy định (4) thuộc Khoa học – công nghệ.",
+      "Quy định (1) thuộc Kinh tế và quy định (3) thuộc lĩnh vực Y tế.",
+      "Quy định (1) thuộc Kinh tế và quy định (2) thuộc Giáo dục và đào tạo."
     ],
-    "answer": 1,
-    "explanation": "Sa thải hoặc đơn phương chấm dứt hợp đồng với lao động nữ đang nuôi con dưới 12 tháng tuổi vừa vi phạm Luật Bình đẳng giới (Điều 40) vừa vi phạm Bộ luật Lao động 2019 (Điều 137)."
+    "answer": 3,
+    "explanation": "[Vận dụng cao] Theo Bài 10, bốn lĩnh vực có biện pháp thúc đẩy gồm Chính trị, Kinh tế, Lao động, Giáo dục và đào tạo — do đó (1) Kinh tế và (2) Giáo dục và đào tạo thuộc nhóm có biện pháp thúc đẩy. Lưu ý bẫy thi: (3) hỗ trợ phụ nữ nghèo vùng khó khăn khi sinh con nằm trong nội dung bình đẳng của lĩnh vực Y tế, còn (4) thuộc Khoa học – công nghệ; cả Y tế và KH–CN đều không thuộc 4 lĩnh vực có biện pháp thúc đẩy riêng."
   },
   {
     "id": 48,
-    "topic": "Phần III. Biện pháp bảo đảm, xử lý vi phạm và tình huống",
-    "question": "Hương ước thôn Y quy định \"chỉ nam giới được dự họp và biểu quyết các việc chung của thôn\". Quy định này",
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Chủ thể nào có trách nhiệm thống nhất quản lý nhà nước về bình đẳng giới và hằng năm báo cáo Quốc hội về việc thực hiện mục tiêu quốc gia về bình đẳng giới?",
     "options": [
-      "hợp pháp vì là phong tục của địa phương.",
-      "là một biện pháp thúc đẩy bình đẳng giới.",
-      "vi phạm pháp luật về bình đẳng giới trong lĩnh vực chính trị.",
-      "chỉ liên quan đến lĩnh vực gia đình."
+      "Mặt trận Tổ quốc và tổ chức thành viên.",
+      "Ủy ban nhân dân cấp tỉnh ở địa phương.",
+      "Chính phủ (cơ quan hành chính cao nhất).",
+      "Hội Liên hiệp Phụ nữ Việt Nam các cấp."
     ],
     "answer": 2,
-    "explanation": "Quy định trong hương ước hạn chế quyền tham gia quản lý cộng đồng của phụ nữ là hành vi vi phạm pháp luật về bình đẳng giới trong lĩnh vực chính trị (Khoản 1 Điều 40)."
+    "explanation": "[Nhận biết] Theo Mục 11.1 Bài 11 (tr. 27), Chính phủ thống nhất quản lý nhà nước về bình đẳng giới, ban hành chính sách, biện pháp và hằng năm báo cáo Quốc hội về việc thực hiện mục tiêu quốc gia về bình đẳng giới."
   },
   {
     "id": 49,
-    "topic": "Phần III. Biện pháp bảo đảm, xử lý vi phạm và tình huống",
-    "question": "Ông B bắt con gái nghỉ học sau lớp 9 để ở nhà làm việc nhà, còn con trai được tiếp tục đi học vì cho rằng \"con gái học nhiều cũng chẳng để làm gì\". Hành vi của ông B",
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Về cơ quan quản lý nhà nước về bình đẳng giới giúp Chính phủ quản lý, nhận định nào chính xác theo Luật Bình đẳng giới 2006 và thay đổi tổ chức từ năm 2025?",
     "options": [
-      "vi phạm pháp luật về bình đẳng giới trong gia đình.",
-      "là quyền của cha mẹ, không vi phạm pháp luật.",
-      "là biện pháp thúc đẩy bình đẳng giới.",
-      "chỉ là định kiến giới, không vi phạm pháp luật."
+      "Luật 2006 ghi Hội Liên hiệp Phụ nữ Việt Nam; từ năm 2025 chuyển giao sang Mặt trận Tổ quốc Việt Nam.",
+      "Luật 2006 ghi Bộ Lao động – Thương binh và Xã hội; từ năm 2025 hợp nhất vào Bộ Nội vụ nên hiện nay là Bộ Nội vụ.",
+      "Luật 2006 ghi Bộ Tư pháp; từ năm 2025 chuyển giao toàn bộ nhiệm vụ quản lý bình đẳng giới sang Bộ Giáo dục.",
+      "Luật 2006 ghi Bộ Y tế; từ năm 2025 hợp nhất với Bộ Văn hóa, Thể thao và Du lịch để trực tiếp quản lý."
     ],
-    "answer": 0,
-    "explanation": "Hành vi đối xử bất bình đẳng giữa con trai và con gái, cản trở quyền học tập của con gái vì lý do giới tính vi phạm Điều 18 và Khoản 8 Điều 40 Luật Bình đẳng giới về bình đẳng giới trong gia đình."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo mục \"Dễ nhầm\" Mục 11.1 Bài 11 (tr. 28), Luật năm 2006 ghi cơ quan quản lý nhà nước về bình đẳng giới là Bộ Lao động – Thương binh và Xã hội; từ năm 2025, bộ này hợp nhất vào Bộ Nội vụ nên nhiệm vụ này hiện nay do Bộ Nội vụ đảm nhận."
   },
   {
     "id": 50,
-    "topic": "Phần III. Biện pháp bảo đảm, xử lý vi phạm và tình huống",
-    "question": "Chính phủ ban hành quy định ưu tiên trong tuyển sinh cho thí sinh nữ vào các ngành kỹ thuật có tỷ lệ nữ rất thấp, áp dụng trong 05 năm. Quy định này là",
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Vai trò đặc thù của Hội Liên hiệp Phụ nữ Việt Nam trong thực hiện bình đẳng giới là gì?",
     "options": [
-      "phân biệt đối xử về giới.",
-      "bạo lực trên cơ sở giới.",
-      "một biện pháp thúc đẩy bình đẳng giới.",
-      "định kiến giới."
+      "Tham gia xây dựng chính sách, phản biện xã hội; giới thiệu phụ nữ ứng cử đại biểu QH, HĐND và bổ nhiệm lãnh đạo.",
+      "Trực tiếp tiến hành thanh tra chuyên ngành và ra quyết định xử phạt tiền tối đa 60 triệu đồng đối với doanh nghiệp vi phạm.",
+      "Thống nhất quản lý nhà nước về bình đẳng giới trên phạm vi cả nước và hằng năm báo cáo Quốc hội kết quả thực hiện.",
+      "Xét xử sơ thẩm các vụ án hình sự về Tội xâm phạm quyền bình đẳng giới và tuyên bố vô hiệu hợp đồng lao động trái luật."
     ],
-    "answer": 2,
-    "explanation": "Đây là biện pháp thúc đẩy bình đẳng giới đúng thẩm quyền (Chính phủ ban hành), áp dụng có thời hạn nhằm thu hẹp sự chênh lệch lớn về giới trong ngành kỹ thuật, không phải phân biệt đối xử."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Mục 11.1 Bài 11 (tr. 28), Hội Liên hiệp Phụ nữ Việt Nam tham gia xây dựng chính sách, phản biện xã hội; giới thiệu phụ nữ đủ tiêu chuẩn ứng cử đại biểu Quốc hội, HĐND và bổ nhiệm chức danh lãnh đạo."
   },
   {
     "id": 51,
-    "topic": "Phần III. Biện pháp bảo đảm, xử lý vi phạm và tình huống",
-    "question": "Anh C không cho vợ góp ý về việc sử dụng thu nhập chung của gia đình với lý do \"đàn ông mới là người quyết định\". Hành vi của anh C",
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Theo Bài 11, trách nhiệm cốt lõi của Bộ, cơ quan ngang bộ và Ủy ban nhân dân các cấp lần lượt là gì?",
     "options": [
-      "chỉ là chuyện riêng, pháp luật không điều chỉnh.",
-      "hợp pháp vì anh C là chủ hộ.",
-      "vi phạm pháp luật về bình đẳng giới trong gia đình.",
-      "là biện pháp thúc đẩy bình đẳng giới."
+      "Bộ, cơ quan ngang bộ tổ chức giám sát tối cao; UBND các cấp trực tiếp phản biện xã hội và giới thiệu nữ ứng cử.",
+      "Bộ, cơ quan ngang bộ chỉ tuyên truyền vận động; UBND các cấp ban hành chiến lược quốc gia về bình đẳng giới.",
+      "Bộ, cơ quan ngang bộ lồng ghép BĐG vào ngành phụ trách; UBND các cấp quản lý nhà nước về BĐG tại địa phương.",
+      "Cả Bộ, cơ quan ngang bộ và UBND các cấp chỉ chịu trách nhiệm thực hiện BĐG trong nội bộ trụ sở cơ quan mình."
     ],
     "answer": 2,
-    "explanation": "Vợ, chồng có quyền và nghĩa vụ ngang nhau trong sử dụng nguồn thu nhập chung và quyết định nguồn lực gia đình; cản trở vợ tham gia vì lý do giới tính là vi phạm bình đẳng giới trong gia đình."
+    "explanation": "[Nhận biết] Theo bảng phân công trách nhiệm tại Mục 11.1 Bài 11 (tr. 28), Bộ và cơ quan ngang bộ có trách nhiệm lồng ghép vấn đề bình đẳng giới vào ngành, lĩnh vực mình phụ trách; còn UBND các cấp thực hiện quản lý nhà nước về bình đẳng giới tại địa phương."
   },
   {
     "id": 52,
-    "topic": "Phần III. Biện pháp bảo đảm, xử lý vi phạm và tình huống",
-    "question": "Bác sĩ siêu âm tiết lộ giới tính thai nhi theo yêu cầu của chị D để chị quyết định giữ hay bỏ thai. Hành vi của bác sĩ",
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Theo Bài 11, trách nhiệm của Công dân trong thực hiện bình đẳng giới bao gồm nội dung nào sau đây?",
     "options": [
-      "chỉ trái đạo đức nghề nghiệp, không vi phạm pháp luật.",
-      "hợp pháp vì chị D tự nguyện yêu cầu.",
-      "hợp pháp vì chị D có quyền được biết thông tin.",
-      "vi phạm pháp luật vì tiếp tay cho việc lựa chọn giới tính thai nhi."
+      "Nâng cao nhận thức giới; thực hiện và hướng dẫn; phê phán, ngăn chặn phân biệt; giám sát.",
+      "Tiến hành thanh tra chuyên ngành và lập biên bản xử phạt hành chính đối với tổ chức vi phạm quy định về giới.",
+      "Ban hành văn bản quy phạm pháp luật về biện pháp thúc đẩy bình đẳng giới áp dụng tại địa bàn nơi mình cư trú.",
+      "Chỉ tuân thủ pháp luật trong gia đình mình mà không có quyền giám sát hay phê phán hành vi phân biệt đối xử."
     ],
-    "answer": 3,
-    "explanation": "Pháp luật nghiêm cấm tiết lộ giới tính thai nhi và lựa chọn giới tính thai nhi dưới mọi hình thức; hành vi của bác sĩ vi phạm pháp luật về dân số và bình đẳng giới trong y tế."
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Mục 11.1 Bài 11 (tr. 28), công dân có trách nhiệm học tập nâng cao nhận thức về giới; thực hiện và hướng dẫn người khác thực hiện đúng; phê phán, ngăn chặn hành vi phân biệt đối xử về giới; và giám sát việc thực hiện."
   },
   {
     "id": 53,
-    "topic": "Phần III. Biện pháp bảo đảm, xử lý vi phạm và tình huống",
-    "question": "Chị G đủ tiêu chuẩn nhưng không được bổ nhiệm làm trưởng phòng chỉ vì lãnh đạo cho rằng \"phụ nữ không làm lãnh đạo được\". Đây là",
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Bốn hình thức xử lý đối với hành vi vi phạm pháp luật về bình đẳng giới gồm những hình thức nào?",
     "options": [
-      "quyền của thủ trưởng cơ quan, không vi phạm.",
-      "hành vi vi phạm pháp luật về bình đẳng giới trong lĩnh vực chính trị.",
-      "một biện pháp thúc đẩy bình đẳng giới.",
-      "hành vi vi phạm trong lĩnh vực kinh tế."
+      "Nhắc nhở nội bộ; phạt tiền cắt lương doanh nghiệp; hòa giải tại cơ sở; đình chỉ hoạt động vĩnh viễn.",
+      "Xử lý kỷ luật; xử phạt vi phạm hành chính; truy cứu trách nhiệm hình sự; bồi thường thiệt hại.",
+      "Kiến nghị giám sát; cảnh cáo hành chính; tước quyền công dân; buộc thôi học tại cơ sở giáo dục.",
+      "Xử lý kỷ luật; giải thể gia đình; buộc xin lỗi công khai trên truyền hình; tịch thu toàn bộ tài sản."
     ],
     "answer": 1,
-    "explanation": "Cản trở hoặc phân biệt đối xử về giới trong đề bạt, bổ nhiệm vào vị trí quản lý, lãnh đạo dù đủ tiêu chuẩn là hành vi vi phạm pháp luật về bình đẳng giới trong lĩnh vực chính trị (Điều 11, Điều 40)."
+    "explanation": "[Nhận biết] Theo Mục 11.4 Bài 11 (tr. 30–31), tùy tính chất, mức độ vi phạm, chủ thể vi phạm pháp luật về bình đẳng giới có thể bị: xử lý kỷ luật; xử phạt vi phạm hành chính; truy cứu trách nhiệm hình sự; và bồi thường thiệt hại."
   },
   {
     "id": 54,
-    "topic": "Phần III. Biện pháp bảo đảm, xử lý vi phạm và tình huống",
-    "question": "Anh H làm giáo viên mầm non và bị đồng nghiệp chế giễu \"đó là việc của đàn bà\". Suy nghĩ của người chế giễu thể hiện",
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Mức phạt tiền tối đa khi xử phạt vi phạm hành chính về bình đẳng giới đối với cá nhân và tổ chức lần lượt là bao nhiêu?",
     "options": [
-      "bình đẳng giới thực chất.",
-      "biện pháp thúc đẩy bình đẳng giới.",
-      "đặc điểm giới tính.",
-      "định kiến giới."
+      "Cá nhân tối đa 15 triệu đồng; tổ chức tối đa 30 triệu đồng.",
+      "Cá nhân tối đa 20 triệu đồng; tổ chức tối đa 40 triệu đồng.",
+      "Cá nhân tối đa 30 triệu đồng; tổ chức tối đa 60 triệu đồng.",
+      "Cá nhân tối đa 50 triệu đồng; tổ chức tối đa 100 triệu đồng."
     ],
-    "answer": 3,
-    "explanation": "Áp đặt khuôn mẫu nghề nghiệp theo giới và đánh giá thiên lệch, tiêu cực đối với nam giới làm giáo viên mầm non là biểu hiện điển hình của định kiến giới (Khoản 4 Điều 5)."
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Mục 11.4 Bài 11 (tr. 30, 34), mức phạt tiền tối đa trong xử phạt vi phạm hành chính về bình đẳng giới là 30 triệu đồng đối với cá nhân; đối với tổ chức, mức phạt tiền gấp đôi (tối đa 60 triệu đồng)."
   },
   {
     "id": 55,
-    "topic": "Phần III. Biện pháp bảo đảm, xử lý vi phạm và tình huống",
-    "question": "Công ty K quy định lao động nam và nữ làm cùng vị trí, cùng năng suất nhưng lao động nữ được trả lương thấp hơn 10%. Quy định này",
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Điểm phân biệt chính xác giữa hoạt động \"thanh tra\" và hoạt động \"giám sát\" việc thực hiện pháp luật về bình đẳng giới là gì?",
     "options": [
-      "là biện pháp thúc đẩy bình đẳng giới.",
-      "hợp pháp nếu lao động nữ đồng ý.",
-      "vi phạm pháp luật về bình đẳng giới trong lĩnh vực lao động.",
-      "hợp pháp nếu được ghi trong nội quy lao động."
+      "Thanh tra và giám sát đều do Mặt trận Tổ quốc thực hiện và đều có thẩm quyền ra quyết định xử phạt tiền trực tiếp.",
+      "Thanh tra chỉ áp dụng trong gia đình và trường học; còn giám sát chỉ áp dụng đối với doanh nghiệp có vốn nước ngoài.",
+      "Thanh tra do cơ quan QLNN về BĐG làm (có thể xử phạt); giám sát do QH, HĐND, MTTQ làm (kiến nghị).",
+      "Thanh tra do Quốc hội và HĐND các cấp thực hiện (dẫn tới kiến nghị); giám sát do cơ quan QLNN thực hiện (dẫn tới xử phạt)."
     ],
     "answer": 2,
-    "explanation": "Trả lương chênh lệch giữa nam và nữ cho cùng công việc và năng suất vì lý do giới tính vi phạm nghiêm trọng nguyên tắc bình đẳng về tiền công trong lĩnh vực lao động (Điều 13, Điều 40)."
+    "explanation": "[Thông hiểu] Theo Mục 11.2 Bài 11 (tr. 28–29), thanh tra là việc của cơ quan hành chính (cơ quan quản lý nhà nước về bình đẳng giới thực hiện thanh tra chuyên ngành), có thể dẫn tới xử phạt; còn giám sát là việc của cơ quan dân cử (Quốc hội, HĐND các cấp) và Mặt trận Tổ quốc cùng các tổ chức thành viên, dẫn tới kiến nghị."
+  },
+  {
+    "id": 56,
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Theo Bộ luật Hình sự được nêu trong Bài 11, điều kiện để truy cứu trách nhiệm hình sự về \"Tội xâm phạm quyền bình đẳng giới\" là gì?",
+    "options": [
+      "Vì lý do giới cản trở người khác tham gia các lĩnh vực, đã bị kỷ luật hoặc phạt hành chính mà còn vi phạm.",
+      "Mọi hành vi vi phạm bình đẳng giới xảy ra lần đầu tiên trong lĩnh vực gia đình đều lập tức bị khởi tố hình sự.",
+      "Chỉ cần có suy nghĩ định kiến giới trong lời nói cá nhân lần đầu tiên dù chưa cản trở ai và chưa từng bị xử lý trước đó.",
+      "Doanh nghiệp chậm trả tiền thưởng cuối năm cho người lao động từ 05 ngày trở lên do gặp khó khăn tài chính tạm thời."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Mục 11.4 Bài 11 (tr. 30), Tội xâm phạm quyền bình đẳng giới áp dụng khi một cá nhân vì lý do giới mà cản trở người khác tham gia các lĩnh vực, đã bị xử lý kỷ luật hoặc xử phạt hành chính về hành vi này mà còn vi phạm."
+  },
+  {
+    "id": 57,
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Phân biệt đúng về trách nhiệm pháp lý giữa \"tổ chức\" và \"cá nhân\" khi vi phạm pháp luật về bình đẳng giới là gì?",
+    "options": [
+      "Tổ chức chịu mức phạt hành chính bằng một nửa mức phạt của cá nhân nhưng phải chịu thêm hình thức xử lý kỷ luật.",
+      "Cá nhân chỉ bị xử lý kỷ luật nội bộ, không bị xử phạt vi phạm hành chính và không phải bồi thường thiệt hại.",
+      "Cơ quan, tổ chức không bị truy cứu hình sự và không bị kỷ luật, chỉ bị xử phạt hành chính và bồi thường thiệt hại.",
+      "Cơ quan, tổ chức bị truy cứu trách nhiệm hình sự về Tội xâm phạm quyền BĐG tương tự như cá nhân vi phạm."
+    ],
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo mục \"Dễ nhầm\" Mục 11.4 Bài 11 (tr. 30), cơ quan, tổ chức KHÔNG bị truy cứu trách nhiệm hình sự về vi phạm bình đẳng giới; chúng chỉ bị xử phạt hành chính (tối đa gấp đôi cá nhân) và phải bồi thường thiệt hại. Xử lý kỷ luật và truy cứu hình sự là trách nhiệm của cá nhân."
+  },
+  {
+    "id": 58,
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Theo phân loại hành vi vi phạm tại Bài 11, hành vi \"lựa chọn giới tính thai nhi\" và \"ép người khác phá thai vì giới tính của thai nhi\" thuộc vi phạm trong lĩnh vực nào?",
+    "options": [
+      "Lĩnh vực Gia đình (hôn nhân, con cái).",
+      "Lĩnh vực Văn hóa, thông tin, thể thao.",
+      "Lĩnh vực Khoa học, công nghệ, đào tạo.",
+      "Lĩnh vực Y tế (chăm sóc sức khỏe)."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo mục \"Dễ nhầm\" Mục 11.3 Bài 11 (tr. 29–30), hành vi lựa chọn giới tính thai nhi và ép người khác phá thai vì giới tính của thai nhi là vi phạm trong lĩnh vực Y tế (không phải lĩnh vực Gia đình)."
+  },
+  {
+    "id": 59,
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Xét hai hành vi: (1) Cha mẹ ép con gái nghỉ học để ở nhà phụ việc vì cho rằng con gái không cần học cao; (2) Nhà trường từ chối tuyển sinh thí sinh nữ đủ điểm vì lý do giới tính. Hai hành vi này lần lượt vi phạm lĩnh vực nào?",
+    "options": [
+      "Cả hai hành vi (1) và (2) đều thuộc lĩnh vực Giáo dục và đào tạo vì cùng liên quan việc học.",
+      "Hành vi (1) thuộc lĩnh vực Gia đình; hành vi (2) thuộc lĩnh vực Giáo dục và đào tạo.",
+      "Hành vi (1) thuộc lĩnh vực Giáo dục và đào tạo; hành vi (2) thuộc lĩnh vực Lao động.",
+      "Cả hai hành vi (1) và (2) đều thuộc lĩnh vực Gia đình vì đều xuất phát từ định kiến giới."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo mục \"Dễ nhầm\" Mục 11.3 Bài 11 (tr. 30), hành vi cha mẹ (thành viên gia đình) ép con bỏ học vì là con gái thuộc vi phạm lĩnh vực Gia đình; còn hành vi nhà trường từ chối tuyển sinh người đủ điều kiện vì giới tính thuộc lĩnh vực Giáo dục và đào tạo."
+  },
+  {
+    "id": 60,
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Cặp phân loại hành vi vi phạm theo lĩnh vực nào sau đây là ĐÚNG theo bảng tổng hợp tại Mục 11.3 Bài 11?",
+    "options": [
+      "Quảng cáo thương mại gây bất lợi cho doanh nhân một giới → Kinh tế; đặt hương ước, quy ước phân biệt đối xử → Chính trị.",
+      "Cản trở định đoạt tài sản chung vợ chồng vì giới tính → Kinh tế; trả lương khác nhau cho công việc như nhau → Chính trị.",
+      "Cản trở tham gia biểu diễn nghệ thuật vì định kiến giới → Giáo dục; cản trở thành lập doanh nghiệp → Lao động.",
+      "Truyền bá ấn phẩm cổ vũ bất bình đẳng giới → Khoa học – công nghệ; sách giáo khoa có định kiến giới → Gia đình."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo bảng Mục 11.3 Bài 11 (tr. 29–30), quảng cáo thương mại gây bất lợi cho doanh nhân một giới thuộc lĩnh vực Kinh tế; đặt hương ước, quy ước phân biệt đối xử về giới thuộc lĩnh vực Chính trị (còn truyền bá ấn phẩm cổ vũ bất bình đẳng giới thuộc VH–TT–TDTT; sách giáo khoa định kiến giới thuộc GD&ĐT; cản trở định đoạt tài sản chung thuộc Gia đình)."
+  },
+  {
+    "id": 61,
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Một doanh nghiệp (tổ chức) và một cá nhân đều thực hiện hành vi vi phạm hành chính nghiêm trọng về bình đẳng giới. Mức phạt tiền hành chính tối đa và quyền của người bị xâm phạm được xác định thế nào?",
+    "options": [
+      "Tổ chức phạt tối đa 30 triệu, cá nhân tối đa 15 triệu; người bị xâm phạm không có quyền yêu cầu bồi thường.",
+      "Tổ chức bị truy cứu hình sự và phạt tối đa 60 triệu; cá nhân chỉ bị nhắc nhở bằng văn bản tại cơ quan.",
+      "Tổ chức phạt tối đa 60 triệu, cá nhân tối đa 30 triệu; người bị xâm phạm có quyền khiếu nại, tố cáo.",
+      "Cả tổ chức và cá nhân đều phạt tối đa 30 triệu; người bị xâm phạm chỉ được hòa giải nội bộ tại công ty."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng] Theo Mục 11.4 Bài 11 (tr. 30), mức phạt tiền hành chính tối đa với cá nhân là 30 triệu đồng, với tổ chức gấp đôi là 60 triệu đồng (tổ chức không bị truy cứu hình sự); đồng thời người bị xâm phạm có quyền khiếu nại, tố cáo và yêu cầu bồi thường nếu có thiệt hại."
+  },
+  {
+    "id": 62,
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Ông K là trưởng phòng tại một đơn vị, từng bị xử phạt vi phạm hành chính về hành vi cản trở nhân viên nữ tham gia hoạt động chuyên môn vì lý do giới, nay lại tiếp tục thực hiện hành vi cản trở đó. Ông K có thể phải chịu trách nhiệm pháp lý nghiêm khắc nhất nào?",
+    "options": [
+      "Có thể bị truy cứu trách nhiệm hình sự về Tội xâm phạm quyền bình đẳng giới theo Bộ luật Hình sự.",
+      "Trách nhiệm hình sự sẽ chuyển sang xử lý đối với cơ quan chủ quản thay vì cá nhân ông K trực tiếp vi phạm.",
+      "Chỉ bị xử lý kỷ luật khiển trách nội bộ vì hành vi xảy ra trong phạm vi phân công chuyên môn phòng ban.",
+      "Không thể bị truy cứu hình sự vì Luật Bình đẳng giới chỉ áp dụng xử phạt tiền hành chính tối đa 30 triệu."
+    ],
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo Mục 11.4 Bài 11 (tr. 30), cá nhân vì lý do giới mà cản trở người khác tham gia các lĩnh vực, đã bị xử lý kỷ luật hoặc xử phạt hành chính về hành vi này mà còn vi phạm thì có thể bị truy cứu trách nhiệm hình sự về Tội xâm phạm quyền bình đẳng giới (trách nhiệm hình sự thuộc về cá nhân, không chuyển sang tổ chức)."
+  },
+  {
+    "id": 63,
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Chị Hà là giáo viên Toán trường tư thục (HĐLĐ 24 tháng), bị trả lương thấp hơn thầy cùng tổ (cùng trình độ, số tiết) với lý do \"nam là trụ cột gia đình\" và bị xếp dạy thêm giờ khi mang thai tháng thứ 7 dù không đồng ý. Kết luận nào đúng khi ghép cả hai luật?",
+    "options": [
+      "Trái cả BLLĐ (lương bình đẳng; mang thai từ tháng 7 không bị buộc làm thêm) và Luật BĐG lĩnh vực Lao động.",
+      "Trái Luật BĐG lĩnh vực Gia đình vì lý do \"trụ cột gia đình\", nhưng không vi phạm lĩnh vực Lao động hay BLLĐ.",
+      "Hợp pháp nếu nhà trường chi trả đầy đủ 150% đơn giá tiền lương cho các tiết dạy thêm vào ban ngày của chị Hà.",
+      "Chỉ trái Bộ luật Lao động về làm thêm giờ, còn mức lương thấp hơn là thỏa thuận dân sự hợp pháp với trường tư."
+    ],
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo tình huống phân tích mẫu phần Tổng kết (tr. 31–32): trả lương thấp hơn vì lý do định kiến giới \"nam là trụ cột gia đình\" trái BLLĐ (phải trả lương bình đẳng cho công việc có giá trị như nhau) và vi phạm Luật BĐG lĩnh vực Lao động; ép làm thêm giờ khi mang thai từ tháng thứ 7 không có sự đồng ý trái BLLĐ và vi phạm lĩnh vực Lao động (không thực hiện quy định riêng cho lao động nữ)."
+  },
+  {
+    "id": 64,
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Tiếp tình huống chị Hà (giáo viên Toán mang thai tháng thứ 7): nhà trường đơn phương chấm dứt hợp đồng vì \"sắp nghỉ sinh\" và đăng thông báo tuyển giáo viên thay thế \"chỉ nhận nam\". Nhận định nào đúng về tính hợp pháp và cách chị Hà bảo vệ quyền lợi?",
+    "options": [
+      "Chị Hà bắt buộc phải qua hòa giải viên lao động trước mới được nộp đơn khởi kiện tranh chấp chấm dứt hợp đồng.",
+      "Chấm dứt hợp đồng trái luật nhưng tin tuyển \"chỉ nhận nam\" là biện pháp thúc đẩy hợp pháp cho trường tư.",
+      "Nhà trường chỉ cần trả thêm nửa tháng lương trợ cấp thôi việc là đủ chấm dứt hợp đồng hợp pháp với chị Hà.",
+      "Cả hai việc đều trái luật (tin tuyển không phải biện pháp thúc đẩy); chị Hà được khởi kiện thẳng ra Tòa án."
+    ],
+    "answer": 3,
+    "explanation": "[Vận dụng] Theo phần Tổng kết (tr. 32–33): đơn phương chấm dứt HĐLĐ với lao động nữ đang mang thai là trái luật (BLLĐ và vi phạm lĩnh vực Lao động của Luật BĐG); tin tuyển \"chỉ nhận nam\" vi phạm lĩnh vực Lao động và không phải biện pháp thúc đẩy (không do CQNN ban hành, không thu hẹp khoảng cách giới). Với tranh chấp đơn phương chấm dứt HĐLĐ, chị Hà được khởi kiện thẳng ra Tòa án không bắt buộc qua hòa giải viên."
+  },
+  {
+    "id": 65,
+    "topic": "Bài 11 & Tổng kết. Trách nhiệm thực hiện, xử lý vi phạm và tình huống ghép",
+    "question": "Cô Lan là giáo viên Toán trường tư thục, ký HĐLĐ 24 tháng với mức lương 10 triệu đồng/tháng. Khi cô mang thai tháng thứ 7, trường đơn phương chấm dứt hợp đồng trái luật không báo trước khiến cô mất việc 3 tháng, đồng thời đăng tin tuyển người thay \"chỉ nhận nam\". Hậu quả pháp lý đầy đủ đối với nhà trường là gì?",
+    "options": [
+      "Nhận lại và trả đủ 3 tháng lương (30 triệu), miễn bồi thường thêm và miễn phạt hành chính vì đây là trường tư thục ký hợp đồng có thời hạn.",
+      "Không phải nhận lại, chỉ bồi thường 2 tháng lương (20 triệu); bị phạt hành chính tối đa 30 triệu và bị khởi tố hình sự về Tội xâm phạm quyền BĐG.",
+      "Nhận lại, trả 3 tháng lương + đóng BH + ≥2 tháng + 1 tháng không báo trước (≥60 triệu); phạt HC tối đa 60 triệu, không hình sự.",
+      "Chỉ trả trợ cấp thôi việc nửa tháng lương (5 triệu), còn tin tuyển \"chỉ nhận nam\" được xem là biện pháp thúc đẩy bình đẳng giới hợp pháp."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng cao] Tổng hợp Bài 3, 7, 11 và Tổng kết (tr. 9–10, 30–33): (1) Theo BLLĐ 2019, đơn phương chấm dứt HĐ trái luật với lao động nữ mang thai (không báo trước 30 ngày với HĐ 24 tháng), trường phải nhận cô Lan trở lại làm việc, trả lương và đóng BH cho 3 tháng không được làm (30 triệu) + bồi thường ít nhất 2 tháng lương (20 triệu) + lương 30 ngày không báo trước (10 triệu) = tối thiểu 60 triệu đồng (chưa kể BH); cô Lan được khởi kiện thẳng ra Tòa án. (2) Theo Luật BĐG 2006, nhà trường (tổ chức) vi phạm lĩnh vực Lao động có thể bị xử phạt hành chính tối đa 60 triệu đồng (gấp đôi mức 30 triệu của cá nhân) và KHÔNG bị truy cứu trách nhiệm hình sự vì tổ chức không chịu trách nhiệm hình sự về vi phạm BĐG."
   }
 ]

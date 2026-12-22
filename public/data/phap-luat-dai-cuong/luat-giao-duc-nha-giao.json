@@ -1,0 +1,847 @@
+[
+  {
+    "id": 1,
+    "topic": "Phần A.1: Tính chất, nguyên lý và hệ thống giáo dục quốc dân",
+    "question": "Luật sửa đổi Luật Giáo dục số 123/2025/QH15 và Luật Nhà giáo số 73/2025/QH15 cùng chính thức có hiệu lực từ mốc thời gian nào?",
+    "options": [
+      "Từ ngày 01/09/2025 khi khai giảng năm học.",
+      "Từ ngày 01/07/2025 trên phạm vi cả nước.",
+      "Từ ngày 01/01/2026 trên phạm vi cả nước.",
+      "Từ ngày 01/07/2026 theo lộ trình phân cấp."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo căn cứ pháp lý của bài giảng (Phần A và Phần B), Luật Giáo dục 2019 (sửa đổi bởi Luật 123/2025/QH15) và Luật Nhà giáo số 73/2025/QH15 cùng có hiệu lực thi hành từ ngày 01/01/2026."
+  },
+  {
+    "id": 2,
+    "topic": "Phần A.1: Tính chất, nguyên lý và hệ thống giáo dục quốc dân",
+    "question": "Theo Điều 3 Luật Giáo dục, nền giáo dục Việt Nam là nền giáo dục xã hội chủ nghĩa mang bốn tính chất cơ bản nào sau đây?",
+    "options": [
+      "Tính cộng đồng, tính kế thừa, tính sáng tạo và tính toàn cầu hóa.",
+      "Tính nhân dân, tính dân tộc, tính khoa học và tính hiện đại.",
+      "Tính nhân bản, tính dân tộc, tính khai phóng và tính chuyên sâu.",
+      "Tính đại chúng, tính truyền thống, tính thực tiễn và tính hội nhập."
+    ],
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Điều 3 Luật Giáo dục (Phần A, Mục 1), nền giáo dục Việt Nam là nền giáo dục XHCN có bốn tính chất: nhân dân, dân tộc, khoa học và hiện đại, lấy chủ nghĩa Mác – Lênin và tư tưởng Hồ Chí Minh làm nền tảng."
+  },
+  {
+    "id": 3,
+    "topic": "Phần A.1: Tính chất, nguyên lý và hệ thống giáo dục quốc dân",
+    "question": "Theo Điều 3 Luật Giáo dục, nguyên lý giáo dục của Việt Nam được xác định gồm ba nội dung nào?",
+    "options": [
+      "Học đi đôi với thi; lý thuyết gắn công nghệ; gia đình phối hợp cơ quan quản lý nhà nước.",
+      "Dạy chữ gắn dạy người; chuyên môn gắn ngoại ngữ; nhà trường gắn chính quyền địa phương.",
+      "Học tập suốt đời; đào tạo gắn nhu cầu thị trường; nhà trường liên kết chặt doanh nghiệp.",
+      "Học đi đôi với hành; lý luận gắn thực tiễn; nhà trường kết hợp gia đình, xã hội."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Điều 3 Luật Giáo dục (Phần A, Mục 1), nguyên lý giáo dục gồm: học đi đôi với hành; lý luận gắn liền với thực tiễn; giáo dục nhà trường kết hợp với giáo dục gia đình và giáo dục xã hội."
+  },
+  {
+    "id": 4,
+    "topic": "Phần A.1: Tính chất, nguyên lý và hệ thống giáo dục quốc dân",
+    "question": "Theo Điều 6 Luật Giáo dục (sửa đổi năm 2025), hệ thống giáo dục quốc dân Việt Nam được chia thành bao nhiêu cấp học và trình độ đào tạo?",
+    "options": [
+      "Bốn cấp học và trình độ đào tạo: nhà trẻ, phổ thông, trung cấp, đại học.",
+      "Ba cấp học và trình độ đào tạo: mầm non, phổ thông, đào tạo sau phổ thông.",
+      "Bốn cấp học và trình độ đào tạo: mầm non, phổ thông, nghề nghiệp, đại học.",
+      "Năm cấp học và trình độ đào tạo: mầm non, phổ thông, nghề, đại học, sau đại học."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Điều 6 Luật Giáo dục (sửa đổi 2025, Phần A, Mục 1), hệ thống giáo dục quốc dân chia thành 4 cấp học và trình độ đào tạo: (1) Giáo dục mầm non, (2) Giáo dục phổ thông, (3) Giáo dục nghề nghiệp và (4) Giáo dục đại học (bao gồm đại học và sau đại học)."
+  },
+  {
+    "id": 5,
+    "topic": "Phần A.1: Tính chất, nguyên lý và hệ thống giáo dục quốc dân",
+    "question": "Theo Điều 6 Luật Giáo dục (sửa đổi năm 2025), vì sao hệ thống giáo dục quốc dân được xác định là hệ thống giáo dục mở và liên thông?",
+    "options": [
+      "Mọi chương trình đào tạo đều miễn học phí và không quy định chuẩn đầu vào cấp học.",
+      "Gồm cả giáo dục chính quy và thường xuyên, tạo đường chuyển tiếp giữa các trình độ.",
+      "Chỉ đào tạo chính quy tập trung nhưng cho phép cơ sở tư thục tự cấp mọi loại bằng.",
+      "Gộp chung giáo dục phổ thông với giáo dục đại học thành một chương trình thống nhất."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Điều 6 Luật Giáo dục (sửa đổi 2025, Phần A, Mục 1), hệ thống giáo dục quốc dân là hệ thống mở, liên thông, gồm giáo dục chính quy và giáo dục thường xuyên, cho phép người học chuyển tiếp, học tiếp giữa các cấp học và trình độ đào tạo."
+  },
+  {
+    "id": 6,
+    "topic": "Phần A.1: Tính chất, nguyên lý và hệ thống giáo dục quốc dân",
+    "question": "Theo Điều 6 Luật Giáo dục (sửa đổi năm 2025), nhận định nào phản ánh đúng vị trí của trình độ trung học nghề trong hệ thống giáo dục quốc dân?",
+    "options": [
+      "Thuộc giáo dục nghề nghiệp nhưng nằm giữa trình độ trung cấp và trình độ cao đẳng.",
+      "Thuộc giáo dục phổ thông và thay thế hoàn toàn chương trình trung học phổ thông.",
+      "Thuộc giáo dục nghề nghiệp và được xác định cùng cấp học với trung học phổ thông.",
+      "Thuộc giáo dục thường xuyên và chỉ dành cho người đã tốt nghiệp trung học phổ thông."
+    ],
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Điều 6 Luật Giáo dục (sửa đổi 2025, Phần A, Mục 1), giáo dục nghề nghiệp gồm: sơ cấp, trung học nghề (cùng cấp học với THPT), trung cấp, cao đẳng và các chương trình đào tạo nghề khác."
+  },
+  {
+    "id": 7,
+    "topic": "Phần A.1: Tính chất, nguyên lý và hệ thống giáo dục quốc dân",
+    "question": "Theo Điều 6 Luật Giáo dục (sửa đổi năm 2025), hai trình độ đào tạo nào sau đây cùng thuộc giáo dục đại học?",
+    "options": [
+      "Trình độ dự bị đại học, trình độ cao đẳng và trình độ thạc sĩ.",
+      "Trình độ đại học và trình độ sau đại học gồm thạc sĩ, tiến sĩ.",
+      "Trình độ trung cấp chuyên nghiệp, cao đẳng và trình độ cử nhân.",
+      "Trình độ cao đẳng và trình độ đại học thuộc hệ đào tạo chính quy."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Điều 6 Luật Giáo dục (sửa đổi 2025, Phần A, Mục 1), giáo dục đại học gồm đại học và sau đại học (thạc sĩ, tiến sĩ). Trình độ cao đẳng thuộc giáo dục nghề nghiệp, không thuộc giáo dục đại học."
+  },
+  {
+    "id": 8,
+    "topic": "Phần A.1: Tính chất, nguyên lý và hệ thống giáo dục quốc dân",
+    "question": "Sau khi học xong lớp 9 vào năm 2026, em K không thi vào trường THPT mà đăng ký học chương trình trung học nghề. Theo Điều 6 Luật Giáo dục (sửa đổi 2025), lựa chọn của em K thuộc phân hệ nào?",
+    "options": [
+      "Thuộc giáo dục đại học định hướng ứng dụng dành cho học sinh phân luồng sớm.",
+      "Thuộc giáo dục nghề nghiệp, ở trình độ cùng cấp học với trung học phổ thông.",
+      "Thuộc giáo dục phổ thông nhưng bổ sung thêm tín chỉ thực hành tại xưởng nghề.",
+      "Thuộc giáo dục thường xuyên dành riêng cho học sinh không đủ điều kiện lên lớp."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng] Căn cứ Điều 6 Luật Giáo dục (sửa đổi 2025, Phần A, Mục 1), trung học nghề là một trình độ nằm trong giáo dục nghề nghiệp và được đặt cùng cấp học với THPT, tạo hướng phân luồng sau THCS trong hệ thống giáo dục mở, liên thông."
+  },
+  {
+    "id": 9,
+    "topic": "Phần A.1: Tính chất, nguyên lý và hệ thống giáo dục quốc dân",
+    "question": "Khi dạy môn Toán THPT, cô H kết hợp giảng lý thuyết xác suất với bài toán khảo sát dữ liệu thực tế tại địa phương và trao đổi định kỳ với phụ huynh. Cách làm này thể hiện trực tiếp nội dung nào của Điều 3 Luật Giáo dục?",
+    "options": [
+      "Nguyên lý học đi đôi với hành, lý luận gắn thực tiễn và nhà trường kết hợp gia đình.",
+      "Nguyên tắc phân quyền quản lý cơ sở giáo dục giữa nhà trường và chính quyền xã.",
+      "Tính chất dân tộc của nền giáo dục nhằm bảo tồn tri thức bản địa qua môn Toán.",
+      "Chính sách phổ cập giáo dục bắt buộc đối với bậc trung học phổ thông từ năm 2026."
+    ],
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo Điều 3 Luật Giáo dục (Phần A, Mục 1), việc gắn lý thuyết Toán học với thực tiễn khảo sát dữ liệu và phối hợp phụ huynh thể hiện đầy đủ nguyên lý giáo dục: học đi đôi với hành, lý luận gắn liền với thực tiễn và giáo dục nhà trường kết hợp với gia đình, xã hội."
+  },
+  {
+    "id": 10,
+    "topic": "Phần A.2: Giáo dục bắt buộc, phổ cập giáo dục và văn bằng (Điểm mới 01/01/2026)",
+    "question": "Theo Luật Giáo dục sửa đổi năm 2025 (hiệu lực từ 01/01/2026), phạm vi giáo dục bắt buộc tại Việt Nam bao gồm các cấp học nào?",
+    "options": [
+      "Giáo dục tiểu học, trung học cơ sở và trung học phổ thông.",
+      "Giáo dục mầm non năm tuổi và giáo dục tiểu học.",
+      "Giáo dục tiểu học và giáo dục trung học cơ sở.",
+      "Chỉ bao gồm cấp học giáo dục tiểu học như trước đây."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Phần A, Mục 2 (Luật Giáo dục 2019 sửa đổi bởi Luật 123/2025/QH15, hiệu lực 01/01/2026), giáo dục bắt buộc được mở rộng từ chỉ Tiểu học (luật cũ) thành Tiểu học và Trung học cơ sở (THCS)."
+  },
+  {
+    "id": 11,
+    "topic": "Phần A.2: Giáo dục bắt buộc, phổ cập giáo dục và văn bằng (Điểm mới 01/01/2026)",
+    "question": "Từ ngày 01/01/2026, độ tuổi thực hiện phổ cập giáo dục mầm non theo Luật Giáo dục sửa đổi năm 2025 được quy định như thế nào?",
+    "options": [
+      "Thực hiện phổ cập đối với trẻ em từ 03 tuổi đến 06 tuổi.",
+      "Thực hiện phổ cập đối với trẻ em từ 04 tuổi đến 06 tuổi.",
+      "Chỉ thực hiện phổ cập đối với trẻ em mẫu giáo 05 tuổi.",
+      "Thực hiện phổ cập đối với trẻ em từ 01 tuổi đến 05 tuổi."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Phần A, Mục 2 (Luật Giáo dục sửa đổi 2025), phổ cập giáo dục mầm non mở rộng từ trẻ em 05 tuổi (Luật 2019 cũ) sang trẻ em từ 03 tuổi đến 06 tuổi, có hiệu lực từ 01/01/2026."
+  },
+  {
+    "id": 12,
+    "topic": "Phần A.2: Giáo dục bắt buộc, phổ cập giáo dục và văn bằng (Điểm mới 01/01/2026)",
+    "question": "Từ ngày 01/01/2026, việc công nhận học sinh hoàn thành chương trình trung học cơ sở được thực hiện theo hình thức nào?",
+    "options": [
+      "Bỏ cấp Bằng tốt nghiệp THCS; Hiệu trưởng xác nhận hoàn thành vào học bạ.",
+      "Tiếp tục cấp Bằng tốt nghiệp THCS bản giấy do Phòng Giáo dục ký ban hành.",
+      "Cấp Giấy chứng nhận tốt nghiệp THCS tạm thời có thời hạn sử dụng hai năm.",
+      "Ủy ban nhân dân cấp xã cấp Bằng tốt nghiệp THCS dạng số cho từng học sinh."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Phần A, Mục 2 (Luật Giáo dục sửa đổi 2025, hiệu lực 01/01/2026), Luật bỏ việc cấp Bằng tốt nghiệp THCS; thay vào đó Hiệu trưởng cơ sở giáo dục xác nhận hoàn thành chương trình vào học bạ."
+  },
+  {
+    "id": 13,
+    "topic": "Phần A.2: Giáo dục bắt buộc, phổ cập giáo dục và văn bằng (Điểm mới 01/01/2026)",
+    "question": "Theo quy định hiện hành từ 01/01/2026 trong Phần A Luật Giáo dục, văn bằng, chứng chỉ được cấp dưới những hình thức nào?",
+    "options": [
+      "Dạng giấy có giá trị cao hơn dạng số khi nộp hồ sơ dự tuyển vào cơ quan nhà nước.",
+      "Chỉ dạng số đối với đại học và chỉ dạng giấy đối với giáo dục phổ thông, nghề.",
+      "Dạng giấy hoặc dạng số, có giá trị pháp lý như nhau không phân biệt hình thức.",
+      "Chỉ dạng giấy mới có giá trị pháp lý chính thức, còn dạng số chỉ để tra cứu."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Phần A, Mục 2 (Luật Giáo dục sửa đổi 2025), văn bằng, chứng chỉ được cấp dưới dạng giấy hoặc dạng số, có giá trị pháp lý như nhau không phân biệt loại hình hay hình thức đào tạo."
+  },
+  {
+    "id": 14,
+    "topic": "Phần A.2: Giáo dục bắt buộc, phổ cập giáo dục và văn bằng (Điểm mới 01/01/2026)",
+    "question": "So với Luật Giáo dục năm 2019 (chưa sửa đổi), ba thay đổi cốt lõi có hiệu lực từ 01/01/2026 ở Phần A, Mục 2 bao gồm nội dung nào sau đây?",
+    "options": [
+      "Mở rộng giáo dục bắt buộc tới THPT, phổ cập mầm non 05 tuổi và giữ nguyên bằng THCS.",
+      "Giữ giáo dục bắt buộc ở tiểu học, bỏ phổ cập mầm non và chỉ cấp văn bằng dạng số.",
+      "Bỏ cả bằng THCS lẫn bằng THPT, đồng thời thu hẹp giáo dục bắt buộc về bậc tiểu học.",
+      "Mở rộng giáo dục bắt buộc tới THCS, phổ cập mầm non 03–06 tuổi và bỏ bằng THCS."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo bảng so sánh tại Phần A, Mục 2, Luật sửa đổi 2025 (hiệu lực 01/01/2026) tạo 3 điểm mới nổi bật: (1) Giáo dục bắt buộc gồm Tiểu học và THCS; (2) Phổ cập giáo dục mầm non cho trẻ từ 03 đến 06 tuổi; (3) Bỏ cấp Bằng tốt nghiệp THCS (Hiệu trưởng xác nhận vào học bạ)."
+  },
+  {
+    "id": 15,
+    "topic": "Phần A.2: Giáo dục bắt buộc, phổ cập giáo dục và văn bằng (Điểm mới 01/01/2026)",
+    "question": "Trong hệ thống văn bằng của giáo dục quốc dân từ ngày 01/01/2026, loại văn bằng nào sau đây KHÔNG còn nằm trong danh mục cấp mới?",
+    "options": [
+      "Văn bằng của chương trình đào tạo chuyên sâu đặc thù theo quy định.",
+      "Bằng tốt nghiệp trung học phổ thông cấp sau khi hoàn thành bậc THPT.",
+      "Bằng trung học nghề cấp cho người hoàn thành trình độ trung học nghề.",
+      "Bằng tốt nghiệp trung học cơ sở cấp cho học sinh hoàn thành lớp 9."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Phần A, Mục 2, hệ thống văn bằng từ 01/01/2026 gồm: Bằng tốt nghiệp THPT, Bằng trung học nghề, Bằng trung cấp, Bằng cao đẳng, Bằng cử nhân, Bằng thạc sĩ, Bằng tiến sĩ và văn bằng chương trình đào tạo chuyên sâu đặc thù. Bằng tốt nghiệp THCS đã được bỏ cấp mới."
+  },
+  {
+    "id": 16,
+    "topic": "Phần A.2: Giáo dục bắt buộc, phổ cập giáo dục và văn bằng (Điểm mới 01/01/2026)",
+    "question": "Vì sao pháp luật khẳng định văn bằng không phân biệt loại hình hay hình thức đào tạo về giá trị pháp lý?",
+    "options": [
+      "Bằng cử nhân chính quy hay vừa làm vừa học, trường công hay tư đều bình đẳng giá trị.",
+      "Mọi chương trình đào tạo khác nhau đều rút ngắn cùng một số năm học như nhau.",
+      "Các cơ sở giáo dục ngoài công lập không cần tuân thủ chuẩn đầu ra của Bộ Giáo dục.",
+      "Người học giáo dục thường xuyên được miễn toàn bộ kỳ kiểm tra đánh giá chuẩn đầu ra."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Phần A, Mục 2, văn bằng, chứng chỉ (dạng giấy hay dạng số) có giá trị pháp lý như nhau không phân biệt loại hình cơ sở giáo dục (công lập hay ngoài công lập) hay hình thức đào tạo (chính quy hay thường xuyên)."
+  },
+  {
+    "id": 17,
+    "topic": "Phần A.2: Giáo dục bắt buộc, phổ cập giáo dục và văn bằng (Điểm mới 01/01/2026)",
+    "question": "Anh M tốt nghiệp THCS năm 2022 và đã được cấp Bằng tốt nghiệp THCS bản giấy. Tháng 03/2026, anh M dùng bằng này nộp hồ sơ học nghề nhưng cán bộ tiếp nhận từ chối với lý do Luật mới đã bỏ bằng THCS. Nhận xét nào đúng pháp luật?",
+    "options": [
+      "Từ chối là sai vì bằng THCS đã cấp trước 01/01/2026 vẫn tiếp tục có giá trị pháp lý.",
+      "Từ chối là sai vì chỉ khi nào anh M chuyển đổi sang dạng số thì bằng cũ mới bị hủy.",
+      "Từ chối là đúng vì kể từ 01/01/2026 mọi bằng THCS cũ đều hết hiệu lực sử dụng.",
+      "Từ chối là đúng nếu anh M chưa quay lại trường cũ xin Hiệu trưởng xác nhận học bạ."
+    ],
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo quy định chuyển tiếp tại Phần A, Mục 2 (Luật Giáo dục sửa đổi 2025), mặc dù từ 01/01/2026 bỏ cấp mới Bằng tốt nghiệp THCS, nhưng các Bằng tốt nghiệp THCS đã cấp trước ngày 01/01/2026 vẫn tiếp tục có giá trị pháp lý."
+  },
+  {
+    "id": 18,
+    "topic": "Phần A.2: Giáo dục bắt buộc, phổ cập giáo dục và văn bằng (Điểm mới 01/01/2026)",
+    "question": "Chị N tốt nghiệp ngành Sư phạm Toán năm 2026 và nhận Bằng cử nhân dạng số. Khi nộp hồ sơ dự tuyển giáo viên, một đơn vị yêu cầu bắt buộc phải có bản giấy mới công nhận hợp lệ. Yêu cầu đó đúng hay sai?",
+    "options": [
+      "Đúng, vì tuyển dụng viên chức ngành giáo dục chưa chấp nhận văn bằng điện tử.",
+      "Đúng, vì văn bằng dạng số chỉ có giá trị nội bộ tại trường đại học đã cấp bằng.",
+      "Sai, nhưng chị N phải chứng thực bản in từ văn bằng số thì mới có giá trị pháp lý.",
+      "Sai, vì văn bằng dạng số và văn bằng dạng giấy có giá trị pháp lý như nhau."
+    ],
+    "answer": 3,
+    "explanation": "[Vận dụng] Theo Phần A, Mục 2 (Luật Giáo dục sửa đổi 2025), văn bằng, chứng chỉ được cấp dưới dạng giấy hoặc dạng số đều có giá trị pháp lý như nhau. Do đó, yêu cầu bắt buộc bản giấy mới công nhận hợp lệ là trái quy định."
+  },
+  {
+    "id": 19,
+    "topic": "Phần A.2: Giáo dục bắt buộc, phổ cập giáo dục và văn bằng (Điểm mới 01/01/2026)",
+    "question": "Gia đình ông T năm 2026 có hai con: bé A (4 tuổi) và cháu B (13 tuổi, đang học lớp 7). Ông T định cho bé A ở nhà không đi mẫu giáo và cho cháu B nghỉ học lớp 7 đi phụ việc vì cho rằng chỉ tiểu học mới bắt buộc. Đánh giá pháp lý nào chính xác nhất?",
+    "options": [
+      "Việc cho bé A ở nhà vi phạm giáo dục bắt buộc, còn cháu B được quyền nghỉ học từ lớp 7 đi phụ việc.",
+      "Ông T phải cho cả bé A và cháu B học bắt buộc hết bậc THPT theo Luật Giáo dục sửa đổi năm 2025.",
+      "Cháu B nghỉ lớp 7 vi phạm giáo dục bắt buộc THCS; bé A thuộc diện phổ cập mầm non 03–06 tuổi.",
+      "Cả hai quyết định của ông T đều hợp pháp vì cháu B đã hoàn thành xong bậc tiểu học bắt buộc theo luật."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng cao] Căn cứ Phần A, Mục 2 (Luật Giáo dục sửa đổi 2025, hiệu lực 01/01/2026): (1) Giáo dục bắt buộc đã mở rộng gồm cả Tiểu học và THCS, nên cho cháu B nghỉ học lớp 7 là trái quy định; (2) Trẻ em từ 03 đến 06 tuổi (bé A 4 tuổi) thuộc diện phổ cập giáo dục mầm non, khác với quy định cũ chỉ phổ cập trẻ 05 tuổi."
+  },
+  {
+    "id": 20,
+    "topic": "Phần A.3: Người học – Phân loại, nghĩa vụ và quyền (Điều 80, 82, 83)",
+    "question": "Theo Điều 80 Luật Giáo dục, người học đang theo học trình độ cao đẳng và trình độ đại học được gọi bằng tên gọi chính xác nào?",
+    "options": [
+      "Học viên theo học chương trình cao đẳng, đại học.",
+      "Học sinh bậc cao đẳng và sinh viên bậc đại học.",
+      "Nghiên cứu sinh bậc đại học và sinh viên cao đẳng.",
+      "Sinh viên theo học chương trình cao đẳng, đại học."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Điều 80 Luật Giáo dục (Phần A, Mục 3), tên gọi \"Sinh viên\" dùng cho người học của cơ sở giáo dục trình độ cao đẳng và đại học (không tách cao đẳng thành học sinh hay học viên)."
+  },
+  {
+    "id": 21,
+    "topic": "Phần A.3: Người học – Phân loại, nghĩa vụ và quyền (Điều 80, 82, 83)",
+    "question": "Theo Điều 80 Luật Giáo dục, người học đang theo học chương trình đào tạo trình độ thạc sĩ và giáo dục thường xuyên được phân loại với tên gọi nào?",
+    "options": [
+      "Học sinh của chương trình bổ túc và đào tạo thạc sĩ.",
+      "Học viên của chương trình thạc sĩ và giáo dục thường xuyên.",
+      "Sinh viên của chương trình thạc sĩ và giáo dục thường xuyên.",
+      "Nghiên cứu sinh của chương trình thạc sĩ và sau đại học."
+    ],
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Điều 80 Luật Giáo dục (Phần A, Mục 3), \"Học viên\" là tên gọi dành cho người học trình độ thạc sĩ và người học giáo dục thường xuyên; còn \"Nghiên cứu sinh\" dành riêng cho người học trình độ tiến sĩ."
+  },
+  {
+    "id": 22,
+    "topic": "Phần A.3: Người học – Phân loại, nghĩa vụ và quyền (Điều 80, 82, 83)",
+    "question": "Theo Điều 82 Luật Giáo dục, nội dung nào sau đây thuộc một trong năm nghĩa vụ (nhiệm vụ) chính của người học?",
+    "options": [
+      "Tham gia chấm điểm rèn luyện thay cho giáo viên chủ nhiệm lớp học.",
+      "Ban hành quy tắc ứng xử riêng cho tập thể lớp trong cơ sở giáo dục.",
+      "Tự quyết định miễn giảm học phí khi hoàn thành vượt tiến độ học tập.",
+      "Tôn trọng nhà giáo, cán bộ, nhân viên; chấp hành nội quy và pháp luật."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Điều 82 Luật Giáo dục (Phần A, Mục 3), 5 nghĩa vụ chính của người học gồm: học tập, rèn luyện theo chương trình và quy tắc ứng xử; tôn trọng nhà giáo, cán bộ, nhân viên, chấp hành nội quy và pháp luật; tham gia lao động, hoạt động xã hội, bảo vệ môi trường phù hợp lứa tuổi; giữ gìn tài sản cơ sở giáo dục; góp phần xây dựng, phát huy truyền thống nhà trường."
+  },
+  {
+    "id": 23,
+    "topic": "Phần A.3: Người học – Phân loại, nghĩa vụ và quyền (Điều 80, 82, 83)",
+    "question": "Theo Điều 83 Luật Giáo dục, người học được hưởng chính sách ưu tiên tuyển dụng vào cơ quan nhà nước khi đáp ứng đủ hai điều kiện nào?",
+    "options": [
+      "Tốt nghiệp loại khá trở lên và có chứng chỉ ngoại ngữ.",
+      "Có hộ khẩu thường trú tại địa phương và tốt nghiệp đúng hạn.",
+      "Tốt nghiệp loại giỏi và có đạo đức tốt theo quy định.",
+      "Hoàn thành chương trình vượt tiến độ và có giải thể thao."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Điều 83 Luật Giáo dục (Phần A, Mục 3), người học được hưởng chính sách ưu tiên tuyển dụng vào cơ quan nhà nước nếu tốt nghiệp loại giỏi và có đạo đức tốt."
+  },
+  {
+    "id": 24,
+    "topic": "Phần A.3: Người học – Phân loại, nghĩa vụ và quyền (Điều 80, 82, 83)",
+    "question": "Theo Điều 80 Luật Giáo dục, nhóm đối tượng nào sau đây đều mang tên gọi là \"Học sinh\"?",
+    "options": [
+      "Người học mầm non, giáo dục tiểu học, trung học cơ sở và thạc sĩ.",
+      "Người học phổ thông, lớp đào tạo nghề, GDNN–GDTX và dự bị đại học.",
+      "Người học dự bị đại học, giáo dục thường xuyên và nghiên cứu sinh.",
+      "Người học phổ thông, trình độ cao đẳng nghề và trình độ đại học."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Điều 80 Luật Giáo dục (Phần A, Mục 3), tên gọi \"Học sinh\" bao gồm người học giáo dục phổ thông, lớp đào tạo nghề, cơ sở GDNN–GDTX và trường dự bị đại học. Trẻ mầm non gọi là \"Trẻ em\"; cao đẳng/đại học là \"Sinh viên\"; thạc sĩ/GDTX là \"Học viên\"; tiến sĩ là \"Nghiên cứu sinh\"."
+  },
+  {
+    "id": 25,
+    "topic": "Phần A.3: Người học – Phân loại, nghĩa vụ và quyền (Điều 80, 82, 83)",
+    "question": "Theo Điều 83 Luật Giáo dục, quyền về tiến độ học tập của người học được pháp luật cho phép theo hướng linh hoạt như thế nào?",
+    "options": [
+      "Chỉ được rút ngắn thời gian học nếu tốt nghiệp loại xuất sắc, không được kéo dài thời gian.",
+      "Được phép tự ý bỏ qua các học phần bắt buộc trong chương trình nếu đã đi làm thực tế.",
+      "Bắt buộc học đúng khung tuổi tiêu chuẩn, không cho phép học vượt lớp hay học ở tuổi cao hơn.",
+      "Được học vượt lớp, rút ngắn thời gian, học ở tuổi cao hơn, kéo dài thời gian hoặc lưu ban."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Điều 83 Luật Giáo dục (Phần A, Mục 3), người học có quyền được học vượt lớp, rút ngắn thời gian thực hiện chương trình, học ở độ tuổi cao hơn tuổi quy định, kéo dài thời gian học tập và học lưu ban theo luật định."
+  },
+  {
+    "id": 26,
+    "topic": "Phần A.3: Người học – Phân loại, nghĩa vụ và quyền (Điều 80, 82, 83)",
+    "question": "Theo Điều 83 Luật Giáo dục, việc người học được tham gia quản trị nhà trường thể hiện cụ thể qua quyền nào sau đây?",
+    "options": [
+      "Được kiến nghị các giải pháp góp phần xây dựng và cử đại diện tham gia Hội đồng trường.",
+      "Được quyết định mức thu học phí hàng năm mà không cần thông qua cơ quan chủ quản.",
+      "Được thay mặt cơ sở giáo dục ký kết hợp đồng tuyển dụng giảng viên và cán bộ quản lý.",
+      "Được trực tiếp bỏ phiếu miễn nhiệm Hiệu trưởng khi không đồng ý với lịch thi học kỳ."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Điều 83 Luật Giáo dục (Phần A, Mục 3), người học có quyền tham gia đoàn thể, tổ chức xã hội, sử dụng cơ sở vật chất, kiến nghị và cử đại diện tham gia Hội đồng trường."
+  },
+  {
+    "id": 27,
+    "topic": "Phần A.3: Người học – Phân loại, nghĩa vụ và quyền (Điều 80, 82, 83)",
+    "question": "Trong một hội thảo khoa học về giáo dục Toán, có bốn người tham dự: em A (học dự bị đại học), chị B (học cao đẳng Sư phạm), anh C (học cao học thạc sĩ Toán) và cô D (làm luận án tiến sĩ). Theo Điều 80 Luật Giáo dục, tên gọi tương ứng của bốn người là gì?",
+    "options": [
+      "Em A là sinh viên; chị B là học viên; anh C là nghiên cứu sinh; cô D là tiến sĩ.",
+      "Em A là học sinh; chị B là học viên; anh C là nghiên cứu sinh; cô D là học viên.",
+      "Em A là học viên; chị B là học sinh; anh C là sinh viên; cô D là nghiên cứu sinh.",
+      "Em A là học sinh; chị B là sinh viên; anh C là học viên; cô D là nghiên cứu sinh."
+    ],
+    "answer": 3,
+    "explanation": "[Vận dụng] Căn cứ Điều 80 Luật Giáo dục (Phần A, Mục 3): dự bị đại học gọi là Học sinh (em A); cao đẳng và đại học gọi là Sinh viên (chị B); thạc sĩ gọi là Học viên (anh C); tiến sĩ gọi là Nghiên cứu sinh (cô D)."
+  },
+  {
+    "id": 28,
+    "topic": "Phần A.3: Người học – Phân loại, nghĩa vụ và quyền (Điều 80, 82, 83)",
+    "question": "Bạn P là sinh viên năm nhất ngành Sư phạm Toán có học lực xuất sắc, muốn đăng ký thêm tín chỉ để rút ngắn thời gian tốt nghiệp từ 4 năm xuống 3,5 năm theo quy chế đào tạo. Nguyện vọng của bạn P dựa trên quy định nào?",
+    "options": [
+      "Quyền tự chủ phương pháp giảng dạy và đánh giá người học tại Điều 8 Luật Nhà giáo.",
+      "Nghĩa vụ hoàn thành chương trình sớm để tiết kiệm tài sản cơ sở giáo dục tại Điều 82.",
+      "Chính sách phổ cập giáo dục đại học đối với ngành sư phạm tại Phần A, Mục 2 Luật Giáo dục.",
+      "Quyền rút ngắn thời gian học tập theo luật định của người học tại Điều 83 Luật Giáo dục."
+    ],
+    "answer": 3,
+    "explanation": "[Vận dụng] Theo Điều 83 Luật Giáo dục (Phần A, Mục 3), người học có quyền được học vượt lớp, rút ngắn thời gian thực hiện chương trình, học ở độ tuổi cao hơn, kéo dài thời gian và lưu ban theo quy định của pháp luật."
+  },
+  {
+    "id": 29,
+    "topic": "Phần A.4: Các hành vi bị nghiêm cấm trong cơ sở giáo dục (Điều 20, 21, 22)",
+    "question": "Điều 22 Luật Giáo dục quy định bao nhiêu hành vi bị nghiêm cấm trong cơ sở giáo dục?",
+    "options": [
+      "Sáu hành vi bị nghiêm cấm trong cơ sở giáo dục.",
+      "Tám hành vi bị nghiêm cấm trong cơ sở giáo dục.",
+      "Bốn hành vi bị nghiêm cấm trong cơ sở giáo dục.",
+      "Năm hành vi bị nghiêm cấm trong cơ sở giáo dục."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Phần A, Mục 4 (Điều 22 Luật Giáo dục), có 6 hành vi bị nghiêm cấm trong cơ sở giáo dục: xúc phạm nhân phẩm/thân thể; xuyên tạc nội dung giáo dục; gian lận học tập/thi cử; hút thuốc/uống rượu bia/gây rối; ép học thêm thu tiền; lợi dụng tài trợ để ép đóng góp."
+  },
+  {
+    "id": 30,
+    "topic": "Phần A.4: Các hành vi bị nghiêm cấm trong cơ sở giáo dục (Điều 20, 21, 22)",
+    "question": "Theo Điều 22 Luật Giáo dục, hành vi nào sau đây thuộc nhóm hành vi bị nghiêm cấm trong cơ sở giáo dục?",
+    "options": [
+      "Lợi dụng việc tài trợ, ủng hộ giáo dục để ép buộc đóng góp tiền hoặc hiện vật.",
+      "Tổ chức phụ đạo miễn phí cho học sinh yếu môn Toán ngoài giờ học chính khóa.",
+      "Mời chuyên gia bên ngoài đến báo cáo chuyên đề hướng nghiệp cho học sinh THPT.",
+      "Tiếp nhận tài trợ tự nguyện, công khai từ cựu học sinh để xây dựng thư viện trường."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo khoản 6 Điều 22 Luật Giáo dục (Phần A, Mục 4), pháp luật nghiêm cấm hành vi lợi dụng việc tài trợ, ủng hộ giáo dục để ép buộc đóng góp tiền hoặc hiện vật. Tài trợ tự nguyện, minh bạch hoặc phụ đạo miễn phí không bị cấm."
+  },
+  {
+    "id": 31,
+    "topic": "Phần A.4: Các hành vi bị nghiêm cấm trong cơ sở giáo dục (Điều 20, 21, 22)",
+    "question": "Theo Điều 20 và Điều 21 Luật Giáo dục (lưu ý tại Phần A, Mục 4), hoạt động nào bị nghiêm cấm thực hiện trong cơ sở giáo dục?",
+    "options": [
+      "Mời học sinh có tín ngưỡng tôn giáo hợp pháp theo học tại các trường công lập của Nhà nước.",
+      "Giảng dạy kiến thức khoa học về lịch sử các tôn giáo theo đúng chương trình quy định.",
+      "Tổ chức hoạt động văn hóa, văn nghệ truyền thống nhân dịp kỷ niệm ngày Nhà giáo Việt Nam.",
+      "Truyền bá, hành lễ tôn giáo; lợi dụng giáo dục vụ lợi, chống phá Nhà nước."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo lưu ý về Điều 20 và Điều 21 Luật Giáo dục (Phần A, Mục 4), pháp luật nghiêm cấm truyền bá tôn giáo, tiến hành lễ nghi tôn giáo trong cơ sở giáo dục; đồng thời nghiêm cấm lợi dụng hoạt động giáo dục vì mục đích vụ lợi hoặc chống phá Nhà nước."
+  },
+  {
+    "id": 32,
+    "topic": "Phần A.4: Các hành vi bị nghiêm cấm trong cơ sở giáo dục (Điều 20, 21, 22)",
+    "question": "Trong Điều 22 Luật Giáo dục, đối tượng được bảo vệ khỏi hành vi \"xúc phạm nhân phẩm, danh dự, xâm phạm thân thể\" bao gồm những ai?",
+    "options": [
+      "Nhà giáo, cán bộ, người lao động và cả người học trong cơ sở giáo dục.",
+      "Chỉ bảo vệ nhà giáo đang trực tiếp đứng lớp giảng dạy tại trường công lập.",
+      "Chỉ bảo vệ cán bộ quản lý cấp hiệu trưởng, hiệu phó và giáo viên chủ nhiệm.",
+      "Chỉ bảo vệ người học chưa đủ 18 tuổi tại bậc mầm non và giáo dục phổ thông."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo khoản 1 Điều 22 Luật Giáo dục (Phần A, Mục 4), hành vi xúc phạm nhân phẩm, danh dự, xâm phạm thân thể bị nghiêm cấm đối với cả bốn nhóm chủ thể trong cơ sở giáo dục: nhà giáo, cán bộ, người lao động và người học."
+  },
+  {
+    "id": 33,
+    "topic": "Phần A.4: Các hành vi bị nghiêm cấm trong cơ sở giáo dục (Điều 20, 21, 22)",
+    "question": "Điểm khác biệt cốt lõi giúp phân biệt hành vi \"học thêm hợp pháp\" với hành vi bị nghiêm cấm tại khoản 5 Điều 22 Luật Giáo dục là yếu tố nào?",
+    "options": [
+      "Yếu tố môn học là Toán hay Ngữ văn trong chương trình phổ thông.",
+      "Yếu tố học sinh tự nguyện ôn luyện cùng bạn bè vào dịp cuối tuần.",
+      "Yếu tố ép buộc học sinh phải học thêm nhằm mục đích thu tiền.",
+      "Yếu tố thời gian tổ chức lớp bồi dưỡng vào buổi sáng hay buổi chiều."
+    ],
+    "answer": 2,
+    "explanation": "[Thông hiểu] Khoản 5 Điều 22 Luật Giáo dục (Phần A, Mục 4) nghiêm cấm hành vi \"Ép buộc học sinh học thêm để thu tiền\". Dấu hiệu vi phạm cốt lõi nằm ở hành vi ép buộc người học trái ý muốn để thu tiền."
+  },
+  {
+    "id": 34,
+    "topic": "Phần A.4: Các hành vi bị nghiêm cấm trong cơ sở giáo dục (Điều 20, 21, 22)",
+    "question": "Đầu năm học, một nhóm phụ huynh phối hợp với bộ phận quản lý lớp thông báo \"vận động tài trợ lắp điều hòa\" nhưng ấn định mức đóng cào bằng 1,5 triệu đồng/học sinh và công khai bêu tên học sinh chưa đóng. Hành vi này vi phạm quy định nào?",
+    "options": [
+      "Chỉ vi phạm quy tắc ứng xử nội bộ lớp học, không thuộc các hành vi bị cấm của luật.",
+      "Vi phạm Điều 22 Luật Giáo dục về lợi dụng tài trợ ép đóng góp tiền, hiện vật.",
+      "Không vi phạm vì việc lắp đặt điều hòa phục vụ trực tiếp lợi ích học tập của học sinh.",
+      "Vi phạm Điều 20 Luật Giáo dục về hành vi truyền bá tôn giáo trái phép trong nhà trường."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng] Việc ấn định mức đóng cào bằng và gây sức ép bêu tên học sinh dưới danh nghĩa \"vận động tài trợ\" chính là hành vi lợi dụng việc tài trợ, ủng hộ giáo dục để ép buộc đóng góp tiền hoặc hiện vật, bị nghiêm cấm tại Điều 22 Luật Giáo dục (Phần A, Mục 4)."
+  },
+  {
+    "id": 35,
+    "topic": "Phần A.4: Các hành vi bị nghiêm cấm trong cơ sở giáo dục (Điều 20, 21, 22)",
+    "question": "Trong khuôn viên trường đại học, một nhóm sinh viên tổ chức uống bia mừng kết thúc kỳ thi giữa kỳ và gây ồn ào làm gián đoạn lớp học kế bên. Hành vi này vi phạm trực tiếp nhóm điều cấm nào của Điều 22 Luật Giáo dục?",
+    "options": [
+      "Hành vi lợi dụng hoạt động giáo dục vì mục đích vụ lợi theo Điều 21.",
+      "Hành vi xuyên tạc nội dung giáo dục và gian lận trong kiểm tra, thi cử.",
+      "Hành vi uống rượu, bia và gây rối an ninh, trật tự trong cơ sở giáo dục.",
+      "Hành vi xâm phạm thân thể cán bộ, nhân viên và giảng viên nhà trường."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng] Theo khoản 4 Điều 22 Luật Giáo dục (Phần A, Mục 4), hành vi hút thuốc; uống rượu, bia; gây rối an ninh, trật tự trong cơ sở giáo dục bị nghiêm cấm. Tổ chức uống bia và gây gián đoạn lớp học trong khuôn viên trường vi phạm trực tiếp điều cấm này."
+  },
+  {
+    "id": 36,
+    "topic": "Phần B.1: Luật Nhà giáo – Phạm vi, chức danh, vị trí, nguyên tắc và tiền lương (Điều 3–6)",
+    "question": "Luật Nhà giáo được Quốc hội ban hành năm 2025 mang số hiệu nào và áp dụng cho đối tượng nhà giáo ở khu vực nào?",
+    "options": [
+      "Luật số 73/2025/QH15, chỉ điều chỉnh đội ngũ giáo viên bậc mầm non và phổ thông.",
+      "Luật số 123/2025/QH15, chỉ áp dụng riêng cho nhà giáo biên chế trong trường công lập.",
+      "Luật số 43/2019/QH14, áp dụng cho nhà giáo tại cơ sở giáo dục đại học công lập.",
+      "Luật số 73/2025/QH15, áp dụng thống nhất cho nhà giáo công lập và ngoài công lập."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Phần B, Mục 1, Luật Nhà giáo mang số hiệu 73/2025/QH15 (hiệu lực từ 01/01/2026) và được áp dụng thống nhất cho nhà giáo ở cả cơ sở giáo dục công lập và ngoài công lập thuộc hệ thống giáo dục quốc dân."
+  },
+  {
+    "id": 37,
+    "topic": "Phần B.1: Luật Nhà giáo – Phạm vi, chức danh, vị trí, nguyên tắc và tiền lương (Điều 3–6)",
+    "question": "Theo Điều 3 Luật Nhà giáo 73/2025/QH15, vị trí và vai trò của nhà giáo trong ngành giáo dục được khẳng định như thế nào?",
+    "options": [
+      "Là đội ngũ cung ứng dịch vụ công, chịu trách nhiệm hành chính trước phụ huynh học sinh.",
+      "Lực lượng nòng cốt ngành giáo dục, giữ vai trò quyết định bảo đảm chất lượng.",
+      "Là bộ phận tư vấn học thuật, đóng vai trò bổ trợ cho công nghệ số trong giáo dục hiện đại.",
+      "Là lực lượng hỗ trợ chuyên môn, giữ vai trò phối hợp cùng cơ sở vật chất trong đào tạo."
+    ],
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Điều 3 Luật Nhà giáo 73/2025/QH15 (Phần B, Mục 1), nhà giáo là lực lượng nòng cốt của ngành giáo dục và giữ vai trò quyết định trong việc bảo đảm chất lượng giáo dục."
+  },
+  {
+    "id": 38,
+    "topic": "Phần B.1: Luật Nhà giáo – Phạm vi, chức danh, vị trí, nguyên tắc và tiền lương (Điều 3–6)",
+    "question": "Theo Điều 6 Luật Nhà giáo 73/2025/QH15, chính sách tiền lương đối với nhà giáo được quy định ở mức ưu tiên nào?",
+    "options": [
+      "Lương nhà giáo do từng cơ sở giáo dục công lập tự ấn định ngoài thang bậc nhà nước.",
+      "Lương nhà giáo được xếp cao nhất trong hệ thống thang bậc lương hành chính sự nghiệp.",
+      "Lương nhà giáo được xếp ngang bằng mức trung bình của khối hành chính sự nghiệp.",
+      "Lương nhà giáo chỉ xếp cao nhất đối với giáo sư đại học, không áp dụng cho giáo viên."
+    ],
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Điều 6 Luật Nhà giáo 73/2025/QH15 (Phần B, Mục 1), Nhà nước ưu tiên về tiền lương, chế độ đãi ngộ: lương nhà giáo được xếp cao nhất trong hệ thống thang bậc lương hành chính sự nghiệp; đồng thời có chính sách thu hút nhân tài và nhà giáo công tác ở vùng đặc biệt khó khăn."
+  },
+  {
+    "id": 39,
+    "topic": "Phần B.1: Luật Nhà giáo – Phạm vi, chức danh, vị trí, nguyên tắc và tiền lương (Điều 3–6)",
+    "question": "Điều 5 Luật Nhà giáo 73/2025/QH15 quy định bao nhiêu nguyên tắc quản lý và phát triển nhà giáo?",
+    "options": [
+      "Sáu nguyên tắc quản lý và phát triển nhà giáo.",
+      "Năm nguyên tắc quản lý và phát triển nhà giáo.",
+      "Bốn nguyên tắc quản lý và phát triển nhà giáo.",
+      "Bảy nguyên tắc quản lý và phát triển nhà giáo."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Điều 5 Luật Nhà giáo (Phần B, Mục 1), có 6 nguyên tắc quản lý và phát triển nhà giáo: phù hợp chủ trương Đảng, pháp luật Nhà nước; chuẩn hóa, nâng cao chất lượng; bình đẳng giới; tôn trọng quyền tự chủ, sáng tạo trong chuyên môn; phân quyền, phân cấp và phối hợp quản lý; tự chủ gắn với trách nhiệm giải trình của cơ sở giáo dục."
+  },
+  {
+    "id": 40,
+    "topic": "Phần B.1: Luật Nhà giáo – Phạm vi, chức danh, vị trí, nguyên tắc và tiền lương (Điều 3–6)",
+    "question": "Theo Điều 4 Luật Nhà giáo 73/2025/QH15, ranh giới trình độ đào tạo phân biệt chức danh \"Giáo viên\" và \"Giảng viên\" trong giáo dục nghề nghiệp là mốc nào?",
+    "options": [
+      "Mọi nhà giáo trong cơ sở giáo dục nghề nghiệp đều gọi là Giáo viên, không phân biệt trình độ.",
+      "Dạy cao đẳng gọi là Giáo viên; chỉ dạy trình độ đại học và sau đại học mới gọi là Giảng viên.",
+      "Dạy trình độ sơ cấp gọi là Giáo viên; từ trình độ trung cấp trở lên đều gọi là Giảng viên.",
+      "Dạy sơ cấp, trung cấp là Giáo viên; từ trình độ cao đẳng trở lên là Giảng viên."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo bảng phân loại tại Điều 4 Luật Nhà giáo (Phần B, Mục 1), người giảng dạy đào tạo trình độ sơ cấp, trung cấp trong cơ sở giáo dục nghề nghiệp mang chức danh Giáo viên; còn người giảng dạy đào tạo từ trình độ cao đẳng trở lên (cao đẳng, đại học, sau đại học) mang chức danh Giảng viên."
+  },
+  {
+    "id": 41,
+    "topic": "Phần B.1: Luật Nhà giáo – Phạm vi, chức danh, vị trí, nguyên tắc và tiền lương (Điều 3–6)",
+    "question": "Theo Điều 4 Luật Nhà giáo 73/2025/QH15, ngoài đào tạo từ trình độ cao đẳng trở lên, trường hợp nào sau đây cũng được gọi là \"Giảng viên\"?",
+    "options": [
+      "Người giảng dạy tại trung tâm giáo dục thường xuyên cấp tỉnh và trường trung học phổ thông.",
+      "Người giảng dạy kỹ năng thực hành trình độ sơ cấp và trung cấp tại trường trung cấp nghề.",
+      "Người giảng dạy tại trường dự bị đại học và cơ sở giáo dục đặc biệt cho người khuyết tật.",
+      "Người giảng dạy đào tạo, bồi dưỡng cán bộ, công chức, viên chức và lực lượng vũ trang."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Điều 4 Luật Nhà giáo (Phần B, Mục 1), chức danh Giảng viên gồm hai nhóm: (1) đào tạo từ trình độ cao đẳng trở lên; (2) giảng dạy đào tạo, bồi dưỡng cán bộ, công chức, viên chức, lực lượng vũ trang. Dự bị đại học, GDTX, giáo dục đặc biệt và sơ cấp/trung cấp nghề đều là Giáo viên."
+  },
+  {
+    "id": 42,
+    "topic": "Phần B.1: Luật Nhà giáo – Phạm vi, chức danh, vị trí, nguyên tắc và tiền lương (Điều 3–6)",
+    "question": "Nội dung nào sau đây là một trong sáu nguyên tắc quản lý và phát triển nhà giáo tại Điều 5 Luật Nhà giáo 73/2025/QH15?",
+    "options": [
+      "Tập trung hóa toàn bộ thẩm quyền tuyển dụng nhà giáo về một đầu mối cấp trung ương.",
+      "Tự chủ gắn với trách nhiệm giải trình của cơ sở giáo dục và bình đẳng giới.",
+      "Ưu tiên tuyển dụng nam giới vào các vị trí giảng dạy khoa học tự nhiên và toán học.",
+      "Áp dụng cơ chế thị trường tự do hoàn toàn, tách rời trách nhiệm giải trình của nhà trường."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Điều 5 Luật Nhà giáo (Phần B, Mục 1), 6 nguyên tắc gồm: phù hợp chủ trương Đảng, pháp luật Nhà nước; chuẩn hóa, nâng cao chất lượng; bình đẳng giới; tôn trọng quyền tự chủ, sáng tạo trong chuyên môn; phân quyền, phân cấp và phối hợp quản lý; tự chủ gắn với trách nhiệm giải trình của cơ sở giáo dục."
+  },
+  {
+    "id": 43,
+    "topic": "Phần B.1: Luật Nhà giáo – Phạm vi, chức danh, vị trí, nguyên tắc và tiền lương (Điều 3–6)",
+    "question": "Ngoài quy định xếp lương cao nhất trong thang bậc hành chính sự nghiệp, Điều 6 Luật Nhà giáo 73/2025/QH15 còn nhấn mạnh chính sách trọng tâm nào?",
+    "options": [
+      "Chỉ áp dụng chế độ thu hút nhân tài tại các trường đại học đóng ở đô thị loại đặc biệt.",
+      "Thu hút nhân tài vào ngành giáo dục và nhà giáo công tác ở vùng đặc biệt khó khăn.",
+      "Cắt giảm toàn bộ phụ cấp ưu đãi nghề để hợp nhất vào lương cơ sở trên cả nước.",
+      "Miễn nghĩa vụ bồi dưỡng chuyên môn định kỳ cho nhà giáo công tác trên mười năm."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Điều 6 Luật Nhà giáo (Phần B, Mục 1), bên cạnh ưu tiên tiền lương xếp cao nhất trong thang bậc hành chính sự nghiệp, Nhà nước chú trọng chính sách thu hút nhân tài và nhà giáo công tác ở vùng đặc biệt khó khăn."
+  },
+  {
+    "id": 44,
+    "topic": "Phần B.1: Luật Nhà giáo – Phạm vi, chức danh, vị trí, nguyên tắc và tiền lương (Điều 3–6)",
+    "question": "Sau khi tốt nghiệp Cử nhân Sư phạm Toán, anh Đ về dạy Toán tại một trường THPT ngoài công lập, còn chị E về dạy Toán tại một trường dự bị đại học công lập. Theo Điều 4 và phạm vi Luật Nhà giáo, nhận định nào đúng?",
+    "options": [
+      "Cả hai đều mang chức danh Giảng viên vì đã có bằng cử nhân tốt nghiệp từ bậc đại học.",
+      "Anh Đ mang chức danh Giáo viên, còn chị E dạy dự bị đại học nên mang chức danh Giảng viên.",
+      "Cả anh Đ và chị E đều thuộc phạm vi Luật Nhà giáo và cùng mang chức danh Giáo viên.",
+      "Chỉ chị E thuộc phạm vi Luật Nhà giáo vì anh Đ làm việc trong cơ sở giáo dục tư thục."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng] Theo Phần B, Mục 1 (Luật Nhà giáo 73/2025/QH15), Luật áp dụng thống nhất cho nhà giáo ở cả cơ sở công lập và ngoài công lập. Theo Điều 4, người giảng dạy phổ thông (THPT) và trường dự bị đại học đều có chức danh là Giáo viên (chức danh dựa trên cấp học/trình độ giảng dạy, không dựa trên bằng cấp cá nhân)."
+  },
+  {
+    "id": 45,
+    "topic": "Phần B.1: Luật Nhà giáo – Phạm vi, chức danh, vị trí, nguyên tắc và tiền lương (Điều 3–6)",
+    "question": "Trường Cao đẳng Kỹ thuật X có thầy K giảng dạy môn Toán cao cấp cho lớp trình độ cao đẳng và thầy L giảng dạy môn Toán ứng dụng cho lớp trình độ trung cấp. Theo Điều 4 Luật Nhà giáo, chức danh của hai thầy được gọi thế nào?",
+    "options": [
+      "Thầy K là Giảng viên, còn thầy L là Giáo viên.",
+      "Thầy K là Giáo viên bậc cao đẳng, còn thầy L là Học viên hướng dẫn.",
+      "Cả thầy K và thầy L đều là Giảng viên của trường cao đẳng.",
+      "Cả thầy K và thầy L đều là Giáo viên giáo dục nghề nghiệp."
+    ],
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo Điều 4 Luật Nhà giáo 73/2025/QH15 (Phần B, Mục 1), đào tạo trình độ sơ cấp, trung cấp trong cơ sở GDNN gọi là Giáo viên (thầy L); còn đào tạo từ trình độ cao đẳng trở lên gọi là Giảng viên (thầy K)."
+  },
+  {
+    "id": 46,
+    "topic": "Phần B.2: Hoạt động nghề nghiệp, địa vị pháp lý, quyền và nghĩa vụ của nhà giáo (Điều 7–9)",
+    "question": "Theo Điều 7 Luật Nhà giáo 73/2025/QH15, hoạt động nghề nghiệp của nhà giáo gồm bao nhiêu nội dung cơ bản?",
+    "options": [
+      "Ba nội dung hoạt động nghề nghiệp.",
+      "Sáu nội dung hoạt động nghề nghiệp.",
+      "Bốn nội dung hoạt động nghề nghiệp.",
+      "Năm nội dung hoạt động nghề nghiệp."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Điều 7 Luật Nhà giáo (Phần B, Mục 2), 5 nội dung hoạt động nghề nghiệp của nhà giáo gồm: (1) Chuẩn bị, tổ chức giảng dạy, giáo dục, đánh giá người học; (2) Học tập, bồi dưỡng; (3) Nghiên cứu khoa học; (4) Phục vụ cộng đồng; (5) Hoạt động chuyên môn khác."
+  },
+  {
+    "id": 47,
+    "topic": "Phần B.2: Hoạt động nghề nghiệp, địa vị pháp lý, quyền và nghĩa vụ của nhà giáo (Điều 7–9)",
+    "question": "Theo Phần B, Mục 2 bài giảng Luật Nhà giáo, địa vị pháp lý chung của nhà giáo công lập và nhà giáo ngoài công lập được điều chỉnh kết hợp với hai đạo luật nền tảng nào?",
+    "options": [
+      "Nhà giáo công lập theo pháp luật về công chức; nhà giáo ngoài công lập theo pháp luật về doanh nghiệp.",
+      "Cả nhà giáo công lập và ngoài công lập đều điều chỉnh chung theo pháp luật về cán bộ, công chức.",
+      "Công lập theo pháp luật về viên chức; ngoài công lập theo pháp luật về lao động.",
+      "Nhà giáo công lập theo pháp luật về lao động; nhà giáo ngoài công lập theo pháp luật về dân sự."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Phần B, Mục 2 (Địa vị pháp lý chung), nhà giáo trong cơ sở công lập thực hiện quyền, nghĩa vụ theo pháp luật về viên chức; nhà giáo trong cơ sở ngoài công lập theo pháp luật về lao động, kết hợp với các quy định đặc thù của Luật Nhà giáo."
+  },
+  {
+    "id": 48,
+    "topic": "Phần B.2: Hoạt động nghề nghiệp, địa vị pháp lý, quyền và nghĩa vụ của nhà giáo (Điều 7–9)",
+    "question": "Theo Điều 8 Luật Nhà giáo 73/2025/QH15, chế độ nghỉ đặc thù nào của nhà giáo được ghi nhận trực tiếp cùng với lương, phụ cấp và ưu đãi?",
+    "options": [
+      "Quyền nghỉ phép không lương kéo dài ba năm giữ biên chế.",
+      "Quyền được hưởng chế độ nghỉ hè theo quy định.",
+      "Quyền tự chọn lịch nghỉ bất kỳ ngoài kế hoạch năm học.",
+      "Quyền được nghỉ luân phiên một học kỳ mỗi hai năm."
+    ],
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Điều 8 Luật Nhà giáo (Phần B, Mục 2), quyền đặc thù của nhà giáo bao gồm việc hưởng lương, phụ cấp, ưu đãi và nghỉ hè; tự chủ chuyên môn; được tôn trọng, bảo vệ uy tín, danh dự, nhân phẩm; được đào tạo, bồi dưỡng; tham gia giảng dạy, nghiên cứu tại đơn vị khác theo quy định."
+  },
+  {
+    "id": 49,
+    "topic": "Phần B.2: Hoạt động nghề nghiệp, địa vị pháp lý, quyền và nghĩa vụ của nhà giáo (Điều 7–9)",
+    "question": "Theo Điều 9 Luật Nhà giáo 73/2025/QH15, nội dung nào sau đây thuộc nghĩa vụ đặc thù của nhà giáo?",
+    "options": [
+      "Tham gia giảng dạy và nghiên cứu khoa học tại cơ sở giáo dục khác theo quy định.",
+      "Yêu cầu người học đóng góp thêm kinh phí phục vụ hoạt động nghiên cứu cá nhân.",
+      "Tự quyết định mức phụ cấp ưu đãi và chế độ nghỉ hè cho tổ bộ môn mình phụ trách.",
+      "Giữ gìn đạo đức nhà giáo, mẫu mực, nêu gương và đối xử công bằng với người học."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Điều 9 Luật Nhà giáo (Phần B, Mục 2), nghĩa vụ đặc thù của nhà giáo gồm: giảng dạy đúng mục tiêu, nguyên lý, chương trình; giữ gìn đạo đức nhà giáo, mẫu mực, nêu gương; tôn trọng, đối xử công bằng và bảo vệ quyền lợi người học; không ngừng học tập, đổi mới phương pháp. Việc giảng dạy, NCKH tại đơn vị khác thuộc Quyền đặc thù (Điều 8)."
+  },
+  {
+    "id": 50,
+    "topic": "Phần B.2: Hoạt động nghề nghiệp, địa vị pháp lý, quyền và nghĩa vụ của nhà giáo (Điều 7–9)",
+    "question": "Trong năm nội dung hoạt động nghề nghiệp của nhà giáo tại Điều 7 Luật Nhà giáo, ngoài giảng dạy, học tập bồi dưỡng và nghiên cứu khoa học còn có nội dung nào mang ý nghĩa xã hội nổi bật?",
+    "options": [
+      "Hoạt động quản lý tài chính và thu chi quỹ của hội phụ huynh lớp.",
+      "Hoạt động vận động hành lang chính sách và thương mại hóa bằng cấp.",
+      "Hoạt động phục vụ cộng đồng và các hoạt động chuyên môn khác.",
+      "Hoạt động kinh doanh tài liệu ôn thi và dịch vụ giáo dục tự phát."
+    ],
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Điều 7 Luật Nhà giáo (Phần B, Mục 2), năm nội dung hoạt động nghề nghiệp gồm: (1) Chuẩn bị, tổ chức giảng dạy, giáo dục, đánh giá người học; (2) Học tập, bồi dưỡng; (3) Nghiên cứu khoa học; (4) Phục vụ cộng đồng; (5) Hoạt động chuyên môn khác."
+  },
+  {
+    "id": 51,
+    "topic": "Phần B.2: Hoạt động nghề nghiệp, địa vị pháp lý, quyền và nghĩa vụ của nhà giáo (Điều 7–9)",
+    "question": "Theo Điều 8 Luật Nhà giáo 73/2025/QH15, quyền \"tự chủ trong hoạt động chuyên môn\" của nhà giáo thể hiện ở những khâu nào?",
+    "options": [
+      "Tự chủ thay đổi toàn bộ mục tiêu và chương trình khung do Nhà nước ban hành.",
+      "Tự chủ về phương pháp, hình thức giảng dạy và phương thức đánh giá người học.",
+      "Tự chủ từ chối mọi yêu cầu bồi dưỡng chuyên môn định kỳ của cơ sở giáo dục.",
+      "Tự chủ miễn thi tốt nghiệp cho học sinh có hoàn cảnh khó khăn trong lớp phụ trách."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Điều 8 Luật Nhà giáo (Phần B, Mục 2), nhà giáo có quyền tự chủ về phương pháp, hình thức giảng dạy và đánh giá người học. Tuy nhiên, quyền này vẫn gắn với nghĩa vụ giảng dạy đúng mục tiêu, nguyên lý, chương trình tại Điều 9."
+  },
+  {
+    "id": 52,
+    "topic": "Phần B.2: Hoạt động nghề nghiệp, địa vị pháp lý, quyền và nghĩa vụ của nhà giáo (Điều 7–9)",
+    "question": "Vì sao Điều 8 và Điều 9 Luật Nhà giáo cần được hiểu trong mối quan hệ ràng buộc song song khi nhà giáo đứng lớp?",
+    "options": [
+      "Nhà giáo trường ngoài công lập chỉ cần thực hiện nghĩa vụ mà không có quyền tự chủ chuyên môn.",
+      "Nhà giáo chỉ được thực hiện quyền nghỉ hè sau khi hoàn thành đề tài nghiên cứu cấp quốc gia.",
+      "Nhà giáo được quyền cắt bỏ nội dung chương trình nếu cho rằng không phù hợp với bài kiểm tra.",
+      "Nhà giáo được tự chủ phương pháp nhưng có nghĩa vụ dạy đúng mục tiêu, nguyên lý, chương trình."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Điều 8 trao quyền tự chủ về phương pháp, hình thức giảng dạy và đánh giá người học; đồng thời Điều 9 quy định nghĩa vụ giảng dạy đúng mục tiêu, nguyên lý, chương trình và đổi mới phương pháp. Hai điều luật tạo ranh giới hài hòa giữa sáng tạo sư phạm và kỷ cương chương trình."
+  },
+  {
+    "id": 53,
+    "topic": "Phần B.2: Hoạt động nghề nghiệp, địa vị pháp lý, quyền và nghĩa vụ của nhà giáo (Điều 7–9)",
+    "question": "Khi phân loại các quy định tại Điều 8 và Điều 9 Luật Nhà giáo, hoạt động \"học tập, đổi mới phương pháp\" và \"được đào tạo, bồi dưỡng\" có mối quan hệ pháp lý ra sao?",
+    "options": [
+      "Cả hai nội dung đều là nghĩa vụ bắt buộc nhà giáo tự túc hoàn toàn kinh phí không được hỗ trợ.",
+      "Được đào tạo, bồi dưỡng là nghĩa vụ tại Điều 9; còn đổi mới phương pháp là quyền tự chọn tại Điều 8.",
+      "Cả hai nội dung đều là quyền tùy nghi, nhà giáo có thể từ chối học tập nâng cao suốt sự nghiệp.",
+      "Đào tạo, bồi dưỡng là quyền (Điều 8); học tập, đổi mới phương pháp là nghĩa vụ (Điều 9)."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Phần B, Mục 2, \"được đào tạo, bồi dưỡng\" là quyền đặc thù của nhà giáo (Điều 8), còn \"không ngừng học tập, đổi mới phương pháp\" là nghĩa vụ đặc thù (Điều 9) — đồng thời \"học tập, bồi dưỡng\" cũng là một trong 5 nội dung hoạt động nghề nghiệp tại Điều 7."
+  },
+  {
+    "id": 54,
+    "topic": "Phần B.2: Hoạt động nghề nghiệp, địa vị pháp lý, quyền và nghĩa vụ của nhà giáo (Điều 7–9)",
+    "question": "Thầy Q là giảng viên Toán tại một trường đại học công lập, được mời thỉnh giảng và tham gia đề tài nghiên cứu khoa học tại một viện nghiên cứu khác theo đúng quy định quản lý. Việc làm của thầy Q dựa trên quy định nào?",
+    "options": [
+      "Quyền của nhà giáo ngoài công lập theo hợp đồng lao động tự do tại Bộ luật Lao động.",
+      "Nghĩa vụ phục vụ cộng đồng không thù lao bắt buộc tại Điều 9 Luật Nhà giáo.",
+      "Quyền giảng dạy, nghiên cứu khoa học tại đơn vị khác theo Điều 8 Luật Nhà giáo.",
+      "Hành vi lợi dụng chức danh nhà giáo để hoạt động ngoài phạm vi nhà trường tại Điều 11."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng] Theo Điều 8 Luật Nhà giáo 73/2025/QH15 (Phần B, Mục 2), một trong các quyền đặc thù của nhà giáo là được tham gia giảng dạy, nghiên cứu khoa học tại đơn vị khác theo quy định của pháp luật."
+  },
+  {
+    "id": 55,
+    "topic": "Phần B.2: Hoạt động nghề nghiệp, địa vị pháp lý, quyền và nghĩa vụ của nhà giáo (Điều 7–9)",
+    "question": "Cô V dạy Toán ở trường THPT tư thục A (ký hợp đồng lao động), còn cô X dạy Toán ở trường THPT công lập B (viên chức). Năm 2026, trường tư thục A cho rằng cô V không phải viên chức nên không thuộc diện được bảo vệ uy tín và tự chủ phương pháp theo Luật Nhà giáo. Nhận định pháp lý nào chính xác nhất?",
+    "options": [
+      "Trường A nhận định sai: cô V phải được chuyển sang quản lý theo pháp luật về viên chức như cô X.",
+      "Trường A nhận định đúng: quyền tự chủ phương pháp tại Điều 8 chỉ áp dụng đối với giảng viên đại học.",
+      "Trường A sai: cô V áp dụng kết hợp pháp luật lao động và quy định đặc thù Luật Nhà giáo.",
+      "Trường A nhận định đúng: chỉ nhà giáo công lập như cô X mới hưởng quyền đặc thù theo Luật Nhà giáo."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng cao] Căn cứ Phần B, Mục 1 và Mục 2 (Luật Nhà giáo 73/2025/QH15), Luật áp dụng thống nhất cho nhà giáo ở cả cơ sở công lập và ngoài công lập. Về địa vị pháp lý chung, cô V (ngoài công lập) thực hiện quyền, nghĩa vụ theo pháp luật về lao động kết hợp với các quy định đặc thù của Luật Nhà giáo (trong đó có Điều 8 về tự chủ phương pháp và được tôn trọng, bảo vệ uy tín, danh dự, nhân phẩm)."
+  },
+  {
+    "id": 56,
+    "topic": "Phần B.3: Những việc không được làm của nhà giáo và đối với nhà giáo (Điều 11)",
+    "question": "Theo Điều 11 Luật Nhà giáo 73/2025/QH15, pháp luật liệt kê bao nhiêu nhóm việc nhà giáo không được làm?",
+    "options": [
+      "Năm việc nhà giáo không được làm.",
+      "Sáu việc nhà giáo không được làm.",
+      "Ba việc nhà giáo không được làm.",
+      "Bảy việc nhà giáo không được làm."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Điều 11 Luật Nhà giáo (Phần B, Mục 3), có 5 việc nhà giáo không được làm: (1) Phân biệt đối xử giữa người học; (2) Gian lận, cố ý làm sai lệch kết quả tuyển sinh, đánh giá; (3) Ép buộc người học học thêm dưới mọi hình thức; (4) Ép buộc nộp tiền, hiện vật ngoài quy định; (5) Lợi dụng chức danh nhà giáo và hoạt động nghề nghiệp để vi phạm pháp luật."
+  },
+  {
+    "id": 57,
+    "topic": "Phần B.3: Những việc không được làm của nhà giáo và đối với nhà giáo (Điều 11)",
+    "question": "Theo Điều 11 Luật Nhà giáo 73/2025/QH15, hành vi nào sau đây thuộc danh mục những việc nhà giáo không được làm?",
+    "options": [
+      "Gian lận, cố ý làm sai lệch kết quả tuyển sinh hoặc kết quả đánh giá người học.",
+      "Khuyến khích học sinh có năng khiếu tự nguyện tham gia đội tuyển ôn thi học sinh giỏi.",
+      "Đổi mới hình thức kiểm tra đánh giá theo định hướng phát triển năng lực người học.",
+      "Đề xuất nhà trường xem xét kỷ luật học sinh gian lận trong kỳ kiểm tra định kỳ."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo mục (2) trong 5 việc nhà giáo không được làm tại Điều 11 Luật Nhà giáo (Phần B, Mục 3), nhà giáo không được gian lận, cố ý làm sai lệch kết quả tuyển sinh, đánh giá người học."
+  },
+  {
+    "id": 58,
+    "topic": "Phần B.3: Những việc không được làm của nhà giáo và đối với nhà giáo (Điều 11)",
+    "question": "Theo Điều 11 Luật Nhà giáo 73/2025/QH15, hành vi nào sau đây tổ chức, cá nhân KHÔNG được làm đối với nhà giáo?",
+    "options": [
+      "Gửi đơn kiến nghị đúng trình tự pháp luật tới cơ quan có thẩm quyền để xác minh vi phạm của nhà giáo.",
+      "Đăng tải, phát tán thông tin quy kết trách nhiệm nhà giáo khi chưa có kết luận thẩm quyền.",
+      "Công bố công khai quyết định xử lý kỷ luật nhà giáo sau khi cơ quan có thẩm quyền đã ban hành kết luận chính thức.",
+      "Đóng góp ý kiến mang tính xây dựng về chất lượng giảng dạy thông qua kênh khảo sát chính thức của nhà trường."
+    ],
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Điều 11 Luật Nhà giáo (Phần B, Mục 3), tổ chức, cá nhân không được đăng tải, phát tán thông tin mang tính quy kết về trách nhiệm của nhà giáo trong hoạt động nghề nghiệp khi chưa có kết luận của cơ quan có thẩm quyền."
+  },
+  {
+    "id": 59,
+    "topic": "Phần B.3: Những việc không được làm của nhà giáo và đối với nhà giáo (Điều 11)",
+    "question": "So với khoản 5 Điều 22 Luật Giáo dục (\"ép buộc học sinh học thêm để thu tiền\"), quy định cấm dạy thêm ép buộc tại Điều 11 Luật Nhà giáo có phạm vi như thế nào?",
+    "options": [
+      "Cho phép nhà giáo ép học thêm nếu không thu tiền trực tiếp mà quy đổi sang hiện vật.",
+      "Hẹp hơn: chỉ cấm ép buộc học thêm nếu thu học phí cao hơn mức trần của địa phương.",
+      "Rộng và chặt hơn: cấm nhà giáo ép buộc người học học thêm dưới mọi hình thức.",
+      "Chỉ cấm nhà giáo dạy thêm ở bậc tiểu học, còn bậc THPT được quyền yêu cầu cả lớp học thêm."
+    ],
+    "answer": 2,
+    "explanation": "[Thông hiểu] Điều 11 Luật Nhà giáo (Phần B, Mục 3) quy định nhà giáo không được \"Ép buộc người học học thêm dưới mọi hình thức\". Phạm vi này bao trùm rộng hơn (mọi người học, mọi hình thức ép buộc, kể cả ép gián tiếp hoặc không nhằm thu tiền trực tiếp)."
+  },
+  {
+    "id": 60,
+    "topic": "Phần B.3: Những việc không được làm của nhà giáo và đối với nhà giáo (Điều 11)",
+    "question": "Quy định cấm tổ chức, cá nhân \"không thực hiện đầy đủ chế độ, chính sách đối với nhà giáo\" tại Điều 11 Luật Nhà giáo nhằm bảo vệ trực tiếp nhóm quyền nào tại Điều 8?",
+    "options": [
+      "Quyền của người học được cử đại diện tham gia Hội đồng trường tại Điều 83 Luật Giáo dục.",
+      "Quyền tự ý thay đổi khung chương trình giáo dục phổ thông của giáo viên bộ môn.",
+      "Quyền hưởng lương, phụ cấp, ưu đãi, nghỉ hè và chế độ đào tạo, bồi dưỡng của nhà giáo.",
+      "Quyền miễn trừ mọi hình thức kiểm tra, thanh tra chuyên môn đối với nhà giáo lâu năm."
+    ],
+    "answer": 2,
+    "explanation": "[Thông hiểu] Điều 11 Luật Nhà giáo (Phần B, Mục 3) nghiêm cấm tổ chức, cá nhân không thực hiện đầy đủ chế độ, chính sách đối với nhà giáo, qua đó bảo đảm thực thi trên thực tế các quyền về tiền lương, phụ cấp, ưu đãi, nghỉ hè, đào tạo, bồi dưỡng tại Điều 6 và Điều 8."
+  },
+  {
+    "id": 61,
+    "topic": "Phần B.3: Những việc không được làm của nhà giáo và đối với nhà giáo (Điều 11)",
+    "question": "Mục đích cốt lõi của quy định cấm \"đăng tải, phát tán thông tin mang tính quy kết về trách nhiệm của nhà giáo khi chưa có kết luận của cơ quan có thẩm quyền\" tại Điều 11 Luật Nhà giáo là gì?",
+    "options": [
+      "Bảo vệ uy tín, danh dự, nhân phẩm nhà giáo và bảo đảm tính khách quan trước khi có kết luận.",
+      "Cấm báo chí đưa tin về lĩnh vực giáo dục ngay cả khi đã có kết luận thanh tra chính thức.",
+      "Bao che mọi sai phạm nghề nghiệp của nhà giáo để tránh ảnh hưởng uy tín cơ sở giáo dục.",
+      "Ngăn chặn phụ huynh và người học thực hiện quyền phản ánh, khiếu nại lên nhà trường."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Quy định tại Điều 11 (Phần B, Mục 3) cụ thể hóa quyền được tôn trọng, bảo vệ uy tín, danh dự, nhân phẩm của nhà giáo tại Điều 8, ngăn chặn tình trạng \"xét xử trên mạng\" gây tổn hại nghiêm trọng khi cơ quan có thẩm quyền chưa xác minh, kết luận."
+  },
+  {
+    "id": 62,
+    "topic": "Phần B.3: Những việc không được làm của nhà giáo và đối với nhà giáo (Điều 11)",
+    "question": "Trong danh mục năm việc nhà giáo không được làm tại Điều 11 Luật Nhà giáo, hành vi nào trực tiếp vi phạm nghĩa vụ \"tôn trọng, đối xử công bằng\" tại Điều 9?",
+    "options": [
+      "Tham gia giảng dạy và nghiên cứu khoa học tại một cơ sở giáo dục khác theo quy định.",
+      "Phân biệt đối xử giữa người học dưới mọi hình thức trong quá trình giáo dục.",
+      "Tổ chức nhiều hình thức kiểm tra khác nhau cho các nhóm học sinh có năng lực khác nhau.",
+      "Thực hiện hoạt động phục vụ cộng đồng ngoài thời gian giảng dạy chính khóa tại trường."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Điều 11 Luật Nhà giáo (Phần B, Mục 3), hành vi đầu tiên nhà giáo không được làm là \"Phân biệt đối xử giữa người học dưới mọi hình thức\", tương ứng trực tiếp với nghĩa vụ \"tôn trọng, đối xử công bằng và bảo vệ quyền lợi người học\" tại Điều 9."
+  },
+  {
+    "id": 63,
+    "topic": "Phần B.3: Những việc không được làm của nhà giáo và đối với nhà giáo (Điều 11)",
+    "question": "Trong kỳ thi học kỳ môn Toán, vì em H không tham gia lớp học thêm của mình nên thầy G cố ý hạ điểm bài làm của em H dù lời giải đúng, đồng thời gợi ý em H muốn điểm cao thì phải đi học thêm. Thầy G đã vi phạm những việc không được làm nào tại Điều 11 Luật Nhà giáo?",
+    "options": [
+      "Không vi phạm Điều 11 vì thầy G có quyền tự chủ hoàn toàn về đánh giá người học tại Điều 8.",
+      "Phân biệt đối xử giữa người học, cố ý làm sai lệch kết quả đánh giá và ép buộc học thêm.",
+      "Chỉ vi phạm hành vi ép buộc người học nộp hiện vật ngoài quy định tại cơ sở giáo dục.",
+      "Chỉ vi phạm nghĩa vụ đổi mới phương pháp giảng dạy và chưa hoàn thành bồi dưỡng chuyên môn."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng] Căn cứ Điều 11 Luật Nhà giáo (Phần B, Mục 3), thầy G đồng thời vi phạm ít nhất 3 điều cấm: (1) Phân biệt đối xử giữa người học dưới mọi hình thức; (2) Gian lận, cố ý làm sai lệch kết quả đánh giá người học; (3) Ép buộc người học học thêm dưới mọi hình thức. Quyền tự chủ đánh giá tại Điều 8 không cho phép làm sai lệch kết quả."
+  },
+  {
+    "id": 64,
+    "topic": "Phần B.3: Những việc không được làm của nhà giáo và đối với nhà giáo (Điều 11)",
+    "question": "Một phụ huynh nghe con kể lại bức xúc về cách chấm bài Toán của cô M. Chưa trao đổi với nhà trường và chưa có kết luận của cơ quan có thẩm quyền, phụ huynh này quay clip nêu tên, ảnh cô M lên mạng xã hội khẳng định cô \"trù dập, ăn chặn tiền\". Hành vi của phụ huynh vi phạm điều luật nào?",
+    "options": [
+      "Điều 11 Luật Nhà giáo về phát tán thông tin quy kết trách nhiệm nhà giáo chưa có kết luận.",
+      "Không vi phạm pháp luật vì phụ huynh có quyền tự do bày tỏ bức xúc cá nhân trên mạng xã hội.",
+      "Điều 82 Luật Giáo dục về nghĩa vụ giữ gìn tài sản và phát huy truyền thống nhà trường của người học.",
+      "Điều 20 Luật Giáo dục về nghiêm cấm truyền bá tôn giáo và tiến hành lễ nghi tôn giáo trong trường."
+    ],
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo Điều 11 Luật Nhà giáo 73/2025/QH15 (Phần B, Mục 3), tổ chức, cá nhân không được đăng tải, phát tán thông tin mang tính quy kết về trách nhiệm của nhà giáo trong hoạt động nghề nghiệp khi chưa có kết luận của cơ quan có thẩm quyền."
+  },
+  {
+    "id": 65,
+    "topic": "Phần B.3: Những việc không được làm của nhà giáo và đối với nhà giáo (Điều 11)",
+    "question": "Năm 2026, tại một trường THPT ngoài công lập, Ban lãnh đạo tự ý cắt chế độ nghỉ hè của giáo viên Toán để tăng tiết ôn thi, còn thầy T lại thu thêm tiền photo đề cương ngoài quy định và ép học sinh không nộp thì bị trừ điểm chuyên cần. Nhận định pháp lý đầy đủ nhất về vụ việc này là gì?",
+    "options": [
+      "Cả hai đều vi phạm Điều 11 Luật Nhà giáo: trường cắt chế độ nghỉ hè, thầy T ép nộp tiền và làm sai lệch đánh giá.",
+      "Chỉ Ban lãnh đạo trường vi phạm Bộ luật Lao động, còn việc trừ điểm chuyên cần thuộc quyền tự chủ đánh giá của thầy T.",
+      "Cả hai bên đều không thuộc phạm vi Luật Nhà giáo vì đây là cơ sở giáo dục ngoài công lập tự chủ tài chính.",
+      "Chỉ thầy T vi phạm Điều 11 Luật Nhà giáo, còn Ban lãnh đạo trường ngoài công lập được toàn quyền cắt chế độ nghỉ hè."
+    ],
+    "answer": 0,
+    "explanation": "[Vận dụng cao] Căn cứ Luật Nhà giáo 73/2025/QH15 (áp dụng thống nhất cho cả công lập và ngoài công lập): (1) Ban lãnh đạo trường tự ý cắt chế độ nghỉ hè (Điều 8) đã vi phạm điều cấm đối với tổ chức, cá nhân tại Điều 11 là \"không thực hiện đầy đủ chế độ, chính sách đối với nhà giáo\"; (2) Thầy T ép học sinh nộp tiền ngoài quy định và đe dọa trừ điểm chuyên cần đã vi phạm hai việc nhà giáo không được làm tại Điều 11 (ép nộp tiền/hiện vật ngoài quy định và cố ý làm sai lệch đánh giá người học)."
+  }
+]

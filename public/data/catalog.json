@@ -251,8 +251,8 @@
       "sections": [
         {
           "id": "pldc-cac-nganh-luat-chuyen-de",
-          "name": "Phần 1: Các ngành luật chuyên đề (Bộ đề theo bài)",
-          "description": "5 bộ đề trắc nghiệm chuẩn có tình huống thực tế cho từng ngành luật trọng tâm.",
+          "name": "Phần 1: Các ngành luật chuyên đề (8 bộ đề chuẩn kiểm định)",
+          "description": "Trọn bộ 8 ngành luật chuyên đề (670 câu chuẩn kiểm định Python, 0 lộ độ dài, đầy đủ bài tập tình huống & căn cứ pháp lý).",
           "quizzes": [
             {
               "id": "pldc-luat-dan-su-v2",
@@ -287,11 +287,36 @@
               "guideId": "luat-lao-dong-binh-dang-gioi"
             },
             {
-              "id": "pldc-luat-binh-dang-gioi",
-              "title": "Luật Bình đẳng giới (55 câu)",
-              "description": "3 phần theo Luật Bình đẳng giới 2006 (cập nhật 2026): Khái niệm - nguyên tắc, Bình đẳng giới trong các lĩnh vực đời sống, Xử lý vi phạm & tình huống.",
-              "questionCount": 55,
-              "file": "data/phap-luat-dai-cuong/luat-binh-dang-gioi.json"
+              "id": "pldc-luat-binh-dang-gioi-v2",
+              "title": "Luật Bình đẳng giới (65 câu • Bản chuẩn kiểm định)",
+              "description": "4 phần theo Bài giảng Phần II (Bài 8–11): Khái niệm giới/giới tính, 6 nguyên tắc & biện pháp thúc đẩy, 8 lĩnh vực BĐG, Trách nhiệm & xử lý vi phạm.",
+              "questionCount": 65,
+              "file": "data/phap-luat-dai-cuong/luat-binh-dang-gioi.json",
+              "guideId": "luat-lao-dong-binh-dang-gioi"
+            },
+            {
+              "id": "pldc-luat-hinh-su",
+              "title": "Luật Hình sự (90 câu • Bản chuẩn kiểm định)",
+              "description": "5 phần theo BLHS 2015: Khái quát, 4 loại tội phạm (Đ.9), Cấu thành tội phạm & 4 hình thức lỗi, Giai đoạn/đồng phạm/thời hiệu, Hình phạt & tội phạm điển hình.",
+              "questionCount": 90,
+              "file": "data/phap-luat-dai-cuong/luat-hinh-su.json",
+              "guideId": "luat-hinh-su"
+            },
+            {
+              "id": "pldc-luat-phong-chong-tham-nhung",
+              "title": "Luật Phòng, chống tham nhũng (65 câu • Bản chuẩn kiểm định)",
+              "description": "4 phần theo Luật PCTN 2018 & BLHS 2015: Khái quát, 12 hành vi khu vực NN vs 3 ngoài NN, 7 tội phạm tham nhũng (Đ.353–359) & tài sản tham nhũng, 3 trụ cột PCTN.",
+              "questionCount": 65,
+              "file": "data/phap-luat-dai-cuong/luat-phong-chong-tham-nhung.json",
+              "guideId": "luat-phong-chong-tham-nhung"
+            },
+            {
+              "id": "pldc-luat-giao-duc-nha-giao",
+              "title": "Luật Giáo dục & Luật Nhà giáo (65 câu • Bản chuẩn kiểm định)",
+              "description": "Cập nhật hiệu lực 01/01/2026 (Luật 123/2025/QH15 & Luật Nhà giáo 73/2025/QH15): Hệ thống GD, Phổ cập, Văn bằng số, Người học, Chức danh & Quyền/NV nhà giáo, Điều cấm.",
+              "questionCount": 65,
+              "file": "data/phap-luat-dai-cuong/luat-giao-duc-nha-giao.json",
+              "guideId": "luat-giao-duc-nha-giao"
             }
           ]
         },

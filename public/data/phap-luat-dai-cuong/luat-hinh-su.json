@@ -1,0 +1,1172 @@
+[
+  {
+    "id": 1,
+    "topic": "Phần I. Khái quát về Luật Hình sự",
+    "question": "Luật Hình sự là ngành luật độc lập trong hệ thống pháp luật Việt Nam có nội dung cơ bản nào sau đây?",
+    "options": [
+      "Quy định cơ cấu tổ chức, chức năng và nhiệm vụ quản lý hành chính của các cơ quan nhà nước.",
+      "Xác định những hành vi nguy hiểm cho xã hội nào là tội phạm và quy định hình phạt áp dụng.",
+      "Điều chỉnh toàn bộ quan hệ tài sản và quan hệ nhân thân bình đẳng phát sinh trong đời sống dân sự.",
+      "Giải quyết các tranh chấp hợp đồng lao động, tiền lương và chế độ bảo hiểm xã hội của người lao động."
+    ],
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Phần I.1 Tài liệu Luật Hình sự (LAW101), Luật Hình sự là ngành luật độc lập gồm tổng thể các quy phạm pháp luật do Nhà nước ban hành, xác định hành vi nguy hiểm cho xã hội nào là tội phạm và quy định hình phạt đối với những tội phạm đó."
+  },
+  {
+    "id": 2,
+    "topic": "Phần I. Khái quát về Luật Hình sự",
+    "question": "Cấu trúc của Bộ luật Hình sự Việt Nam được chia thành hai phần cơ bản nào sau đây?",
+    "options": [
+      "Phần vi phạm hành chính và Phần hình phạt.",
+      "Phần chung và Phần các tội phạm.",
+      "Phần cá nhân và Phần pháp nhân thương mại.",
+      "Phần nội dung và Phần thủ tục tố tụng."
+    ],
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Phần I.1 Tài liệu Luật Hình sự (LAW101), Bộ luật Hình sự gồm hai phần cơ bản là Phần chung (quy định nguyên tắc, chế định chung) và Phần các tội phạm (mô tả từng tội phạm cụ thể cùng hình phạt tương ứng)."
+  },
+  {
+    "id": 3,
+    "topic": "Phần I. Khái quát về Luật Hình sự",
+    "question": "Đối tượng điều chỉnh của Luật Hình sự là quan hệ xã hội phát sinh giữa các chủ thể nào khi có tội phạm xảy ra?",
+    "options": [
+      "Giữa Nhà nước với người phạm tội hoặc với pháp nhân thương mại phạm tội.",
+      "Giữa người phạm tội với các tổ chức xã hội tại nơi cư trú hoặc nơi làm việc.",
+      "Giữa cơ quan điều tra với gia đình của người bị thiệt hại do tội phạm gây ra.",
+      "Giữa người thực hiện hành vi phạm tội với cá nhân hoặc tổ chức bị hại."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Phần I.2 Tài liệu Luật Hình sự (LAW101), đối tượng điều chỉnh của Luật Hình sự là quan hệ xã hội phát sinh giữa Nhà nước với người phạm tội hoặc pháp nhân thương mại phạm tội, vì vậy Luật Hình sự thuộc nhóm luật công."
+  },
+  {
+    "id": 4,
+    "topic": "Phần I. Khái quát về Luật Hình sự",
+    "question": "Luật Hình sự sử dụng phương pháp điều chỉnh đặc trưng nào sau đây?",
+    "options": [
+      "Phương pháp phối hợp ngang hàng kết hợp thương lượng lợi ích.",
+      "Phương pháp hòa giải tự nguyện do các bên tự định đoạt kết quả.",
+      "Phương pháp quyền uy theo tính chất mệnh lệnh – phục tùng.",
+      "Phương pháp bình đẳng, tự do thỏa thuận giữa các bên tham gia."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Phần I.2 Tài liệu Luật Hình sự (LAW101), Luật Hình sự sử dụng phương pháp quyền uy (mệnh lệnh – phục tùng), trong đó Nhà nước đơn phương định đoạt trách nhiệm hình sự và buộc chủ thể phạm tội phải phục tùng."
+  },
+  {
+    "id": 5,
+    "topic": "Phần I. Khái quát về Luật Hình sự",
+    "question": "Theo quy định pháp luật Việt Nam, văn bản nào được quyền quy định hành vi là tội phạm và hình phạt tương ứng?",
+    "options": [
+      "Chỉ Bộ luật Hình sự do Quốc hội ban hành theo đúng trình tự luật định.",
+      "Các Nghị quyết của Hội đồng nhân dân cấp tỉnh áp dụng trên địa bàn quản lý.",
+      "Bộ luật Hình sự cùng với các Nghị định xử phạt do Chính phủ ban hành.",
+      "Bộ luật Hình sự kết hợp Thông tư hướng dẫn của Bộ Công an và Bộ Tư pháp."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Phần I.3 Tài liệu Luật Hình sự (LAW101), Bộ luật Hình sự là nguồn chủ yếu quy định tội phạm và hình phạt; các văn bản dưới luật như Nghị định, Thông tư không được phép tự đặt ra tội danh mới hay hình phạt mới."
+  },
+  {
+    "id": 6,
+    "topic": "Phần I. Khái quát về Luật Hình sự",
+    "question": "Nội dung nào sau đây thể hiện đúng tinh thần của nguyên tắc nhân đạo xã hội chủ nghĩa trong Luật Hình sự?",
+    "options": [
+      "Áp dụng hình phạt không chỉ để trừng trị mà chủ yếu nhằm giáo dục, cải tạo người phạm tội.",
+      "Mọi công dân đều bình đẳng trước pháp luật hình sự, không phân biệt địa vị hay thành phần.",
+      "Chỉ pháp luật hình sự mới được quy định hành vi nào là tội phạm và mức hình phạt tương ứng.",
+      "Quy định các tội phá hoại hòa bình, chống loài người và tội phạm chiến tranh theo thông lệ quốc tế."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Phần I.3 Tài liệu Luật Hình sự (LAW101), nguyên tắc nhân đạo XHCN xác định việc áp dụng hình phạt không chỉ nhằm trừng trị mà chủ yếu nhằm giáo dục, cải tạo người phạm tội trở thành công dân có ích."
+  },
+  {
+    "id": 7,
+    "topic": "Phần I. Khái quát về Luật Hình sự",
+    "question": "Vì sao Luật Hình sự được xếp vào nhóm luật công trong hệ thống pháp luật Việt Nam?",
+    "options": [
+      "Toàn bộ tài sản bị thiệt hại trong vụ án hình sự đều được chuyển giao về ngân sách nhà nước.",
+      "Chỉ có cán bộ, công chức đang thi hành công vụ mới có thể trở thành chủ thể của tội phạm.",
+      "Mọi vụ án hình sự đều phải xét xử công khai tại trụ sở Ủy ban nhân dân cấp xã sở tại.",
+      "Quan hệ pháp luật hình sự diễn ra giữa Nhà nước có quyền truy cứu với chủ thể phạm tội."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Phần I.2 Tài liệu Luật Hình sự (LAW101), quan hệ pháp luật hình sự không phải quan hệ giữa thủ phạm và bị hại mà là quan hệ giữa Nhà nước (bên có quyền truy cứu, xét xử) và chủ thể phạm tội, nên Luật Hình sự thuộc nhóm luật công."
+  },
+  {
+    "id": 8,
+    "topic": "Phần I. Khái quát về Luật Hình sự",
+    "question": "Nhận định nào sau đây phản ánh đúng đặc điểm của phương pháp điều chỉnh trong Luật Hình sự?",
+    "options": [
+      "Người phạm tội và người bị hại có quyền tự thỏa thuận mức án tù để Tòa án công nhận.",
+      "Chủ thể phạm tội được quyền lựa chọn giữa việc nộp phạt tiền hoặc chấp hành án phạt tù.",
+      "Nhà nước và chủ thể phạm tội đàm phán bình đẳng về loại hình phạt chính trước khi xét xử.",
+      "Hai bên không bình đẳng, không thỏa thuận; Nhà nước đơn phương định đoạt hình phạt."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Phần I.2 Tài liệu Luật Hình sự (LAW101), Luật Hình sự dùng phương pháp quyền uy (mệnh lệnh – phục tùng): hai bên không bình đẳng, không có sự thỏa thuận; Nhà nước đơn phương quyết định trách nhiệm hình sự và hình phạt."
+  },
+  {
+    "id": 9,
+    "topic": "Phần I. Khái quát về Luật Hình sự",
+    "question": "Nhóm quy định nào sau đây thuộc phạm vi nội dung của Phần chung Bộ luật Hình sự?",
+    "options": [
+      "Khái niệm tội phạm, độ tuổi chịu trách nhiệm hình sự, hình thức lỗi, đồng phạm và thời hiệu.",
+      "Quy định các tình tiết định khung tăng nặng riêng của tội nhận hối lộ và tội lừa đảo chiếm đoạt.",
+      "Mô tả hành vi khách quan và mức phạt tiền cụ thể đối với tội trộm cắp tài sản và tội tham ô.",
+      "Dấu hiệu pháp lý đặc trưng cùng khung hình phạt cụ thể của tội giết người và tội cướp tài sản."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Phần I.1 Tài liệu Luật Hình sự (LAW101), Phần chung quy định các nguyên tắc cơ bản và những chế định chung áp dụng cho mọi tội phạm (khái niệm tội phạm, độ tuổi, lỗi, đồng phạm, hệ thống hình phạt, thời hiệu...), còn mô tả từng tội cụ thể thuộc Phần các tội phạm."
+  },
+  {
+    "id": 10,
+    "topic": "Phần I. Khái quát về Luật Hình sự",
+    "question": "Việc Bộ luật Hình sự quy định các tội phá hoại hòa bình, chống loài người và tội phạm chiến tranh trực tiếp thể hiện nguyên tắc cơ bản nào?",
+    "options": [
+      "Nguyên tắc pháp chế xã hội chủ nghĩa về thẩm quyền lập pháp.",
+      "Nguyên tắc dân chủ xã hội chủ nghĩa trong bình đẳng công dân.",
+      "Nguyên tắc nhân đạo xã hội chủ nghĩa trong cải tạo phạm nhân.",
+      "Nguyên tắc kết hợp chủ nghĩa yêu nước và tinh thần quốc tế."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Phần I.3 Tài liệu Luật Hình sự (LAW101), nguyên tắc kết hợp chủ nghĩa yêu nước và tinh thần quốc tế được thể hiện rõ qua việc BLHS quy định các tội phá hoại hòa bình, chống loài người và tội phạm chiến tranh."
+  },
+  {
+    "id": 11,
+    "topic": "Phần I. Khái quát về Luật Hình sự",
+    "question": "Theo Điều 7 Bộ luật Hình sự về hiệu lực hồi tố, điều luật hình sự mới ban hành được áp dụng đối với hành vi phạm tội xảy ra trước khi điều luật có hiệu lực khi nào?",
+    "options": [
+      "Khi điều luật mới bổ sung thêm tội danh nặng hơn nhằm răn đe xã hội.",
+      "Khi cơ quan tiến hành tố tụng đề nghị áp dụng để bảo đảm tính nghiêm khắc.",
+      "Khi điều luật mới quy định theo hướng có lợi hơn cho người phạm tội.",
+      "Khi điều luật mới tăng mức phạt tù tối đa và kéo dài thời hiệu truy cứu."
+    ],
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Điều 7 BLHS (Sơ đồ tư duy Luật Hình sự 01), nguyên tắc chung là không áp dụng hiệu lực hồi tố của đạo luật hình sự, trừ trường hợp điều luật mới có lợi cho người phạm tội (xóa bỏ tội phạm, giảm nhẹ hình phạt...)."
+  },
+  {
+    "id": 12,
+    "topic": "Phần I. Khái quát về Luật Hình sự",
+    "question": "Tháng 02/2025, ông T thực hiện hành vi phạm tội theo điều luật X có khung hình phạt từ 03 đến 07 năm tù. Đến tháng 08/2025 khi xét xử, luật sửa đổi đã có hiệu lực quy định khung hình phạt của tội này giảm còn từ 01 đến 05 năm tù. Tòa án áp dụng quy định nào?",
+    "options": [
+      "Áp dụng luật cũ tháng 02/2025 vì pháp luật hình sự không cho phép áp dụng quy định mới.",
+      "Áp dụng mức trung bình cộng giữa hai khung hình phạt của luật cũ và luật sửa đổi mới.",
+      "Tạm đình chỉ vụ án để yêu cầu người bị hại lựa chọn áp dụng luật cũ hay luật sửa đổi.",
+      "Áp dụng luật sửa đổi có hiệu lực tháng 08/2025 vì quy định mới có lợi cho người phạm tội."
+    ],
+    "answer": 3,
+    "explanation": "[Vận dụng] Căn cứ Điều 7 BLHS, tuy nguyên tắc chung là không hồi tố, nhưng khi điều luật mới quy định hình phạt nhẹ hơn (có lợi cho người phạm tội) thì được áp dụng trở về trước đối với hành vi phạm tội xảy ra trước ngày điều luật có hiệu lực."
+  },
+  {
+    "id": 13,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Theo Điều 8 Bộ luật Hình sự, những chủ thể nào có thể thực hiện hành vi bị coi là tội phạm?",
+    "options": [
+      "Chỉ cá nhân là công dân Việt Nam đang cư trú hợp pháp trong lãnh thổ.",
+      "Mọi cá nhân từ sơ sinh trở lên hoặc mọi cơ quan hành chính nhà nước.",
+      "Người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại.",
+      "Pháp nhân phi thương mại, hộ gia đình và tổ hợp tác không có tư cách pháp nhân."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Điều 8 BLHS (Phần II.1 Tài liệu Luật Hình sự), tội phạm là hành vi nguy hiểm cho xã hội được quy định trong BLHS, do người có năng lực trách nhiệm hình sự hoặc pháp nhân thương mại thực hiện một cách cố ý hoặc vô ý."
+  },
+  {
+    "id": 14,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Theo khoản 2 Điều 8 Bộ luật Hình sự, hành vi tuy có dấu hiệu của tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể thì được xử lý như thế nào?",
+    "options": [
+      "Không phải là tội phạm và được xử lý bằng các biện pháp khác như hành chính, kỷ luật.",
+      "Vẫn bị coi là tội phạm ít nghiêm trọng và bắt buộc phải áp dụng hình phạt cảnh cáo.",
+      "Phải khởi tố vụ án hình sự trước rồi mới xem xét quyết định miễn chấp hành hình phạt.",
+      "Được chuyển hóa thành tội phạm chưa đạt và áp dụng một nửa mức khung hình phạt."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo khoản 2 Điều 8 BLHS (Phần II.1 Tài liệu Luật Hình sự), những hành vi tuy có dấu hiệu của tội phạm nhưng tính chất nguy hiểm cho xã hội không đáng kể thì không phải là tội phạm và được xử lý bằng các biện pháp khác (xử phạt hành chính, kỷ luật...)."
+  },
+  {
+    "id": 15,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Trong bốn dấu hiệu cơ bản của tội phạm, hai dấu hiệu nào thuộc nhóm mặt nội dung của tội phạm?",
+    "options": [
+      "Tính nguy hiểm cho xã hội và tính phải chịu hình phạt.",
+      "Tính nguy hiểm cho xã hội và tính có lỗi.",
+      "Tính trái pháp luật hình sự và tính phải chịu hình phạt.",
+      "Tính có lỗi và tính trái pháp luật hình sự."
+    ],
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Phần II.2 Tài liệu Luật Hình sự (LAW101), bốn dấu hiệu của tội phạm chia làm hai nhóm: Mặt nội dung (tính nguy hiểm cho xã hội; tính có lỗi) và Mặt hình thức (tính trái pháp luật hình sự; tính phải chịu hình phạt)."
+  },
+  {
+    "id": 16,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Trong các dấu hiệu cơ bản của tội phạm, dấu hiệu nào được xác định là cơ bản, quan trọng nhất và quyết định các dấu hiệu khác?",
+    "options": [
+      "Tính có lỗi của chủ thể.",
+      "Tính trái pháp luật hình sự.",
+      "Tính nguy hiểm cho xã hội.",
+      "Tính phải chịu hình phạt."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Phần II.2 Tài liệu Luật Hình sự (LAW101), tính nguy hiểm cho xã hội là dấu hiệu cơ bản, quan trọng nhất của tội phạm, quyết định các dấu hiệu khác và là cơ sở để nhà làm luật quy định hành vi vào BLHS."
+  },
+  {
+    "id": 17,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Nguyên tắc 'không buộc tội khách quan' trong Luật Hình sự Việt Nam gắn trực tiếp với dấu hiệu cơ bản nào của tội phạm?",
+    "options": [
+      "Tính nguy hiểm cho xã hội được đo bằng giá trị thiệt hại vật chất.",
+      "Tính trái pháp luật hình sự được ghi nhận trong điều luật cụ thể.",
+      "Tính phải chịu hình phạt nghiêm khắc do Tòa án quyết định.",
+      "Tính có lỗi của chủ thể đối với hành vi và hậu quả gây ra."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Phần II.2 Tài liệu Luật Hình sự (LAW101), lỗi là thái độ tâm lý của chủ thể đối với hành vi và hậu quả; Luật Hình sự Việt Nam không buộc tội khách quan nếu chủ thể không có lỗi."
+  },
+  {
+    "id": 18,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Theo Điều 9 Bộ luật Hình sự, việc phân chia tội phạm thành bốn loại căn cứ vào tính chất, mức độ nguy hiểm cho xã hội và tiêu chí nào sau đây?",
+    "options": [
+      "Tổng số tiền bồi thường thiệt hại dân sự mà bị cáo phải trả cho người bị hại.",
+      "Mức thấp nhất của khung hình phạt do Bộ luật Hình sự quy định đối với tội ấy.",
+      "Mức hình phạt tù cụ thể mà Hội đồng xét xử tuyên trong bản án sơ thẩm.",
+      "Mức cao nhất của khung hình phạt do Bộ luật Hình sự quy định đối với tội ấy."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Điều 9 BLHS (Phần II.3 Tài liệu Luật Hình sự), việc phân loại tội phạm căn cứ vào tính chất, mức độ nguy hiểm cho xã hội và mức cao nhất của khung hình phạt do BLHS quy định, không căn cứ vào mức án cụ thể Tòa án tuyên."
+  },
+  {
+    "id": 19,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Theo Điều 9 Bộ luật Hình sự, tội phạm rất nghiêm trọng có mức cao nhất của khung hình phạt do Bộ luật Hình sự quy định nằm trong khoảng nào?",
+    "options": [
+      "Phạt tiền, cải tạo không giam giữ hoặc phạt tù đến 03 năm.",
+      "Phạt tù từ trên 03 năm đến 07 năm.",
+      "Phạt tù từ trên 07 năm đến 15 năm.",
+      "Phạt tù từ trên 15 năm đến 20 năm, tù chung thân hoặc tử hình."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Điều 9 BLHS (Phần II.3 Tài liệu Luật Hình sự), 4 mức cao nhất của khung hình phạt lần lượt là: ≤ 03 năm (ít nghiêm trọng), > 03 đến 07 năm (nghiêm trọng), > 07 đến 15 năm (rất nghiêm trọng), > 15 đến 20 năm/chung thân/tử hình (đặc biệt nghiêm trọng)."
+  },
+  {
+    "id": 20,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Dấu hiệu pháp lý nào giúp phân biệt ranh giới bản chất giữa một hành vi là tội phạm với một hành vi vi phạm hành chính thông thường?",
+    "options": [
+      "Hành vi gây ra thiệt hại về tài sản và phát sinh nghĩa vụ bồi thường thiệt hại dân sự.",
+      "Mức độ nguy hiểm đáng kể cho xã hội và được quy định cụ thể trong Bộ luật Hình sự.",
+      "Hành vi được thực hiện vào ban đêm tại nơi công cộng và có nhiều người chứng kiến.",
+      "Chủ thể thực hiện hành vi là cá nhân đã đủ tuổi thành niên có năng lực hành vi đầy đủ."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Phần II.1–II.2 Tài liệu Luật Hình sự (LAW101), tội phạm đòi hỏi mức độ nguy hiểm cho xã hội đáng kể và có tính trái pháp luật hình sự (quy định trong BLHS); hành vi nguy hiểm không đáng kể hoặc chỉ vi phạm Nghị định xử phạt là vi phạm hành chính."
+  },
+  {
+    "id": 21,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Nếu một hành vi có tính nguy hiểm cho xã hội ở mức cao nhưng chưa được quy định trong Bộ luật Hình sự thì cơ quan tư pháp xử lý theo nguyên tắc nào?",
+    "options": [
+      "Chuyển sang áp dụng tội phạm ít nghiêm trọng và tuyên mức hình phạt cảnh cáo hoặc phạt tiền.",
+      "Không được coi là tội phạm và không được tự ý áp dụng tương tự pháp luật để truy cứu hình sự.",
+      "Đề nghị Chính phủ ban hành Nghị định bổ sung ngay tội danh mới để kịp thời khởi tố bị can.",
+      "Vẫn truy cứu trách nhiệm hình sự bằng cách áp dụng điều luật gần giống nhất trong Bộ luật Hình sự."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Phần I.3 và Phần II.2 Tài liệu Luật Hình sự (LAW101), dấu hiệu tính trái pháp luật hình sự cùng nguyên tắc pháp chế XHCN khẳng định hành vi chỉ bị coi là tội phạm nếu đã được quy định cụ thể trong Bộ luật Hình sự."
+  },
+  {
+    "id": 22,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Khi Tòa án áp dụng nhiều tình tiết giảm nhẹ nên tuyên mức án tù thấp hơn nhiều so với khung hình phạt của điều luật thì việc phân loại tội phạm theo Điều 9 thay đổi ra sao?",
+    "options": [
+      "Không thay đổi vì phân loại căn cứ vào mức cao nhất của khung hình phạt trong điều luật.",
+      "Chuyển thành tội phạm ít nghiêm trọng nếu mức án thực tế Tòa tuyên không quá ba năm tù.",
+      "Tự động hạ xuống một bậc nhẹ hơn tương ứng với mức án tù thực tế mà Tòa án đã tuyên.",
+      "Do Hội đồng xét xử tự quyết định trong bản án dựa trên nhân thân tốt của bị cáo."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Điều 9 BLHS (Phần II.3 Tài liệu Luật Hình sự), phân loại tội phạm căn cứ vào mức cao nhất của khung hình phạt do BLHS quy định, không căn cứ vào mức án cụ thể mà Tòa án tuyên."
+  },
+  {
+    "id": 23,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Theo Điều 9 Bộ luật Hình sự, một tội phạm có khung hình phạt từ 01 năm đến đúng 07 năm tù và một tội phạm có khung từ 07 năm đến đúng 15 năm tù lần lượt thuộc loại nào?",
+    "options": [
+      "Tội phạm rất nghiêm trọng và tội phạm đặc biệt nghiêm trọng.",
+      "Tội phạm nghiêm trọng và tội phạm đặc biệt nghiêm trọng.",
+      "Tội phạm nghiêm trọng và tội phạm rất nghiêm trọng.",
+      "Tội phạm ít nghiêm trọng và tội phạm nghiêm trọng."
+    ],
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Điều 9 BLHS, mức cao nhất đúng 07 năm thuộc khoảng 'từ trên 03 năm đến 07 năm' nên là tội phạm nghiêm trọng; mức cao nhất đúng 15 năm thuộc khoảng 'từ trên 07 năm đến 15 năm' nên là tội phạm rất nghiêm trọng."
+  },
+  {
+    "id": 24,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Trường hợp nào sau đây thuộc loại tội phạm đặc biệt nghiêm trọng theo Điều 9 Bộ luật Hình sự?",
+    "options": [
+      "Điều luật quy định hình phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù đến 03 năm.",
+      "Điều luật quy định khung hình phạt từ 05 năm đến 15 năm tù và phạt tiền bổ sung.",
+      "Điều luật quy định khung hình phạt từ 12 năm đến 20 năm tù hoặc tù chung thân.",
+      "Điều luật quy định khung hình phạt từ 02 năm đến 07 năm tù có tình tiết tăng nặng."
+    ],
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Điều 9 BLHS, tội phạm đặc biệt nghiêm trọng có mức cao nhất của khung hình phạt là phạt tù từ trên 15 năm đến 20 năm, tù chung thân hoặc tử hình. Mức 20 năm tù / chung thân thuộc loại đặc biệt nghiêm trọng."
+  },
+  {
+    "id": 25,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Bị cáo K phạm một tội có khung hình phạt do Bộ luật Hình sự quy định từ 05 năm đến 12 năm tù. Do K thành khẩn khai báo, tự nguyện bồi thường và có nhiều tình tiết giảm nhẹ, Tòa án tuyên phạt K 02 năm tù. Tội phạm K thực hiện thuộc loại nào?",
+    "options": [
+      "Tội phạm ít nghiêm trọng vì mức án Tòa án tuyên thực tế là 02 năm tù.",
+      "Tội phạm rất nghiêm trọng vì mức cao nhất của khung hình phạt là 12 năm tù.",
+      "Tội phạm đặc biệt nghiêm trọng vì hành vi có khung khởi điểm trên 03 năm tù.",
+      "Tội phạm nghiêm trọng vì mức khởi điểm của khung hình phạt là 05 năm tù."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng] Căn cứ Điều 9 BLHS, phân loại tội phạm dựa vào mức cao nhất của khung hình phạt (12 năm tù, nằm trong khoảng từ trên 07 năm đến 15 năm), không căn cứ mức án Tòa tuyên (02 năm tù). Do đó đây là tội phạm rất nghiêm trọng."
+  },
+  {
+    "id": 26,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Anh M phạm tội theo một khoản điều luật có khung hình phạt từ 01 năm đến 05 năm tù. Khi xét xử, Tòa án tuyên phạt anh M 18 tháng tù nhưng cho hưởng án treo. Căn cứ Điều 9 Bộ luật Hình sự, tội phạm anh M thực hiện thuộc loại nào?",
+    "options": [
+      "Tội phạm nghiêm trọng vì mức cao nhất của khung hình phạt là 05 năm tù.",
+      "Không phải là tội phạm vì bị cáo không phải chấp hành hình phạt tù giam.",
+      "Tội phạm rất nghiêm trọng vì hành vi có khung hình phạt cao hơn mức án treo.",
+      "Tội phạm ít nghiêm trọng vì mức án tuyên 18 tháng tù và được hưởng án treo."
+    ],
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo Điều 9 BLHS, mức cao nhất của khung hình phạt là 05 năm tù (nằm trong khoảng từ trên 03 năm đến 07 năm) nên đây là tội phạm nghiêm trọng, bất kể mức án cụ thể Tòa tuyên là 18 tháng tù cho hưởng án treo."
+  },
+  {
+    "id": 27,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Ông P lần đầu nhổ trộm vài bó rau trị giá 150.000 đồng tại vườn hàng xóm, chưa từng bị xử phạt hành chính và chưa bị kết án về tội xâm phạm sở hữu. Xét tính chất nguy hiểm cho xã hội không đáng kể, pháp luật xử lý hành vi của ông P thế nào?",
+    "options": [
+      "Khởi tố vụ án hình sự rồi ra quyết định miễn trách nhiệm hình sự theo chính sách đại xá.",
+      "Áp dụng hình phạt cải tạo không giam giữ để răn đe và phòng ngừa tái phạm tại địa phương.",
+      "Truy cứu trách nhiệm hình sự về tội trộm cắp tài sản ít nghiêm trọng với hình phạt cảnh cáo.",
+      "Không coi là tội phạm mà xử lý bằng biện pháp hành chính hoặc biện pháp khác phù hợp."
+    ],
+    "answer": 3,
+    "explanation": "[Vận dụng] Theo khoản 2 Điều 8 BLHS và Điều 173 BLHS (trộm cắp tài sản từ 2 triệu đồng trở lên hoặc có tình tiết đặc biệt), hành vi có tính chất nguy hiểm cho xã hội không đáng kể thì không phải là tội phạm mà xử lý hành chính hoặc biện pháp khác."
+  },
+  {
+    "id": 28,
+    "topic": "Phần II. Tội phạm và phân loại tội phạm",
+    "question": "Xét hai vụ việc: (1) Bị cáo D phạm tội theo khoản điều luật có khung từ 07 năm đến 15 năm tù nhưng được Tòa tuyên 06 năm tù; (2) Tài xế E chạy xe đúng luật thì một người bất ngờ lao từ bụi rậm ra sát đầu xe khiến E không thể phanh kịp làm nạn nhân tử vong. Kết luận pháp lý nào sau đây chính xác cho cả hai vụ việc?",
+    "options": [
+      "Tội của D là rất nghiêm trọng theo mức khung 15 năm; còn E vẫn bị buộc tội khách quan do hậu quả chết người.",
+      "Tội của D là nghiêm trọng theo mức án tuyên 06 năm; còn E phạm tội vô ý làm chết người.",
+      "Tội của D là rất nghiêm trọng theo mức khung 15 năm; còn E không phạm tội vì không có lỗi.",
+      "Tội của D là đặc biệt nghiêm trọng theo mức khung 15 năm; còn E chịu trách nhiệm hình sự giảm nhẹ."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng cao] Ở vụ (1), mức cao nhất của khung là 15 năm (trong khoảng > 07 đến 15 năm) nên theo Điều 9 BLHS là tội phạm rất nghiêm trọng (không căn cứ mức án tuyên 06 năm). Ở vụ (2), theo Phần II.2 Tài liệu Luật Hình sự, Luật Hình sự không buộc tội khách quan nếu chủ thể không có lỗi."
+  },
+  {
+    "id": 29,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Cấu thành tội phạm là cơ sở pháp lý để định tội danh, bao gồm bốn yếu tố nào sau đây?",
+    "options": [
+      "Hành vi, hậu quả, công cụ phương tiện và địa điểm thực hiện tội phạm.",
+      "Chủ thể, khách thể, hình phạt chính và các biện pháp tư pháp đi kèm.",
+      "Khách thể, mặt khách quan, chủ thể và mặt chủ quan của tội phạm.",
+      "Lỗi, động cơ, mục đích phạm tội và nhân thân của người phạm tội."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Phần III Tài liệu Luật Hình sự (LAW101), cấu thành tội phạm gồm 4 yếu tố: Khách thể của tội phạm, Mặt khách quan của tội phạm, Chủ thể của tội phạm và Mặt chủ quan của tội phạm."
+  },
+  {
+    "id": 30,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Trong cấu thành tội phạm, khách thể của tội phạm được hiểu là yếu tố nào sau đây?",
+    "options": [
+      "Con người cụ thể hoặc đồ vật hữu hình mà người phạm tội trực tiếp tác động.",
+      "Quan hệ xã hội được Luật Hình sự bảo vệ và bị hành vi phạm tội xâm hại.",
+      "Toàn bộ công cụ, phương tiện vật chất được sử dụng để thực hiện hành vi phạm tội.",
+      "Hậu quả thiệt hại về tính mạng, sức khỏe hoặc tài sản đo lường được bằng tiền."
+    ],
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Phần III.1 Tài liệu Luật Hình sự (LAW101), khách thể của tội phạm là quan hệ xã hội được Luật Hình sự bảo vệ và bị tội phạm xâm hại (khác với đối tượng tác động là con người hay vật cụ thể)."
+  },
+  {
+    "id": 31,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Trong các dấu hiệu thuộc mặt khách quan của tội phạm, dấu hiệu nào là bắt buộc ở mọi tội phạm?",
+    "options": [
+      "Công cụ, phương tiện và thời gian cụ thể thực hiện hành vi phạm tội.",
+      "Địa điểm công cộng và thủ đoạn tinh vi mà người phạm tội sử dụng.",
+      "Thiệt hại vật chất cụ thể trị giá từ hai triệu đồng trở lên đã xảy ra.",
+      "Hành vi nguy hiểm cho xã hội dưới dạng hành động hoặc không hành động."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Phần III.2 Tài liệu Luật Hình sự (LAW101), hành vi nguy hiểm cho xã hội (hành động hoặc không hành động) là dấu hiệu bắt buộc ở mọi tội phạm; các yếu tố như công cụ, phương tiện, thời gian, địa điểm, thủ đoạn chỉ bắt buộc nếu điều luật cụ thể quy định."
+  },
+  {
+    "id": 32,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Để trở thành chủ thể của tội phạm, một cá nhân phải đáp ứng đủ hai điều kiện cơ bản nào?",
+    "options": [
+      "Có việc làm ổn định và không mắc bất kỳ tiền án, tiền sự nào.",
+      "Đủ 18 tuổi trở lên và có quốc tịch Việt Nam thường trú trong nước.",
+      "Có năng lực trách nhiệm hình sự và đạt độ tuổi luật định.",
+      "Có tài sản riêng đứng tên hợp pháp và đã tốt nghiệp trung học."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Phần III.3 Tài liệu Luật Hình sự (LAW101), cá nhân là chủ thể của tội phạm phải có năng lực trách nhiệm hình sự (khả năng nhận thức và điều khiển hành vi) và đạt độ tuổi chịu TNHS theo luật định."
+  },
+  {
+    "id": 33,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Theo Điều 21 Bộ luật Hình sự, người thực hiện hành vi nguy hiểm cho xã hội trong khi đang mắc bệnh tâm thần làm mất khả năng nhận thức và điều khiển hành vi thì xử lý thế nào?",
+    "options": [
+      "Vẫn phải chịu trách nhiệm hình sự nhưng được giảm một nửa mức phạt tù.",
+      "Chuyển toàn bộ trách nhiệm hình sự sang cho người giám hộ hợp pháp gánh chịu.",
+      "Phải chịu trách nhiệm hình sự bình thường nếu gây hậu quả đặc biệt nghiêm trọng.",
+      "Không phải chịu trách nhiệm hình sự và bị áp dụng biện pháp bắt buộc chữa bệnh."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Điều 21 BLHS và Phần III.3 Tài liệu Luật Hình sự (LAW101), người mắc bệnh tâm thần hoặc bệnh khác làm mất khả năng nhận thức và điều khiển hành vi không phải chịu TNHS mà áp dụng biện pháp tư pháp bắt buộc chữa bệnh."
+  },
+  {
+    "id": 34,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Theo Điều 12 Bộ luật Hình sự, người từ đủ 14 tuổi đến dưới 16 tuổi phải chịu trách nhiệm hình sự về phạm vi tội phạm nào?",
+    "options": [
+      "Chỉ chịu trách nhiệm về các tội phạm ít nghiêm trọng và tội phạm nghiêm trọng do lỗi vô ý.",
+      "Phải chịu trách nhiệm hình sự về mọi tội phạm không phân biệt mức độ nghiêm trọng hay hình thức lỗi.",
+      "Chỉ chịu trách nhiệm về tội phạm rất nghiêm trọng và đặc biệt nghiêm trọng thuộc danh mục liệt kê.",
+      "Không phải chịu trách nhiệm hình sự về bất kỳ hành vi nào, chỉ áp dụng giáo dục tại gia đình."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Điều 12 BLHS (Phần III.3 Tài liệu Luật Hình sự), người từ đủ 16 tuổi trở lên chịu TNHS về mọi tội phạm; người từ đủ 14 đến dưới 16 tuổi chỉ chịu TNHS về tội phạm rất nghiêm trọng và đặc biệt nghiêm trọng thuộc danh mục liệt kê; dưới 14 tuổi không chịu TNHS."
+  },
+  {
+    "id": 35,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Theo Điều 75 và Điều 76 Bộ luật Hình sự, pháp nhân thương mại chỉ phải chịu trách nhiệm hình sự về các tội danh luật định khi đáp ứng đủ bốn điều kiện nào?",
+    "options": [
+      "Được thành lập trên năm năm; có từ năm mươi lao động; có chỉ đạo của hội đồng; chưa bị xử phạt.",
+      "Hoạt động xuất nhập khẩu; có sự đồng ý của cổ đông thiểu số; gây thiệt hại lớn; chưa phá sản.",
+      "Có vốn điều lệ lớn; nhân danh cá nhân giám đốc; có lợi nhuận vượt trội; đang hoạt động sản xuất.",
+      "Nhân danh pháp nhân; vì lợi ích pháp nhân; có chỉ đạo, điều hành hoặc chấp thuận; chưa hết thời hiệu."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Điều 75, Điều 76 BLHS (Phần III.3 Tài liệu Luật Hình sự), PNTM chỉ chịu TNHS về 33 tội danh luật định khi đủ 4 điều kiện: (1) nhân danh pháp nhân; (2) vì lợi ích của pháp nhân; (3) có sự chỉ đạo, điều hành hoặc chấp thuận của pháp nhân; (4) chưa hết thời hiệu truy cứu TNHS."
+  },
+  {
+    "id": 36,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Trong mặt chủ quan của tội phạm, dấu hiệu nào là bắt buộc ở mọi tội phạm và được chia thành bốn hình thức nào?",
+    "options": [
+      "Lỗi; gồm cố ý trực tiếp, cố ý gián tiếp, vô ý vì quá tự tin và vô ý do cẩu thả.",
+      "Trạng thái tâm lý; gồm kích động mạnh, hoảng loạn tinh thần, say rượu và thiếu hiểu biết.",
+      "Mục đích phạm tội; gồm chiếm đoạt tài sản, chống chính quyền, gây thương tích và che giấu.",
+      "Động cơ phạm tội; gồm vụ lợi, đê hèn, trả thù cá nhân và bộc phát nhất thời."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Phần III.4 Tài liệu Luật Hình sự (LAW101), mặt chủ quan gồm lỗi (bắt buộc ở mọi tội phạm), động cơ và mục đích (chỉ bắt buộc với một số tội); lỗi gồm 4 hình thức: cố ý trực tiếp, cố ý gián tiếp, vô ý vì quá tự tin, vô ý do cẩu thả."
+  },
+  {
+    "id": 37,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Trong vụ án A lén lút lấy trộm chiếc xe máy trị giá 30 triệu đồng của anh B, cách xác định đúng khách thể của tội phạm và đối tượng tác động là gì?",
+    "options": [
+      "Anh B là khách thể của tội phạm, còn hành vi lén lút lấy trộm là đối tượng tác động.",
+      "Chiếc xe máy là khách thể của tội phạm, còn anh B là đối tượng tác động trực tiếp.",
+      "Quan hệ sở hữu tài sản là khách thể của tội phạm, còn chiếc xe máy là đối tượng tác động.",
+      "Giá trị 30 triệu đồng là khách thể của tội phạm, còn quyền sở hữu là đối tượng tác động."
+    ],
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Phần III.1 Tài liệu Luật Hình sự (LAW101), trong tội trộm cắp xe máy, chiếc xe máy là đối tượng tác động (vật cụ thể bị tác động), còn quan hệ sở hữu tài sản được Luật Hình sự bảo vệ mới là khách thể của tội phạm."
+  },
+  {
+    "id": 38,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Hành vi phạm tội dưới dạng 'không hành động' trong mặt khách quan được thể hiện trong trường hợp nào sau đây?",
+    "options": [
+      "Người có nghĩa vụ và có điều kiện cứu giúp nhưng cố tình bỏ mặc người đang nguy hiểm đến tính mạng.",
+      "Người dùng vũ lực đe dọa trực tiếp buộc nạn nhân phải giao nộp tiền mặt và điện thoại di động.",
+      "Người lén lút phá khóa cửa nhà hàng xóm vào ban đêm để lấy đi nhiều tài sản có giá trị lớn.",
+      "Người đưa ra thông tin gian dối về dự án đầu tư để chiếm đoạt tiền góp vốn của nhiều khách hàng."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Phần III.2 Tài liệu Luật Hình sự (LAW101), hành vi nguy hiểm cho xã hội biểu hiện dưới dạng hành động (làm việc pháp luật cấm) hoặc không hành động (không làm việc pháp luật buộc phải làm dù có điều kiện thực hiện)."
+  },
+  {
+    "id": 39,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Người phạm tội trong tình trạng mất khả năng nhận thức hoặc khả năng điều khiển hành vi do dùng rượu, bia hoặc chất kích thích mạnh khác thì xử lý như thế nào?",
+    "options": [
+      "Được miễn trách nhiệm hình sự tương tự như người mắc bệnh tâm thần mất năng lực nhận thức.",
+      "Được chuyển toàn bộ trách nhiệm sang lỗi vô ý do cẩu thả để giảm một nửa khung hình phạt.",
+      "Vẫn phải chịu trách nhiệm hình sự bình thường vì tự mình đặt bản thân vào tình trạng đó.",
+      "Chỉ bị xử phạt vi phạm hành chính và áp dụng biện pháp bắt buộc cai nghiện tại cộng đồng."
+    ],
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo Phần III.3 Tài liệu Luật Hình sự (LAW101), phạm tội trong tình trạng mất khả năng nhận thức do dùng rượu, bia hoặc chất kích thích mạnh khác thì vẫn phải chịu TNHS, không được coi là mất năng lực TNHS do bệnh tâm thần."
+  },
+  {
+    "id": 40,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Nhóm tội phạm nào sau đây đòi hỏi người thực hiện phải là 'chủ thể đặc biệt' có thêm dấu hiệu riêng về chức vụ, quyền hạn?",
+    "options": [
+      "Tội cố ý gây thương tích và tội vô ý làm chết người.",
+      "Tội tham ô tài sản và tội nhận hối lộ.",
+      "Tội lừa đảo chiếm đoạt tài sản và tội cướp tài sản.",
+      "Tội trộm cắp tài sản và tội cướp giật tài sản."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Phần III.3 Tài liệu Luật Hình sự (LAW101) và Sơ đồ tư duy 03, một số tội đòi hỏi chủ thể đặc biệt có chức vụ, quyền hạn như tội tham ô tài sản (Đ.353), tội nhận hối lộ (Đ.354), tội lợi dụng chức vụ, quyền hạn (Đ.356)."
+  },
+  {
+    "id": 41,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Khi một pháp nhân thương mại đủ điều kiện và bị truy cứu trách nhiệm hình sự theo Điều 75 Bộ luật Hình sự thì trách nhiệm hình sự của cá nhân trực tiếp chỉ đạo, thực hiện hành vi được giải quyết ra sao?",
+    "options": [
+      "Cá nhân trực tiếp thực hiện được miễn trách nhiệm hình sự vì pháp nhân đã gánh chịu hình phạt thay.",
+      "Việc pháp nhân thương mại chịu trách nhiệm hình sự không loại trừ trách nhiệm hình sự của cá nhân.",
+      "Tòa án phải chọn một trong hai chủ thể là pháp nhân hoặc cá nhân để truy cứu nhằm tránh xử lý hai lần.",
+      "Chỉ truy cứu trách nhiệm hình sự cá nhân nếu pháp nhân thương mại không đủ tiền nộp phạt."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Phần III.3 Tài liệu Luật Hình sự (LAW101), việc pháp nhân thương mại chịu trách nhiệm hình sự không loại trừ trách nhiệm hình sự của cá nhân."
+  },
+  {
+    "id": 42,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Điểm khác biệt cốt lõi về mặt ý chí giữa lỗi cố ý trực tiếp và lỗi cố ý gián tiếp là gì?",
+    "options": [
+      "Cố ý trực tiếp chỉ xảy ra ở tội đặc biệt nghiêm trọng; cố ý gián tiếp chỉ có ở tội ít nghiêm trọng.",
+      "Cố ý trực tiếp thấy trước hậu quả xảy ra; cố ý gián tiếp hoàn toàn không thấy trước hậu quả.",
+      "Cố ý trực tiếp mong muốn hậu quả xảy ra; cố ý gián tiếp không mong muốn nhưng có ý thức để mặc.",
+      "Cố ý trực tiếp cho rằng ngăn ngừa được hậu quả; cố ý gián tiếp tin chắc hậu quả không xảy ra."
+    ],
+    "answer": 2,
+    "explanation": "[Thông hiểu] Theo bảng 4 hình thức lỗi ở Phần III.4 Tài liệu Luật Hình sự (LAW101), cả hai đều nhận thức rõ hành vi nguy hiểm, nhưng cố ý trực tiếp mong muốn hậu quả xảy ra, còn cố ý gián tiếp không mong muốn nhưng có ý thức để mặc hậu quả xảy ra."
+  },
+  {
+    "id": 43,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Cả người có lỗi cố ý gián tiếp và người có lỗi vô ý vì quá tự tin đều thấy trước hậu quả có thể xảy ra và đều không mong muốn hậu quả đó. Tiêu chí nào phân biệt rõ hai hình thức lỗi này?",
+    "options": [
+      "Cố ý gián tiếp hoàn toàn không biết hành vi nguy hiểm; vô ý vì quá tự tin nhận thức rõ tính nguy hiểm.",
+      "Cố ý gián tiếp có ý thức để mặc hậu quả xảy ra; vô ý vì quá tự tin tin rằng không xảy ra hoặc ngăn ngừa được.",
+      "Cố ý gián tiếp có mục đích chiếm đoạt tài sản rõ ràng; vô ý vì quá tự tin không có mục đích vụ lợi.",
+      "Cố ý gián tiếp do hành động trực tiếp gây ra; vô ý vì quá tự tin chỉ phát sinh từ hành vi không hành động."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Phần III.4 Tài liệu Luật Hình sự (LAW101), lỗi cố ý gián tiếp có thái độ bỏ mặc cho hậu quả xảy ra sao cũng được; còn lỗi vô ý vì quá tự tin chủ quan tin rằng hậu quả sẽ không xảy ra hoặc có thể ngăn ngừa được."
+  },
+  {
+    "id": 44,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Sự khác nhau cơ bản về mặt lý trí (nhận thức) giữa lỗi vô ý vì quá tự tin và lỗi vô ý do cẩu thả nằm ở điểm nào?",
+    "options": [
+      "Vô ý vì quá tự tin không có nghĩa vụ phải thấy trước; vô ý do cẩu thả nhận thức rất rõ hậu quả.",
+      "Vô ý vì quá tự tin mong muốn hậu quả nhẹ xảy ra; vô ý do cẩu thả mong muốn tránh mọi thiệt hại.",
+      "Vô ý vì quá tự tin để mặc hậu quả xảy ra; vô ý do cẩu thả chủ động tìm cách ngăn chặn hậu quả.",
+      "Quá tự tin thấy trước hậu quả có thể xảy ra; cẩu thả không thấy trước dù phải thấy trước."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Phần III.4 Tài liệu Luật Hình sự (LAW101), ở lỗi vô ý vì quá tự tin, chủ thể thấy trước hành vi có thể gây hậu quả nguy hiểm; còn ở lỗi vô ý do cẩu thả, chủ thể không thấy trước hậu quả mặc dù phải thấy trước và có thể thấy trước."
+  },
+  {
+    "id": 45,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Ông Q giăng dây điện trần nối nguồn 220V quanh vườn cây gần lối đi chung để chống trộm mà không có biển cảnh báo. Ông Q biết rõ điện có thể giật chết người qua lại nhưng vẫn mặc kệ, hậu quả làm một người đi đường vướng dây tử vong. Ông Q phạm tội với hình thức lỗi nào?",
+    "options": [
+      "Lỗi vô ý do cẩu thả.",
+      "Lỗi cố ý trực tiếp.",
+      "Lỗi cố ý gián tiếp.",
+      "Lỗi vô ý vì quá tự tin."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng] Ông Q nhận thức rõ hành vi giăng điện trần 220V là nguy hiểm và thấy trước hậu quả chết người có thể xảy ra; tuy không mong muốn chết người nhưng có ý thức bỏ mặc cho hậu quả xảy ra. Theo Phần III.4 Tài liệu Luật Hình sự, đây là lỗi cố ý gián tiếp."
+  },
+  {
+    "id": 46,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Anh S lái ô tô chạy vượt tốc độ cho phép qua đoạn đường đông học sinh tan trường. Anh S thấy trước việc phóng nhanh có thể gây tai nạn, nhưng tin vào kinh nghiệm lái xe 15 năm của mình sẽ xử lý kịp nên vẫn nhấn ga, dẫn đến đâm bị thương nặng một học sinh. Hình thức lỗi của anh S là gì?",
+    "options": [
+      "Lỗi vô ý do cẩu thả.",
+      "Lỗi vô ý vì quá tự tin.",
+      "Lỗi cố ý trực tiếp.",
+      "Lỗi cố ý gián tiếp."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng] Anh S thấy trước hành vi phóng nhanh có thể gây hậu quả nguy hiểm, nhưng chủ quan tin vào tay lái của mình cho rằng hậu quả sẽ không xảy ra hoặc có thể ngăn ngừa được. Theo Phần III.4 Tài liệu Luật Hình sự, đây là lỗi vô ý vì quá tự tin."
+  },
+  {
+    "id": 47,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Do chủ quan không thực hiện quy trình đối chiếu nhãn thuốc bắt buộc trước khi tiêm, điều dưỡng viên N đã lấy nhầm lọ thuốc có vỏ ngoài tương tự tiêm cho bệnh nhân khiến nạn nhân tử vong. Điều dưỡng N hoàn toàn không nghĩ tới việc lấy nhầm thuốc. Hình thức lỗi của N là gì?",
+    "options": [
+      "Lỗi vô ý vì quá tự tin.",
+      "Lỗi cố ý trực tiếp.",
+      "Lỗi cố ý gián tiếp.",
+      "Lỗi vô ý do cẩu thả."
+    ],
+    "answer": 3,
+    "explanation": "[Vận dụng] Điều dưỡng N không thấy trước hậu quả gây chết người mặc dù với trách nhiệm nghề nghiệp thì phải thấy trước và có thể thấy trước nếu kiểm tra nhãn thuốc. Theo Phần III.4 Tài liệu Luật Hình sự, đây là lỗi vô ý do cẩu thả."
+  },
+  {
+    "id": 48,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Minh (15 tuổi 04 tháng) có năng lực nhận thức bình thường, thực hiện hai hành vi độc lập: (1) lén lấy trộm chiếc xe đạp trị giá 2,5 triệu đồng thuộc khoản 1 tội trộm cắp tài sản (khung tối đa 03 năm tù); (2) dùng dao đe dọa cướp điện thoại thuộc tội cướp tài sản (rất nghiêm trọng). Theo Điều 12 Bộ luật Hình sự, Minh phải chịu trách nhiệm hình sự về hành vi nào?",
+    "options": [
+      "Chỉ chịu trách nhiệm hình sự về tội cướp tài sản, không chịu trách nhiệm về tội trộm cắp ít nghiêm trọng.",
+      "Chỉ chịu trách nhiệm hình sự về tội trộm cắp tài sản vì đã có thiệt hại vật chất trên hai triệu đồng.",
+      "Chịu trách nhiệm hình sự về cả hai tội danh vì Minh đã vượt qua độ tuổi đủ 14 tuổi theo luật định.",
+      "Không chịu trách nhiệm hình sự về cả hai hành vi vì Minh chưa đủ 16 tuổi vào thời điểm thực hiện."
+    ],
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo Điều 12 BLHS (Phần III.3 Tài liệu Luật Hình sự), người từ đủ 14 đến dưới 16 tuổi chỉ chịu TNHS về tội phạm rất nghiêm trọng và đặc biệt nghiêm trọng thuộc danh mục liệt kê (có cướp tài sản), nên Minh không chịu TNHS về tội trộm cắp ít nghiêm trọng (khung ≤ 03 năm)."
+  },
+  {
+    "id": 49,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Theo chủ trương của Hội đồng quản trị nhằm cắt giảm chi phí xử lý chất thải, Giám đốc Công ty TNHH X đã nhân danh công ty chỉ đạo xả trực tiếp nước thải chưa xử lý ra sông gây ô nhiễm môi trường nghiêm trọng (thuộc nhóm tội danh Điều 76) và chưa hết thời hiệu. Chủ thể nào có thể phải chịu trách nhiệm hình sự?",
+    "options": [
+      "Không chủ thể nào chịu trách nhiệm hình sự vì vi phạm môi trường chỉ áp dụng xử phạt hành chính.",
+      "Chỉ cá nhân Giám đốc chịu trách nhiệm hình sự vì pháp nhân thương mại không chịu trách nhiệm hình sự.",
+      "Cả Công ty TNHH X và cá nhân Giám đốc cùng những người liên quan trực tiếp chỉ đạo, thực hiện.",
+      "Chỉ Công ty TNHH X chịu trách nhiệm hình sự vì hành vi được thực hiện nhân danh và vì lợi ích công ty."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng] Công ty TNHH X thỏa mãn đủ 4 điều kiện tại Điều 75 BLHS và hành vi thuộc nhóm tội môi trường trong 33 tội danh luật định (Đ.76); đồng thời việc pháp nhân chịu TNHS không loại trừ TNHS của cá nhân Giám đốc và người liên quan."
+  },
+  {
+    "id": 50,
+    "topic": "Phần III. Cấu thành tội phạm",
+    "question": "Sau khi tự ý uống say rượu, Hùng (17 tuổi 02 tháng) xô xát với anh V rồi dùng chai thủy tinh đập liên tiếp vào đầu anh V với ý định làm anh V bị thương nặng, gây tỷ lệ tổn thương cơ thể 25% (tội cố ý gây thương tích theo Điều 134). Đánh giá nào sau đây chính xác về các yếu tố cấu thành tội phạm của Hùng?",
+    "options": [
+      "Hùng có năng lực TNHS nhưng khách thể của tội phạm là chiếc chai thủy tinh dùng làm hung khí gây thương tích.",
+      "Hùng được miễn TNHS vì đang trong tình trạng say rượu mất khả năng nhận thức; đối tượng tác động là sức khỏe anh V.",
+      "Hùng đủ tuổi và vẫn có năng lực TNHS dù say rượu; khách thể là quyền bất khả xâm phạm sức khỏe; lỗi cố ý trực tiếp.",
+      "Hùng chỉ chịu TNHS khi tội thuộc loại rất nghiêm trọng vì chưa đủ 18 tuổi; lỗi của Hùng là lỗi cố ý gián tiếp."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng cao] Theo Phần III Tài liệu Luật Hình sự: (1) Hùng 17 tuổi 02 tháng (≥ 16 tuổi theo Đ.12) nên chịu TNHS mọi tội, và tự uống say rượu vẫn phải chịu TNHS; (2) Khách thể là quan hệ xã hội bảo vệ sức khỏe con người (chai thủy tinh là công cụ, cơ thể anh V là đối tượng tác động); (3) Hùng cố ý đập vào đầu và mong muốn gây thương tích nặng nên lỗi là cố ý trực tiếp."
+  },
+  {
+    "id": 51,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Các giai đoạn thực hiện tội phạm (chuẩn bị phạm tội, phạm tội chưa đạt, tội phạm hoàn thành) chỉ đặt ra đối với nhóm tội phạm nào sau đây?",
+    "options": [
+      "Mọi tội phạm bất kể thực hiện do lỗi cố ý hay lỗi vô ý.",
+      "Chỉ các tội phạm do pháp nhân thương mại thực hiện.",
+      "Các tội phạm được thực hiện với hình thức lỗi vô ý.",
+      "Các tội phạm được thực hiện với hình thức lỗi cố ý."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Phần IV Tài liệu Luật Hình sự (LAW101), các giai đoạn thực hiện tội phạm chỉ có ở tội phạm cố ý (vì người phạm tội vô ý không có chủ đích hướng tới việc thực hiện tội phạm)."
+  },
+  {
+    "id": 52,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Theo Điều 14 và Phần IV Tài liệu Luật Hình sự, người từ đủ 14 tuổi đến dưới 16 tuổi chỉ phải chịu trách nhiệm hình sự về giai đoạn chuẩn bị phạm tội đối với hai tội danh nào?",
+    "options": [
+      "Tội cố ý gây thương tích và tội lừa đảo chiếm đoạt tài sản.",
+      "Tội trộm cắp tài sản và tội cướp giật tài sản.",
+      "Tội giết người và tội cướp tài sản.",
+      "Tội tham ô tài sản và tội nhận hối lộ."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Phần IV Tài liệu Luật Hình sự (LAW101), chuẩn bị phạm tội là tìm kiếm, sửa soạn công cụ, phương tiện hoặc tạo điều kiện khác; người từ đủ 14 đến dưới 16 tuổi chỉ chịu TNHS về chuẩn bị phạm tội giết người và cướp tài sản."
+  },
+  {
+    "id": 53,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Theo Điều 15 Bộ luật Hình sự, phạm tội chưa đạt là trường hợp cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì lý do nào?",
+    "options": [
+      "Vì những nguyên nhân khách quan ngoài ý muốn của người phạm tội.",
+      "Vì người phạm tội mới chỉ dừng ở bước tìm kiếm, sửa soạn công cụ.",
+      "Vì người phạm tội tự nguyện dừng lại dù không có bất kỳ cản trở nào.",
+      "Vì hành vi đã đủ cấu thành tội phạm nhưng chưa gây thiệt hại tài sản."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Điều 15 BLHS (Phần IV Tài liệu Luật Hình sự), phạm tội chưa đạt là cố ý thực hiện tội phạm nhưng không thực hiện được đến cùng vì nguyên nhân ngoài ý muốn, và người thực hiện vẫn phải chịu TNHS về tội phạm chưa đạt."
+  },
+  {
+    "id": 54,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Theo Điều 16 Bộ luật Hình sự, người tự ý nửa chừng chấm dứt việc phạm tội (tự mình dừng lại tuy không có gì ngăn cản) được hưởng hậu quả pháp lý nào?",
+    "options": [
+      "Vẫn phải chịu đầy đủ trách nhiệm hình sự như trường hợp tội phạm đã hoàn thành.",
+      "Chịu mức hình phạt bằng một nửa khung hình phạt của tội phạm chưa đạt.",
+      "Chỉ được áp dụng tình tiết giảm nhẹ khi Tòa án tuyên hình phạt chính.",
+      "Được miễn trách nhiệm hình sự về tội định phạm nếu không cấu thành tội khác."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Điều 16 BLHS (Phần IV Tài liệu Luật Hình sự), người tự ý nửa chừng chấm dứt việc phạm tội được miễn TNHS về tội định phạm; nhưng nếu hành vi thực tế đã làm cấu thành tội khác thì phải chịu TNHS về tội khác đó."
+  },
+  {
+    "id": 55,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Theo Điều 17 Bộ luật Hình sự, đồng phạm là trường hợp có từ hai người trở lên cố ý cùng thực hiện một tội phạm và bao gồm bốn loại người nào?",
+    "options": [
+      "Người thực hành, người tổ chức, người xúi giục và người giúp sức.",
+      "Người chủ mưu, người thực hành, người bị hại và người bảo lãnh tài sản.",
+      "Người thực hành, người che giấu, người không tố giác và người chứng kiến.",
+      "Người tổ chức, người trực tiếp gây án, người hòa giải và người tiêu thụ."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Điều 17 BLHS (Phần IV Tài liệu Luật Hình sự), đồng phạm có từ 02 người trở lên cố ý cùng thực hiện một tội phạm, gồm 4 loại: người thực hành (bắt buộc phải có), người tổ chức, người xúi giục và người giúp sức."
+  },
+  {
+    "id": 56,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Theo Bộ luật Hình sự, thời hiệu truy cứu trách nhiệm hình sự tương ứng với bốn loại tội phạm (ít nghiêm trọng, nghiêm trọng, rất nghiêm trọng, đặc biệt nghiêm trọng) lần lượt là bao nhiêu năm?",
+    "options": [
+      "02 năm; 05 năm; 10 năm; 15 năm.",
+      "03 năm; 05 năm; 10 năm; 15 năm.",
+      "05 năm; 10 năm; 15 năm; 20 năm.",
+      "05 năm; 10 năm; 20 năm; 30 năm."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Phần IV Tài liệu Luật Hình sự (LAW101), thời hiệu truy cứu TNHS lần lượt là: tội phạm ít nghiêm trọng 05 năm; nghiêm trọng 10 năm; rất nghiêm trọng 15 năm; đặc biệt nghiêm trọng 20 năm."
+  },
+  {
+    "id": 57,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Theo Điều 29 Bộ luật Hình sự, căn cứ nào sau đây dẫn đến việc bắt buộc miễn trách nhiệm hình sự cho người phạm tội?",
+    "options": [
+      "Người bị hại gửi đơn xin rút yêu cầu bồi thường và xin giảm nhẹ hình phạt cho bị cáo.",
+      "Người phạm tội có nhân thân tốt, phạm tội lần đầu và thuộc trường hợp ít nghiêm trọng.",
+      "Thay đổi chính sách, pháp luật làm hành vi hết nguy hiểm hoặc có quyết định đại xá.",
+      "Người phạm tội đã tự nguyện bồi thường toàn bộ thiệt hại vật chất cho người bị hại."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Điều 29 BLHS (Phần IV Tài liệu Luật Hình sự), hai căn cứ bắt buộc miễn TNHS là: khi có sự thay đổi chính sách, pháp luật làm hành vi không còn nguy hiểm cho xã hội nữa; hoặc khi có quyết định đại xá."
+  },
+  {
+    "id": 58,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Điểm khác nhau cốt lõi để phân biệt 'phạm tội chưa đạt' (Điều 15) với 'tự ý nửa chừng chấm dứt việc phạm tội' (Điều 16) là yếu tố nào?",
+    "options": [
+      "Giá trị tài sản dự định chiếm đoạt có vượt quá mức hai triệu đồng hay chưa vượt quá mức này.",
+      "Dừng lại do nguyên nhân ngoài ý muốn hay tự nguyện dừng khi không có gì ngăn cản.",
+      "Người thực hiện phạm tội một mình hay có sự tham gia bàn bạc của từ hai người trở lên.",
+      "Hành vi phạm tội được thực hiện vào ban ngày hay ban đêm và có sử dụng hung khí hay không."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Điều 15 và Điều 16 BLHS (Phần IV Tài liệu Luật Hình sự), phạm tội chưa đạt dừng lại vì nguyên nhân ngoài ý muốn (vẫn chịu TNHS); tự ý nửa chừng chấm dứt là tự mình dừng lại tuy không có gì ngăn cản (được miễn TNHS tội định phạm)."
+  },
+  {
+    "id": 59,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Khi người phạm tội tự ý nửa chừng chấm dứt việc phạm tội, họ vẫn phải chịu trách nhiệm hình sự trong trường hợp nào?",
+    "options": [
+      "Khi hành vi thực tế đã thực hiện đủ yếu tố cấu thành một tội phạm độc lập khác.",
+      "Khi tội định phạm ban đầu thuộc nhóm tội phạm rất nghiêm trọng hoặc đặc biệt nghiêm trọng.",
+      "Khi người phạm tội từng có một tiền sự về vi phạm hành chính trước thời điểm dừng lại.",
+      "Khi người bị hại phát hiện ra ý định ban đầu và làm đơn tố giác lên cơ quan công an."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Điều 16 BLHS (Phần IV Tài liệu Luật Hình sự), người tự ý nửa chừng chấm dứt việc phạm tội được miễn TNHS về tội định phạm; tuy nhiên, nếu hành vi thực tế đã làm cấu thành một tội khác thì vẫn phải chịu TNHS về tội khác đó."
+  },
+  {
+    "id": 60,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Nhận định nào sau đây là đúng về đồng phạm theo Điều 17 Bộ luật Hình sự?",
+    "options": [
+      "Hai người cùng có hành vi vô ý gây ra một vụ tai nạn nghiêm trọng được xác định là đồng phạm giản đơn.",
+      "Không có đồng phạm trong lỗi vô ý; người thực hành là vai trò bắt buộc phải có trong vụ án đồng phạm.",
+      "Phạm tội có tổ chức là trường hợp có từ năm người trở lên cùng tham gia dù không câu kết chặt chẽ.",
+      "Vụ án đồng phạm có thể chỉ gồm người tổ chức và người giúp sức mà không cần có người thực hành."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Điều 17 BLHS (Phần IV Tài liệu Luật Hình sự), đồng phạm đòi hỏi từ 02 người trở lên cố ý cùng thực hiện một tội phạm (không có đồng phạm vô ý), bắt buộc có người thực hành, và phạm tội có tổ chức là đồng phạm có sự câu kết chặt chẽ."
+  },
+  {
+    "id": 61,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Trong một vụ án đồng phạm, nếu người thực hành tự ý thực hiện thêm một hành vi phạm tội khác vượt ra ngoài sự bàn bạc, thống nhất chung thì các đồng phạm còn lại xử lý thế nào?",
+    "options": [
+      "Chỉ người tổ chức phải chịu trách nhiệm hình sự chung, còn người xúi giục và giúp sức được miễn.",
+      "Tất cả các đồng phạm phải liên đới chịu trách nhiệm hình sự về toàn bộ hành vi vượt quá đó.",
+      "Các đồng phạm khác chịu một nửa mức hình phạt của hành vi vượt quá do người thực hành gây ra.",
+      "Các đồng phạm khác không phải chịu trách nhiệm hình sự về hành vi vượt quá của người thực hành."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Phần IV Tài liệu Luật Hình sự (LAW101), những người đồng phạm khác không phải chịu trách nhiệm hình sự về hành vi vượt quá của người thực hành."
+  },
+  {
+    "id": 62,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Về hành vi che giấu tội phạm và không tố giác tội phạm, quy định nào sau đây là chính xác?",
+    "options": [
+      "Che giấu là không hứa hẹn trước; người thân được miễn trừ trừ tội an ninh quốc gia, đặc biệt nghiêm trọng.",
+      "Bất kỳ người hàng xóm nào biết tội phạm ít nghiêm trọng xảy ra mà không báo công an đều bị truy cứu hình sự.",
+      "Cha mẹ, vợ chồng và con ruột được miễn trách nhiệm về không tố giác đối với cả tội xâm phạm an ninh quốc gia.",
+      "Hứa hẹn trước sẽ che giấu tài sản sau khi gây án bị xử lý về tội che giấu chứ không phải đồng phạm giúp sức."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Phần IV Tài liệu Luật Hình sự (LAW101), che giấu là không hứa hẹn trước (nếu hứa hẹn trước là đồng phạm giúp sức). Ông, bà, cha, mẹ, con, cháu, anh chị em ruột, vợ/chồng không phải chịu TNHS về che giấu hoặc không tố giác, trừ các tội xâm phạm an ninh quốc gia hoặc tội đặc biệt nghiêm trọng khác theo luật định."
+  },
+  {
+    "id": 63,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Nhóm tội phạm nào sau đây KHÔNG áp dụng thời hiệu truy cứu trách nhiệm hình sự theo Bộ luật Hình sự?",
+    "options": [
+      "Tất cả các tội phạm đặc biệt nghiêm trọng có mức cao nhất của khung hình phạt là tù chung thân hoặc tử hình.",
+      "Tội xâm phạm an ninh quốc gia; phá hoại hòa bình, chống loài người, chiến tranh; tham ô, nhận hối lộ khoản 3 và khoản 4.",
+      "Các tội xâm phạm trật tự quản lý kinh tế và môi trường do pháp nhân thương mại thực hiện có tính chất kéo dài.",
+      "Tội cướp tài sản có tổ chức; tội trộm cắp tài sản có giá trị đặc biệt lớn; tội cố ý gây thương tích dẫn đến chết người."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Phần IV Tài liệu Luật Hình sự (LAW101), không áp dụng thời hiệu truy cứu TNHS đối với: các tội xâm phạm an ninh quốc gia; các tội phá hoại hòa bình, chống loài người, chiến tranh; tội tham ô tài sản và tội nhận hối lộ thuộc khoản 3, khoản 4 Điều 353, 354 BLHS."
+  },
+  {
+    "id": 64,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Vì mâu thuẫn cá nhân, A mua trái phép một khẩu súng quân dụng rồi tìm đến nhà B định bắn B. Khi thấy B đang bế con nhỏ đứng trước sân mà hoàn toàn không có ai cản trở, A động lòng thương nên tự bỏ đi và không bắn nữa. A phải chịu trách nhiệm hình sự như thế nào?",
+    "options": [
+      "Miễn trách nhiệm hình sự về tội giết người nhưng vẫn chịu trách nhiệm tội tàng trữ trái phép vũ khí quân dụng.",
+      "Chỉ bị xử phạt hành chính về hành vi gây rối trật tự công cộng và tịch thu khẩu súng quân dụng đã mua.",
+      "Vẫn phải chịu trách nhiệm hình sự về tội giết người ở giai đoạn phạm tội chưa đạt do đã cầm súng tới hiện trường.",
+      "Được miễn hoàn toàn mọi trách nhiệm hình sự vì A đã tự nguyện dừng lại trước khi gây ra hậu quả chết người."
+    ],
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo Điều 16 BLHS (Phần IV Tài liệu Luật Hình sự), A tự ý nửa chừng chấm dứt việc phạm tội nên được miễn TNHS về tội giết người định phạm; nhưng hành vi mua, cất giữ súng quân dụng trái phép đã cấu thành tội độc lập khác nên A vẫn phải chịu TNHS về tội đó."
+  },
+  {
+    "id": 65,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "K và L bàn bạc thống nhất cùng đột nhập nhà ông H để trộm cắp tài sản; K đứng ngoài cảnh giới còn L vào trong lấy tài sản. Bất ngờ chủ nhà tỉnh giấc hô hoán, L liền rút dao giấu sẵn trong người đâm chết ông H mà K hoàn toàn không biết và không bàn bạc từ trước. Trách nhiệm hình sự của K được xác định ra sao?",
+    "options": [
+      "K chịu trách nhiệm hình sự đồng phạm về cả tội trộm cắp tài sản lẫn tội giết người cùng với L.",
+      "K chỉ chịu trách nhiệm về tội không tố giác tội phạm chứ không phải là đồng phạm trong vụ án này.",
+      "K được miễn trách nhiệm hình sự vì K chỉ đứng bên ngoài cảnh giới chứ không trực tiếp lấy tài sản.",
+      "K chỉ chịu trách nhiệm hình sự về tội trộm cắp tài sản, không chịu trách nhiệm về tội giết người của L."
+    ],
+    "answer": 3,
+    "explanation": "[Vận dụng] K là đồng phạm giúp sức trong tội trộm cắp tài sản. Việc L tự ý đâm chết chủ nhà là hành vi vượt quá của người thực hành; theo Phần IV Tài liệu Luật Hình sự, đồng phạm khác không chịu TNHS về hành vi vượt quá này."
+  },
+  {
+    "id": 66,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Trước khi T đi trộm cắp xe máy, bạn thân của T là M đã hứa hẹn trước: 'Cứ lấy xe về rồi tao cất giấu trong kho giúp mày'. Sau khi vụ án xảy ra, mẹ ruột của T biết việc con phạm tội trộm cắp (loại nghiêm trọng) nhưng đã không tố giác với công an. Xác định đúng trách nhiệm hình sự của M và mẹ ruột của T?",
+    "options": [
+      "M là đồng phạm giúp sức tội trộm cắp tài sản; mẹ ruột của T không phải chịu trách nhiệm về không tố giác.",
+      "M phạm tội che giấu tội phạm độc lập; mẹ ruột của T phạm tội không tố giác tội phạm theo luật định.",
+      "Cả M và mẹ ruột của T đều được miễn trách nhiệm hình sự vì không trực tiếp thực hiện hành vi lấy xe.",
+      "M không phải đồng phạm vì chỉ giữ xe sau vụ trộm; mẹ ruột của T là đồng phạm giúp sức về tinh thần."
+    ],
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo Phần IV Tài liệu Luật Hình sự, việc M hứa hẹn trước sẽ cất giấu tài sản khiến M trở thành đồng phạm giúp sức (không phải tội che giấu độc lập). Còn mẹ ruột của T không phải chịu TNHS về không tố giác vì đây không phải tội xâm phạm an ninh quốc gia hay tội đặc biệt nghiêm trọng thuộc diện ngoại lệ."
+  },
+  {
+    "id": 67,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Xét hai hành vi phạm tội cùng xảy ra vào tháng 03/2015 và đến tháng 05/2026 (sau 11 năm) mới bị phát hiện, cả hai người đều không phạm tội mới và không trốn truy nã: (1) Anh X phạm tội thuộc khung từ 02 năm đến 07 năm tù; (2) Ông Y phạm tội tham ô tài sản thuộc khoản 4 Điều 353 Bộ luật Hình sự. Xác định thời hiệu truy cứu của hai trường hợp?",
+    "options": [
+      "Cả X và Y đều đã hết thời hiệu truy cứu vì thời gian 11 năm đã vượt quá mốc thời hiệu chung của pháp luật.",
+      "Trường hợp của X đã hết thời hiệu truy cứu 10 năm; trường hợp của Y vẫn bị truy cứu vì không áp dụng thời hiệu.",
+      "Cả X và Y đều còn thời hiệu truy cứu vì thời hiệu tối thiểu cho tội có khung tù giam là 15 năm và 20 năm.",
+      "Trường hợp của X vẫn còn thời hiệu 15 năm; còn trường hợp của Y đã hết thời hiệu 10 năm kể từ ngày phạm tội."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng] (1) Tội của X có mức cao nhất của khung là 07 năm nên là tội phạm nghiêm trọng (Đ.9), thời hiệu truy cứu là 10 năm; sau 11 năm (2026 - 2015 = 11 > 10) đã hết thời hiệu. (2) Theo Phần IV Tài liệu Luật Hình sự, tội tham ô tài sản khoản 4 Điều 353 không áp dụng thời hiệu nên ông Y vẫn bị truy cứu TNHS."
+  },
+  {
+    "id": 68,
+    "topic": "Phần IV. Các giai đoạn phạm tội, đồng phạm, miễn TNHS và thời hiệu",
+    "question": "Ba người gồm C (19 tuổi), D (15 tuổi 08 tháng) và E (24 tuổi) cùng bàn bạc lên kế hoạch cướp tài sản của cửa hàng vàng. C kích động, thúc đẩy D tham gia; D trực tiếp đi mua dao, chuẩn bị găng tay để gây án; E hứa hẹn trước sẽ đón cả nhóm bằng ô tô và cất giấu vàng sau khi cướp. Khi cả nhóm chuẩn bị xuất phát thì bị công an bắt giữ. Kết luận nào sau đây hoàn toàn đúng?",
+    "options": [
+      "Cả ba người đều được miễn TNHS vì chưa có tài sản nào bị chiếm đoạt và chưa gây thương tích cho ai.",
+      "Cả ba đều chịu TNHS ở giai đoạn chuẩn bị phạm tội cướp tài sản; C là xúi giục, D là thực hành, E là giúp sức.",
+      "E chỉ bị xử lý về tội che giấu tội phạm chứ không phải đồng phạm vì vụ cướp thực tế vẫn chưa xảy ra.",
+      "D không chịu TNHS vì chưa đủ 16 tuổi và mới ở giai đoạn chuẩn bị; chỉ có C và E chịu trách nhiệm hình sự."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng cao] Theo Phần IV Tài liệu Luật Hình sự: (1) Người từ đủ 14 đến dưới 16 tuổi vẫn phải chịu TNHS về chuẩn bị phạm tội giết người và cướp tài sản, nên D (15 tuổi 08 tháng) vẫn chịu TNHS; (2) Việc E hứa hẹn trước cất giấu là đồng phạm giúp sức; (3) C kích động thúc đẩy là người xúi giục, D trực tiếp chuẩn bị thực hiện là người thực hành."
+  },
+  {
+    "id": 69,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Hình phạt là biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước được quy định trong Bộ luật Hình sự và do cơ quan nào có thẩm quyền quyết định áp dụng?",
+    "options": [
+      "Tòa án nhân dân có thẩm quyền thông qua bản án hình sự.",
+      "Ủy ban nhân dân cấp xã nơi người phạm tội đăng ký thường trú.",
+      "Cơ quan cảnh sát điều tra ngay sau khi kết thúc điều tra vụ án.",
+      "Viện kiểm sát nhân dân cùng với Ủy ban nhân dân cấp tỉnh sở tại."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Phần V Tài liệu Luật Hình sự (LAW101), hình phạt là biện pháp cưỡng chế nghiêm khắc nhất của Nhà nước được quy định trong BLHS, do Tòa án quyết định áp dụng nhằm trừng trị, giáo dục người phạm tội và phòng ngừa tội phạm."
+  },
+  {
+    "id": 70,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Theo quy định của Bộ luật Hình sự, nguyên tắc áp dụng hình phạt chính và hình phạt bổ sung đối với mỗi tội phạm là gì?",
+    "options": [
+      "Mỗi tội phạm bắt buộc phải áp dụng đồng thời cả một hình phạt chính và một hình phạt bổ sung.",
+      "Hình phạt bổ sung có thể được Tòa án tuyên độc lập mà không cần áp dụng hình phạt chính.",
+      "Mỗi tội phạm chỉ áp dụng một hình phạt chính và có thể kèm một hoặc nhiều hình phạt bổ sung.",
+      "Mỗi tội phạm có thể áp dụng cùng lúc hai hình phạt chính nhưng tối đa một hình phạt bổ sung."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Phần V Tài liệu Luật Hình sự (LAW101), đối với mỗi tội phạm, người phạm tội hoặc PNTM chỉ bị áp dụng một hình phạt chính (tuyên độc lập) và có thể bị áp dụng một hoặc nhiều hình phạt bổ sung (không tuyên độc lập)."
+  },
+  {
+    "id": 71,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Theo Điều 32 Bộ luật Hình sự, hệ thống hình phạt đối với cá nhân phạm tội gồm mấy hình phạt chính, mấy hình phạt bổ sung và hai hình phạt nào vừa có thể là chính vừa có thể là bổ sung?",
+    "options": [
+      "06 hình phạt chính, 06 hình phạt bổ sung; hai hình phạt lưỡng tính là tịch thu tài sản và trục xuất.",
+      "07 hình phạt chính, 07 hình phạt bổ sung; hai hình phạt lưỡng tính là phạt tiền và trục xuất.",
+      "05 hình phạt chính, 05 hình phạt bổ sung; hai hình phạt lưỡng tính là cảnh cáo và quản chế.",
+      "07 hình phạt chính, 05 hình phạt bổ sung; hai hình phạt lưỡng tính là phạt tiền và cấm cư trú."
+    ],
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Điều 32 BLHS (Phần V Tài liệu Luật Hình sự), cá nhân có 7 hình phạt chính (Cảnh cáo; Phạt tiền; Cải tạo không giam giữ; Trục xuất; Tù có thời hạn; Tù chung thân; Tử hình) và 7 hình phạt bổ sung; trong đó Phạt tiền và Trục xuất có thể là chính hoặc bổ sung (khi không là chính)."
+  },
+  {
+    "id": 72,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Theo Điều 77 Bộ luật Hình sự, ba hình phạt chính áp dụng đối với pháp nhân thương mại phạm tội gồm những loại nào?",
+    "options": [
+      "Cảnh cáo; cấm kinh doanh lĩnh vực nhất định; cấm huy động vốn ngân hàng.",
+      "Tịch thu toàn bộ tài sản; khôi phục tình trạng ban đầu; đình chỉ có thời hạn.",
+      "Phạt tiền; đình chỉ hoạt động có thời hạn; đình chỉ hoạt động vĩnh viễn.",
+      "Phạt tiền; cải tạo không giam giữ; tước giấy phép đăng ký kinh doanh."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Điều 77 BLHS (Phần V Tài liệu Luật Hình sự và Sơ đồ tư duy 03), PNTM có 3 hình phạt chính (Phạt tiền; Đình chỉ hoạt động có thời hạn; Đình chỉ hoạt động vĩnh viễn) và 3 hình phạt bổ sung (Cấm kinh doanh, hoạt động trong lĩnh vực nhất định; Cấm huy động vốn; Phạt tiền khi không là chính)."
+  },
+  {
+    "id": 73,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Theo Bộ luật Hình sự, hình phạt tử hình KHÔNG được áp dụng đối với nhóm đối tượng nào sau đây?",
+    "options": [
+      "Người mắc bệnh thông thường; người là lao động chính trong gia đình; người đã bồi thường một phần thiệt hại.",
+      "Người phạm tội lần đầu có nhân thân tốt; phụ nữ đã kết hôn; người đủ 60 tuổi trở lên khi xét xử.",
+      "Công dân nước ngoài phạm tội trên lãnh thổ Việt Nam; người đủ 65 tuổi trở lên; người tự thú sau khi gây án.",
+      "Người dưới 18 tuổi khi phạm tội; phụ nữ có thai hoặc nuôi con dưới 36 tháng; người đủ 75 tuổi khi phạm tội."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Sơ đồ tư duy Luật Hình sự 02 và 03, hình phạt tử hình cấm áp dụng đối với: người dưới 18 tuổi khi phạm tội (không áp dụng cả tù chung thân và tử hình); phụ nữ có thai hoặc đang nuôi con dưới 36 tháng tuổi; người từ đủ 75 tuổi trở lên khi phạm tội."
+  },
+  {
+    "id": 74,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Biện pháp nào sau đây là biện pháp tư pháp trong Bộ luật Hình sự (chứ không phải hình phạt chính hay hình phạt bổ sung)?",
+    "options": [
+      "Bắt buộc chữa bệnh đối với cá nhân và khôi phục tình trạng ban đầu đối với pháp nhân.",
+      "Cấm đảm nhiệm chức vụ, cấm hành nghề hoặc làm công việc nhất định có thời hạn.",
+      "Cấm cư trú, quản chế tại địa phương và tước một số quyền công dân theo bản án.",
+      "Cải tạo không giam giữ, phạt tiền và đình chỉ hoạt động kinh doanh có thời hạn."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Theo Điều 46–48 BLHS (Phần V Tài liệu Luật Hình sự), các biện pháp tư pháp gồm: tịch thu vật, tiền trực tiếp liên quan đến tội phạm; trả lại tài sản, sửa chữa, bồi thường thiệt hại; buộc công khai xin lỗi; bắt buộc chữa bệnh (cá nhân); khôi phục tình trạng ban đầu (pháp nhân)."
+  },
+  {
+    "id": 75,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Khi quyết định hình phạt, Tòa án dựa vào bốn căn cứ nào theo Bộ luật Hình sự?",
+    "options": [
+      "Đề nghị của cơ quan điều tra; hoàn cảnh gia đình người bị hại; nơi cư trú của bị cáo; số lượng người làm chứng.",
+      "Ý kiến thống nhất của bị hại; giá trị tài sản hiện có của bị cáo; trình độ học vấn; mức độ dư luận báo chí.",
+      "Mức án trung bình của các năm trước; khả năng nộp tiền phạt; thái độ của gia đình bị cáo; địa điểm xảy ra vụ án.",
+      "Quy định của BLHS; tính chất, mức độ nguy hiểm của hành vi; nhân thân người phạm tội; tình tiết giảm nhẹ và tăng nặng."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Điều 50 BLHS (Phần V Tài liệu Luật Hình sự), 4 căn cứ quyết định hình phạt gồm: quy định của BLHS; tính chất, mức độ nguy hiểm của hành vi; nhân thân người phạm tội; các tình tiết giảm nhẹ và tăng nặng trách nhiệm hình sự."
+  },
+  {
+    "id": 76,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Theo Điều 65 Bộ luật Hình sự, điều kiện về mức hình phạt tù và khoảng thời gian thử thách của chế định án treo được quy định như thế nào?",
+    "options": [
+      "Xử phạt tù không quá 05 năm và ấn định thời gian thử thách từ 06 tháng đến 03 năm.",
+      "Xử phạt tù không quá 07 năm và ấn định thời gian thử thách từ 02 năm đến 07 năm.",
+      "Xử phạt tù không quá 02 năm và ấn định thời gian thử thách cố định đúng 02 năm.",
+      "Xử phạt tù không quá 03 năm và ấn định thời gian thử thách từ 01 năm đến 05 năm."
+    ],
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Điều 65 BLHS (Sơ đồ tư duy Luật Hình sự 02), án treo áp dụng khi xử phạt tù không quá 03 năm (≤ 03 năm) với người có nhân thân tốt và đủ điều kiện luật định, cùng thời gian thử thách từ 01 năm đến 05 năm."
+  },
+  {
+    "id": 77,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Điểm phân biệt đúng giữa 'tịch thu tài sản' (Điều 32) và 'tịch thu vật, tiền trực tiếp liên quan đến tội phạm' (Điều 46–48) trong Bộ luật Hình sự là gì?",
+    "options": [
+      "Tịch thu tài sản là hình phạt bổ sung; tịch thu vật, tiền trực tiếp liên quan đến tội phạm là biện pháp tư pháp.",
+      "Tịch thu tài sản chỉ áp dụng cho pháp nhân; tịch thu vật, tiền trực tiếp liên quan chỉ áp dụng cho cá nhân.",
+      "Tịch thu tài sản là hình phạt chính; tịch thu vật, tiền trực tiếp liên quan đến tội phạm là hình phạt bổ sung.",
+      "Cả hai đều là hình phạt bổ sung và chỉ được tuyên kèm theo hình phạt tù chung thân hoặc tử hình."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Phần V Tài liệu Luật Hình sự (LAW101) và Sơ đồ tư duy 02, 'Tịch thu tài sản' là một trong 7 hình phạt bổ sung đối với cá nhân (Đ.32), còn 'Tịch thu vật, tiền trực tiếp liên quan đến tội phạm' là biện pháp tư pháp (Đ.46–48)."
+  },
+  {
+    "id": 78,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Quy tắc nào sau đây là chính xác khi Tòa án xem xét tình tiết giảm nhẹ và tình tiết tăng nặng trách nhiệm hình sự?",
+    "options": [
+      "Tình tiết định tội, định khung không tính lại; Tòa được thêm tình tiết giảm nhẹ nhưng không tự thêm tăng nặng.",
+      "Chỉ cần có một tình tiết giảm nhẹ duy trì thái độ khai báo tốt là Tòa án bắt buộc phải quyết định hình phạt dưới khung.",
+      "Tình tiết đã định khung vẫn được tính lại lần nữa để tăng nặng; Tòa có quyền tự bổ sung cả tình tiết tăng nặng và giảm nhẹ.",
+      "Tòa án không được coi bất kỳ tình tiết nào ngoài danh mục điều luật là tình tiết giảm nhẹ, nhưng được thêm tình tiết tăng nặng."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Phần V Tài liệu Luật Hình sự (LAW101) và Đ.51–52 BLHS, tình tiết đã là dấu hiệu định tội hoặc định khung thì không tính lại; Tòa án có thể coi tình tiết khác là giảm nhẹ (và có từ 02 tình tiết giảm nhẹ trở lên có thể quyết định dưới khung), nhưng không được tự thêm tình tiết tăng nặng."
+  },
+  {
+    "id": 79,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Trường hợp nào sau đây thuộc diện 'tái phạm nguy hiểm' theo Bộ luật Hình sự?",
+    "options": [
+      "Đã bị xử phạt vi phạm hành chính hai lần về hành vi trộm cắp rồi nay lại phạm tội lần đầu.",
+      "Đã bị kết án về tội ít nghiêm trọng, đã được xóa án tích rồi lại phạm tội nghiêm trọng.",
+      "Đã bị kết án về tội ít nghiêm trọng do cố ý, chưa xóa án tích mà lại phạm tội ít nghiêm trọng do vô ý.",
+      "Đã tái phạm, chưa được xóa án tích mà lại thực hiện hành vi phạm tội do cố ý."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Phần V Tài liệu Luật Hình sự (LAW101), tái phạm nguy hiểm là: đã tái phạm chưa xóa án tích lại phạm tội cố ý; hoặc đã bị kết án rất/đặc biệt nghiêm trọng do cố ý chưa xóa án tích lại phạm tội rất/đặc biệt nghiêm trọng do cố ý."
+  },
+  {
+    "id": 80,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Đối với người dưới 18 tuổi phạm tội, bên cạnh việc không áp dụng tù chung thân và tử hình, mức phạt tù có thời hạn tối đa được giới hạn như thế nào so với mức của điều luật áp dụng cho người lớn?",
+    "options": [
+      "Cả hai nhóm tuổi từ đủ 14 đến dưới 18 tuổi đều chịu chung mức tối đa không quá 1/2 mức phạt người lớn.",
+      "Từ đủ 14 đến dưới 16 tuổi không quá 1/2 mức phạt; từ đủ 16 đến dưới 18 tuổi không quá 3/4 mức phạt.",
+      "Từ đủ 14 đến dưới 16 tuổi không quá 1/4 mức phạt; từ đủ 16 đến dưới 18 tuổi không quá 2/3 mức phạt.",
+      "Từ đủ 14 đến dưới 16 tuổi không quá 1/3 mức phạt; từ đủ 16 đến dưới 18 tuổi không quá 1/2 mức phạt."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Sơ đồ tư duy Luật Hình sự 03 (Nguyên tắc xử lý người dưới 18 tuổi phạm tội), không áp dụng tù chung thân và tử hình; mức phạt tối đa với người từ đủ 14 đến dưới 16 tuổi ≤ 1/2 mức phạt người lớn và từ đủ 16 đến dưới 18 tuổi ≤ 3/4 mức phạt người lớn."
+  },
+  {
+    "id": 81,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Cặp dấu hiệu hành vi khách quan nào giúp phân biệt chính xác ba tội danh: Cướp tài sản (Đ.168), Cướp giật tài sản (Đ.171) và Trộm cắp tài sản (Đ.173)?",
+    "options": [
+      "Cướp dùng vũ lực hoặc đe dọa ngay tức khắc; cướp giật nhanh chóng, công khai; trộm cắp lén lút (từ 2 triệu đồng).",
+      "Cướp và cướp giật đều phải từ 2 triệu đồng trở lên; còn trộm cắp đòi hỏi tài sản phải từ 4 triệu đồng trở lên.",
+      "Cướp thực hiện lén lút ban đêm; cướp giật dùng thủ đoạn gian dối; trộm cắp dùng vũ lực uy hiếp chủ sở hữu.",
+      "Cướp giật có dùng vũ lực trực tiếp; cướp tài sản không dùng vũ lực; trộm cắp công khai lấy trước mặt chủ nhà."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Sơ đồ tư duy Luật Hình sự 03: Cướp tài sản (Đ.168) dùng vũ lực hoặc đe dọa dùng vũ lực ngay tức khắc; Cướp giật tài sản (Đ.171) chiếm đoạt nhanh chóng, công khai; Trộm cắp tài sản (Đ.173) chiếm đoạt lén lút với giá trị ≥ 2 triệu đồng (hoặc dưới mức này có tình tiết luật định)."
+  },
+  {
+    "id": 82,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Tiêu chí nào giúp phân biệt tội Lừa đảo chiếm đoạt tài sản (Điều 174) với tội Lạm dụng tín nhiệm chiếm đoạt tài sản (Điều 175)?",
+    "options": [
+      "Lừa đảo đòi hỏi giá trị tài sản từ 4 triệu đồng trở lên; còn lạm dụng tín nhiệm chỉ cần giá trị từ 2 triệu đồng trở lên.",
+      "Lừa đảo yêu cầu chủ thể là người có chức vụ quyền hạn; còn lạm dụng tín nhiệm áp dụng cho mọi cá nhân bình thường.",
+      "Lừa đảo chỉ xảy ra trong hợp đồng vay mượn hợp pháp; còn lạm dụng tín nhiệm dùng vũ lực đe dọa người giữ tài sản.",
+      "Lừa đảo gian dối trước để nhận tài sản (từ 2 triệu); lạm dụng tín nhiệm nhận hợp pháp rồi chiếm đoạt (từ 4 triệu)."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Sơ đồ tư duy Luật Hình sự 03: Lừa đảo chiếm đoạt tài sản (Đ.174) dùng thủ đoạn gian dối để chiếm đoạt (giá trị ≥ 2 triệu đồng); Lạm dụng tín nhiệm chiếm đoạt tài sản (Đ.175) có được tài sản một cách hợp pháp trước (vay, mượn, thuê...) rồi mới chiếm đoạt (giá trị ≥ 4 triệu đồng)."
+  },
+  {
+    "id": 83,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Dấu hiệu nào phân biệt rõ tội Tham ô tài sản (Điều 353) với tội Nhận hối lộ (Điều 354) trong nhóm tội phạm tham nhũng?",
+    "options": [
+      "Tham ô là chiếm đoạt tài sản mình có trách nhiệm quản lý; nhận hối lộ là nhận lợi ích để làm hoặc không làm một việc.",
+      "Tham ô chỉ áp dụng hình phạt tiền bổ sung; nhận hối lộ chỉ áp dụng hình phạt cải tạo không giam giữ và cảnh cáo.",
+      "Tham ô áp dụng thời hiệu truy cứu tối đa 15 năm; nhận hối lộ áp dụng thời hiệu tối đa 10 năm cho mọi khoản.",
+      "Tham ô do người không có chức vụ thực hiện; nhận hối lộ chỉ do pháp nhân thương mại có vốn nhà nước thực hiện."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Sơ đồ tư duy Luật Hình sự 03, Tham ô tài sản (Đ.353) là lợi dụng chức vụ, quyền hạn chiếm đoạt tài sản được giao quản lý; còn Nhận hối lộ (Đ.354) là nhận lợi ích (vật chất hoặc phi vật chất) để làm hoặc không làm một việc vì lợi ích/theo yêu cầu của người đưa hối lộ."
+  },
+  {
+    "id": 84,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Một người 15 tuổi 02 tháng phạm tội thuộc danh mục phải chịu trách nhiệm hình sự, trong đó điều luật áp dụng có mức phạt tù cao nhất là 16 năm tù. Mức phạt tù tối đa mà Tòa án có thể áp dụng đối với người này là bao nhiêu?",
+    "options": [
+      "06 năm tù.",
+      "08 năm tù.",
+      "10 năm tù.",
+      "12 năm tù."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng] Theo quy tắc xử lý người dưới 18 tuổi phạm tội (Sơ đồ tư duy 03), người từ đủ 14 đến dưới 16 tuổi chịu mức phạt tù tối đa không quá 1/2 mức phạt tù mà điều luật quy định cho người lớn: 1/2 × 16 năm = 08 năm tù."
+  },
+  {
+    "id": 85,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Một người 17 tuổi 05 tháng thực hiện hành vi phạm tội mà điều luật tương ứng quy định mức phạt tù cao nhất là 12 năm tù. Theo nguyên tắc xử lý người dưới 18 tuổi phạm tội, mức phạt tù tối đa mà Tòa án có thể tuyên đối với người này là bao nhiêu?",
+    "options": [
+      "06 năm tù.",
+      "08 năm tù.",
+      "09 năm tù.",
+      "10 năm tù."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng] Theo quy tắc xử lý người dưới 18 tuổi phạm tội (Sơ đồ tư duy 03), người từ đủ 16 đến dưới 18 tuổi chịu mức phạt tù tối đa không quá 3/4 mức phạt tù của điều luật áp dụng cho người lớn: 3/4 × 12 năm = 09 năm tù."
+  },
+  {
+    "id": 86,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Hai bị cáo cùng phạm tội lần đầu, có nhân thân tốt và nơi cư trú rõ ràng: bị cáo A bị Tòa án xử phạt 03 năm tù; bị cáo B bị Tòa án xử phạt 04 năm tù. Căn cứ Điều 65 Bộ luật Hình sự, trường hợp nào đủ điều kiện về mức án để xem xét cho hưởng án treo?",
+    "options": [
+      "Chỉ bị cáo B đủ điều kiện nếu tự nguyện chấp nhận thời gian thử thách kéo dài gấp đôi là 08 năm.",
+      "Chỉ bị cáo A đủ điều kiện về mức án (tù không quá 03 năm), kèm thời gian thử thách từ 01 đến 05 năm.",
+      "Cả bị cáo A và bị cáo B đều đủ điều kiện xem xét án treo vì cả hai đều có nhân thân tốt và phạm tội lần đầu.",
+      "Không bị cáo nào đủ điều kiện vì án treo chỉ áp dụng cho mức hình phạt tù dưới 02 năm hoặc cải tạo không giam giữ."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng] Theo Điều 65 BLHS (Sơ đồ tư duy 02), điều kiện bắt buộc về mức phạt để xem xét án treo là xử phạt tù không quá 03 năm (≤ 03 năm), với thời gian thử thách từ 01 năm đến 05 năm. Do đó bị cáo A (03 năm) đủ điều kiện, còn bị cáo B (04 năm > 03 năm) không đủ điều kiện."
+  },
+  {
+    "id": 87,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Thấy chị Hoa đứng bên lề đường nghe điện thoại trị giá 12 triệu đồng, Sơn điều khiển xe máy áp sát, nhanh tay giật phăng chiếc điện thoại trước mặt chị Hoa rồi tăng ga bỏ chạy mất dạng (không dùng vũ lực đánh đập hay đe dọa chị Hoa). Hành vi của Sơn cấu thành tội danh nào?",
+    "options": [
+      "Tội lạm dụng tín nhiệm chiếm đoạt tài sản theo Điều 175 Bộ luật Hình sự.",
+      "Tội cướp tài sản theo Điều 168 Bộ luật Hình sự.",
+      "Tội trộm cắp tài sản theo Điều 173 Bộ luật Hình sự.",
+      "Tội cướp giật tài sản theo Điều 171 Bộ luật Hình sự."
+    ],
+    "answer": 3,
+    "explanation": "[Vận dụng] Sơn lợi dụng sự sơ hở, công khai và nhanh chóng giật lấy điện thoại rồi tẩu thoát mà không dùng vũ lực hoặc đe dọa dùng vũ lực ngay tức khắc. Theo Sơ đồ tư duy 03, đây là dấu hiệu đặc trưng của Tội cướp giật tài sản (Điều 171 BLHS)."
+  },
+  {
+    "id": 88,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Năm 2023, Nam bị kết án 02 năm tù về tội cố ý gây thương tích thuộc loại tội phạm nghiêm trọng. Sau khi chấp hành xong án phạt tù và chưa được xóa án tích, năm 2025 Nam lại cố ý thực hiện tội trộm cắp tài sản (loại ít nghiêm trọng). Hành vi mới của Nam thuộc trường hợp nào?",
+    "options": [
+      "Thuộc trường hợp tái phạm (chưa phải tái phạm nguy hiểm).",
+      "Không phải tái phạm vì tội lần sau chỉ thuộc loại ít nghiêm trọng.",
+      "Không phải tái phạm vì Nam đã chấp hành xong hình phạt tù lần trước.",
+      "Thuộc trường hợp tái phạm nguy hiểm do hai lần đều phạm tội cố ý."
+    ],
+    "answer": 0,
+    "explanation": "[Vận dụng] Theo Phần V Tài liệu Luật Hình sự, Nam đã bị kết án, chưa được xóa án tích mà lại phạm tội cố ý nên là tái phạm. Nam chưa thuộc tái phạm nguy hiểm vì chưa từng tái phạm trước đó và tội lần trước/lần sau không phải rất hoặc đặc biệt nghiêm trọng do cố ý."
+  },
+  {
+    "id": 89,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Tuấn (15 tuổi 06 tháng) dùng dao kề vào cổ uy hiếp ngay tức khắc buộc anh Minh phải giao chiếc xe máy rồi tẩu thoát. Hành vi bị truy tố theo khoản 2 Điều 168 Bộ luật Hình sự có khung hình phạt tù từ 07 năm đến 15 năm. Kết luận tổng hợp nào sau đây chính xác nhất?",
+    "options": [
+      "Tội cướp tài sản thuộc loại đặc biệt nghiêm trọng; Tuấn chưa đủ 16 tuổi nên được miễn toàn bộ TNHS.",
+      "Tội cướp tài sản thuộc loại rất nghiêm trọng; Tuấn đủ tuổi chịu TNHS và mức phạt tù tối đa không quá 7,5 năm.",
+      "Tội cướp giật tài sản thuộc loại rất nghiêm trọng; Tuấn đủ tuổi chịu TNHS và mức phạt tù tối đa không quá 11,25 năm.",
+      "Tội cướp tài sản thuộc loại nghiêm trọng; Tuấn chịu mức phạt tù tối đa bằng 3/4 khung là 11 năm 03 tháng."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng cao] (1) Dùng dao uy hiếp ngay tức khắc là Tội cướp tài sản (Đ.168); (2) Mức cao nhất khung là 15 năm (> 07 đến 15 năm) nên là tội phạm rất nghiêm trọng (Đ.9); (3) Tuấn 15 tuổi 06 tháng (14–<16) phạm tội rất nghiêm trọng thuộc danh mục nên đủ tuổi chịu TNHS (Đ.12); (4) Mức phạt tối đa của người 14–<16 tuổi không quá 1/2 mức người lớn: 1/2 × 15 = 7,5 năm (07 năm 06 tháng)."
+  },
+  {
+    "id": 90,
+    "topic": "Phần V. Hình phạt, biện pháp tư pháp, quyết định hình phạt và tội phạm điển hình",
+    "question": "Bà H (76 tuổi vào thời điểm phạm tội) lợi dụng chức vụ được giao quản lý ngân sách để chiếm đoạt số tiền đặc biệt lớn, bị truy tố theo khoản 4 Điều 353 Bộ luật Hình sự (khung hình phạt cao nhất đến tử hình) sau 22 năm kể từ ngày phạm tội. Đánh giá pháp lý toàn diện nào sau đây là chính xác?",
+    "options": [
+      "Tội nhận hối lộ đặc biệt nghiêm trọng; đã hết thời hiệu 20 năm nên đình chỉ vụ án và chỉ thu hồi tài sản chiếm đoạt.",
+      "Tội tham ô tài sản đặc biệt nghiêm trọng; vẫn bị truy cứu vì không áp dụng thời hiệu; không áp dụng tử hình do đủ 75 tuổi.",
+      "Tội tham ô tài sản rất nghiêm trọng; không áp dụng thời hiệu và có thể tuyên tử hình vì hậu quả gây ra đặc biệt lớn.",
+      "Tội lợi dụng chức vụ quyền hạn; còn thời hiệu truy cứu và được áp dụng án treo do người phạm tội đã trên 75 tuổi."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng cao] (1) Lợi dụng chức vụ chiếm đoạt tài sản được giao quản lý là Tội tham ô tài sản (Đ.353), khung đến tử hình nên thuộc loại đặc biệt nghiêm trọng (Đ.9); (2) Khoản 4 Điều 353 không áp dụng thời hiệu nên sau 22 năm vẫn truy cứu (Phần IV); (3) Bà H 76 tuổi (≥ 75 tuổi khi phạm tội) nên không áp dụng hình phạt tử hình (Sơ đồ tư duy 02)."
+  }
+]
