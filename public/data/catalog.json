@@ -16,6 +16,13 @@
           "description": "Nghiên cứu các quy luật chung nhất của sự vận động và phát triển xã hội loài người.",
           "quizzes": [
             {
+              "id": "triet-chuong3-tong-hop-chuan-thi",
+              "title": "Tổng hợp chuẩn thi Chương 3: Chủ nghĩa duy vật lịch sử (120 câu)",
+              "description": "Bộ đề tổng hợp mới 100% bao phủ trọn 5 phần (HTKT-XH, Giai cấp & Dân tộc, Nhà nước & CMXH, Ý thức XH, Con người), chuẩn kiểm định Python, 0 lộ độ dài.",
+              "questionCount": 120,
+              "file": "data/triet-hoc/chuong3-tong-hop-chuan-thi.json"
+            },
+            {
               "id": "triet-chuong3-phan1-htktxh-v2",
               "title": "Phần I: Học thuyết hình thái kinh tế - xã hội (100 câu)",
               "description": "Bản chuẩn hóa độ nhiễu cao gồm 4 chuyên đề: Sản xuất vật chất, LLSX & QHSX, CSHT & KTTT, Quá trình lịch sử - tự nhiên.",
