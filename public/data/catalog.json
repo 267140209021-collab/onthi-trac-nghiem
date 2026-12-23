@@ -11,6 +11,34 @@
       "description": "Ngân hàng câu hỏi ôn thi đại học theo Giáo trình Triết học Mác - Lênin (Bộ GD&ĐT, 2021).",
       "sections": [
         {
+          "id": "triet-de-thi-thu-cuoi-ky",
+          "name": "Bộ đề thi thử cuối kỳ (50 câu • 10% C1 • 30% C2 • 60% C3)",
+          "description": "3 đề thi thử độc lập chuẩn ma trận thi cuối kỳ (5 câu Chương 1, 15 câu Chương 2, 30 câu Chương 3), chuẩn kiểm định Python, 0 câu trùng lặp giữa các đề.",
+          "quizzes": [
+            {
+              "id": "triet-de-thi-thu-01",
+              "title": "Đề thi thử cuối kỳ số 01 (50 câu)",
+              "description": "Chuẩn ma trận 5 câu Chương 1 • 15 câu Chương 2 • 30 câu Chương 3. Trọng tâm nền tảng kinh điển, phân biệt bẫy khái niệm và quy luật cơ bản.",
+              "questionCount": 50,
+              "file": "data/triet-hoc/de-thi-thu-01.json"
+            },
+            {
+              "id": "triet-de-thi-thu-02",
+              "title": "Đề thi thử cuối kỳ số 02 (50 câu)",
+              "description": "Chuẩn ma trận 5 câu Chương 1 • 15 câu Chương 2 • 30 câu Chương 3. Trọng tâm cặp phạm trù, quy luật phủ định, tính độc lập tương đối YTXH và con người.",
+              "questionCount": 50,
+              "file": "data/triet-hoc/de-thi-thu-02.json"
+            },
+            {
+              "id": "triet-de-thi-thu-03",
+              "title": "Đề thi thử cuối kỳ số 03 (50 câu)",
+              "description": "Chuẩn ma trận 5 câu Chương 1 • 15 câu Chương 2 • 30 câu Chương 3. Tăng cường câu vận dụng thực tiễn, liên hệ đổi mới Việt Nam và bẫy thi kinh điển.",
+              "questionCount": 50,
+              "file": "data/triet-hoc/de-thi-thu-03.json"
+            }
+          ]
+        },
+        {
           "id": "chuong-3-cndvls",
           "name": "Chương 3: Chủ nghĩa duy vật lịch sử",
           "description": "Nghiên cứu các quy luật chung nhất của sự vận động và phát triển xã hội loài người.",
