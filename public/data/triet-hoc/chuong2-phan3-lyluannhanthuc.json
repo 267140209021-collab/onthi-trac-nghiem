@@ -2,586 +2,586 @@
   {
     "id": 1,
     "topic": "Chuyên đề 1: Bản chất nhận thức & Các nguyên tắc lý luận nhận thức",
-    "question": "Theo quan điểm của chủ nghĩa duy tâm chủ quan, bản chất của quá trình nhận thức được hiểu như thế nào?",
+    "question": "Theo quan niệm của triết học Mác - Lênin, bản chất của nhận thức là gì?",
     "options": [
-      "Là sự hồi tưởng của linh hồn bất tử về thế giới ý niệm có trước giới tự nhiên",
-      "Là sự phản ánh nguyên xi, thụ động các sự vật vào bộ óc như tấm gương phẳng",
-      "Là sự phản ánh trạng thái chủ quan, phức hợp cảm giác của con người",
-      "Là quá trình cải biến thế giới vật chất thông qua lao động sản xuất lịch sử"
+      "Sự phản ánh chủ động, tích cực, sáng tạo của chủ thể trước khách thể",
+      "Sự phản ánh nguyên xi thế giới khách quan vào bộ óc con người như tấm gương",
+      "Sự sắp xếp ngẫu nhiên các cảm giác chủ quan rời rạc trong ý thức cá nhân",
+      "Sự tự hồi tưởng của linh hồn bất tử về thế giới ý niệm có trước tự nhiên"
     ],
-    "answer": 2,
-    "explanation": "Chủ nghĩa duy tâm chủ quan (như G. Berkeley) phủ nhận thế giới vật chất tồn tại độc lập bên ngoài ý thức, coi nhận thức thực chất chỉ là sự phản ánh trạng thái chủ quan, phức hợp các cảm giác của chính con người."
+    "answer": 0,
+    "explanation": "Lý luận nhận thức duy vật biện chứng khẳng định bản chất của nhận thức là quá trình phản ánh tích cực, tự giác, chủ động và sáng tạo thế giới khách quan vào bộ óc con người trên cơ sở thực tiễn."
   },
   {
     "id": 2,
     "topic": "Chuyên đề 1: Bản chất nhận thức & Các nguyên tắc lý luận nhận thức",
-    "question": "Các nhà triết học duy tâm khách quan như Platon hay Hêghen quan niệm bản chất của nhận thức là gì?",
+    "question": "Trong tác phẩm Bút ký triết học, V.I. Lênin viết: \"Nhận thức là sự tiến gần mãi mãi và vô tận của [...] đến khách thể\". Điền từ thích hợp vào chỗ trống?",
     "options": [
-      "Là sự hồi tưởng của linh hồn bất tử hoặc tự nhận thức của ý niệm tuyệt đối",
-      "Là kết quả của hoạt động thực tiễn nhằm cải tạo tự nhiên và xã hội loài người",
-      "Là sự tổng hợp ngẫu nhiên những cảm giác rời rạc nảy sinh trong đầu mỗi cá nhân",
-      "Là sự sao chép máy móc, giản đơn các đặc điểm bề ngoài của sự vật vào giác quan"
+      "nhận thức",
+      "tri thức",
+      "cảm giác",
+      "tư duy"
     ],
-    "answer": 0,
-    "explanation": "Chủ nghĩa duy tâm khách quan không phủ nhận khả năng nhận thức của con người nhưng giải thích duy tâm: Platon coi nhận thức là sự 'hồi tưởng' của linh hồn về thế giới ý niệm; Hêghen coi đó là quá trình tự nhận thức của ý niệm tuyệt đối."
+    "answer": 3,
+    "explanation": "Trong Bút ký triết học (V.I. Lênin Toàn tập, tập 29, tr. 207-208), Lênin viết: \"Nhận thức là sự tiến gần mãi mãi và vô tận của tư duy đến khách thể\", khẳng định nhận thức là quá trình biện chứng không ngừng."
   },
   {
     "id": 3,
     "topic": "Chuyên đề 1: Bản chất nhận thức & Các nguyên tắc lý luận nhận thức",
-    "question": "Điểm cốt lõi của thuyết bất khả tri (tiêu biểu là I. Cantơ với khái niệm 'vật tự nó') khi bàn về khả năng nhận thức của con người là gì?",
+    "question": "Chủ nghĩa duy tâm chủ quan (tiêu biểu là G. Béc-cơ-li) quan niệm bản chất của nhận thức là gì?",
     "options": [
-      "Nghi ngờ tính chắc chắn của mọi tri thức nhưng vẫn tìm kiếm chân lý tuyệt đối",
-      "Khẳng định con người nhận thức trọn vẹn mọi bản chất sự vật ngay từ lần đầu",
-      "Coi nhận thức chỉ là sản phẩm của thói quen tâm lý không cần đến giác quan",
-      "Phủ nhận về nguyên tắc khả năng con người nhận thức được bản chất của thế giới"
+      "Sự phản ánh trạng thái chủ quan, phức hợp cảm giác của con người",
+      "Sự phản ánh hiện thực khách quan thông qua hoạt động thực tiễn lịch sử",
+      "Sự sao chép thụ động các đặc điểm bề ngoài của sự vật vào giác quan",
+      "Sự hồi tưởng của linh hồn bất tử về thế giới ý niệm tồn tại bên ngoài"
     ],
-    "answer": 3,
-    "explanation": "Thuyết bất khả tri (bất khả tri luận) cho rằng con người chỉ có thể biết được hiện tượng bề ngoài chứ về nguyên tắc không thể nhận thức được bản chất thực sự ('vật tự nó') của thế giới khách quan."
+    "answer": 0,
+    "explanation": "Chủ nghĩa duy tâm chủ quan phủ nhận sự tồn tại khách quan của thế giới vật chất, coi sự vật chỉ là phức hợp các cảm giác nên nhận thức thực chất là phản ánh trạng thái chủ quan của con người."
   },
   {
     "id": 4,
     "topic": "Chuyên đề 1: Bản chất nhận thức & Các nguyên tắc lý luận nhận thức",
-    "question": "Hạn chế lớn nhất của chủ nghĩa duy vật trước Mác khi lý giải bản chất của nhận thức nằm ở điểm nào?",
+    "question": "Quan niệm coi nhận thức là sự \"hồi tưởng\" của linh hồn bất tử (Platon) hay quá trình tự nhận thức của ý niệm tuyệt đối (Hêghen) thuộc trường phái nào?",
     "options": [
-      "Phủ nhận hoàn toàn sự tồn tại khách quan của thế giới vật chất bên ngoài ý thức",
-      "Coi nhận thức là sự phản ánh trực quan, thụ động, chưa thấy vai trò thực tiễn",
-      "Tuyệt đối hóa vai trò của tư duy trừu tượng và phủ nhận vai trò của cảm giác",
-      "Đề cao quá mức tính sáng tạo chủ quan dẫn tới rơi vào chủ nghĩa tương đối"
+      "Chủ nghĩa duy tâm chủ quan",
+      "Thuyết bất khả tri luận",
+      "Chủ nghĩa duy tâm khách quan",
+      "Chủ nghĩa duy vật siêu hình"
     ],
-    "answer": 1,
-    "explanation": "Chủ nghĩa duy vật trước Mác (CNDV siêu hình) tuy thừa nhận nhận thức là sự phản ánh hiện thực khách quan, nhưng lại hiểu sự phản ánh đó một cách giản đơn, trực quan, thụ động như tấm gương, thiếu tính biện chứng và tách rời thực tiễn."
+    "answer": 2,
+    "explanation": "Chủ nghĩa duy tâm khách quan không phủ nhận khả năng nhận thức nhưng giải thích duy tâm: Platon coi đó là sự \"hồi tưởng\" thế giới ý niệm; Hêghen coi là quá trình tự nhận thức của ý niệm tuyệt đối."
   },
   {
     "id": 5,
     "topic": "Chuyên đề 1: Bản chất nhận thức & Các nguyên tắc lý luận nhận thức",
-    "question": "Theo triết học Mác - Lênin, bản chất của nhận thức được xác định đầy đủ nhất là gì?",
+    "question": "Hạn chế lớn nhất của chủ nghĩa duy vật trước Mác khi lý giải bản chất của nhận thức là gì?",
     "options": [
-      "Quá trình ghi chép nguyên bản mọi hiện tượng tự nhiên vào ký ức của mỗi cá nhân",
-      "Quá trình suy diễn thuần túy các tiên đề lôgic có sẵn trong lý trí con người",
-      "Quá trình phản ánh tích cực, tự giác, sáng tạo thế giới khách quan qua thực tiễn",
-      "Quá trình đồng nhất hoàn toàn giữa tư duy chủ quan với toàn bộ vật chất khách quan"
+      "Phủ nhận sự tồn tại khách quan của thế giới vật chất bên ngoài ý thức",
+      "Coi nhận thức là phản ánh trực quan, thụ động, tách rời thực tiễn",
+      "Tuyệt đối hóa vai trò tư duy trừu tượng và phủ nhận vai trò giác quan",
+      "Nghi ngờ mọi tri thức con người và phủ nhận khả năng đạt tới chân lý"
     ],
-    "answer": 2,
-    "explanation": "Lý luận nhận thức duy vật biện chứng khẳng định nhận thức không phải sự sao chép thụ động mà là quá trình phản ánh biện chứng, tích cực, tự giác và sáng tạo thế giới khách quan vào bộ óc con người trên cơ sở thực tiễn."
+    "answer": 1,
+    "explanation": "Chủ nghĩa duy vật trước Mác (duy vật siêu hình) tuy thừa nhận nhận thức là phản ánh thế giới khách quan nhưng hiểu sự phản ánh đó giản đơn, thụ động như chụp ảnh, không thấy vai trò của thực tiễn."
   },
   {
     "id": 6,
     "topic": "Chuyên đề 1: Bản chất nhận thức & Các nguyên tắc lý luận nhận thức",
-    "question": "Trong bốn nguyên tắc cơ bản của lý luận nhận thức duy vật biện chứng, nguyên tắc xuất phát đầu tiên đặt nền móng duy vật là gì?",
+    "question": "Đại biểu tiêu biểu của thuyết bất khả tri với quan niệm con người không thể nhận thức được \"vật tự nó\" là nhà triết học nào?",
     "options": [
-      "Thừa nhận thế giới vật chất tồn tại khách quan độc lập với ý thức con người",
-      "Thừa nhận cảm giác là hình thức nhận thức cao nhất phản ánh bản chất sự vật",
-      "Thừa nhận lý luận khoa học luôn đi trước và quyết định toàn bộ đời sống thực tiễn",
-      "Thừa nhận tri thức con người đạt tới tính tuyệt đối ngay trong một giai đoạn lịch sử"
+      "R. Đềcáctơ",
+      "G. Hêghen",
+      "I. Cantơ",
+      "L. Phoiơbắc"
     ],
-    "answer": 0,
-    "explanation": "Nguyên tắc thứ nhất của lý luận nhận thức duy vật biện chứng là thừa nhận thế giới vật chất tồn tại khách quan bên ngoài và độc lập với ý thức của con người — đây là nền tảng phân biệt với mọi thứ chủ nghĩa duy tâm."
+    "answer": 2,
+    "explanation": "I. Cantơ (Immanuel Kant) chia thế giới thành \"hiện tượng\" và \"vật tự nó\", cho rằng con người chỉ nhận biết được hiện tượng bề ngoài chứ về nguyên tắc không thể nhận thức được bản chất \"vật tự nó\"."
   },
   {
     "id": 7,
     "topic": "Chuyên đề 1: Bản chất nhận thức & Các nguyên tắc lý luận nhận thức",
-    "question": "Nhận định nào sau đây KHÔNG thuộc bốn nguyên tắc cơ bản của lý luận nhận thức duy vật biện chứng?",
+    "question": "Điểm khác nhau cơ bản giữa thuyết hoài nghi và thuyết bất khả tri về khả năng nhận thức của con người là gì?",
     "options": [
-      "Công nhận cảm giác, tri giác và ý thức là hình ảnh chủ quan của thế giới khách quan",
-      "Khẳng định con người có thể nhận thức trọn vẹn mọi bản chất sự vật ngay tức thời",
-      "Coi nhận thức là quá trình biện chứng đi từ chưa biết đến biết, từ biết ít đến biết nhiều",
-      "Lấy thực tiễn làm cơ sở chủ yếu, trực tiếp của nhận thức và tiêu chuẩn của chân lý"
+      "Thuyết bất khả tri chỉ nghi ngờ tính chính xác của cảm giác chứ không phủ nhận",
+      "Thuyết hoài nghi là lập trường duy vật biện chứng, còn bất khả tri là duy tâm",
+      "Thuyết hoài nghi nghi ngờ độ tin cậy của tri thức, còn bất khả tri phủ nhận",
+      "Thuyết hoài nghi khẳng định con người nhận thức trọn vẹn mọi bản chất sự vật"
     ],
-    "answer": 1,
-    "explanation": "Triết học Mác - Lênin khẳng định nhận thức là một quá trình biện chứng lâu dài, phức tạp, đi từ chưa biết đến biết, từ chưa đầy đủ đến đầy đủ hơn chứ không thể nhận thức trọn vẹn mọi bản chất sự vật ngay tức thời."
+    "answer": 2,
+    "explanation": "Thuyết hoài nghi nâng sự nghi ngờ lên thành nguyên tắc, nghi ngờ tính xác thực của tri thức; còn thuyết bất khả tri đi xa hơn khi phủ nhận về nguyên tắc khả năng nhận thức bản chất thế giới."
   },
   {
     "id": 8,
     "topic": "Chuyên đề 1: Bản chất nhận thức & Các nguyên tắc lý luận nhận thức",
-    "question": "Khi phân biệt 'khách thể nhận thức' với 'thế giới khách quan', khẳng định nào sau đây là chính xác theo triết học Mác - Lênin?",
+    "question": "Nguyên tắc xuất phát đầu tiên của lý luận nhận thức duy vật biện chứng là gì?",
     "options": [
-      "Khách thể nhận thức hoàn toàn đồng nhất với toàn bộ thế giới vật chất vô tận",
-      "Khách thể nhận thức chỉ bao gồm các sự vật tự nhiên, không gồm quan hệ xã hội",
-      "Khách thể nhận thức là sản phẩm do tư duy con người tự sáng tạo ra trong đầu",
-      "Khách thể nhận thức là phần hiện thực khách quan thuộc phạm vi nhận thức"
+      "Thừa nhận con người nhận thức trọn vẹn mọi chân lý tuyệt đối ngay một lần",
+      "Thừa nhận thế giới vật chất tồn tại khách quan độc lập với ý thức",
+      "Thừa nhận lý luận khoa học luôn đi trước và quyết định toàn bộ đời sống xã hội",
+      "Thừa nhận cảm giác là hình thức nhận thức cao nhất phản ánh bản chất sự vật"
     ],
-    "answer": 3,
-    "explanation": "Khách thể nhận thức không đồng nhất với toàn bộ thế giới khách quan; nó chỉ là một bộ phận, một lĩnh vực của hiện thực khách quan (cả tự nhiên lẫn xã hội) nằm trong phạm vi hoạt động nhận thức và thực tiễn của chủ thể."
+    "answer": 1,
+    "explanation": "Nguyên tắc thứ nhất đặt nền móng duy vật cho lý luận nhận thức Mác - Lênin là thừa nhận thế giới vật chất tồn tại khách quan bên ngoài và độc lập với ý thức con người."
   },
   {
     "id": 9,
     "topic": "Chuyên đề 1: Bản chất nhận thức & Các nguyên tắc lý luận nhận thức",
-    "question": "Khi các nhà thiên văn học dùng kính viễn vọng James Webb lần đầu tiên quan sát và nghiên cứu một thiên hà xa xôi chưa từng biết đến, thiên hà đó đã trở thành gì?",
+    "question": "Nhận định nào sau đây KHÔNG thuộc các nguyên tắc cơ bản của lý luận nhận thức duy vật biện chứng?",
     "options": [
-      "Khách thể nhận thức mới được mở rộng của con người",
-      "Chủ thể nhận thức trực tiếp tạo ra tri thức thiên văn",
-      "Sản phẩm tinh thần chỉ tồn tại trong ý thức nhà khoa học",
-      "Hình thức thực tiễn cao nhất trong lịch sử xã hội loài người"
+      "Nhận thức là quá trình biện chứng đi từ chưa biết đến biết, từ biết ít đến biết nhiều",
+      "Cảm giác, tri giác và ý thức nói chung là hình ảnh chủ quan của thế giới khách quan",
+      "Lấy thực tiễn làm tiêu chuẩn để kiểm tra hình ảnh đúng hay sai của cảm giác, ý thức",
+      "Nhận thức là quá trình phản ánh nguyên xi, thụ động và hoàn tất ngay một lần"
     ],
-    "answer": 0,
-    "explanation": "Trước khi được quan sát, thiên hà ấy đã tồn tại với tư cách hiện thực khách quan. Khi lọt vào phạm vi quan sát và nghiên cứu nhờ công cụ khoa học, nó trở thành khách thể nhận thức của con người."
+    "answer": 3,
+    "explanation": "Triết học Mác - Lênin bác bỏ quan niệm phản ánh thụ động, một lần là xong; khẳng định nhận thức là quá trình biện chứng tích cực, sáng tạo và phát triển không ngừng trên cơ sở thực tiễn."
   },
   {
     "id": 10,
     "topic": "Chuyên đề 1: Bản chất nhận thức & Các nguyên tắc lý luận nhận thức",
-    "question": "Theo lý luận nhận thức duy vật biện chứng, 'chủ thể nhận thức' được hiểu đúng nhất là gì?",
+    "question": "Theo triết học Mác - Lênin, khẳng định nào đúng về \"khách thể nhận thức\"?",
     "options": [
-      "Mọi sinh vật bậc cao có hệ thần kinh trung ương và khả năng phản xạ có điều kiện",
-      "Ý thức thuần túy của cá nhân tồn tại tách biệt khỏi cơ thể sinh học và môi trường",
-      "Con người hiện thực có năng lực nhận thức và hoạt động thực tiễn trong xã hội",
-      "Các hệ thống máy móc tự động và trí tuệ nhân tạo có khả năng xử lý dữ liệu lớn"
+      "Khách thể nhận thức là một bộ phận của hiện thực mà nhận thức hướng tới",
+      "Khách thể nhận thức chỉ gồm các sự vật tự nhiên, không gồm quan hệ xã hội",
+      "Khách thể nhận thức luôn đồng nhất hoàn toàn với toàn bộ thế giới vật chất",
+      "Khách thể nhận thức là sản phẩm tinh thần do tư duy con người tự sáng tạo ra"
     ],
-    "answer": 2,
-    "explanation": "Chủ thể nhận thức là con người hiện thực — chủ thể mang bản chất xã hội, có năng lực nhận thức và trực tiếp tiến hành hoạt động thực tiễn trong những điều kiện lịch sử - xã hội cụ thể (cá nhân, nhóm, giai cấp hay toàn nhân loại)."
+    "answer": 0,
+    "explanation": "Khách thể nhận thức không đồng nhất với toàn bộ thế giới khách quan, mà là bộ phận, lĩnh vực của hiện thực khách quan (cả tự nhiên lẫn xã hội) nằm trong phạm vi hoạt động nhận thức của chủ thể."
   },
   {
     "id": 11,
     "topic": "Chuyên đề 1: Bản chất nhận thức & Các nguyên tắc lý luận nhận thức",
-    "question": "Một sinh viên nhận xét: 'Vì vật lý học hiện nay vẫn chưa giải mã được hoàn toàn bản chất của vật chất tối nên con người vĩnh viễn không thể hiểu được vũ trụ'. Quan điểm này mang màu sắc của khuynh hướng nào?",
+    "question": "Theo lý luận nhận thức duy vật biện chứng, yếu tố nào đóng vai trò quyết định tạo nên tính tích cực, sáng tạo của quá trình nhận thức?",
     "options": [
-      "Chủ nghĩa duy vật siêu hình thế kỷ XVII - XVIII ở Tây Âu",
-      "Thuyết bất khả tri phủ nhận khả năng nhận thức vô hạn của con người",
-      "Chủ nghĩa duy vật biện chứng về tính tương đối của tri thức khoa học",
-      "Chủ nghĩa duy tâm khách quan đề cao vai trò của ý niệm tuyệt đối"
+      "Sự mách bảo huyền bí của các lực lượng siêu nhiên",
+      "Hoạt động thực tiễn của con người",
+      "Cấu trúc lôgic thuần túy tách rời thế giới bên ngoài",
+      "Bản năng sinh học có sẵn của động vật bậc cao"
     ],
     "answer": 1,
-    "explanation": "Triết học Mác - Lênin khẳng định không có cái gì về nguyên tắc là không thể biết, chỉ có những cái hiện nay chưa biết nhưng sẽ biết trong tương lai nhờ sự phát triển của khoa học và thực tiễn. Kết luận 'vĩnh viễn không thể hiểu' chính là biểu hiện của thuyết bất khả tri."
+    "explanation": "Chính hoạt động thực tiễn cải biến thế giới làm cho nhận thức của con người mang tính mục đích, tích cực, chủ động và sáng tạo, khác hẳn sự phản ánh thụ động."
   },
   {
     "id": 12,
     "topic": "Chuyên đề 2: Thực tiễn và vai trò của thực tiễn đối với nhận thức",
-    "question": "Theo quan điểm triết học Mác - Lênin, phạm trù 'thực tiễn' được định nghĩa như thế nào?",
+    "question": "Điền vào chỗ trống: Triết học Mác - Lênin cho rằng, thực tiễn là toàn bộ [...] có mục đích, mang tính lịch sử - xã hội của con người nhằm cải tạo tự nhiên và xã hội.",
     "options": [
-      "Toàn bộ hoạt động vật chất và tinh thần diễn ra trong đời sống của mỗi cá nhân",
-      "Toàn bộ kinh nghiệm quan sát trực tiếp được tích lũy qua nhiều thế hệ con người",
-      "Toàn bộ quá trình tư duy lý luận nhằm xây dựng hệ thống tri thức khoa học mới",
-      "Toàn bộ hoạt động vật chất - cảm tính, có tính lịch sử - xã hội cải tạo thế giới"
+      "hoạt động vật chất - cảm tính",
+      "hoạt động vật chất và tinh thần",
+      "hoạt động tinh thần",
+      "hoạt động nhận thức lý luận"
     ],
-    "answer": 3,
-    "explanation": "Theo Giáo trình Triết học Mác - Lênin (2021), thực tiễn là toàn bộ những hoạt động vật chất - cảm tính, có tính lịch sử - xã hội của con người nhằm cải tạo tự nhiên và xã hội phục vụ nhân loại tiến bộ."
+    "answer": 0,
+    "explanation": "Theo Giáo trình Triết học Mác - Lênin (2021), thực tiễn là toàn bộ hoạt động vật chất - cảm tính, có tính lịch sử - xã hội của con người nhằm cải tạo tự nhiên và xã hội phục vụ nhân loại tiến bộ."
   },
   {
     "id": 13,
     "topic": "Chuyên đề 2: Thực tiễn và vai trò của thực tiễn đối với nhận thức",
-    "question": "Đặc điểm nào sau đây KHÔNG phải là một trong ba đặc trưng cơ bản của hoạt động thực tiễn?",
+    "question": "Xác định quan niệm SAI về thực tiễn theo triết học Mác - Lênin?",
     "options": [
-      "Là hoạt động vật chất - cảm tính có sử dụng công cụ tác động vào đối tượng vật chất",
-      "Là hoạt động mang tính lịch sử - xã hội, chịu sự quy định của điều kiện lịch sử cụ thể",
-      "Là hoạt động thuần túy tinh thần, diễn ra hoàn toàn trong tư duy tách rời vật chất",
-      "Là hoạt động có tính mục đích nhằm cải tạo tự nhiên và xã hội phục vụ con người"
+      "Thực tiễn là toàn bộ hoạt động vật chất và tinh thần của con người",
+      "Thực tiễn là nguồn gốc của nhận thức, qua thực tiễn đối tượng bộc lộ thuộc tính",
+      "Thực tiễn là động lực của nhận thức, đặt ra yêu cầu buộc tư duy giải đáp",
+      "Thực tiễn là tiêu chuẩn khách quan kiểm tra tính đúng đắn của chân lý"
     ],
-    "answer": 2,
-    "explanation": "Thực tiễn có 3 đặc trưng cơ bản: (1) hoạt động vật chất - cảm tính; (2) mang tính lịch sử - xã hội; (3) có tính mục đích cải tạo tự nhiên và xã hội. Hoạt động thuần túy trong tư duy không phải là thực tiễn."
+    "answer": 0,
+    "explanation": "Thực tiễn chỉ bao gồm những hoạt động vật chất - cảm tính của con người nhằm cải tạo thế giới, KHÔNG bao gồm các hoạt động tinh thần thuần túy (như suy nghĩ, nghiên cứu lý thuyết thuần túy)."
   },
   {
     "id": 14,
     "topic": "Chuyên đề 2: Thực tiễn và vai trò của thực tiễn đối với nhận thức",
-    "question": "Trong các hoạt động sau đây, hoạt động nào KHÔNG được xếp vào phạm trù thực tiễn?",
+    "question": "Đặc trưng nào sau đây KHÔNG phải là đặc trưng cơ bản của hoạt động thực tiễn?",
     "options": [
-      "Nhà toán học ngồi suy ngẫm, chứng minh một giả thuyết hoàn toàn trong đầu",
-      "Người nông dân sử dụng máy gặt đập liên hợp để thu hoạch lúa trên cánh đồng",
-      "Kỹ sư hóa học tiến hành thí nghiệm tổng hợp vật liệu mới trong phòng thí nghiệm",
-      "Cử tri cả nước tham gia bỏ phiếu bầu đại biểu Quốc hội và Hội đồng nhân dân"
+      "Là hoạt động vật chất - cảm tính có tác động vào thế giới",
+      "Mang tính lịch sử - xã hội, chịu sự quy định của điều kiện lịch sử",
+      "Có tính mục đích nhằm cải tạo tự nhiên và xã hội phục vụ con người",
+      "Là hoạt động thuần túy tinh thần diễn ra trong ý thức"
     ],
-    "answer": 0,
-    "explanation": "Cần tránh bẫy nhầm lẫn giữa hoạt động nhận thức/tư duy thuần túy với hoạt động thực tiễn. Ngồi suy ngẫm chứng minh toán học trong đầu là hoạt động tinh thần, chưa tác động vật chất trực tiếp làm biến đổi khách thể bên ngoài."
+    "answer": 3,
+    "explanation": "Thực tiễn có 3 đặc trưng cơ bản: (1) là hoạt động vật chất - cảm tính; (2) mang tính lịch sử - xã hội; (3) có tính mục đích nhằm cải tạo tự nhiên và xã hội. Hoạt động thuần túy tinh thần không phải thực tiễn."
   },
   {
     "id": 15,
     "topic": "Chuyên đề 2: Thực tiễn và vai trò của thực tiễn đối với nhận thức",
-    "question": "Trong ba hình thức cơ bản của thực tiễn, hình thức nào đóng vai trò cơ bản nhất và quyết định đối với các hình thức khác?",
+    "question": "Trong các hình thức sau đây, đâu là hình thức cơ bản của hoạt động thực tiễn?",
     "options": [
-      "Hoạt động chính trị - xã hội nhằm cải biến các quan hệ giai cấp",
-      "Hoạt động sản xuất vật chất tạo ra của cải duy trì sự tồn tại xã hội",
-      "Hoạt động thực nghiệm khoa học trong các phòng thí nghiệm hiện đại",
-      "Hoạt động giao tiếp văn hóa và trao đổi tri thức giữa các cộng đồng"
+      "Sáng tạo nghệ thuật",
+      "Tâm lý, tình cảm",
+      "Nghiên cứu khoa học",
+      "Sản xuất vật chất"
     ],
-    "answer": 1,
-    "explanation": "Hoạt động sản xuất vật chất là hình thức thực tiễn sớm nhất, cơ bản nhất và quan trọng nhất vì nó trực tiếp tạo ra tư liệu sinh hoạt duy trì sự tồn tại của xã hội và làm nền tảng cho các hình thức thực tiễn khác."
+    "answer": 3,
+    "explanation": "Thực tiễn có 3 hình thức cơ bản: hoạt động sản xuất vật chất, hoạt động chính trị - xã hội và hoạt động thực nghiệm khoa học. Nghiên cứu khoa học, sáng tạo nghệ thuật, tâm lý tình cảm là hoạt động tinh thần."
   },
   {
     "id": 16,
     "topic": "Chuyên đề 2: Thực tiễn và vai trò của thực tiễn đối với nhận thức",
-    "question": "Hình thức thực tiễn nào được xem là hình thức cao nhất, hướng tới cải biến các quan hệ xã hội và xây dựng thể chế tiến bộ?",
+    "question": "Trong các hình thức của thực tiễn, hình thức nào giữ vai trò cơ bản và quan trọng nhất?",
     "options": [
-      "Hoạt động sản xuất vật chất bằng công cụ cơ khí tự động hóa",
-      "Hoạt động thực nghiệm khoa học nhằm phát minh công nghệ lõi",
-      "Hoạt động chính trị - xã hội của các cộng đồng và giai cấp",
-      "Hoạt động bảo tồn di sản văn hóa và giáo dục đạo đức công dân"
+      "Hoạt động sản xuất vật chất",
+      "Hoạt động chính trị - xã hội",
+      "Hoạt động nghiên cứu khoa học",
+      "Hoạt động thực nghiệm khoa học"
     ],
-    "answer": 2,
-    "explanation": "Hoạt động chính trị - xã hội (như đấu tranh giai cấp, cách mạng xã hội, cải cách thể chế, bầu cử...) là hình thức thực tiễn cao nhất vì nó trực tiếp cải biến các quan hệ xã hội, tạo môi trường cho sự phát triển toàn diện của con người."
+    "answer": 0,
+    "explanation": "Hoạt động sản xuất vật chất là hình thức thực tiễn sớm nhất, cơ bản nhất và quan trọng nhất vì nó tạo ra của cải vật chất duy trì sự tồn tại của xã hội và làm cơ sở cho các hình thức thực tiễn khác."
   },
   {
     "id": 17,
     "topic": "Chuyên đề 2: Thực tiễn và vai trò của thực tiễn đối với nhận thức",
-    "question": "Vì sao hoạt động thực nghiệm khoa học được coi là một hình thức đặc biệt của thực tiễn và ngày càng có vai trò to lớn trong thời đại hiện nay?",
+    "question": "Hình thức thực tiễn nào nhằm biến đổi, cải tạo, phát triển các thiết chế và quan hệ xã hội, thể hiện tính tự giác cao của con người?",
     "options": [
-      "Vì nó hoàn toàn thay thế được hoạt động sản xuất vật chất trong nền kinh tế số",
-      "Vì nó chỉ diễn ra bằng suy luận lôgic mà không cần bất kỳ thiết bị vật chất nào",
-      "Vì nó trực tiếp giải quyết mọi mâu thuẫn chính trị và giai cấp trong xã hội hiện đại",
-      "Vì con người chủ động tạo điều kiện nhân tạo để kiểm chứng và rút ngắn ứng dụng"
+      "Hoạt động thực nghiệm khoa học",
+      "Hoạt động chính trị - xã hội",
+      "Hoạt động sản xuất vật chất",
+      "Hoạt động giáo dục và đào tạo"
     ],
-    "answer": 3,
-    "explanation": "Thực nghiệm khoa học là hình thức đặc biệt của thực tiễn: con người chủ động tạo ra những điều kiện không có sẵn trong tự nhiên để tiến hành thí nghiệm, kiểm chứng giả thuyết và nhanh chóng đưa thành tựu khoa học vào sản xuất, đời sống."
+    "answer": 1,
+    "explanation": "Hoạt động chính trị - xã hội (như đấu tranh giai cấp, cải cách xã hội, bầu cử, quản lý nhà nước) là hình thức thực tiễn thể hiện tính tự giác cao nhằm cải tạo các quan hệ và thiết chế xã hội."
   },
   {
     "id": 18,
     "topic": "Chuyên đề 2: Thực tiễn và vai trò của thực tiễn đối với nhận thức",
-    "question": "Theo lý luận nhận thức duy vật biện chứng, thực tiễn có bốn vai trò cơ bản nào đối với nhận thức?",
+    "question": "Hình thức thực tiễn đặc biệt được tiến hành trong điều kiện nhân tạo nhằm mô phỏng, kiểm nghiệm các quy luật tự nhiên và xã hội là gì?",
     "options": [
-      "Là cơ sở, động lực, mục đích của nhận thức và tiêu chuẩn của chân lý",
-      "Là nguồn gốc, phương pháp, hình thức của nhận thức và kết quả của lý luận",
-      "Là điều kiện, công cụ, môi trường của nhận thức và đối tượng của cảm giác",
-      "Là tiền đề, nội dung, bản chất của nhận thức và mục tiêu của tư duy trừu tượng"
+      "Hoạt động chính trị - xã hội",
+      "Hoạt động thực nghiệm khoa học",
+      "Hoạt động sản xuất vật chất",
+      "Hoạt động tư duy lý luận trừu tượng"
     ],
-    "answer": 0,
-    "explanation": "Thực tiễn giữ 4 vai trò quyết định đối với nhận thức: (1) cơ sở của nhận thức; (2) động lực của nhận thức; (3) mục đích của nhận thức; (4) tiêu chuẩn duy nhất để kiểm tra chân lý."
+    "answer": 1,
+    "explanation": "Thực nghiệm khoa học là hình thức đặc biệt của thực tiễn, trong đó con người chủ động tạo ra điều kiện nhân tạo để tiến hành thí nghiệm, kiểm chứng giả thuyết và ứng dụng thành tựu khoa học."
   },
   {
     "id": 19,
     "topic": "Chuyên đề 2: Thực tiễn và vai trò của thực tiễn đối với nhận thức",
-    "question": "Sự bùng phát của các dịch bệnh mới và yêu cầu cấp bách phải bảo vệ sức khỏe cộng đồng đã thôi thúc giới khoa học nhanh chóng phát triển công nghệ vắc-xin mRNA. Tình huống này minh họa rõ nhất vai trò nào của thực tiễn?",
+    "question": "Một trong những vai trò của thực tiễn đối với nhận thức là gì?",
     "options": [
-      "Thực tiễn là hình thức biểu hiện bên ngoài của nhận thức cảm tính",
-      "Thực tiễn là tiêu chuẩn duy nhất kiểm nghiệm mọi quy luật tự nhiên",
-      "Thực tiễn là kết quả tất yếu của những suy luận lý thuyết thuần túy",
-      "Thực tiễn là động lực thúc đẩy sự ra đời và phát triển của nhận thức"
+      "Thực tiễn chỉ tồn tại độc lập, tách rời khỏi hoạt động nhận thức",
+      "Thực tiễn là kết quả hoàn toàn do ý thức chủ quan sinh ra",
+      "Thực tiễn là cơ sở, nguồn gốc của nhận thức",
+      "Thực tiễn không có tác động nào đối với quá trình nhận thức"
     ],
-    "answer": 3,
-    "explanation": "Thực tiễn luôn đặt ra những nhu cầu, nhiệm vụ và bài toán mới đòi hỏi nhận thức phải giải đáp. Chính áp lực cấp bách từ thực tiễn phòng chống dịch bệnh là động lực mạnh mẽ thúc đẩy khoa học y sinh bứt phá."
+    "answer": 2,
+    "explanation": "Thực tiễn giữ 3 vai trò lớn đối với nhận thức: là cơ sở, động lực của nhận thức; là mục đích của nhận thức; và là tiêu chuẩn duy nhất để kiểm tra chân lý."
   },
   {
     "id": 20,
     "topic": "Chuyên đề 2: Thực tiễn và vai trò của thực tiễn đối với nhận thức",
-    "question": "Khi khẳng định 'Thực tiễn là tiêu chuẩn duy nhất để kiểm tra chân lý', cách hiểu biện chứng đúng đắn nhất là gì?",
+    "question": "Ph. Ăngghen viết về vai trò động lực của thực tiễn: \"Khi xã hội có nhu cầu về kỹ thuật thì nó thúc đẩy khoa học phát triển hơn 10 [...]\". Điền vào chỗ trống?",
     "options": [
-      "Tiêu chuẩn thực tiễn chỉ có tính tuyệt đối, một lần kiểm nghiệm là đúng vĩnh viễn",
-      "Tiêu chuẩn thực tiễn vừa có tính tuyệt đối, vừa có tính tương đối trong lịch sử",
-      "Tiêu chuẩn thực tiễn chỉ có tính tương đối nên không thể phân biệt đúng với sai",
-      "Tiêu chuẩn thực tiễn chỉ áp dụng cho khoa học tự nhiên, không dùng cho xã hội"
+      "trường đại học",
+      "nhà phát minh",
+      "thế kỷ lịch sử",
+      "vạn công nhân"
     ],
-    "answer": 1,
-    "explanation": "Thực tiễn là tiêu chuẩn khách quan duy nhất của chân lý, nhưng nó mang tính biện chứng: vừa có tính tuyệt đối (là tiêu chuẩn duy nhất không gì thay thế được) vừa có tính tương đối (bản thân thực tiễn luôn phát triển qua từng giai đoạn lịch sử)."
+    "answer": 0,
+    "explanation": "Trong thư gửi V. Boóc-ghi-út (25/1/1894), Ph. Ăngghen nhấn mạnh vai trò động lực của thực tiễn: \"Nếu xã hội có một nhu cầu về kỹ thuật, thì nhu cầu đó thúc đẩy khoa học tiến lên hơn mười trường đại học\"."
   },
   {
     "id": 21,
     "topic": "Chuyên đề 2: Thực tiễn và vai trò của thực tiễn đối với nhận thức",
-    "question": "Vì sao tiêu chuẩn thực tiễn trong kiểm tra chân lý lại mang tính tương đối?",
+    "question": "Theo triết học Mác - Lênin, tri thức của con người ngày càng hoàn thiện là do nguyên nhân nào?",
     "options": [
-      "Vì mỗi cá nhân có quyền tự định nghĩa thực tiễn theo cảm nhận chủ quan riêng",
-      "Vì lý luận khoa học luôn chính xác hơn và vượt xa mọi khả năng của thực tiễn",
-      "Vì ở mỗi giai đoạn lịch sử, thực tiễn chưa thể xác nhận hoàn toàn mọi tri thức",
-      "Vì sự vật tự nhiên thay đổi ngẫu nhiên khiến không quy luật nào tồn tại ổn định"
+      "Do khả năng tưởng tượng thuần túy của các nhà khoa học",
+      "Do hệ thống tri thức bẩm sinh có sẵn trong bộ não người",
+      "Do thế giới tự nhiên tự động bộc lộ hết mọi quy luật",
+      "Nhờ sự nỗ lực hoạt động thực tiễn của con người"
     ],
-    "answer": 2,
-    "explanation": "Tính tương đối của tiêu chuẩn thực tiễn bắt nguồn từ việc bản thân thực tiễn không đứng yên mà vận động, phát triển theo lịch sử; ở một thời điểm cụ thể, trình độ thực tiễn có thể chưa đủ để xác nhận hay bác bỏ triệt để một giả thuyết khoa học."
+    "answer": 3,
+    "explanation": "Chính nhờ hoạt động thực tiễn không ngừng mở rộng và phát triển mà con người rèn luyện giác quan, chế tạo công cụ mở rộng năng lực nhận thức, làm cho tri thức ngày càng sâu sắc và hoàn thiện."
   },
   {
     "id": 22,
     "topic": "Chuyên đề 2: Thực tiễn và vai trò của thực tiễn đối với nhận thức",
-    "question": "Điền cụm từ còn thiếu vào luận điểm nổi tiếng của Chủ tịch Hồ Chí Minh: 'Thực tiễn không có lý luận hướng dẫn thì thành thực tiễn mù quáng. Lý luận mà không liên hệ với thực tiễn là...'",
+    "question": "Theo triết học Mác - Lênin, tiêu chuẩn của chân lý là gì?",
     "options": [
-      "lý luận suông",
-      "lý luận trừu tượng",
-      "lý luận siêu hình",
-      "lý luận bảo thủ"
+      "Tính chặt chẽ về mặt lôgic hình thức",
+      "Thực tiễn",
+      "Sự thừa nhận của số đông trong xã hội",
+      "Nhận thức của các bậc vĩ nhân"
     ],
-    "answer": 0,
-    "explanation": "Chủ tịch Hồ Chí Minh nhấn mạnh nguyên tắc thống nhất giữa lý luận và thực tiễn: 'Thực tiễn không có lý luận hướng dẫn thì thành thực tiễn mù quáng. Lý luận mà không liên hệ với thực tiễn là lý luận suông'."
+    "answer": 1,
+    "explanation": "Triết học Mác - Lênin khẳng định thực tiễn là tiêu chuẩn khách quan duy nhất để kiểm tra tính đúng đắn của tri thức, bởi chỉ có thực tiễn mới vật chất hóa được tri thức và đối chiếu nó với hiện thực."
   },
   {
     "id": 23,
     "topic": "Chuyên đề 2: Thực tiễn và vai trò của thực tiễn đối với nhận thức",
-    "question": "Trong hoạt động nhận thức và thực tiễn, sai lầm tuyệt đối hóa lý luận sách vở, vận dụng máy móc các công thức có sẵn mà tách rời điều kiện thực tế gọi là gì?",
+    "question": "Theo lý luận nhận thức duy vật biện chứng, tiêu chuẩn thực tiễn mang tính chất nào sau đây?",
     "options": [
-      "Bệnh kinh nghiệm chủ nghĩa",
-      "Bệnh giáo điều rập khuôn",
-      "Chủ nghĩa duy cảm cực đoan",
-      "Thuyết hoài nghi khoa học"
+      "Hoàn toàn mang tính chủ quan, phụ thuộc vào từng cá nhân",
+      "Chỉ có tính tương đối, không thể bác bỏ hoàn toàn sai lầm",
+      "Vừa có tính tuyệt đối, vừa có tính tương đối",
+      "Chỉ có tính tuyệt đối, không bao giờ thay đổi theo lịch sử"
     ],
-    "answer": 1,
-    "explanation": "Bệnh giáo điều là biểu hiện của việc tuyệt đối hóa lý luận, xem nhẹ thực tiễn, coi các nguyên lý, công thức trong sách vở là khuôn mẫu cứng nhắc bất chấp hoàn cảnh lịch sử - cụ thể đã thay đổi."
+    "answer": 2,
+    "explanation": "Tiêu chuẩn thực tiễn vừa có tính tuyệt đối (là tiêu chuẩn khách quan duy nhất kiểm nghiệm chân lý), vừa có tính tương đối (bản thân thực tiễn luôn vận động, phát triển theo điều kiện lịch sử cụ thể)."
   },
   {
     "id": 24,
     "topic": "Chuyên đề 2: Thực tiễn và vai trò của thực tiễn đối với nhận thức",
-    "question": "Một quản đốc phân xưởng chỉ tin vào kinh nghiệm làm việc tích lũy nhiều năm của bản thân, coi thường kiến thức quản trị hiện đại và từ chối áp dụng quy trình kỹ thuật mới. Người này đang mắc sai lầm nào?",
+    "question": "V.I. Lênin khẳng định: \"Quan điểm về đời sống, về [...] phải là quan điểm thứ nhất và cơ bản của lý luận về nhận thức\". Điền từ vào chỗ trống?",
     "options": [
-      "Bệnh giáo điều sách vở",
-      "Chủ nghĩa duy lý thuần túy",
-      "Bệnh chủ quan duy ý chí",
-      "Bệnh kinh nghiệm chủ nghĩa"
+      "lý luận",
+      "khoa học",
+      "thực tiễn",
+      "cảm giác"
     ],
-    "answer": 3,
-    "explanation": "Tuyệt đối hóa kinh nghiệm cá nhân rời rạc, coi nhẹ vai trò dẫn đường của lý luận khoa học và tri thức mới là biểu hiện điển hình của bệnh kinh nghiệm."
+    "answer": 2,
+    "explanation": "Trong tác phẩm Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán, V.I. Lênin khẳng định: \"Quan điểm về đời sống, về thực tiễn, phải là quan điểm thứ nhất và cơ bản của lý luận về nhận thức\"."
   },
   {
     "id": 25,
     "topic": "Chuyên đề 2: Thực tiễn và vai trò của thực tiễn đối với nhận thức",
-    "question": "Một địa phương sao chép nguyên xi mô hình du lịch thành công của tỉnh bạn mà không khảo sát đặc thù khí hậu, văn hóa và hạ tầng tại chỗ, dẫn đến dự án thua lỗ nặng. Bài học phương pháp luận trực tiếp nhất là gì?",
+    "question": "Quán triệt nguyên tắc thống nhất giữa lý luận và thực tiễn đòi hỏi trong hoạt động thực tế phải khắc phục hai khuynh hướng sai lầm nào?",
     "options": [
-      "Chỉ cần dựa vào kinh nghiệm dân gian tại chỗ, không nên học hỏi mô hình bên ngoài",
-      "Tuyệt đối hóa vai trò của nhận thức cảm tính để tránh mọi rủi ro trong đầu tư",
-      "Gắn kết chặt chẽ lý luận với thực tiễn cụ thể, kiên quyết khắc phục bệnh giáo điều",
-      "Xây dựng mô hình lý thuyết hoàn hảo trước khi triển khai bất kỳ khảo sát thực tế nào"
+      "Chủ nghĩa tương đối và chủ nghĩa bất khả tri",
+      "Bệnh giáo điều và bệnh kinh nghiệm",
+      "Bệnh bảo thủ trì trệ và bệnh nóng vội tả khuynh",
+      "Chủ nghĩa duy cảm và chủ nghĩa duy lý cực đoan"
     ],
-    "answer": 2,
-    "explanation": "Áp dụng rập khuôn kinh nghiệm hay mô hình của nơi khác mà bỏ qua điều kiện thực tiễn cụ thể của địa phương là biểu hiện của bệnh giáo điều. Cần quán triệt nguyên tắc thống nhất giữa lý luận và thực tiễn."
+    "answer": 1,
+    "explanation": "Tách rời lý luận khỏi thực tiễn dẫn tới bệnh giáo điều (sách vở, rập khuôn); coi nhẹ lý luận, tuyệt đối hóa thực tế vụn vặt dẫn tới bệnh kinh nghiệm (mò mẫm, thiếu tầm nhìn)."
   },
   {
     "id": 26,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Luận điểm kinh điển: 'Từ trực quan sinh động đến tư duy trừu tượng, và từ tư duy trừu tượng đến thực tiễn — đó là con đường biện chứng của sự nhận thức chân lý, của sự nhận thức thực tại khách quan' do ai nêu ra và trong tác phẩm nào?",
+    "question": "V.I. Lênin đã khái quát con đường biện chứng của sự nhận thức chân lý như thế nào?",
     "options": [
-      "C. Mác trong tác phẩm Luận cương về Phơbách",
-      "V.I. Lênin trong tác phẩm Bút ký triết học",
-      "Ph. Ăngghen trong tác phẩm Biện chứng của tự nhiên",
-      "V.I. Lênin trong tác phẩm Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán"
+      "Từ trực quan sinh động đến tư duy trừu tượng, và từ tư duy trừu tượng đến thực tiễn",
+      "Từ tư duy trừu tượng đến trực quan sinh động, rồi quay lại tư duy lý luận",
+      "Từ cảm giác đến tri giác, và từ tri giác đến biểu tượng",
+      "Từ thực tiễn đến lý luận khoa học, và dừng lại hoàn toàn ở chân lý tuyệt đối"
     ],
-    "answer": 1,
-    "explanation": "Đây là luận điểm kinh điển của V.I. Lênin trong tác phẩm 'Bút ký triết học', khái quát quy luật vận động biện chứng của quá trình nhận thức gồm hai giai đoạn kế tiếp và quay trở về thực tiễn."
+    "answer": 0,
+    "explanation": "Trong Bút ký triết học, V.I. Lênin nêu luận điểm kinh điển: \"Từ trực quan sinh động đến tư duy trừu tượng, và từ tư duy trừu tượng đến thực tiễn - đó là con đường biện chứng của sự nhận thức chân lý\"."
   },
   {
     "id": 27,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Trong giai đoạn nhận thức cảm tính (trực quan sinh động), hình thức đầu tiên và sơ khai nhất phản ánh từng thuộc tính riêng lẻ của sự vật khi tác động trực tiếp vào giác quan là gì?",
+    "question": "Hình thức nào là hình thức đầu tiên của giai đoạn trực quan sinh động (nhận thức cảm tính)?",
     "options": [
-      "Cảm giác",
       "Tri giác",
-      "Biểu tượng",
-      "Khái niệm"
+      "Cảm giác",
+      "Khái niệm",
+      "Biểu tượng"
     ],
-    "answer": 0,
-    "explanation": "Cảm giác là hình thức đầu tiên, đơn giản nhất của quá trình nhận thức ở giai đoạn cảm tính, phản ánh từng thuộc tính riêng lẻ, bề ngoài của sự vật (màu sắc, âm thanh, mùi vị...) khi tác động trực tiếp vào giác quan."
+    "answer": 1,
+    "explanation": "Cảm giác là hình thức đầu tiên, giản đơn nhất của giai đoạn nhận thức cảm tính, phản ánh những thuộc tính riêng lẻ, bề ngoài của sự vật khi chúng tác động trực tiếp vào giác quan."
   },
   {
     "id": 28,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Hình thức nào của nhận thức cảm tính là sự tổng hợp nhiều cảm giác khác nhau, đem lại hình ảnh tương đối trọn vẹn về sự vật khi nó vẫn đang tác động trực tiếp vào giác quan?",
+    "question": "Trình tự phát triển đúng từ thấp đến cao của các hình thức trong giai đoạn nhận thức cảm tính là gì?",
     "options": [
-      "Cảm giác",
-      "Biểu tượng",
-      "Phán đoán",
-      "Tri giác"
+      "Biểu tượng → Tri giác → Cảm giác",
+      "Cảm giác → Biểu tượng → Tri giác",
+      "Cảm giác → Tri giác → Biểu tượng",
+      "Tri giác → Cảm giác → Biểu tượng"
     ],
-    "answer": 3,
-    "explanation": "Tri giác là kết quả của sự tác động trực tiếp của sự vật đồng thời lên nhiều giác quan, tổng hợp các cảm giác riêng lẻ để tạo nên hình ảnh tương đối trọn vẹn về sự vật."
+    "answer": 2,
+    "explanation": "Giai đoạn nhận thức cảm tính (trực quan sinh động) diễn ra qua 3 hình thức kế tiếp từ thấp đến cao: Cảm giác → Tri giác → Biểu tượng."
   },
   {
     "id": 29,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Đặc điểm nào khiến 'biểu tượng' giữ vai trò là khâu trung gian chuyển tiếp từ nhận thức cảm tính lên nhận thức lý tính?",
+    "question": "Trong giai đoạn nhận thức cảm tính, hình thức nào tổng hợp nhiều cảm giác cho ta hình ảnh tương đối toàn vẹn về sự vật khi nó đang tác động trực tiếp vào giác quan?",
     "options": [
-      "Phản ánh trực tiếp từng thuộc tính rời rạc của đối tượng đang ở trước mắt",
-      "Liên kết các khái niệm để khẳng định hay phủ định bản chất của sự vật",
-      "Tái hiện hình ảnh sự vật trong trí nhớ khi không còn tiếp xúc trực tiếp",
-      "Rút ra tri thức mới hoàn toàn thông qua các quy tắc suy diễn lôgic hình thức"
+      "Tri giác",
+      "Biểu tượng",
+      "Khái niệm",
+      "Cảm giác"
     ],
-    "answer": 2,
-    "explanation": "Biểu tượng là hình thức cao nhất và phức tạp nhất của nhận thức cảm tính: nó tái hiện hình ảnh sự vật trong trí nhớ khi sự vật không còn tác động trực tiếp vào giác quan, đồng thời đã chứa đựng yếu tố gián tiếp và khái quát sơ khai."
+    "answer": 0,
+    "explanation": "Tri giác là sự tổng hợp của nhiều cảm giác, đem lại hình ảnh tương đối toàn vẹn về mặt bề ngoài của sự vật khi sự vật đang tác động trực tiếp vào các cơ quan cảm giác."
   },
   {
     "id": 30,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Khi cầm quả chanh, ta thấy màu xanh, ngửi mùi thơm, nếm vị chua rồi nắm bắt trọn vẹn hình ảnh quả chanh. Hôm sau không còn quả chanh trước mặt nhưng ta vẫn hình dung ra nó. Chuỗi hình thức nhận thức tương ứng lần lượt là gì?",
+    "question": "Hình thức nào là hình thức cao nhất của nhận thức cảm tính, tái hiện hình ảnh sự vật trong óc khi sự vật không còn tác động trực tiếp vào giác quan?",
     "options": [
-      "Cảm giác, tri giác rồi đến biểu tượng",
-      "Tri giác, cảm giác rồi đến khái niệm",
-      "Cảm giác, biểu tượng rồi đến phán đoán",
-      "Biểu tượng, tri giác rồi đến cảm giác"
+      "Cảm giác",
+      "Khái niệm",
+      "Phán đoán",
+      "Biểu tượng"
     ],
-    "answer": 0,
-    "explanation": "Thấy màu, ngửi mùi, nếm vị là từng thuộc tính riêng lẻ (cảm giác); tổng hợp thành hình ảnh trọn vẹn khi đang cầm quả chanh là tri giác; hôm sau nhớ lại khi không còn tiếp xúc trực tiếp là biểu tượng."
+    "answer": 3,
+    "explanation": "Biểu tượng là hình ảnh sự vật được lưu giữ và tái hiện trong trí nhớ khi sự vật không còn tác động trực tiếp vào giác quan; nó là khâu trung gian, bước quá độ lên nhận thức lý tính."
   },
   {
     "id": 31,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Trong giai đoạn nhận thức lý tính (tư duy trừu tượng), hình thức cơ bản đầu tiên phản ánh khái quát, gián tiếp những thuộc tính chung và bản chất của một lớp sự vật là gì?",
+    "question": "Hạn chế cơ bản của giai đoạn nhận thức cảm tính (trực quan sinh động) là gì?",
     "options": [
-      "Biểu tượng",
-      "Khái niệm",
-      "Phán đoán",
-      "Suy lý"
+      "Chỉ phản ánh gián tiếp nên dễ xa rời hiện thực khách quan sinh động",
+      "Chưa phân biệt được cái bản chất với hiện tượng, cái tất nhiên với ngẫu nhiên",
+      "Chỉ dựa vào suy luận lôgic thuần túy mà không cần giác quan con người",
+      "Không mang lại bất kỳ thông tin nào về thế giới vật chất bên ngoài"
     ],
     "answer": 1,
-    "explanation": "Khái niệm là hình thức cơ bản đầu tiên của tư duy trừu tượng (nhận thức lý tính), phản ánh khái quát, gián tiếp một hoặc một số thuộc tính chung có tính bản chất nào đó của một nhóm sự vật, hiện tượng."
+    "explanation": "Nhận thức cảm tính phản ánh trực tiếp, sinh động bề ngoài của sự vật nhưng chưa đi sâu vào bên trong, chưa phân biệt được bản chất với hiện tượng, tất nhiên với ngẫu nhiên."
   },
   {
     "id": 32,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Hình thức của nhận thức lý tính thực hiện việc liên kết các khái niệm lại với nhau nhằm khẳng định hoặc phủ định một thuộc tính, mối liên hệ nào đó của đối tượng gọi là gì?",
+    "question": "Hình thức nào là hình thức đầu tiên của giai đoạn tư duy trừu tượng (nhận thức lý tính)?",
     "options": [
-      "Tri giác",
-      "Khái niệm",
+      "Biểu tượng",
+      "Cảm giác",
       "Suy lý",
-      "Phán đoán"
+      "Khái niệm"
     ],
     "answer": 3,
-    "explanation": "Phán đoán là hình thức liên kết các khái niệm lại với nhau để khẳng định hay phủ định một thuộc tính hay một mối liên hệ nào đó của sự vật, hiện tượng (ví dụ: 'Dân tộc Việt Nam có truyền thống yêu nước')."
+    "explanation": "Khái niệm là hình thức cơ bản đầu tiên của tư duy trừu tượng, đóng vai trò là \"vật liệu\" để xây dựng nên các phán đoán và suy lý."
   },
   {
     "id": 33,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Trong ba hình thức của tư duy trừu tượng, hình thức nào cho phép con người rút ra tri thức mới từ một hay nhiều phán đoán đã biết thông qua quy tắc lôgic?",
+    "question": "Trình tự phát triển đúng của các hình thức trong giai đoạn nhận thức lý tính (tư duy trừu tượng) là gì?",
     "options": [
-      "Biểu tượng tái hiện hình ảnh từ ký ức dài hạn",
-      "Khái niệm trừu tượng hóa thuộc tính chung",
-      "Suy lý rút ra kết luận từ các tiền đề đã biết",
-      "Phán đoán đơn nhất mô tả hiện tượng bề ngoài"
+      "Phán đoán → Khái niệm → Suy lý",
+      "Khái niệm → Suy lý → Phán đoán",
+      "Suy lý → Phán đoán → Khái niệm",
+      "Khái niệm → Phán đoán → Suy lý"
     ],
-    "answer": 2,
-    "explanation": "Suy lý (suy luận) là hình thức cao nhất của nhận thức lý tính, trong đó từ một hay nhiều phán đoán đã biết (tiền đề) ta rút ra phán đoán mới (kết luận), qua đó mở rộng tri thức mới một cách gián tiếp."
+    "answer": 3,
+    "explanation": "Giai đoạn nhận thức lý tính (tư duy trừu tượng) phát triển qua 3 hình thức cơ bản theo trình tự: Khái niệm → Phán đoán → Suy lý."
   },
   {
     "id": 34,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Từ hai phán đoán đã biết: 'Mọi kim loại đều dẫn điện' và 'Đồng là kim loại', học sinh rút ra kết luận: 'Đồng dẫn điện'. Quá trình tư duy này thể hiện hình thức nhận thức nào?",
+    "question": "Trong tư duy trừu tượng, khái niệm phản ánh điều gì của sự vật, hiện tượng?",
     "options": [
-      "Suy lý diễn dịch thuộc giai đoạn nhận thức lý tính",
-      "Tri giác tổng hợp thuộc giai đoạn nhận thức cảm tính",
-      "Biểu tượng khái quát thuộc giai đoạn trực quan sinh động",
-      "Khái niệm sơ khai hình thành từ quan sát trực tiếp"
+      "Những đặc tính chung, bản chất của một lớp sự vật, hiện tượng",
+      "Những thuộc tính riêng lẻ bề ngoài tác động vào từng giác quan",
+      "Mối liên hệ nhân quả giữa các phán đoán tiền đề và kết luận",
+      "Hình ảnh cảm tính toàn vẹn của một sự vật đơn lẻ cụ thể"
     ],
     "answer": 0,
-    "explanation": "Việc rút ra kết luận mới ('Đồng dẫn điện') từ hai tiền đề đã biết theo quy tắc tam đoạn luận là biểu hiện điển hình của hình thức suy lý (cụ thể là suy lý diễn dịch) trong giai đoạn nhận thức lý tính."
+    "explanation": "Khái niệm phản ánh khái quát, gián tiếp một hoặc một số thuộc tính chung có tính bản chất nào đó của một nhóm sự vật, hiện tượng và được biểu thị bằng ngôn ngữ."
   },
   {
     "id": 35,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Hạn chế cơ bản của giai đoạn nhận thức cảm tính (trực quan sinh động) là gì?",
+    "question": "Hình thức nào của tư duy trừu tượng là hình thức liên kết các khái niệm để khẳng định hay phủ định một thuộc tính nào đó của sự vật?",
     "options": [
-      "Không thể cung cấp bất kỳ dữ liệu chân thực nào về thế giới vật chất bên ngoài",
-      "Chưa phân biệt được cái bản chất với cái hiện tượng, cái tất nhiên với cái ngẫu nhiên",
-      "Tách rời hoàn toàn khỏi đối tượng vật chất nên dễ rơi vào suy diễn chủ quan",
-      "Chỉ tồn tại ở động vật bậc thấp mà không còn xuất hiện trong tư duy con người"
+      "Cảm giác",
+      "Biểu tượng",
+      "Phán đoán",
+      "Khái niệm"
     ],
-    "answer": 1,
-    "explanation": "Nhận thức cảm tính tuy trực tiếp, sinh động nhưng mới chỉ dừng lại ở bề ngoài, chưa đi sâu vạch ra được bản chất, quy luật nội tại; chưa phân biệt được cái chung với cái riêng, cái tất nhiên với cái ngẫu nhiên."
+    "answer": 2,
+    "explanation": "Phán đoán là hình thức liên kết các khái niệm lại với nhau nhằm khẳng định hay phủ định một đặc điểm, thuộc tính hay mối liên hệ nào đó của sự vật, hiện tượng."
   },
   {
     "id": 36,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Nhận định nào sau đây phản ánh đúng mối quan hệ biện chứng giữa nhận thức cảm tính và nhận thức lý tính?",
+    "question": "Hình thức nào của tư duy trừu tượng là hình thức liên kết các phán đoán để rút ra tri thức mới?",
     "options": [
-      "Hai giai đoạn tồn tại tách rời nhau, giai đoạn trước kết thúc hoàn toàn mới có giai đoạn sau",
-      "Nhận thức lý tính có thể nảy sinh độc lập hoàn toàn mà không cần tài liệu của cảm tính",
-      "Nhận thức cảm tính luôn phản ánh sâu sắc và đầy đủ bản chất sự vật hơn nhận thức lý tính",
-      "Cảm tính cung cấp tài liệu cho lý tính, còn lý tính định hướng giúp cảm tính chính xác hơn"
+      "Suy lý",
+      "Cảm giác",
+      "Khái niệm",
+      "Biểu tượng"
     ],
-    "answer": 3,
-    "explanation": "Nhận thức cảm tính và nhận thức lý tính thống nhất biện chứng, bổ sung và xâm nhập lẫn nhau: không có cảm tính thì không có cơ sở cho lý tính; ngược lại, nhờ có lý tính định hướng mà cảm tính trở nên nhạy bén, tinh tế và chính xác hơn."
+    "answer": 0,
+    "explanation": "Suy lý (suy luận) là hình thức cao nhất của tư duy trừu tượng, liên kết các phán đoán đã biết (tiền đề) để rút ra một phán đoán mới (kết luận) chứa đựng tri thức mới."
   },
   {
     "id": 37,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Khuynh hướng triết học tuyệt đối hóa vai trò của cảm giác, coi nhận thức cảm tính là nguồn gốc duy nhất của tri thức chân thực mà xem nhẹ tư duy trừu tượng được gọi là gì?",
+    "question": "Hai loại suy lý cơ bản trong giai đoạn nhận thức lý tính là gì?",
     "options": [
-      "Chủ nghĩa duy lý",
-      "Thuyết bất khả tri",
-      "Chủ nghĩa duy cảm",
-      "Chủ nghĩa kinh viện"
+      "Suy lý quy nạp và suy lý diễn dịch",
+      "Suy lý cụ thể và suy lý trừu tượng",
+      "Suy lý chủ quan và suy lý khách quan",
+      "Suy lý trực tiếp và suy lý cảm tính"
     ],
-    "answer": 2,
-    "explanation": "Chủ nghĩa duy cảm (duy cảm luận) rơi vào phiến diện khi tuyệt đối hóa vai trò của nhận thức cảm tính, phủ nhận hoặc hạ thấp vai trò của nhận thức lý tính trong việc nắm bắt bản chất, quy luật sự vật."
+    "answer": 0,
+    "explanation": "Tùy theo sự kết hợp giữa cái chung và cái riêng, suy lý có hai loại chính: quy nạp (đi từ cái riêng đến cái chung) và diễn dịch (đi từ cái chung đến cái riêng)."
   },
   {
     "id": 38,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Sai lầm tuyệt đối hóa vai trò của lý trí, cho rằng chân lý chỉ có thể đạt được bằng suy luận thuần túy mà coi thường dữ liệu giác quan thuộc về khuynh hướng nào?",
+    "question": "Điểm khác biệt căn bản của nhận thức lý tính so với nhận thức cảm tính là gì?",
     "options": [
-      "Chủ nghĩa duy cảm",
-      "Chủ nghĩa duy lý",
-      "Chủ nghĩa kinh nghiệm",
-      "Chủ nghĩa thực dụng"
+      "Phản ánh trực tiếp, sinh động vẻ bề ngoài của từng sự vật riêng lẻ",
+      "Không cần dựa trên bất kỳ tài liệu nào do giai đoạn cảm tính cung cấp",
+      "Phản ánh gián tiếp, trừu tượng, khái quát bản chất và quy luật sự vật",
+      "Luôn luôn chính xác tuyệt đối, không bao giờ có nguy cơ xa rời hiện thực"
     ],
-    "answer": 1,
-    "explanation": "Chủ nghĩa duy lý (duy lý luận) đối lập cực đoan với chủ nghĩa duy cảm: nó tuyệt đối hóa nhận thức lý tính, tin rằng lý trí tự mình tìm ra chân lý mà không cần dựa trên tài liệu của nhận thức cảm tính."
+    "answer": 2,
+    "explanation": "Nhận thức lý tính phản ánh gián tiếp, trừu tượng và khái quát hơn, cho phép con người nắm bắt bản chất, mối liên hệ tất yếu và quy luật bên trong của sự vật."
   },
   {
     "id": 39,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Sau khi thiết kế xong một thuật toán điều khiển xe tự hành trên mô hình toán học, nhóm kỹ sư bắt buộc phải đưa xe ra chạy thử trên đường thực tế. Dưới góc độ lý luận nhận thức, bước quay về thực tiễn này nhằm mục đích gì?",
+    "question": "Trong lịch sử triết học, khuynh hướng tuyệt đối hóa vai trò của nhận thức cảm tính và hạ thấp vai trò của nhận thức lý tính gọi là gì?",
     "options": [
-      "Kiểm nghiệm tính chân thực của tri thức và mở ra chu trình nhận thức mới cao hơn",
-      "Xóa bỏ toàn bộ giá trị của giai đoạn tư duy trừu tượng để quay lại cảm giác thuần túy",
-      "Chứng minh rằng mọi mô hình lý thuyết khoa học đều luôn sai lầm khi áp dụng thực tế",
-      "Chấm dứt vĩnh viễn quá trình nhận thức vì chân lý tuyệt đối đã hoàn thành trọn vẹn"
+      "Chủ nghĩa thực dụng",
+      "Chủ nghĩa duy cảm",
+      "Chủ nghĩa duy lý",
+      "Thuyết bất khả tri"
     ],
-    "answer": 0,
-    "explanation": "Nhận thức lý tính có nguy cơ phản ánh sai lệch hiện thực nếu không được kiểm chứng. Do đó, từ tư duy trừu tượng phải quay trở về thực tiễn để kiểm tra chân lý, phục vụ đời sống và mở ra vòng khâu nhận thức mới ngày càng sâu sắc hơn."
+    "answer": 1,
+    "explanation": "Chủ nghĩa duy cảm (và chủ nghĩa kinh nghiệm cực đoan) tuyệt đối hóa cảm giác, kinh nghiệm cảm tính mà coi nhẹ tư duy lý tính; ngược lại, chủ nghĩa duy lý tuyệt đối hóa lý tính mà coi nhẹ cảm tính."
   },
   {
     "id": 40,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Điểm khác biệt căn bản giữa 'nhận thức kinh nghiệm' và 'nhận thức lý luận' nằm ở chỗ nào?",
+    "question": "Vì sao quá trình nhận thức sau giai đoạn tư duy trừu tượng tất yếu phải quay trở về thực tiễn?",
     "options": [
-      "Nhận thức kinh nghiệm luôn sai lầm, còn nhận thức lý luận luôn tuyệt đối chính xác",
-      "Nhận thức kinh nghiệm chỉ có ở thời cổ đại, còn nhận thức lý luận chỉ có ở hiện đại",
-      "Nhận thức kinh nghiệm tách rời thực tiễn, còn nhận thức lý luận gắn liền với giác quan",
-      "Kinh nghiệm mô tả bề ngoài trực tiếp, còn lý luận khái quát bản chất, quy luật"
+      "Để chấm dứt vĩnh viễn chu trình nhận thức của loài người tại đó",
+      "Vì tư duy trừu tượng hoàn toàn không có khả năng phản ánh bản chất",
+      "Vì chỉ có nhận thức cảm tính mới là hình thức nhận thức đáng tin cậy",
+      "Để kiểm nghiệm chân lý và vận dụng tri thức cải tạo thế giới"
     ],
     "answer": 3,
-    "explanation": "Nhận thức kinh nghiệm hình thành từ sự quan sát trực tiếp các sự vật, hiện tượng trong tự nhiên và xã hội nên mới dừng ở việc mô tả các mối liên hệ bề ngoài; còn nhận thức lý luận gián tiếp, trừu tượng, khái quát sâu sắc bản chất và quy luật bên trong."
+    "explanation": "Quay trở về thực tiễn giúp kiểm tra tính đúng sai của tri thức lý tính (tránh nguy cơ xa rời hiện thực), đồng thời thực hiện mục đích cuối cùng của nhận thức là phục vụ cải tạo thế giới."
   },
   {
     "id": 41,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "So với nhận thức thông thường (tiền khoa học), nhận thức khoa học có đặc trưng nổi bật nào sau đây?",
+    "question": "Theo quan điểm của triết học Mác - Lênin, chân lý là gì?",
     "options": [
-      "Hình thành hoàn toàn tự phát trong sinh hoạt hằng ngày không cần phương pháp",
-      "Chỉ phản ánh những khía cạnh bề ngoài rời rạc để xử lý tình huống tức thời",
-      "Hình thành chủ động, tự giác, có phương pháp để khám phá bản chất, quy luật",
-      "Loại bỏ hoàn toàn mọi tri thức kinh nghiệm thực tế khỏi quá trình nghiên cứu"
+      "Tri thức được đa số mọi người thừa nhận là hợp lý",
+      "Tri thức phù hợp với mong muốn và lợi ích của chủ thể",
+      "Tri thức có tính chặt chẽ tuyệt đối về mặt lôgic hình thức",
+      "Tri thức phù hợp với hiện thực và được thực tiễn kiểm nghiệm"
     ],
-    "answer": 2,
-    "explanation": "Nhận thức thông thường hình thành một cách tự phát, trực tiếp từ hoạt động hằng ngày; trong khi đó, nhận thức khoa học được hình thành một cách chủ động, tự giác, có hệ thống phương pháp nghiên cứu chặt chẽ nhằm phản ánh bản chất và quy luật khách quan."
+    "answer": 3,
+    "explanation": "Chân lý là tri thức phù hợp với hiện thực khách quan mà nó phản ánh và đã được thực tiễn kiểm nghiệm. Thiếu sự kiểm nghiệm của thực tiễn, tri thức mới chỉ dừng ở giả thuyết."
   },
   {
     "id": 42,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Theo quan điểm của triết học Mác - Lênin, 'chân lý' được định nghĩa chính xác là gì?",
+    "question": "Tính chất nào sau đây KHÔNG phải là một trong bốn tính chất cơ bản của chân lý theo triết học Mác - Lênin?",
     "options": [
-      "Tri thức phù hợp với hiện thực khách quan và đã được thực tiễn kiểm nghiệm",
-      "Tri thức được đa số thành viên trong xã hội đồng thuận và thừa nhận rộng rãi",
-      "Tri thức có tính chặt chẽ về mặt lôgic nội tại và không chứa mâu thuẫn hình thức",
-      "Tri thức mang lại lợi ích thiết thực nhất cho cá nhân hoặc cộng đồng tại thời điểm đó"
+      "Tính cụ thể",
+      "Tính tương đối và tuyệt đối",
+      "Tính bất biến",
+      "Tính khách quan"
     ],
-    "answer": 0,
-    "explanation": "Chân lý là tri thức phù hợp với hiện thực khách quan mà nó phản ánh và đã được thực tiễn kiểm nghiệm. Không thể đồng nhất chân lý với sự đồng thuận số đông hay tính hữu ích chủ quan (chủ nghĩa thực dụng)."
+    "answer": 2,
+    "explanation": "Theo Giáo trình Triết học Mác - Lênin (2021), chân lý có các tính chất cơ bản: tính khách quan, tính tương đối và tính tuyệt đối, và tính cụ thể. Chân lý là một quá trình phát triển chứ không bất biến."
   },
   {
     "id": 43,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Khẳng định 'Chân lý có tính khách quan' cần được hiểu như thế nào cho đúng với triết học Mác - Lênin?",
+    "question": "Tính khách quan của chân lý theo triết học Mác - Lênin có nghĩa là gì?",
     "options": [
-      "Chân lý là chính bản thân sự vật vật chất tồn tại bên ngoài bộ óc con người",
-      "Nội dung chân lý thuộc về hiện thực khách quan, không phụ thuộc ý muốn chủ quan",
-      "Hình thức biểu đạt của chân lý bằng ngôn ngữ hoàn toàn không phụ thuộc con người",
-      "Mọi tri thức khoa học đã công bố đều vĩnh viễn bất biến theo dòng chảy thời gian"
+      "Chân lý hoàn toàn không phụ thuộc vào trình độ nhận thức của nhân loại",
+      "Chân lý tồn tại sẵn bên ngoài như một vật thể vật chất độc lập với con người",
+      "Hình thức biểu đạt của chân lý bằng ngôn ngữ hoàn toàn không mang tính chủ quan",
+      "Nội dung phản ánh của chân lý là khách quan, không phụ thuộc ý muốn chủ quan"
     ],
-    "answer": 1,
-    "explanation": "Chân lý là tri thức (nên hình thức là chủ quan, thuộc về ý thức con người), nhưng tính khách quan của chân lý nghĩa là nội dung phản ánh của nó phù hợp với hiện thực khách quan, không phụ thuộc vào ý muốn, sở thích hay lợi ích chủ quan của con người."
+    "answer": 3,
+    "explanation": "Chân lý là tri thức (nên hình thức tồn tại trong ý thức chủ thể), nhưng nội dung mà nó phản ánh là khách quan, phù hợp với hiện thực khách quan và không phụ thuộc vào ý chí chủ quan."
   },
   {
     "id": 44,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Cơ học cổ điển Newton mô tả rất chính xác chuyển động ở vận tốc nhỏ so với ánh sáng, nhưng khi xét vận tốc tiệm cận ánh sáng thì cần đến thuyết tương đối của Einstein bổ sung. Sự phát triển này minh họa rõ nhất mối quan hệ nào của chân lý?",
+    "question": "Khẳng định nào sau đây phản ánh ĐÚNG mối quan hệ biện chứng giữa chân lý tương đối và chân lý tuyệt đối?",
     "options": [
-      "Chân lý chỉ có tính tương đối hoàn toàn, mọi học thuyết cũ đều là sai lầm tuyệt đối",
-      "Chân lý chỉ có tính tuyệt đối bất biến nên không cần bổ sung thêm tri thức mới",
-      "Tính khách quan và tính chủ quan của chân lý luôn bài trừ, phủ định sạch trơn nhau",
-      "Chân lý tuyệt đối được cấu thành từ tổng số vô hạn các chân lý tương đối phát triển"
+      "Mỗi chân lý tương đối hoàn toàn không chứa đựng yếu tố chân lý tuyệt đối",
+      "Chân lý tuyệt đối là tổng số của các chân lý tương đối đang phát triển",
+      "Con người chỉ có thể đạt tới chân lý tương đối, không bao giờ tiến tới tuyệt đối",
+      "Chân lý tương đối và chân lý tuyệt đối là hai loại chân lý tách rời nhau"
     ],
-    "answer": 3,
-    "explanation": "Mỗi thành tựu khoa học (như cơ học Newton) là một chân lý tương đối — phản ánh đúng hiện thực trong giới hạn nhất định nhưng chưa đầy đủ hoàn toàn. Sự kế thừa và bổ sung của thuyết tương đối cho thấy chân lý tuyệt đối được tạo thành từ tổng số vô hạn các chân lý tương đối."
+    "answer": 1,
+    "explanation": "Chân lý tuyệt đối được tạo thành từ tổng số vô hạn các chân lý tương đối trong quá trình phát triển của nhận thức; ngược lại, mỗi chân lý tương đối đều chứa đựng những hạt nhân của chân lý tuyệt đối."
   },
   {
     "id": 45,
     "topic": "Chuyên đề 3: Các giai đoạn nhận thức & Vấn đề chân lý",
-    "question": "Ở điều kiện áp suất khí quyển tiêu chuẩn (1 atm), nước nguyên chất sôi ở 100°C; nhưng trên đỉnh núi cao nơi áp suất thấp hơn, nước sôi ở nhiệt độ dưới 100°C. Hiện tượng này minh họa trực tiếp tính chất nào của chân lý?",
+    "question": "Luận điểm \"Không có chân lý trừu tượng, chân lý luôn luôn là cụ thể\" của V.I. Lênin nhấn mạnh tính chất nào của chân lý?",
     "options": [
-      "Tính chủ quan của chân lý phụ thuộc cảm giác người đo",
-      "Tính bất biến tuyệt đối của mọi định luật vật lý tự nhiên",
-      "Tính cụ thể của chân lý luôn gắn với điều kiện xác định",
-      "Tính trừu tượng phi lịch sử của các quy luật khoa học"
+      "Tính tuyệt đối của chân lý",
+      "Tính khách quan của chân lý",
+      "Tính cụ thể của chân lý",
+      "Tính vĩnh cửu của chân lý"
     ],
     "answer": 2,
-    "explanation": "Không có chân lý trừu tượng, chân lý luôn luôn cụ thể: mỗi tri thức chân thực chỉ đúng khi gắn liền với những điều kiện, không gian và thời gian xác định. Vượt ra ngoài giới hạn điều kiện đó, chân lý có thể biến thành sai lầm."
+    "explanation": "Tính cụ thể của chân lý đòi hỏi mọi tri thức chân thực đều gắn liền với một đối tượng, không gian, thời gian và điều kiện lịch sử nhất định; tách khỏi điều kiện cụ thể đó, chân lý có thể trở thành sai lầm."
   }
 ]

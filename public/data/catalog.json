@@ -41,26 +41,26 @@
         {
           "id": "chuong-2-cndvbc",
           "name": "Chương 2: Chủ nghĩa duy vật biện chứng",
-          "description": "Trọn bộ 180 câu hỏi chuẩn kiểm định (tham khảo phong cách đề Triết học 123 & Hùng Lê): Vật chất & Ý thức, Phép biện chứng duy vật (2 nguyên lý, 6 cặp phạm trù, 3 quy luật) và Lý luận nhận thức.",
+          "description": "Trọn bộ 190 câu chuẩn thi (gồm 117 câu trích xuất trực tiếp từ 3 video Lê Hùng 123 & Triết học 123 + 73 câu bổ sung cùng phong cách cho đủ 100% kiến thức Giáo trình 2021).",
           "quizzes": [
             {
               "id": "triet-chuong2-phan1-vatchat-ythuc",
-              "title": "Phần I: Vật chất và ý thức (60 câu)",
-              "description": "4 chuyên đề: Quan niệm cổ đại–cận đại & Định nghĩa vật chất Lênin, Vận động–Không gian–Thời gian, Nguồn gốc–Bản chất–Kết cấu ý thức, Mối quan hệ biện chứng VC–YT.",
-              "questionCount": 60,
+              "title": "Phần I: Vật chất và ý thức (70 câu)",
+              "description": "53 câu gốc từ 3 video + 17 câu bổ sung: Quan niệm cổ đại–cận đại & Định nghĩa vật chất Lênin, Vận động–Không gian–Thời gian, Nguồn gốc–Bản chất–Kết cấu ý thức, Quan hệ VC–YT.",
+              "questionCount": 70,
               "file": "data/triet-hoc/chuong2-phan1-vatchat-ythuc.json"
             },
             {
               "id": "triet-chuong2-phan2-phepbienchung",
               "title": "Phần II: Phép biện chứng duy vật (75 câu)",
-              "description": "3 chuyên đề: 2 nguyên lý cơ bản, Đủ 6 cặp phạm trù (kèm ca dao/tục ngữ & bẫy thi) và Đủ 3 quy luật cơ bản (Lượng–Chất, Mâu thuẫn, Phủ định của phủ định).",
+              "description": "49 câu gốc từ video + 26 câu bổ sung: 2 nguyên lý cơ bản, Đủ 6 cặp phạm trù và Đủ 3 quy luật cơ bản (Lượng–Chất, Mâu thuẫn, Phủ định của phủ định).",
               "questionCount": 75,
               "file": "data/triet-hoc/chuong2-phan2-phepbienchung.json"
             },
             {
               "id": "triet-chuong2-phan3-lyluannhanthuc",
               "title": "Phần III: Lý luận nhận thức duy vật biện chứng (45 câu)",
-              "description": "3 chuyên đề: Bản chất & 4 nguyên tắc nhận thức, Thực tiễn & vai trò (chống giáo điều/kinh nghiệm), Các giai đoạn nhận thức & 4 tính chất của chân lý.",
+              "description": "15 câu gốc từ video + 30 câu bổ sung: Bản chất & 4 nguyên tắc nhận thức, Thực tiễn & vai trò, Các giai đoạn nhận thức & 4 tính chất của chân lý.",
               "questionCount": 45,
               "file": "data/triet-hoc/chuong2-phan3-lyluannhanthuc.json"
             }
