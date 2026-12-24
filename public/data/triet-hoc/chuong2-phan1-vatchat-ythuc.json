@@ -1,0 +1,782 @@
+[
+  {
+    "id": 1,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Trong triết học Hy Lạp cổ đại, nhà triết học nào đã quan niệm bản nguyên vật chất đầu tiên của thế giới là lửa?",
+    "options": [
+      "Talét (Thales)",
+      "Anaximen (Anaximenes)",
+      "Hêraclít (Heraclitus)",
+      "Đêmôcrít (Democritus)"
+    ],
+    "answer": 2,
+    "explanation": "Hêraclít (Heraclitus) coi lửa là bản nguyên vật chất của thế giới, đồng thời là đại biểu xuất sắc của phép biện chứng tự phát cổ đại. Trong khi đó, Talét coi là nước, Anaximen coi là không khí, còn Đêmôcrít đề xuất thuyết nguyên tử."
+  },
+  {
+    "id": 2,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Đỉnh cao của quan niệm duy vật cổ đại về vật chất được đánh dấu bằng học thuyết nào sau đây?",
+    "options": [
+      "Thuyết nguyên tử của Lơxíp và Đêmôcrít",
+      "Thuyết ngũ hành trong triết học Trung Quốc",
+      "Thuyết tứ đại trong triết học Ấn Độ cổ đại",
+      "Thuyết bát quái của trường phái Âm dương gia"
+    ],
+    "answer": 0,
+    "explanation": "Thuyết nguyên tử của Lơxíp và Đêmôcrít (Hy Lạp cổ đại) được coi là bước tiến vượt bậc và là đỉnh cao của chủ nghĩa duy vật cổ đại khi trừu tượng hóa vật chất thành các hạt cực nhỏ không thể phân chia, thay vì đồng nhất với một dạng vật thể cảm tính như nước, lửa hay không khí."
+  },
+  {
+    "id": 3,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Hạn chế lớn nhất của chủ nghĩa duy vật siêu hình thế kỷ XVII – XVIII khi quan niệm về vật chất là gì?",
+    "options": [
+      "Phủ nhận sự tồn tại khách quan của các vật thể trong tự nhiên",
+      "Quy mọi hình thức vận động của thế giới tự nhiên về vận động hóa học",
+      "Coi ý thức con người là nguồn gốc sinh ra mọi dạng vật chất",
+      "Đồng nhất vật chất với khối lượng và nguyên tử bất biến"
+    ],
+    "answer": 3,
+    "explanation": "Chịu ảnh hưởng mạnh mẽ của cơ học cổ điển Niu-tơn, chủ nghĩa duy vật siêu hình thế kỷ XVII–XVIII đồng nhất vật chất với khối lượng, coi nguyên tử là phần tử nhỏ nhất không thể phân chia và bất biến, tách rời vật chất khỏi vận động, không gian và thời gian."
+  },
+  {
+    "id": 4,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Phát minh khoa học tự nhiên nào năm 1897 đã trực tiếp chứng minh nguyên tử không phải là phần tử nhỏ nhất, bất biến?",
+    "options": [
+      "Rơnghen phát hiện ra tia X có khả năng xuyên thấu",
+      "Tôm-xơn phát hiện ra điện tử mang điện tích âm",
+      "Béc-cơ-ren phát hiện ra hiện tượng phóng xạ tự nhiên",
+      "Anhxtanh xây dựng học thuyết tương đối hẹp và rộng"
+    ],
+    "answer": 1,
+    "explanation": "Năm 1897, J.J. Tôm-xơn (Thomson) phát hiện ra điện tử (electron) và chứng minh điện tử là một trong những thành phần cấu tạo nên nguyên tử. Phát hiện này đánh đổ quan niệm siêu hình lâu đời cho rằng nguyên tử là giới hạn cuối cùng, không thể phân chia của vật chất."
+  },
+  {
+    "id": 5,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Vì sao những phát minh vật lý học cuối thế kỷ XIX – đầu thế kỷ XX lại dẫn đến cuộc khủng hoảng về thế giới quan?",
+    "options": [
+      "Vì các nhà vật lý phát hiện ra vật chất thực sự đã tiêu tan biến mất",
+      "Vì khoa học thực nghiệm lúc đó chưa có đủ thiết bị kiểm chứng nguyên tử",
+      "Vì sự sụp đổ của quan niệm siêu hình bị hiểu nhầm là vật chất biến mất",
+      "Vì thuyết tương đối của Anhxtanh đã phủ nhận hoàn toàn cơ học Niu-tơn"
+    ],
+    "answer": 2,
+    "explanation": "V.I. Lênin chỉ rõ: vật chất không hề tiêu tan, cái tiêu tan chỉ là giới hạn hiểu biết của con người về vật chất đến lúc đó. Cuộc khủng hoảng thế giới quan nảy sinh do các nhà vật lý tự phát trượt sang chủ nghĩa duy tâm khi đồng nhất sự sụp đổ của quan niệm siêu hình về nguyên tử và khối lượng bất biến với sự biến mất của vật chất."
+  },
+  {
+    "id": 6,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "V.I. Lênin đã đưa ra định nghĩa kinh điển về phạm trù vật chất trong tác phẩm nào và vào năm nào?",
+    "options": [
+      "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán (1909)",
+      "Bút ký triết học và các ghi chép biện chứng về Hêghen (1916)",
+      "Nhà nước và cách mạng về vấn đề chuyên chính vô sản (1917)",
+      "Chủ nghĩa đế quốc giai đoạn tột cùng của chủ nghĩa tư bản (1916)"
+    ],
+    "answer": 0,
+    "explanation": "Định nghĩa vật chất kinh điển của V.I. Lênin được trình bày trong tác phẩm 'Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán' (xuất bản năm 1909) nhằm bảo vệ chủ nghĩa duy vật biện chứng trước sự tấn công của chủ nghĩa Makhơ và giải quyết cuộc khủng hoảng vật lý học."
+  },
+  {
+    "id": 7,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Khi định nghĩa phạm trù vật chất, tại sao V.I. Lênin không sử dụng phương pháp định nghĩa thông thường quy về khái niệm rộng hơn?",
+    "options": [
+      "Vì vật chất luôn vận động nên không thể khái quát thành định nghĩa",
+      "Vì vật chất là phạm trù rộng nhất, không có phạm trù nào rộng hơn",
+      "Vì các ngành khoa học tự nhiên đã định nghĩa đầy đủ về vật chất",
+      "Vì vật chất chỉ tồn tại ở dạng cảm tính nên không thể trừu tượng hóa"
+    ],
+    "answer": 1,
+    "explanation": "Phương pháp định nghĩa thông thường là quy khái niệm cần định nghĩa vào một khái niệm rộng hơn nó rồi chỉ ra dấu hiệu đặc trưng. Do vật chất là phạm trù triết học rộng nhất (cùng với ý thức), không có phạm trù nào rộng hơn để quy về, nên Lênin dùng phương pháp đặc biệt: đặt vật chất đối lập với ý thức trên bình diện nhận thức luận."
+  },
+  {
+    "id": 8,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Theo định nghĩa vật chất của V.I. Lênin, thuộc tính cơ bản nhất, phổ biến nhất để phân biệt vật chất với ý thức là gì?",
+    "options": [
+      "Tồn tại trong không gian ba chiều và có khối lượng hoàn toàn xác định",
+      "Có cấu tạo từ các hạt cơ bản và luôn vận động không ngừng nghỉ",
+      "Có thể nhận thức trực tiếp bằng năm giác quan của con người",
+      "Tồn tại khách quan, độc lập và không lệ thuộc vào ý thức"
+    ],
+    "answer": 3,
+    "explanation": "Lênin khẳng định đặc tính duy nhất của vật chất mà chủ nghĩa duy vật triết học gắn liền với việc thừa nhận nó là đặc tính 'tồn tại khách quan' (thực tại khách quan), tức là tồn tại ngoài ý thức và không phụ thuộc vào ý thức con người."
+  },
+  {
+    "id": 9,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Cụm từ 'được đem lại cho con người trong cảm giác' trong định nghĩa vật chất của V.I. Lênin khẳng định điều gì?",
+    "options": [
+      "Vật chất có trước, cảm giác có sau và vật chất là nguồn gốc cảm giác",
+      "Cảm giác của con người là cơ sở tạo ra các dạng vật chất khách quan",
+      "Chỉ những gì tác động trực tiếp vào ngũ quan mới được gọi là vật chất",
+      "Vật chất và cảm giác tồn tại song song, không cái nào quyết định cái nào"
+    ],
+    "answer": 0,
+    "explanation": "Cụm từ 'được đem lại cho con người trong cảm giác' giải quyết mặt thứ nhất vấn đề cơ bản của triết học theo lập trường duy vật: vật chất là cái có trước, là nguồn gốc khách quan gây nên cảm giác (ý thức); cảm giác là cái có sau, phụ thuộc vào vật chất."
+  },
+  {
+    "id": 10,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Nội dung nào trong định nghĩa vật chất của V.I. Lênin đã trực tiếp bác bỏ thuyết bất khả tri (không thể biết)?",
+    "options": [
+      "Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan",
+      "Vật chất tồn tại vĩnh viễn và không bao giờ tự sinh ra hay mất đi",
+      "Thực tại khách quan được cảm giác chép lại, chụp lại, phản ánh",
+      "Vật chất tồn tại độc lập với ý thức và hoàn toàn không lệ thuộc cảm giác"
+    ],
+    "answer": 2,
+    "explanation": "Khẳng định thực tại khách quan 'được cảm giác của chúng ta chép lại, chụp lại, phản ánh' đã giải quyết mặt thứ hai vấn đề cơ bản của triết học: con người hoàn toàn có khả năng nhận thức được thế giới vật chất, qua đó bác bỏ thuyết bất khả tri và hoài nghi luận."
+  },
+  {
+    "id": 11,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Một sinh viên cho rằng: 'Sóng Wi-Fi và bức xạ tia X không nhìn thấy, không sờ thấy được nên chúng không phải là vật chất'. Quan điểm này mắc sai lầm gì?",
+    "options": [
+      "Phủ nhận vai trò của các thiết bị khoa học trong đời sống hiện đại",
+      "Đồng nhất phạm trù vật chất với các vật thể cảm tính cụ thể",
+      "Tuyệt đối hóa tính khách quan của thế giới tự nhiên vô sinh",
+      "Nhầm lẫn giữa phạm trù vật chất với phạm trù vận động cơ học"
+    ],
+    "answer": 1,
+    "explanation": "Đây là bẫy kinh điển: đồng nhất vật chất (phạm trù triết học chỉ thực tại khách quan) với các dạng vật thể hữu hình cảm tính. Sóng Wi-Fi, trường điện từ, tia X đều tồn tại khách quan ngoài ý thức con người và được phản ánh gián tiếp qua thiết bị đo, nên chúng đều là những dạng tồn tại của vật chất."
+  },
+  {
+    "id": 12,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Trong đời sống xã hội, theo định nghĩa vật chất của V.I. Lênin, hiện tượng nào sau đây thuộc về phạm trù vật chất?",
+    "options": [
+      "Hệ thống quan điểm chính trị và pháp quyền của giai cấp thống trị",
+      "Tâm lý xã hội, phong tục tập quán và truyền thống văn hóa dân tộc",
+      "Đường lối phát triển kinh tế - xã hội do nhà nước hoạch định",
+      "Quan hệ sản xuất hình thành khách quan trong quá trình sản xuất"
+    ],
+    "answer": 3,
+    "explanation": "Định nghĩa vật chất của Lênin mở đường cho chủ nghĩa duy vật đi vào lĩnh vực xã hội: các quan hệ sản xuất (tồn tại xã hội) hình thành một cách khách quan, không phụ thuộc vào ý muốn chủ quan của con người nên thuộc phạm trù vật chất. Các phương án còn lại đều thuộc ý thức xã hội."
+  },
+  {
+    "id": 13,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Điểm khác biệt căn bản giữa phạm trù 'vật chất' trong triết học Mác – Lênin và 'vật thể' trong khoa học cụ thể là gì?",
+    "options": [
+      "Vật chất có giới hạn không gian còn vật thể thì vô cùng, vô tận",
+      "Vật chất do tư duy con người sáng tạo ra còn vật thể tồn tại ngoài ý thức",
+      "Vật chất là vô hạn, vĩnh viễn còn vật thể cụ thể là hữu hạn",
+      "Vật chất chỉ tồn tại trong tự nhiên còn vật thể có cả trong xã hội"
+    ],
+    "answer": 2,
+    "explanation": "Vật chất với tư cách phạm trù triết học chỉ toàn bộ thực tại khách quan, tồn tại vĩnh viễn, vô tận, không sinh ra và không mất đi. Còn vật thể (dạng vật chất cụ thể) có giới hạn, có sinh thành, phát triển và chuyển hóa thành dạng khác."
+  },
+  {
+    "id": 14,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Ý nghĩa phương pháp luận trực tiếp của định nghĩa vật chất của V.I. Lênin đối với các ngành khoa học tự nhiên là gì?",
+    "options": [
+      "Khắc phục khủng hoảng thế giới quan, cổ vũ khoa học khám phá",
+      "Thay thế hoàn toàn các phương pháp thực nghiệm của vật lý học hiện đại",
+      "Xác định giới hạn cuối cùng của cấu trúc vật chất là các hạt cơ bản",
+      "Chứng minh mọi quy luật xã hội đều có thể quy về quy luật vật lý"
+    ],
+    "answer": 0,
+    "explanation": "Định nghĩa vật chất của Lênin đã khắc phục cuộc khủng hoảng thế giới quan trong vật lý học đầu thế kỷ XX, mở đường và cổ vũ các nhà khoa học tự nhiên tiếp tục đi sâu nghiên cứu thế giới vi mô và vĩ mô vì thế giới vật chất là vô tận về cấu trúc."
+  },
+  {
+    "id": 15,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Phát hiện của Kaufmann (1901) chứng minh khối lượng điện tử thay đổi khi vận tốc tăng đã bác bỏ trực tiếp quan niệm nào?",
+    "options": [
+      "Quan niệm duy vật biện chứng về sự vận động của các hạt vi mô",
+      "Quan niệm duy tâm chủ quan phủ nhận sự tồn tại của thế giới ngoài",
+      "Quan niệm cổ đại cho rằng lửa và nước là bản nguyên của vũ trụ",
+      "Quan niệm siêu hình đồng nhất vật chất với khối lượng bất biến"
+    ],
+    "answer": 3,
+    "explanation": "Khối lượng điện tử tăng theo vận tốc chuyển động (khi tiến gần vận tốc ánh sáng) cho thấy khối lượng không phải là thuộc tính bất biến của vật chất. Điều này trực tiếp bác bỏ quan niệm siêu hình thế kỷ XVII–XVIII vốn đồng nhất vật chất với khối lượng bất biến."
+  },
+  {
+    "id": 16,
+    "topic": "Chuyên đề 1: Phạm trù vật chất & Định nghĩa của V.I. Lênin",
+    "question": "Nhận định nào sau đây phản ánh đúng mối quan hệ giữa 'vật chất' và 'ý thức' trong định nghĩa của V.I. Lênin?",
+    "options": [
+      "Vật chất và ý thức đối lập nhau tuyệt đối trong mọi phạm vi nghiên cứu khoa học",
+      "Sự đối lập giữa vật chất và ý thức chỉ mang tính tuyệt đối trong nhận thức luận",
+      "Ý thức là một dạng vật chất đặc biệt có cấu tạo tinh vi hơn các vật thể thường",
+      "Vật chất chỉ tồn tại khách quan khi đã được ý thức con người phản ánh đầy đủ"
+    ],
+    "answer": 1,
+    "explanation": "V.I. Lênin lưu ý rằng sự đối lập tuyệt đối giữa vật chất và ý thức chỉ có ý nghĩa trong phạm vi vấn đề nhận thức luận cơ bản (cái nào có trước, cái nào có sau). Ngoài phạm vi đó, sự đối lập này chỉ là tương đối (chẳng hạn ý thức có thể chuyển hóa thành lực lượng vật chất thông qua thực tiễn)."
+  },
+  {
+    "id": 17,
+    "topic": "Chuyên đề 2: Phương thức, hình thức tồn tại & Tính thống nhất vật chất",
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, phương thức tồn tại của vật chất là gì?",
+    "options": [
+      "Vận động",
+      "Không gian",
+      "Thời gian",
+      "Đứng im"
+    ],
+    "answer": 0,
+    "explanation": "Ph. Ăngghen khẳng định: 'Vận động, hiểu theo nghĩa chung nhất, tức được hiểu là một phương thức tồn tại của vật chất, là một thuộc tính cố hữu của vật chất, thì bao gồm tất cả mọi sự thay đổi và mọi quá trình diễn ra trong vũ trụ'. Còn không gian và thời gian là hình thức tồn tại của vật chất."
+  },
+  {
+    "id": 18,
+    "topic": "Chuyên đề 2: Phương thức, hình thức tồn tại & Tính thống nhất vật chất",
+    "question": "Theo Ph. Ăngghen, vận động hiểu theo nghĩa chung nhất của triết học bao gồm những quá trình nào?",
+    "options": [
+      "Chỉ sự dịch chuyển vị trí cơ học của các vật thể trong không gian",
+      "Chỉ quá trình tăng giảm về số lượng và kích thước của sự vật",
+      "Mọi sự thay đổi nói chung, từ thay đổi vị trí đến tư duy",
+      "Chỉ những biến đổi theo chiều hướng tiến lên, ngày càng hoàn thiện"
+    ],
+    "answer": 2,
+    "explanation": "Vận động trong triết học Mác – Lênin được hiểu theo nghĩa rộng nhất: bao gồm mọi sự thay đổi và mọi quá trình diễn ra trong vũ trụ, kể từ sự thay đổi vị trí đơn giản cho đến tư duy (không chỉ giới hạn ở dịch chuyển cơ học hay biến đổi tiến lên)."
+  },
+  {
+    "id": 19,
+    "topic": "Chuyên đề 2: Phương thức, hình thức tồn tại & Tính thống nhất vật chất",
+    "question": "Nguồn gốc sâu xa của vận động theo quan điểm của chủ nghĩa duy vật biện chứng là gì?",
+    "options": [
+      "Do 'cú hích đầu tiên' từ lực lượng siêu nhiên ở bên ngoài thế giới",
+      "Do sự tác động cơ học từ bên ngoài vào các vật thể đang đứng yên",
+      "Do ý chí và hoạt động thực tiễn sáng tạo của con người tạo nên",
+      "Do sự tự thân vận động từ mâu thuẫn bên trong vật chất"
+    ],
+    "answer": 3,
+    "explanation": "Vận động là thuộc tính cố hữu của vật chất, mang tính tự thân vận động (tự động). Nguồn gốc của vận động nằm ngay trong bản thân sự vật, hiện tượng do sự tác động qua lại giữa các mặt, các yếu tố mâu thuẫn bên trong chúng, không cần đến 'cú hích của Thượng đế' như Niu-tơn quan niệm."
+  },
+  {
+    "id": 20,
+    "topic": "Chuyên đề 2: Phương thức, hình thức tồn tại & Tính thống nhất vật chất",
+    "question": "Thứ tự 5 hình thức vận động cơ bản của vật chất từ thấp đến cao do Ph. Ăngghen phân chia là gì?",
+    "options": [
+      "Cơ học – Hóa học – Vật lý – Sinh học – Xã hội",
+      "Cơ học – Vật lý – Hóa học – Sinh học – Xã hội",
+      "Vật lý – Cơ học – Hóa học – Sinh học – Xã hội",
+      "Cơ học – Vật lý – Sinh học – Hóa học – Xã hội"
+    ],
+    "answer": 1,
+    "explanation": "Dựa trên trình độ tổ chức của vật chất, Ph. Ăngghen phân chia 5 hình thức vận động cơ bản từ thấp đến cao theo đúng trật tự: vận động cơ học → vận động vật lý → vận động hóa học → vận động sinh học → vận động xã hội."
+  },
+  {
+    "id": 21,
+    "topic": "Chuyên đề 2: Phương thức, hình thức tồn tại & Tính thống nhất vật chất",
+    "question": "Nhận định nào sau đây là ĐÚNG về mối quan hệ giữa các hình thức vận động cơ bản của vật chất?",
+    "options": [
+      "Mỗi sự vật chỉ có thể tồn tại duy nhất một hình thức vận động",
+      "Hình thức vận động cao hoàn toàn loại bỏ hình thức vận động thấp",
+      "Hình thức vận động cao bao hàm hình thức thấp nhưng không quy về thấp",
+      "Các hình thức vận động tồn tại biệt lập, không thể chuyển hóa cho nhau"
+    ],
+    "answer": 2,
+    "explanation": "Các hình thức vận động có mối quan hệ hữu cơ: hình thức vận động cao xuất hiện trên cơ sở hình thức thấp hơn và bao hàm trong nó các hình thức thấp hơn, nhưng có chất riêng đặc trưng nên không thể quy giản hình thức cao về hình thức thấp (ví dụ không thể giải thích xã hội chỉ bằng quy luật sinh học)."
+  },
+  {
+    "id": 22,
+    "topic": "Chuyên đề 2: Phương thức, hình thức tồn tại & Tính thống nhất vật chất",
+    "question": "Học thuyết 'chủ nghĩa Đácuyn xã hội' dùng quy luật chọn lọc tự nhiên để giải thích bất bình đẳng xã hội đã mắc sai lầm gì?",
+    "options": [
+      "Quy giản hình thức vận động xã hội về vận động sinh học",
+      "Phủ nhận sự tồn tại khách quan của hình thức vận động sinh học",
+      "Tuyệt đối hóa trạng thái đứng im của các quan hệ xã hội hiện đại",
+      "Tách rời vận động xã hội khỏi các điều kiện không gian và thời gian"
+    ],
+    "answer": 0,
+    "explanation": "Chủ nghĩa Đácuyn xã hội mắc sai lầm kinh điển là quy giản hình thức vận động cao (vận động xã hội với các quy luật kinh tế – xã hội đặc thù) về hình thức vận động thấp hơn (vận động sinh học – đấu tranh sinh tồn)."
+  },
+  {
+    "id": 23,
+    "topic": "Chuyên đề 2: Phương thức, hình thức tồn tại & Tính thống nhất vật chất",
+    "question": "Theo chủ nghĩa duy vật biện chứng, 'đứng im' của sự vật có đặc điểm bản chất nào sau đây?",
+    "options": [
+      "Là trạng thái hoàn toàn không có bất kỳ sự vận động nào diễn ra cả",
+      "Là trạng thái đặc biệt của vận động, vận động trong thế cân bằng",
+      "Là thuộc tính cố hữu, tuyệt đối và vĩnh viễn của mọi vật thể rắn",
+      "Là trạng thái chỉ xuất hiện khi vật chất tách rời khỏi không gian"
+    ],
+    "answer": 1,
+    "explanation": "Đứng im không phải là sự ngừng nghỉ tuyệt đối mà là một trạng thái đặc biệt của vận động — vận động trong sự cân bằng, ổn định tương đối, khi sự vật vẫn còn là chính nó chưa chuyển hóa thành sự vật khác."
+  },
+  {
+    "id": 24,
+    "topic": "Chuyên đề 2: Phương thức, hình thức tồn tại & Tính thống nhất vật chất",
+    "question": "Tại sao nói vận động là tuyệt đối còn đứng im chỉ mang tính tương đối, tạm thời?",
+    "options": [
+      "Vì đứng im chỉ diễn ra trong tư duy còn vận động diễn ra ngoài tự nhiên",
+      "Vì mọi vật thể trên Trái Đất đều có lúc ngừng hẳn mọi quá trình lý hóa",
+      "Vì vận động diễn ra trong không gian rộng lớn còn đứng im chỉ ở phạm vi hẹp",
+      "Vì đứng im chỉ xét trong một quan hệ nhất định, một hình thức vận động"
+    ],
+    "answer": 3,
+    "explanation": "Đứng im mang tính tương đối và tạm thời vì: thứ nhất, nó chỉ xảy ra trong một mối quan hệ nhất định chứ không phải mọi quan hệ cùng lúc (hành khách đứng im so với tàu nhưng chuyển động so với mặt đất); thứ hai, nó chỉ xảy ra với một hình thức vận động nào đó trong khi các hình thức khác (nhiệt, hóa, sinh) vẫn đang diễn ra."
+  },
+  {
+    "id": 25,
+    "topic": "Chuyên đề 2: Phương thức, hình thức tồn tại & Tính thống nhất vật chất",
+    "question": "Nếu một người tuyệt đối hóa vận động và phủ nhận hoàn toàn trạng thái đứng im tương đối, họ sẽ rơi vào sai lầm nào?",
+    "options": [
+      "Chủ nghĩa tương đối, ngụy biện, không phân biệt được các sự vật",
+      "Chủ nghĩa giáo điều, bảo thủ, không thấy được sự biến đổi của sự vật",
+      "Chủ nghĩa duy vật siêu hình, coi thế giới bất biến như cỗ máy cơ học",
+      "Chủ nghĩa duy tâm khách quan, coi ý niệm tuyệt đối sinh ra vạn vật"
+    ],
+    "answer": 0,
+    "explanation": "Đứng im tương đối là điều kiện để sự vật phân hóa, ổn định chất và để con người nhận thức được sự vật. Tuyệt đối hóa vận động mà phủ nhận đứng im sẽ dẫn đến chủ nghĩa tương đối, ngụy biện (như Cratylos nói 'không thể tắm dù chỉ một lần trên cùng một dòng sông'). Ngược lại, tuyệt đối hóa đứng im mới rơi vào siêu hình, bảo thủ."
+  },
+  {
+    "id": 26,
+    "topic": "Chuyên đề 2: Phương thức, hình thức tồn tại & Tính thống nhất vật chất",
+    "question": "Trong triết học Mác – Lênin, không gian và thời gian được xác định là gì của vật chất?",
+    "options": [
+      "Phương thức tồn tại cố hữu của vật chất",
+      "Hình thức cảm tính tiên nghiệm của lý tính",
+      "Hình thức tồn tại khách quan của vật chất",
+      "Cái khung trống rỗng chứa đựng các vật thể"
+    ],
+    "answer": 2,
+    "explanation": "Cần phân biệt rõ bẫy thi kinh điển: Vận động là PHƯƠNG THỨC tồn tại của vật chất; còn Không gian và Thời gian là HÌNH THỨC tồn tại khách quan của vật chất đang vận động. Quan niệm 'hình thức cảm tính tiên nghiệm' là của Kant, còn 'cái khung trống rỗng' là của Niu-tơn."
+  },
+  {
+    "id": 27,
+    "topic": "Chuyên đề 2: Phương thức, hình thức tồn tại & Tính thống nhất vật chất",
+    "question": "Đặc điểm nào sau đây thể hiện đúng tính chất của không gian và thời gian theo chủ nghĩa duy vật biện chứng?",
+    "options": [
+      "Không gian có một chiều bất biến, thời gian có ba chiều đảo ngược được",
+      "Không gian có ba chiều, thời gian có một chiều từ quá khứ đến tương lai",
+      "Không gian mang tính khách quan, còn thời gian phụ thuộc cảm nhận chủ quan",
+      "Không gian và thời gian tồn tại tách biệt, không phụ thuộc tốc độ vận động"
+    ],
+    "answer": 1,
+    "explanation": "Không gian và thời gian đều mang tính khách quan, gắn liền với vật chất vận động, vĩnh cửu và vô tận. Trong đó, không gian có 3 chiều (chiều dài, chiều rộng, chiều cao), còn thời gian chỉ có 1 chiều không thể đảo ngược (từ quá khứ qua hiện tại tới tương lai)."
+  },
+  {
+    "id": 28,
+    "topic": "Chuyên đề 2: Phương thức, hình thức tồn tại & Tính thống nhất vật chất",
+    "question": "Nhận định nào sau đây phản ánh đúng quan điểm của chủ nghĩa duy vật biện chứng về tính thống nhất của thế giới?",
+    "options": [
+      "Thế giới thống nhất ở sự tồn tại chung của cả vật chất và tinh thần",
+      "Thế giới thống nhất bởi ý niệm tuyệt đối chi phối mọi sự vật trong vũ trụ",
+      "Thế giới thống nhất do ý thức con người sắp xếp lại các cảm giác rời rạc",
+      "Thế giới thống nhất ở tính vật chất, chỉ có một thế giới vật chất"
+    ],
+    "answer": 3,
+    "explanation": "Ph. Ăngghen phê phán Đuyrinh (người cho rằng thế giới thống nhất ở 'tính tồn tại' chung chung) và khẳng định: 'Tính thống nhất thực sự của thế giới là ở tính vật chất của nó'. Chỉ có một thế giới duy nhất và thống nhất là thế giới vật chất, tồn tại khách quan, có trước và độc lập với ý thức."
+  },
+  {
+    "id": 29,
+    "topic": "Chuyên đề 2: Phương thức, hình thức tồn tại & Tính thống nhất vật chất",
+    "question": "Thành tựu khoa học nào sau đây là bằng chứng tự nhiên chứng minh tính thống nhất vật chất của thế giới giữa vô cơ và hữu cơ?",
+    "options": [
+      "Phát minh ra định luật vạn vật hấp dẫn trong cơ học cổ điển",
+      "Phát hiện ra lực đẩy Ác-si-mét tác động lên vật nhúng trong chất lỏng",
+      "Học thuyết tế bào, tiến hóa Đácuyn và định luật bảo toàn năng lượng",
+      "Phát minh ra hình học Ơ-clít ứng dụng trong đo đạc ruộng đất"
+    ],
+    "answer": 2,
+    "explanation": "Ba phát minh vĩ đại thế kỷ XIX (định luật bảo toàn và chuyển hóa năng lượng, học thuyết tế bào, học thuyết tiến hóa của Đácuyn) cùng hóa học hữu cơ hiện đại chứng minh mọi bộ phận của thế giới (từ giới vô sinh đến hữu sinh, từ hạt vi mô đến thiên thể) đều có cùng nguồn gốc, cấu tạo vật chất và chuyển hóa lẫn nhau."
+  },
+  {
+    "id": 30,
+    "topic": "Chuyên đề 2: Phương thức, hình thức tồn tại & Tính thống nhất vật chất",
+    "question": "Trong quá trình ôn thi, một sinh viên nhận xét: 'Phản ứng hóa học trong cơ thể người cũng là vận động vật chất, còn quá trình trao đổi hàng hóa trên thị trường thuộc hình thức vận động xã hội'. Nhận xét này đúng hay sai?",
+    "options": [
+      "Đúng, vì cả hai đều là các hình thức vận động khách quan của vật chất",
+      "Sai, vì trao đổi hàng hóa chỉ là hoạt động tinh thần thuần túy của con người",
+      "Sai, vì cơ thể người chỉ có duy nhất hình thức vận động sinh học",
+      "Đúng, nhưng hình thức vận động xã hội có thể quy về vận động hóa học"
+    ],
+    "answer": 0,
+    "explanation": "Một sự vật (như cơ thể người) bao hàm nhiều hình thức vận động (cơ, lý, hóa, sinh), trong đó hình thức cao đặc trưng cho chất của nó; còn các quá trình kinh tế – xã hội như trao đổi hàng hóa thuộc hình thức vận động xã hội — hình thức vận động cao nhất của vật chất."
+  },
+  {
+    "id": 31,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Theo chủ nghĩa duy vật biện chứng, ý thức của con người ra đời từ những nguồn gốc cơ bản nào?",
+    "options": [
+      "Nguồn gốc tự nhiên và nguồn gốc sinh học di truyền",
+      "Nguồn gốc lao động và nguồn gốc giáo dục nhà trường",
+      "Nguồn gốc tâm lý cá nhân và nguồn gốc văn hóa dân tộc",
+      "Nguồn gốc tự nhiên và nguồn gốc xã hội lịch sử"
+    ],
+    "answer": 3,
+    "explanation": "Chủ nghĩa duy vật biện chứng khẳng định ý thức ra đời từ hai nguồn gốc: nguồn gốc tự nhiên (bộ óc người và sự tác động của thế giới khách quan lên bộ óc tạo ra sự phản ánh) và nguồn gốc xã hội (lao động và ngôn ngữ)."
+  },
+  {
+    "id": 32,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Trong các yếu tố cấu thành nguồn gốc tự nhiên của ý thức, hai điều kiện cần và không thể thiếu là gì?",
+    "options": [
+      "Bộ óc người đang hoạt động bình thường và hệ thống ngôn ngữ viết",
+      "Bộ óc người phát triển cao và sự tác động của thế giới khách quan",
+      "Hệ thần kinh trung ương của động vật bậc cao và môi trường tự nhiên",
+      "Các giác quan nhạy bén của con người và công cụ lao động thô sơ"
+    ],
+    "answer": 1,
+    "explanation": "Nguồn gốc tự nhiên của ý thức bao gồm hai yếu tố cấu thành: (1) Bộ óc người — cơ quan vật chất của ý thức, có cấu trúc tinh vi nhất; và (2) Thế giới khách quan tác động vào bộ óc người, tạo nên quá trình phản ánh năng động, sáng tạo. Thiếu một trong hai yếu tố này đều không có ý thức."
+  },
+  {
+    "id": 33,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Thứ tự tiến hóa các hình thức phản ánh của vật chất từ thấp đến cao trong thế giới tự nhiên là gì?",
+    "options": [
+      "Phản ánh vật lý, hóa học → Phản ánh sinh học → Phản ánh ý thức",
+      "Phản ánh sinh học → Phản ánh vật lý, hóa học → Phản ánh ý thức",
+      "Phản ánh cơ học → Phản ánh tâm lý động vật → Phản ánh sinh học",
+      "Phản ánh vật lý, hóa học → Phản ánh ý thức → Phản ánh tâm lý"
+    ],
+    "answer": 0,
+    "explanation": "Cùng với sự tiến hóa của vật chất, thuộc tính phản ánh phát triển qua 3 trình độ từ thấp đến cao: (1) Phản ánh vật lý, hóa học (ở giới tự nhiên vô sinh, mang tính thụ động); (2) Phản ánh sinh học (ở giới hữu sinh, gồm tính kích thích, tính cảm ứng và tâm lý động vật); (3) Phản ánh ý thức (chỉ có ở con người, mang tính năng động, sáng tạo)."
+  },
+  {
+    "id": 34,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Trong giới tự nhiên hữu sinh, hình thức phản ánh sinh học phát triển qua các cấp độ từ thấp đến cao nào?",
+    "options": [
+      "Tính cảm ứng → Tính kích thích → Tâm lý động vật bậc cao",
+      "Tâm lý động vật → Tính kích thích → Phản xạ có điều kiện",
+      "Tính kích thích → Tính cảm ứng → Tâm lý động vật",
+      "Phản ánh hóa học → Tính cảm ứng → Tư duy trừu tượng"
+    ],
+    "answer": 2,
+    "explanation": "Phản ánh sinh học gồm 3 cấp độ từ thấp đến cao: tính kích thích (ở thực vật và động vật bậc thấp chưa có hệ thần kinh), tính cảm ứng (ở động vật có hệ thần kinh, phản xạ không điều kiện) và tâm lý động vật (ở động vật bậc cao có hệ thần kinh trung ương, phản xạ có điều kiện)."
+  },
+  {
+    "id": 35,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Giữa nguồn gốc tự nhiên và nguồn gốc xã hội, nguồn gốc nào giữ vai trò quyết định trực tiếp đến sự ra đời của ý thức?",
+    "options": [
+      "Nguồn gốc tự nhiên vì bộ óc người là cơ quan trực tiếp sinh ra ý thức",
+      "Nguồn gốc xã hội vì lao động và ngôn ngữ trực tiếp hình thành ý thức",
+      "Cả hai nguồn gốc đều giữ vai trò trực tiếp ngang nhau trong mọi giai đoạn",
+      "Không có nguồn gốc nào quyết định mà do sự tiến hóa ngẫu nhiên của gen"
+    ],
+    "answer": 1,
+    "explanation": "Bẫy thi rất hay gặp: Nguồn gốc tự nhiên là điều kiện CẦN (tiền đề vật chất), nhưng nguồn gốc xã hội (mà trực tiếp và quan trọng nhất là lao động cùng với ngôn ngữ) mới là điều kiện ĐỦ, giữ vai trò QUYẾT ĐỊNH TRỰC TIẾP sự ra đời của ý thức người."
+  },
+  {
+    "id": 36,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Trong nguồn gốc xã hội của ý thức, yếu tố nào giữ vai trò trực tiếp và quan trọng nhất biến vượn thành người?",
+    "options": [
+      "Sự xuất hiện của chữ viết và hệ thống ký hiệu toán học",
+      "Sự thay đổi đột ngột của khí hậu và môi trường sống",
+      "Sự hình thành các quy tắc đạo đức và tôn giáo sơ khai",
+      "Hoạt động lao động chế tạo và sử dụng công cụ sản xuất"
+    ],
+    "answer": 3,
+    "explanation": "Ph. Ăngghen chỉ rõ: 'Lao động đã sáng tạo ra bản thân con người'. Chính lao động (gắn liền với việc chế tạo và sử dụng công cụ sản xuất) đã giải phóng đôi tay, hoàn thiện bộ óc, làm bộc lộ thuộc tính của sự vật và làm nảy sinh nhu cầu giao tiếp dẫn đến sự ra đời của ngôn ngữ."
+  },
+  {
+    "id": 37,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Tại sao C. Mác gọi ngôn ngữ là 'cái vỏ vật chất của tư duy'?",
+    "options": [
+      "Vì ngôn ngữ là thực thể vật chất tồn tại tách rời hẳn khỏi mọi ý thức",
+      "Vì ngôn ngữ có trước lao động và trực tiếp tạo ra bộ óc của con người",
+      "Vì ngôn ngữ là phương tiện vật chất biểu đạt, lưu giữ tư duy",
+      "Vì mọi âm thanh phát ra trong tự nhiên đều mang nội dung của tư duy"
+    ],
+    "answer": 2,
+    "explanation": "Ngôn ngữ là hệ thống tín hiệu vật chất (âm thanh, chữ viết) mang nội dung ý thức — là hệ thống tín hiệu thứ hai. Không có ngôn ngữ, ý thức không thể hình thành, tồn tại, khái quát hóa hay truyền đạt từ người này sang người khác, từ thế hệ này sang thế hệ khác."
+  },
+  {
+    "id": 38,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Bản chất của ý thức theo quan điểm của chủ nghĩa duy vật biện chứng được khái quát đầy đủ nhất là gì?",
+    "options": [
+      "Hình ảnh chủ quan của thế giới khách quan, phản ánh năng động, sáng tạo",
+      "Sự sao chép nguyên xi, thụ động thế giới khách quan vào trong bộ óc",
+      "Một dạng vật chất tinh vi do bộ óc người tiết ra tương tự như gan tiết mật",
+      "Thực thể tinh thần tồn tại độc lập, quyết định sự hình thành của tự nhiên"
+    ],
+    "answer": 0,
+    "explanation": "Ý thức là hình ảnh chủ quan của thế giới khách quan; là quá trình phản ánh tích cực, tự giác, năng động và sáng tạo thế giới khách quan vào bộ óc người trên cơ sở thực tiễn xã hội. Phương án C là sai lầm của chủ nghĩa duy vật tầm thường (Vogt, Moleschott)."
+  },
+  {
+    "id": 39,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Khi nói ý thức là 'hình ảnh chủ quan của thế giới khách quan', mệnh đề này hàm ý điều gì?",
+    "options": [
+      "Nội dung của ý thức hoàn toàn do cảm xúc chủ quan con người tự tưởng tượng ra",
+      "Thế giới khách quan chỉ là sản phẩm phái sinh từ hình ảnh trong đầu óc người",
+      "Ý thức có hình thức là vật chất khách quan còn nội dung lại mang tính chủ quan",
+      "Nội dung ý thức bắt nguồn từ khách quan, còn hình thức mang tính chủ quan"
+    ],
+    "answer": 3,
+    "explanation": "Bẫy đảo vế kinh điển: Ý thức mang NỘI DUNG khách quan (phản ánh thế giới khách quan) nhưng có HÌNH THỨC chủ quan (là hình ảnh tinh thần, không có tính vật chất, chịu sự chi phối bởi lăng kính, trình độ, tâm lý, mục đích của từng chủ thể)."
+  },
+  {
+    "id": 40,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Tính sáng tạo của sự phản ánh ý thức được thể hiện tập trung qua ba mặt cơ bản nào sau đây?",
+    "options": [
+      "Thu thập thông tin thụ động, lưu trữ máy móc và lặp lại nguyên mẫu ban đầu",
+      "Trao đổi thông tin chọn lọc, mô hình hóa tư duy, chuyển ra thực tiễn",
+      "Tưởng tượng tách rời hiện thực, phủ nhận quy luật và cải tạo bằng ý muốn",
+      "Cảm giác trực tiếp, ghi nhớ cơ học và truyền đạt lại theo bản năng có sẵn"
+    ],
+    "answer": 1,
+    "explanation": "Theo Giáo trình Triết học Mác – Lênin (2021), tính sáng tạo của ý thức thể hiện thống nhất qua 3 mặt: (1) Trao đổi thông tin giữa chủ thể và đối tượng có định hướng, chọn lọc; (2) Mô hình hóa đối tượng trong tư duy dưới dạng hình ảnh tinh thần (sáng tạo lại hiện thực); (3) Chuyển hóa mô hình từ tư duy ra hiện thực khách quan thông qua hoạt động thực tiễn."
+  },
+  {
+    "id": 41,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Xét theo các lớp cấu trúc (chiều ngang) của ý thức, yếu tố nào giữ vai trò quan trọng nhất, là phương thức tồn tại của ý thức?",
+    "options": [
+      "Tri thức",
+      "Tình cảm",
+      "Niềm tin",
+      "Ý chí"
+    ],
+    "answer": 0,
+    "explanation": "Theo chiều ngang, kết cấu ý thức gồm tri thức, tình cảm, niềm tin, ý chí... Trong đó, TRI THỨC là yếu tố cơ bản, cốt lõi và quan trọng nhất (C. Mác: 'Phương thức mà theo đó ý thức tồn tại và theo đó một cái gì đó tồn tại đối với ý thức là tri thức'). Ý thức mà không bao hàm tri thức chỉ là sự trừu tượng trống rỗng."
+  },
+  {
+    "id": 42,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Xét theo các cấp độ (chiều sâu) của ý thức, kết cấu của ý thức bao gồm những yếu tố nào?",
+    "options": [
+      "Tri thức, tình cảm, niềm tin, ý chí",
+      "Cảm giác, tri giác và biểu tượng",
+      "Tự ý thức, tiềm thức và vô thức",
+      "Ý thức cá nhân, giai cấp, xã hội"
+    ],
+    "answer": 2,
+    "explanation": "Cần phân biệt hai cách tiếp cận kết cấu ý thức trong giáo trình 2021: (1) Theo chiều ngang (các lớp cấu trúc): tri thức, tình cảm, niềm tin, ý chí; (2) Theo chiều sâu (các cấp độ của ý thức): tự ý thức, tiềm thức và vô thức."
+  },
+  {
+    "id": 43,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Hiện tượng một người thợ lành nghề thực hiện thuần thục thao tác kỹ thuật mà không cần suy nghĩ từng bước thuộc cấp độ nào của ý thức?",
+    "options": [
+      "Tự ý thức ở trình độ lý luận khoa học cao",
+      "Vô thức thuần túy mang tính bản năng tự nhiên",
+      "Tri thức kinh nghiệm mới bắt đầu hình thành",
+      "Tiềm thức đã trở thành kỹ năng thuần thục"
+    ],
+    "answer": 3,
+    "explanation": "Tiềm thức là những hoạt động tâm lý diễn ra bên ngoài sự kiểm soát trực tiếp của ý thức hiện hành, vốn là những tri thức, kỹ năng mà chủ thể đã tích lũy, lặp đi lặp lại nhiều lần trở thành bản năng thứ hai, giúp giảm tải cho tư duy trong các thao tác quen thuộc."
+  },
+  {
+    "id": 44,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Từ góc độ triết học Mác – Lênin, đánh giá nào sau đây là ĐÚNG về Trí tuệ nhân tạo (AI) hiện đại?",
+    "options": [
+      "AI đã sở hữu ý thức xã hội hoàn chỉnh tương đương với con người thực thụ",
+      "AI chỉ là công cụ vật chất kỹ thuật, không có ý thức thực sự như người",
+      "AI có thể tự phát sinh tình cảm, tự ý thức và mục đích sống độc lập",
+      "AI chứng minh ý thức không còn cần đến bộ óc người và thực tiễn xã hội"
+    ],
+    "answer": 1,
+    "explanation": "Theo Giáo trình 2021 (vấn đề trí tuệ nhân tạo), máy tính và AI dù xử lý thông tin nhanh vượt trội con người vẫn chỉ là hệ thống vật chất kỹ thuật do con người thiết kế, lập trình theo quy luật vật lý – toán học. Ý thức mang bản chất xã hội, gắn với bộ óc sống, lao động, cảm xúc và mục đích thực tiễn của con người nên AI không có ý thức thực sự như con người."
+  },
+  {
+    "id": 45,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Trường hợp những đứa trẻ bị lạc và lớn lên hoàn toàn trong bầy thú hoang không có ngôn ngữ, tư duy như người bình thường đã chứng minh điều gì?",
+    "options": [
+      "Bộ óc người không phải là cơ quan vật chất của hoạt động ý thức con người",
+      "Ý thức con người hoàn toàn do yếu tố di truyền sinh học bẩm sinh quy định",
+      "Thiếu nguồn gốc xã hội (lao động, giao tiếp), ý thức người không hình thành",
+      "Động vật bậc cao cũng có khả năng hình thành ý thức xã hội như con người"
+    ],
+    "answer": 2,
+    "explanation": "Dù có bộ óc người bình thường về mặt sinh học (có nguồn gốc tự nhiên), nhưng khi bị tách khỏi môi trường xã hội, không tham gia lao động và giao tiếp ngôn ngữ, trẻ không thể hình thành ý thức người. Điều này chứng minh nguồn gốc xã hội quyết định trực tiếp sự ra đời của ý thức."
+  },
+  {
+    "id": 46,
+    "topic": "Chuyên đề 3: Nguồn gốc, bản chất & kết cấu của ý thức",
+    "question": "Nhận định: 'Ý thức con người không chỉ phản ánh thế giới khách quan mà còn sáng tạo ra thế giới khách quan' của V.I. Lênin cần được hiểu như thế nào cho đúng?",
+    "options": [
+      "Ý thức định hướng con người cải tạo thế giới thông qua hoạt động thực tiễn",
+      "Ý thức tự thân nó có năng lực sản sinh ra các sự vật vật chất mới",
+      "Thế giới khách quan tồn tại phụ thuộc vào sức tưởng tượng của con người",
+      "V.I. Lênin đã chuyển từ lập trường duy vật biện chứng sang duy tâm chủ quan"
+    ],
+    "answer": 0,
+    "explanation": "Đây là câu bẫy kinh điển của TS. Lê Văn Hùng! Câu nói của Lênin trong 'Bút ký triết học' không hề mang nghĩa duy tâm. Nó khẳng định tính năng động, sáng tạo của ý thức: trên cơ sở phản ánh đúng quy luật khách quan, ý thức vạch ra mục đích, mô hình và chỉ đạo hoạt động thực tiễn của con người cải tạo tự nhiên, tạo ra những vật thể mới mà tự nhiên vốn không có sẵn."
+  },
+  {
+    "id": 47,
+    "topic": "Chuyên đề 4: Mối quan hệ biện chứng giữa vật chất và ý thức",
+    "question": "Theo chủ nghĩa duy vật biện chứng, vai trò quyết định của vật chất đối với ý thức KHÔNG thể hiện ở khía cạnh nào sau đây?",
+    "options": [
+      "Vật chất quyết định nguồn gốc ra đời của ý thức trong lịch sử loài người",
+      "Vật chất tự động tạo ra suy nghĩ đúng đắn mà không cần thực tiễn",
+      "Vật chất quyết định nội dung và bản chất phản ánh của ý thức con người",
+      "Vật chất quyết định sự vận động, biến đổi và phát triển của ý thức"
+    ],
+    "answer": 1,
+    "explanation": "Vật chất quyết định ý thức trên 4 phương diện: (1) nguồn gốc; (2) nội dung; (3) bản chất; (4) sự vận động, phát triển của ý thức. Tuy nhiên, vật chất không 'tự động' tạo ra suy nghĩ đúng đắn mà không cần hoạt động nhận thức và thực tiễn của con người — ý thức vẫn có thể phản ánh sai lệch hoặc lạc hậu so với vật chất."
+  },
+  {
+    "id": 48,
+    "topic": "Chuyên đề 4: Mối quan hệ biện chứng giữa vật chất và ý thức",
+    "question": "Tính độc lập tương đối và sự tác động trở lại của ý thức đối với vật chất chỉ có thể được thực hiện thông qua con đường nào?",
+    "options": [
+      "Sự tự thân vận động của các ý niệm trong tư duy thuần túy",
+      "Sự lan truyền trực tiếp từ bộ óc này sang thế giới vật thể",
+      "Sự cầu nguyện và mong ước chủ quan của cá nhân con người",
+      "Hoạt động thực tiễn có mục đích của con người trong xã hội"
+    ],
+    "answer": 3,
+    "explanation": "C. Mác khẳng định: 'Vũ khí của sự phê phán cố nhiên không thể thay thế được sự phê phán của vũ khí, lực lượng vật chất chỉ có thể bị đánh đổ bằng lực lượng vật chất'. Ý thức tự nó không thể trực tiếp làm biến đổi hiện thực; nó chỉ tác động trở lại vật chất THÔNG QUA HOẠT ĐỘNG THỰC TIỄN của con người."
+  },
+  {
+    "id": 49,
+    "topic": "Chuyên đề 4: Mối quan hệ biện chứng giữa vật chất và ý thức",
+    "question": "Sự tác động trở lại của ý thức đối với vật chất diễn ra theo hai chiều hướng cơ bản nào?",
+    "options": [
+      "Thúc đẩy vật chất phát triển nếu phản ánh đúng, kìm hãm nếu phản ánh sai",
+      "Luôn luôn thúc đẩy thế giới vật chất phát triển nhanh hơn quy luật vốn có",
+      "Chỉ có thể kìm hãm sự phát triển của vật chất trong điều kiện xã hội cũ",
+      "Hoàn toàn thay thế các quy luật khách quan bằng quy luật của tư duy"
+    ],
+    "answer": 0,
+    "explanation": "Ý thức tác động trở lại vật chất theo hai hướng: nếu ý thức phản ánh đúng hiện thực và quy luật khách quan, nó sẽ chỉ đạo thực tiễn thành công, thúc đẩy sự phát triển; ngược lại, nếu phản ánh sai lệch, xuyên tạc, bảo thủ, nó sẽ kìm hãm, thậm chí gây tổn hại cho thực tiễn."
+  },
+  {
+    "id": 50,
+    "topic": "Chuyên đề 4: Mối quan hệ biện chứng giữa vật chất và ý thức",
+    "question": "Nguyên tắc phương pháp luận rút ra từ mối quan hệ biện chứng giữa vật chất và ý thức là gì?",
+    "options": [
+      "Tuyệt đối hóa điều kiện khách quan, chờ đợi quy luật tự phát vận hành",
+      "Xuất phát từ mong muốn chủ quan để cải biến mọi quy luật tự nhiên",
+      "Tôn trọng tính khách quan kết hợp phát huy tính năng động chủ quan",
+      "Tách rời việc nhận thức quy luật khách quan khỏi hoạt động thực tiễn"
+    ],
+    "answer": 2,
+    "explanation": "Từ mối quan hệ biện chứng giữa vật chất và ý thức, chủ nghĩa duy vật biện chứng rút ra nguyên tắc phương pháp luận: trong nhận thức và hoạt động thực tiễn phải 'tôn trọng tính khách quan kết hợp phát huy tính năng động chủ quan'."
+  },
+  {
+    "id": 51,
+    "topic": "Chuyên đề 4: Mối quan hệ biện chứng giữa vật chất và ý thức",
+    "question": "Nếu trong hoạt động lãnh đạo và quản lý, chủ thể tuyệt đối hóa vai trò của ý thức, bất chấp điều kiện thực tế thì sẽ mắc căn bệnh nào?",
+    "options": [
+      "Bệnh bảo thủ, trì trệ, thụ động, ỷ lại vào hoàn cảnh",
+      "Bệnh kinh nghiệm chủ nghĩa, chỉ tin vào thực tế hẹp hòi",
+      "Bệnh giáo điều duy vật tầm thường, coi nhẹ tinh thần",
+      "Bệnh chủ quan duy ý chí, nóng vội, phiêu lưu, áp đặt"
+    ],
+    "answer": 3,
+    "explanation": "Tuyệt đối hóa ý thức, coi nhẹ điều kiện vật chất và quy luật khách quan, lấy ý muốn chủ quan thay cho thực tế sẽ dẫn đến bệnh CHỦ QUAN DUY Ý CHÍ (nóng vội, đốt cháy giai đoạn, duy ý chí). Ngược lại, tuyệt đối hóa vật chất mới dẫn đến bệnh bảo thủ, trì trệ, thụ động."
+  },
+  {
+    "id": 52,
+    "topic": "Chuyên đề 4: Mối quan hệ biện chứng giữa vật chất và ý thức",
+    "question": "Hậu quả của việc tuyệt đối hóa vai trò quyết định của vật chất và xem nhẹ tính năng động sáng tạo của ý thức là gì?",
+    "options": [
+      "Rơi vào chủ nghĩa duy tâm chủ quan, phủ nhận thực tại khách quan",
+      "Rơi vào thái độ thụ động, bảo thủ, trì trệ, ỷ lại vào điều kiện sẵn có",
+      "Rơi vào tư tưởng nóng vội, muốn xóa bỏ ngay mọi khó khăn khách quan",
+      "Rơi vào chủ nghĩa bất khả tri, không tin vào khả năng nhận thức thế giới"
+    ],
+    "answer": 1,
+    "explanation": "Cần phân biệt rạch ròi hai thái cực sai lầm: tuyệt đối hóa ý thức → chủ quan duy ý chí; còn tuyệt đối hóa vật chất, coi nhẹ tính năng động chủ quan của ý thức → rơi vào chủ nghĩa duy vật tầm thường, thái độ thụ động, bảo thủ, trì trệ, ỷ lại vào hoàn cảnh."
+  },
+  {
+    "id": 53,
+    "topic": "Chuyên đề 4: Mối quan hệ biện chứng giữa vật chất và ý thức",
+    "question": "Câu tục ngữ 'Có thực mới vực được đạo' trong dân gian Việt Nam phản ánh trực tiếp nguyên lý nào sau đây?",
+    "options": [
+      "Vai trò quyết định của vật chất đối với ý thức",
+      "Tính độc lập tương đối của ý thức đối với vật chất",
+      "Sự tác động trở lại của đạo đức đối với kinh tế",
+      "Tính kế thừa lịch sử của các hình thái ý thức xã hội"
+    ],
+    "answer": 0,
+    "explanation": "'Có thực mới vực được đạo' (phải có lương thực, điều kiện vật chất tối thiểu thì mới có thể bàn đến đạo lý, tinh thần) là cách diễn đạt mộc mạc, sâu sắc của dân gian về vai trò quyết định của vật chất đối với ý thức."
+  },
+  {
+    "id": 54,
+    "topic": "Chuyên đề 4: Mối quan hệ biện chứng giữa vật chất và ý thức",
+    "question": "Câu thành ngữ 'Cái khó ló cái khôn' hay 'Lửa thử vàng, gian nan thử sức' nhấn mạnh khía cạnh nào trong mối quan hệ vật chất – ý thức?",
+    "options": [
+      "Vật chất hoàn toàn chi phối làm tê liệt mọi ý chí nỗ lực của con người",
+      "Ý thức tồn tại độc lập tuyệt đối, không chịu ảnh hưởng nào của hoàn cảnh",
+      "Hoàn cảnh khó khăn tự động tạo ra kết quả tốt mà không cần đến nỗ lực",
+      "Vai trò của tính năng động chủ quan, sáng tạo vượt qua khó khăn"
+    ],
+    "answer": 3,
+    "explanation": "Trong hoàn cảnh vật chất khó khăn (điều kiện khách quan), con người không thụ động đầu hàng mà phát huy trí tuệ, ý chí, sáng kiến ('ló cái khôn') để cải biến hoàn cảnh. Đó chính là biểu hiện của tính năng động, sáng tạo của ý thức."
+  },
+  {
+    "id": 55,
+    "topic": "Chuyên đề 4: Mối quan hệ biện chứng giữa vật chất và ý thức",
+    "question": "Câu nói 'Bệnh chủ quan duy ý chí là một trong những nguyên nhân dẫn đến sai lầm thời kỳ trước Đổi mới (1986)' của Đảng ta nhắc nhở yêu cầu gì?",
+    "options": [
+      "Phải đề cao quyết tâm chính trị vượt trên mọi giới hạn kinh tế thực tế",
+      "Phải tạm dừng phát huy vai trò của tư duy lý luận trong công tác quản lý",
+      "Mọi chủ trương phải xuất phát từ thực tế và tôn trọng quy luật",
+      "Chỉ cần phát triển lực lượng sản xuất tự phát mà không cần đường lối"
+    ],
+    "answer": 2,
+    "explanation": "Đại hội VI của Đảng (1986) đã thẳng thắn chỉ ra sai lầm chủ quan duy ý chí trước Đổi mới (nóng vội muốn xóa bỏ ngay kinh tế nhiều thành phần, đặt chỉ tiêu vượt quá khả năng thực tế) và rút ra bài học hàng đầu: phải luôn xuất phát từ thực tế khách quan, tôn trọng và hành động theo quy luật khách quan."
+  },
+  {
+    "id": 56,
+    "topic": "Chuyên đề 4: Mối quan hệ biện chứng giữa vật chất và ý thức",
+    "question": "Một doanh nghiệp khởi nghiệp đặt mục tiêu doanh thu gấp mười lần trong quý đầu tiên chỉ dựa trên sự nhiệt huyết mà bỏ qua khảo sát thị trường và năng lực vốn. Sai lầm này thuộc về loại nào?",
+    "options": [
+      "Thái độ bảo thủ, trì trệ, thiếu niềm tin vào bản thân",
+      "Bệnh chủ quan duy ý chí, xem nhẹ điều kiện khách quan",
+      "Chủ nghĩa duy vật siêu hình, tuyệt đối hóa nguồn vốn",
+      "Tư duy thực dụng, hạ thấp vai trò của mục tiêu kinh doanh"
+    ],
+    "answer": 1,
+    "explanation": "Đặt mục tiêu chỉ dựa vào sự nhiệt huyết chủ quan mà không đánh giá đúng điều kiện vật chất (nguồn vốn, nhân lực) và quy luật thị trường (cung – cầu, sức mua) là biểu hiện điển hình của bệnh chủ quan duy ý chí."
+  },
+  {
+    "id": 57,
+    "topic": "Chuyên đề 4: Mối quan hệ biện chứng giữa vật chất và ý thức",
+    "question": "Một sinh viên có hoàn cảnh gia đình khó khăn nên cho rằng 'số phận đã an bài, cố học cũng không thay đổi được gì' và bỏ bê việc học. Sinh viên này đã vi phạm yêu cầu nào của nguyên tắc phương pháp luận?",
+    "options": [
+      "Không phát huy tính năng động chủ quan, rơi vào thụ động, ỷ lại",
+      "Mắc bệnh chủ quan duy ý chí, đánh giá quá cao năng lực cá nhân",
+      "Không thừa nhận hoàn cảnh vật chất có ảnh hưởng đến việc học tập",
+      "Tuyệt đối hóa vai trò của tri thức lý luận trong đời sống xã hội"
+    ],
+    "answer": 0,
+    "explanation": "Thừa nhận hoàn cảnh khó khăn là tôn trọng thực tế khách quan, nhưng đầu hàng hoàn cảnh và bỏ bê nỗ lực là tuyệt đối hóa điều kiện vật chất, không phát huy tính năng động chủ quan của ý thức để tìm giải pháp vượt khó (học bổng, làm thêm hợp lý, tự học)."
+  },
+  {
+    "id": 58,
+    "topic": "Chuyên đề 4: Mối quan hệ biện chứng giữa vật chất và ý thức",
+    "question": "Nhận định nào sau đây là SAI khi nói về mối quan hệ biện chứng giữa vật chất và ý thức?",
+    "options": [
+      "Ý thức có thể vượt trước thực tại khách quan để dự báo khoa học tương lai",
+      "Ý thức có thể lạc hậu hơn so với sự biến đổi của đời sống vật chất xã hội",
+      "Vật chất biến đổi thì sớm hay muộn ý thức cũng sẽ biến đổi theo tương ứng",
+      "Ý thức tiến bộ trực tiếp biến đổi vật chất mà không cần thực tiễn"
+    ],
+    "answer": 3,
+    "explanation": "Ý thức có tính độc lập tương đối (có thể lạc hậu hơn hoặc vượt trước dự báo khoa học), và khi vật chất thay đổi thì sớm muộn ý thức cũng thay đổi theo. Tuy nhiên, ý thức dù tiến bộ đến đâu cũng KHÔNG THỂ trực tiếp làm biến đổi vật chất nếu không thông qua hoạt động thực tiễn của con người."
+  },
+  {
+    "id": 59,
+    "topic": "Chuyên đề 4: Mối quan hệ biện chứng giữa vật chất và ý thức",
+    "question": "Trong học tập đại học, cách làm nào sau đây thể hiện đúng sự kết hợp giữa tôn trọng tính khách quan và phát huy tính năng động chủ quan?",
+    "options": [
+      "Học thuộc lòng máy móc toàn bộ giáo trình mà không cần hiểu bản chất",
+      "Đánh giá đúng năng lực, quỹ thời gian rồi chủ động lập kế hoạch học tập",
+      "Chỉ chờ đến sát ngày thi mới học thâu đêm với hy vọng vượt qua kỳ thi",
+      "Đặt mục tiêu đạt điểm tối đa mọi môn nhưng không dành thời gian ôn tập"
+    ],
+    "answer": 1,
+    "explanation": "Đánh giá đúng năng lực hiện tại, yêu cầu môn học và quỹ thời gian thực tế là 'tôn trọng tính khách quan'; từ đó chủ động lập kế hoạch, tìm phương pháp học hiệu quả và kiên trì thực hiện là 'phát huy tính năng động chủ quan'."
+  },
+  {
+    "id": 60,
+    "topic": "Chuyên đề 4: Mối quan hệ biện chứng giữa vật chất và ý thức",
+    "question": "Vì sao trong công cuộc đổi mới hiện nay, Đảng ta nhấn mạnh phải kết hợp chặt chẽ giữa 'phát triển kinh tế là trung tâm' với 'xây dựng văn hóa, con người là nền tảng tinh thần'?",
+    "options": [
+      "Vì kinh tế và văn hóa hoàn toàn tách biệt, không tác động qua lại lẫn nhau",
+      "Vì văn hóa quyết định trực tiếp nguồn gốc ra đời của phương thức sản xuất",
+      "Vì vừa tôn trọng vai trò quyết định của vật chất, vừa phát huy sức mạnh ý thức",
+      "Vì chỉ khi hoàn thiện xong đời sống tinh thần mới có thể phát triển kinh tế"
+    ],
+    "answer": 2,
+    "explanation": "Phát triển kinh tế là trung tâm thể hiện sự tôn trọng vai trò quyết định của cơ sở vật chất; đồng thời xây dựng văn hóa, con người (nền tảng tinh thần, động lực phát triển) thể hiện việc phát huy tính độc lập tương đối và sự tác động tích cực trở lại của ý thức đối với sự phát triển kinh tế – xã hội."
+  }
+]

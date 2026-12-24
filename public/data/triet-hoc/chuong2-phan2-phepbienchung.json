@@ -1,0 +1,977 @@
+[
+  {
+    "id": 1,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Trong lịch sử triết học, phép biện chứng đã trải qua ba hình thức cơ bản nào theo đúng trình tự phát triển?",
+    "options": [
+      "Phép biện chứng duy tâm cổ đại, phép biện chứng duy vật máy móc và phép biện chứng duy vật hiện đại.",
+      "Phép biện chứng tự phát phương Đông, phép biện chứng duy tâm tôn giáo và phép biện chứng khoa học.",
+      "Phép biện chứng tự phát cổ đại, phép biện chứng duy tâm cổ điển Đức và phép biện chứng duy vật.",
+      "Phép biện chứng chất phác cổ đại, phép biện chứng siêu hình cận đại và phép biện chứng duy vật."
+    ],
+    "answer": 2,
+    "explanation": "Theo Giáo trình Triết học Mác - Lênin (2021), phép biện chứng phát triển qua 3 hình thức lịch sử cơ bản: phép biện chứng tự phát thời cổ đại, phép biện chứng duy tâm trong triết học cổ điển Đức (đỉnh cao là Hêghen) và phép biện chứng duy vật do C. Mác và Ph. Ăngghen xây dựng."
+  },
+  {
+    "id": 2,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Hạn chế căn bản nhất của phép biện chứng duy tâm cổ điển Đức (tiêu biểu là Hêghen) được C. Mác chỉ ra là gì?",
+    "options": [
+      "Tuyệt đối hóa vai trò của vận động cơ học và xem nhẹ sự biến đổi phức tạp của tư duy con người.",
+      "Chỉ dừng lại ở những phỏng đoán trực quan mang tính tự phát mà chưa xây dựng thành hệ thống lý luận.",
+      "Phủ nhận hoàn toàn sự tồn tại của các quy luật vận động phổ biến trong đời sống xã hội loài người.",
+      "Coi biện chứng của ý niệm tuyệt đối là nguồn gốc sinh ra biện chứng của thế giới sự vật hiện thực."
+    ],
+    "answer": 3,
+    "explanation": "Hêghen đã xây dựng hệ thống phạm trù, quy luật biện chứng đồ sộ nhưng đứng trên lập trường duy tâm khách quan ('đứng trên đầu'), cho rằng biện chứng của 'ý niệm tuyệt đối' sản sinh ra biện chứng của sự vật."
+  },
+  {
+    "id": 3,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Theo chủ nghĩa duy vật biện chứng, mối quan hệ giữa biện chứng khách quan và biện chứng chủ quan được hiểu như thế nào?",
+    "options": [
+      "Biện chứng khách quan quy định biện chứng chủ quan; biện chứng chủ quan phản ánh biện chứng khách quan.",
+      "Biện chứng chủ quan chỉ xuất hiện trong lĩnh vực tự nhiên, còn biện chứng khách quan thuộc về ý thức xã hội.",
+      "Biện chứng khách quan và biện chứng chủ quan tồn tại song song, độc lập và không tác động qua lại lẫn nhau.",
+      "Biện chứng chủ quan quyết định biện chứng khách quan; thế giới vật chất vận động theo quy luật riêng của tư duy."
+    ],
+    "answer": 0,
+    "explanation": "Biện chứng khách quan là biện chứng của bản thân thế giới vật chất, còn biện chứng chủ quan là tư duy biện chứng. Biện chứng khách quan có trước và quy định biện chứng chủ quan; ngược lại, biện chứng chủ quan có tính độc lập tương đối."
+  },
+  {
+    "id": 4,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Ph. Ăngghen đã định nghĩa phép biện chứng một cách khái quát và kinh điển là khoa học nghiên cứu về điều gì?",
+    "options": [
+      "Khoa học về nghệ thuật tranh luận nhằm tìm ra chân lý thông qua việc đối thoại và bác bỏ lập luận đối phương.",
+      "Khoa học về các hình thức tư duy logic hình thức giúp con người sắp xếp khái niệm một cách chặt chẽ.",
+      "Khoa học về những quy luật phổ biến của sự vận động và phát triển của tự nhiên, xã hội loài người và tư duy.",
+      "Khoa học về các quy luật riêng biệt chi phối cấu trúc vật lý của thế giới tự nhiên vô sinh và hữu sinh."
+    ],
+    "answer": 2,
+    "explanation": "Trong tác phẩm 'Chống Đuyrinh', Ph. Ăngghen khẳng định: Phép biện chứng chẳng qua chỉ là môn khoa học về những quy luật phổ biến của sự vận động và sự phát triển của tự nhiên, của xã hội loài người và của tư duy."
+  },
+  {
+    "id": 5,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Trong phép biện chứng duy vật, khái niệm 'mối liên hệ' dùng để chỉ điều gì giữa các sự vật, hiện tượng?",
+    "options": [
+      "Sự quy định, tác động qua lại và chuyển hóa lẫn nhau giữa các sự vật, hiện tượng hay các mặt của chúng.",
+      "Sự đồng nhất hoàn toàn về cấu trúc vật chất và thuộc tính bên trong giữa mọi sự vật, hiện tượng trong vũ trụ.",
+      "Sự phụ thuộc một chiều của các yếu tố thứ yếu vào lực lượng tinh thần siêu nhiên tồn tại bên ngoài thế giới.",
+      "Sự sắp xếp kề cận nhau một cách ngẫu nhiên về không gian và thời gian giữa các sự vật, hiện tượng riêng lẻ."
+    ],
+    "answer": 0,
+    "explanation": "Mối liên hệ là phạm trù triết học dùng để chỉ các mối ràng buộc tương hỗ, quy định và ảnh hưởng lẫn nhau giữa các yếu tố, bộ phận trong một đối tượng hoặc giữa các đối tượng với nhau."
+  },
+  {
+    "id": 6,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, cơ sở sâu xa tạo nên mối liên hệ phổ biến của thế giới là gì?",
+    "options": [
+      "Ý thức chủ quan và năng lực liên tưởng của con người.",
+      "Sự sáng tạo và sắp đặt thống nhất của ý niệm tuyệt đối.",
+      "Tính thống nhất vật chất của thế giới khách quan.",
+      "Tác động cơ học thuần túy của lực hấp dẫn vạn vật."
+    ],
+    "answer": 2,
+    "explanation": "Bẫy thi kinh điển: Mọi sự vật, hiện tượng đều là những dạng tồn tại cụ thể của vật chất, có chung nguồn gốc và bản chất vật chất; do đó, tính thống nhất vật chất của thế giới là cơ sở của mối liên hệ phổ biến."
+  },
+  {
+    "id": 7,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Nguyên lý về mối liên hệ phổ biến chỉ ra ba tính chất cơ bản nào của các mối liên hệ trong thế giới?",
+    "options": [
+      "Tính khách quan, tính phổ biến và tính đa dạng.",
+      "Tính khách quan, tính kế thừa và tính tuần hoàn, khép kín.",
+      "Tính phổ biến, tính ngẫu nhiên và tính cục bộ, tách rời.",
+      "Tính chủ quan, tính phổ biến và tính bất biến, cố định."
+    ],
+    "answer": 0,
+    "explanation": "Các mối liên hệ có 3 tính chất cơ bản: tính khách quan (vốn có của sự vật, không phụ thuộc ý muốn chủ quan), tính phổ biến (có ở mọi lĩnh vực tự nhiên, xã hội, tư duy) và tính đa dạng, phong phú."
+  },
+  {
+    "id": 8,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Khi vận dụng nguyên tắc toàn diện từ nguyên lý về mối liên hệ phổ biến, đòi hỏi cốt lõi nào sau đây là đúng?",
+    "options": [
+      "Đánh giá sự vật chủ yếu dựa trên cảm nhận trực giác ban đầu để tránh mất thời gian phân tích phức tạp.",
+      "Chỉ cần tập trung nghiên cứu một mặt nổi bật nhất của sự vật và loại bỏ toàn bộ các mối liên hệ bên ngoài.",
+      "Xem xét mọi mặt, mọi mối liên hệ của sự vật nhưng phải xác định đúng đâu là mối liên hệ cơ bản, chủ yếu.",
+      "Xem xét đầy đủ tất cả các mối liên hệ của sự vật và coi mọi mối liên hệ đều có vai trò ngang bằng nhau."
+    ],
+    "answer": 2,
+    "explanation": "Quan điểm toàn diện chân chính không phải là nhìn nhận dàn trải, cào bằng mọi mặt, mà phải phân loại được mối liên hệ cơ bản/không cơ bản, chủ yếu/thứ yếu để nắm bắt bản chất sự vật."
+  },
+  {
+    "id": 9,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Trong nhận thức, sự khác nhau cơ bản giữa 'chủ nghĩa chiết trung' và 'thuật ngụy biện' khi vi phạm quan điểm toàn diện là gì?",
+    "options": [
+      "Chiết trung chỉ nhìn vào một mặt duy nhất của sự vật, còn ngụy biện lại xem xét đầy đủ mọi mối liên hệ khách quan.",
+      "Chiết trung đề cao nguyên tắc lịch sử cụ thể, còn ngụy biện thường tuyệt đối hóa vai trò của thực tiễn sản xuất.",
+      "Chiết trung luôn phủ nhận sự tồn tại của vật chất, còn ngụy biện chỉ thừa nhận vai trò của cảm giác chủ quan.",
+      "Chiết trung lắp ghép vô nguyên tắc các mối liên hệ, còn ngụy biện cố tình đánh tráo cái cơ bản với không cơ bản."
+    ],
+    "answer": 3,
+    "explanation": "Cả chiết trung và ngụy biện đều trái với quan điểm toàn diện: chiết trung kết hợp vô nguyên tắc những mặt đối lập hoặc các mối liên hệ khác nhau; ngụy biện cố tình biến cái thứ yếu thành cái chủ yếu (và ngược lại) để biện minh cho mục đích sai trái."
+  },
+  {
+    "id": 10,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Câu tục ngữ Việt Nam 'Rút dây động rừng' hoặc 'Môi hở răng lạnh' phản ánh trực tiếp nội dung triết học nào?",
+    "options": [
+      "Quy luật phủ định của phủ định diễn ra theo đường xoáy ốc.",
+      "Nguyên lý về mối liên hệ phổ biến giữa các sự vật, hiện tượng.",
+      "Nguyên lý về sự phát triển theo khuynh hướng đi lên của sự vật.",
+      "Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến chất."
+    ],
+    "answer": 1,
+    "explanation": "'Rút dây động rừng' hay 'Môi hở răng lạnh' diễn tả sự tác động qua lại, ràng buộc lẫn nhau giữa các yếu tố trong một chỉnh thể: sự biến đổi ở một bộ phận sẽ kéo theo sự ảnh hưởng tới các bộ phận khác."
+  },
+  {
+    "id": 11,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Câu chuyện ngụ ngôn 'Thầy bói xem voi' phê phán trực tiếp sai lầm phương pháp luận nào trong nhận thức?",
+    "options": [
+      "Cách xem xét bảo thủ, trì trệ, không chịu chấp nhận sự ra đời cái mới.",
+      "Cách xem xét duy ý chí, nóng vội đốt cháy giai đoạn trong thực tiễn.",
+      "Cách xem xét chiết trung, dung hòa vô nguyên tắc các mặt đối lập.",
+      "Cách xem xét phiến diện, một chiều, lấy bộ phận thay cho toàn thể."
+    ],
+    "answer": 3,
+    "explanation": "Mỗi ông thầy bói chỉ sờ một bộ phận của con voi rồi kết luận về toàn bộ con voi. Đây là minh họa kinh điển cho quan điểm phiến diện, siêu hình, đối lập với quan điểm toàn diện."
+  },
+  {
+    "id": 12,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Theo phép biện chứng duy vật, nhận định nào sau đây phân biệt chính xác nhất giữa 'vận động' và 'phát triển'?",
+    "options": [
+      "Vận động và phát triển là hai khái niệm hoàn toàn đồng nhất, mọi sự vận động trong tự nhiên đều là phát triển.",
+      "Phát triển là một trường hợp đặc biệt của vận động, chỉ khái quát khuynh hướng vận động đi lên từ thấp đến cao.",
+      "Phát triển có phạm vi bao quát rộng hơn vận động vì phát triển bao gồm cả vận động đi lên, đi xuống và tuần hoàn.",
+      "Vận động chỉ sự thay đổi vị trí cơ học thuần túy, còn phát triển chỉ sự gia tăng đơn thuần về kích thước, số lượng."
+    ],
+    "answer": 1,
+    "explanation": "Bẫy thi rất hay gặp: Vận động là mọi sự biến đổi nói chung (đi lên, đi xuống, vòng tròn...). Phát triển chỉ là một dạng vận động theo khuynh hướng tiến lên, từ đơn giản đến phức tạp, từ kém hoàn thiện đến hoàn thiện hơn."
+  },
+  {
+    "id": 13,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Theo Giáo trình Triết học Mác - Lênin (Bộ GD&ĐT, 2021), sự phát triển có bốn tính chất cơ bản nào?",
+    "options": [
+      "Tính khách quan, tính phổ biến, tính tuyệt đối và tính khép kín, tuần hoàn.",
+      "Tính khách quan, tính ngẫu nhiên, tính đột biến và tính bất biến, ổn định.",
+      "Tính chủ quan, tính phổ biến, tính kế thừa và tính lặp lại nguyên vẹn.",
+      "Tính khách quan, tính phổ biến, tính kế thừa và tính đa dạng, phong phú."
+    ],
+    "answer": 3,
+    "explanation": "Khác với một số tài liệu cũ chỉ nêu 3 tính chất, Giáo trình 2021 nhấn mạnh 4 tính chất cơ bản của sự phát triển: tính khách quan, tính phổ biến, tính kế thừa và tính đa dạng, phong phú."
+  },
+  {
+    "id": 14,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Sự đối lập căn bản giữa quan điểm biện chứng và quan điểm siêu hình về sự phát triển thể hiện ở điểm nào?",
+    "options": [
+      "Quan điểm biện chứng phủ nhận sự tồn tại của bước thụt lùi tạm thời; siêu hình thừa nhận phát triển có quanh co phức tạp.",
+      "Quan điểm biện chứng coi phát triển có bước nhảy về chất do mâu thuẫn bên trong; siêu hình chỉ coi là tăng giảm lượng.",
+      "Quan điểm biện chứng cho rằng nguồn gốc phát triển nằm ở bên ngoài sự vật; siêu hình cho rằng nằm ở bên trong sự vật.",
+      "Quan điểm biện chứng coi phát triển diễn ra theo đường thẳng tắp; siêu hình coi phát triển diễn ra theo đường xoáy ốc."
+    ],
+    "answer": 1,
+    "explanation": "Quan điểm siêu hình xem phát triển chỉ là sự tăng, giảm thuần túy về lượng, không có sự thay đổi về chất và nguồn gốc từ bên ngoài; quan điểm biện chứng khẳng định nguồn gốc từ mâu thuẫn nội tại và diễn ra qua những bước nhảy về chất."
+  },
+  {
+    "id": 15,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Vận dụng nguyên tắc phát triển vào nhận thức và hoạt động thực tiễn đòi hỏi chúng ta phải thực hiện yêu cầu nào?",
+    "options": [
+      "Xóa bỏ triệt để mọi yếu tố của cái cũ ngay lập tức nhằm tạo điều kiện cho cái mới xuất hiện nhanh chóng hơn.",
+      "Chỉ quan tâm đến trạng thái hiện tại của sự vật mà không cần dự báo khuynh hướng biến đổi trong tương lai.",
+      "Giữ nguyên cách đánh giá ban đầu về sự vật trong mọi hoàn cảnh để bảo đảm tính nhất quán tuyệt đối của tư duy.",
+      "Đặt sự vật trong xu hướng vận động, phát hiện và ủng hộ cái mới hợp quy luật, chống bảo thủ, định kiến."
+    ],
+    "answer": 3,
+    "explanation": "Nguyên tắc phát triển yêu cầu xem xét sự vật trong trạng thái vận động, phân chia các giai đoạn phát triển, tin tưởng và tạo điều kiện cho cái mới tiến bộ, khắc phục tư tưởng bảo thủ, trì trệ, định kiến."
+  },
+  {
+    "id": 16,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Cơ sở lý luận trực tiếp của 'nguyên tắc lịch sử - cụ thể' trong phép biện chứng duy vật là gì?",
+    "options": [
+      "Chỉ rút ra trực tiếp từ cặp phạm trù khả năng và hiện thực trong đời sống kinh tế xã hội.",
+      "Chỉ xuất phát duy nhất từ quy luật chuyển hóa từ những thay đổi về lượng dẫn đến thay đổi về chất.",
+      "Sự kế thừa trực tiếp các nguyên tắc tư duy của logic hình thức và chủ nghĩa duy vật siêu hình.",
+      "Sự kết hợp thống nhất của cả nguyên lý về mối liên hệ phổ biến và nguyên lý về sự phát triển."
+    ],
+    "answer": 3,
+    "explanation": "Nguyên tắc lịch sử - cụ thể là kết quả tất yếu từ việc vận dụng đồng thời hai nguyên lý cơ bản: mọi sự vật đều tồn tại trong những mối liên hệ cụ thể (không gian) và trải qua quá trình phát triển cụ thể (thời gian)."
+  },
+  {
+    "id": 17,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Nhận định 'Không nên đánh giá một con người chỉ dựa trên một sai lầm trong quá khứ mà cần thấy quá trình phấn đấu hiện tại' vận dụng trực tiếp quan điểm nào?",
+    "options": [
+      "Quan điểm phát triển kết hợp quan điểm toàn diện, chống định kiến và bảo thủ.",
+      "Quan điểm siêu hình kết hợp chủ nghĩa chiết trung, dung hòa mọi sai lầm.",
+      "Quan điểm phủ định sạch trơn, xóa bỏ hoàn toàn mọi dấu vết của quá khứ.",
+      "Quan điểm duy tâm chủ quan, đề cao ý chí cá nhân vượt lên điều kiện khách quan."
+    ],
+    "answer": 0,
+    "explanation": "Con người luôn vận động và biến đổi qua từng giai đoạn. Đánh giá con người một cách công bằng đòi hỏi quan điểm phát triển (nhìn thấy sự tiến bộ) và quan điểm toàn diện (không phiến diện, định kiến)."
+  },
+  {
+    "id": 18,
+    "topic": "Chuyên đề 1: Hai nguyên lý cơ bản của phép biện chứng duy vật",
+    "question": "Trong công cuộc đổi mới ở Việt Nam, việc vận dụng sáng tạo chủ nghĩa Mác - Lênin phù hợp với điều kiện từng giai đoạn là biểu hiện của nguyên tắc nào?",
+    "options": [
+      "Nguyên tắc chiết trung, kết hợp mọi học thuyết kinh tế khác nhau một cách tùy tiện.",
+      "Nguyên tắc lịch sử - cụ thể, chống bệnh giáo điều, rập khuôn máy móc.",
+      "Nguyên tắc bất biến, giữ nguyên mọi chính sách kinh tế qua tất cả các thời kỳ.",
+      "Nguyên tắc ngụy biện, thay đổi mục tiêu chiến lược tùy theo tình thế trước mắt."
+    ],
+    "answer": 1,
+    "explanation": "Nguyên tắc lịch sử - cụ thể đòi hỏi phải tái hiện đối tượng trong đúng điều kiện không gian, thời gian và hoàn cảnh cụ thể của nó, chống áp dụng lý luận một cách giáo điều, rập khuôn."
+  },
+  {
+    "id": 19,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Trong phép biện chứng duy vật, phạm trù 'cái đơn nhất' được định nghĩa là gì?",
+    "options": [
+      "Các mặt, các đặc điểm chỉ vốn có ở một sự vật, hiện tượng nhất định mà không lặp lại ở sự vật, hiện tượng nào khác.",
+      "Một sự vật, một hiện tượng hay một quá trình riêng lẻ nhất định tồn tại tương đối độc lập trong thế giới khách quan.",
+      "Các mặt, các thuộc tính giống nhau được lặp lại phổ biến trong nhiều sự vật, hiện tượng hay quá trình riêng lẻ khác nhau.",
+      "Những đặc điểm bên ngoài có tính chất ngẫu nhiên mà con người tự gán ghép cho sự vật trong quá trình nhận thức."
+    ],
+    "answer": 0,
+    "explanation": "Cần phân biệt rõ 3 khái niệm: 'cái riêng' là một sự vật, hiện tượng cụ thể; 'cái chung' là thuộc tính lặp lại ở nhiều cái riêng; 'cái đơn nhất' là đặc điểm chỉ có ở một cái riêng duy nhất, không lặp lại."
+  },
+  {
+    "id": 20,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Luận điểm nào sau đây phản ánh đúng quan điểm của phép biện chứng duy vật về mối quan hệ giữa cái riêng và cái chung?",
+    "options": [
+      "Cái chung chỉ tồn tại trong cái riêng, thông qua cái riêng mà biểu hiện sự tồn tại thực tế của mình.",
+      "Cái chung và cái riêng là hai thực thể vật chất đứng cạnh nhau, không có sự liên hệ hay chuyển hóa.",
+      "Cái chung tồn tại độc lập, tách rời hoàn toàn bên ngoài cái riêng như những ý niệm thuần túy bất biến.",
+      "Cái riêng tồn tại tuyệt đối cô lập và không hề chứa đựng bất kỳ yếu tố nào thuộc về cái chung."
+    ],
+    "answer": 0,
+    "explanation": "V.I. Lênin khẳng định: Cái chung chỉ tồn tại trong cái riêng, thông qua cái riêng; ngược lại, cái riêng chỉ tồn tại trong mối liên hệ đưa đến cái chung. Điều này bác bỏ cả phái Duy thực và phái Duy danh."
+  },
+  {
+    "id": 21,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "So sánh giữa 'cái riêng' và 'cái chung' về mức độ phong phú và chiều sâu bản chất, khẳng định nào sau đây là chính xác?",
+    "options": [
+      "Cái chung vừa phong phú hơn vừa sâu sắc hơn cái riêng vì cái chung bao quát toàn bộ mọi thuộc tính sự vật.",
+      "Cái riêng là cái toàn bộ nên phong phú hơn cái chung; cái chung là cái bộ phận nhưng sâu sắc hơn cái riêng.",
+      "Cái chung là cái toàn bộ nên phong phú hơn cái riêng; cái riêng là cái bộ phận nên sâu sắc hơn cái chung.",
+      "Cái riêng vừa phong phú hơn vừa sâu sắc hơn cái chung vì cái riêng tồn tại trực tiếp trong thế giới cảm tính."
+    ],
+    "answer": 1,
+    "explanation": "Bẫy thi kinh điển: Vì Cái riêng = Cái chung + Cái đơn nhất, nên cái riêng toàn bộ, phong phú hơn cái chung. Tuy nhiên, cái chung phản ánh những thuộc tính lặp lại, ổn định, tất nhiên nên sâu sắc hơn cái riêng."
+  },
+  {
+    "id": 22,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Sự chuyển hóa giữa cái đơn nhất và cái chung trong quá trình phát triển diễn ra theo hai chiều hướng nào?",
+    "options": [
+      "Mọi cái đơn nhất đều tự động trở thành cái chung, còn mọi cái chung đều tự động biến mất khỏi đời sống xã hội.",
+      "Cái đơn nhất và cái chung chỉ chuyển hóa trong tư duy trừu tượng chứ không xảy ra trong thế giới hiện thực.",
+      "Cái đơn nhất luôn bị triệt tiêu hoàn toàn, còn cái chung tồn tại vĩnh viễn không bao giờ biến đổi thành cái khác.",
+      "Cái đơn nhất tiến bộ chuyển hóa thành cái chung; cái chung lạc hậu, lỗi thời dần chuyển hóa thành cái đơn nhất."
+    ],
+    "answer": 3,
+    "explanation": "Trong phát triển, cái mới ban đầu xuất hiện dưới dạng cái đơn nhất rồi phổ biến dần thành cái chung; ngược lại, cái cũ lỗi thời bị thu hẹp dần từ cái chung trở thành cái đơn nhất trước khi mất hẳn."
+  },
+  {
+    "id": 23,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Câu ca dao 'Chẳng chua cũng thể là chanh / Chẳng ngọt cũng thể cam sành chín cây' thể hiện trực tiếp cặp phạm trù nào?",
+    "options": [
+      "Nội dung và hình thức.",
+      "Tất nhiên và ngẫu nhiên.",
+      "Cái riêng và cái chung.",
+      "Khả năng và hiện thực."
+    ],
+    "answer": 2,
+    "explanation": "Mỗi quả chanh cụ thể (cái riêng) dù ít chua hơn nhưng vẫn mang thuộc tính chua lặp lại ở loài chanh (cái chung); tương tự với cam sành. Đây là minh họa sinh động cho việc cái chung tồn tại trong cái riêng."
+  },
+  {
+    "id": 24,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Trong cặp phạm trù nguyên nhân – kết quả, điểm khác biệt cơ bản giữa 'nguyên nhân' và 'nguyên cớ' là gì?",
+    "options": [
+      "Nguyên nhân có liên hệ sản sinh bên trong với kết quả; nguyên cớ chỉ là cái cớ bề ngoài được viện dẫn.",
+      "Nguyên nhân luôn xuất hiện sau kết quả về mặt thời gian; nguyên cớ luôn xuất hiện trước kết quả trong mọi trường hợp.",
+      "Nguyên nhân và nguyên cớ hoàn toàn đồng nhất về bản chất, chỉ khác nhau ở cách gọi tên trong văn bản lịch sử.",
+      "Nguyên nhân chỉ tồn tại trong lĩnh vực đời sống xã hội; nguyên cớ chỉ tồn tại trong các hiện tượng của giới tự nhiên."
+    ],
+    "answer": 0,
+    "explanation": "Phân biệt cực kỳ quan trọng: Nguyên nhân trực tiếp sản sinh ra kết quả; còn 'nguyên cớ' (ví dụ: sự kiện Vịnh Bắc Bộ năm 1964) không có liên hệ bản chất với kết quả mà chỉ là cái cớ bề ngoài. Còn 'điều kiện' là yếu tố hỗ trợ nguyên nhân sinh ra kết quả."
+  },
+  {
+    "id": 25,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Về mặt thời gian, nguyên nhân luôn có trước kết quả, nhưng vì sao không thể khẳng định mọi hiện tượng có trước đều là nguyên nhân của hiện tượng có sau?",
+    "options": [
+      "Vì nguyên nhân và kết quả thực chất không có bất kỳ mối liên hệ nào về mặt thời gian trong thế giới vật chất.",
+      "Vì trong nhiều trường hợp đặc biệt của tự nhiên, kết quả thường xuất hiện trước khi nguyên nhân được hình thành.",
+      "Vì quan hệ nhân quả đòi hỏi mối liên hệ sản sinh bên trong chứ không chỉ là sự nối tiếp đơn thuần về thời gian.",
+      "Vì sự nối tiếp về thời gian chỉ là sản phẩm tưởng tượng chủ quan của ý thức con người chứ không có thật."
+    ],
+    "answer": 2,
+    "explanation": "Bẫy thi 'ngụy biện sau đó nên do đó' (post hoc ergo propter hoc): Mùa đông luôn đến sau mùa thu, ban ngày đến sau ban đêm, nhưng mùa thu không phải nguyên nhân sinh ra mùa đông; quan hệ nhân quả bắt buộc phải có quan hệ sản sinh."
+  },
+  {
+    "id": 26,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Nhận định nào sau đây phản ánh đúng tính phức tạp của mối quan hệ biện chứng giữa nguyên nhân và kết quả?",
+    "options": [
+      "Một nguyên nhân có thể sinh nhiều kết quả; một kết quả do nhiều nguyên nhân hợp thành và có thể chuyển hóa.",
+      "Một kết quả chỉ có thể bắt nguồn từ một nguyên nhân đơn lẻ và không thể trở thành nguyên nhân của hiện tượng tiếp theo.",
+      "Một nguyên nhân bao giờ cũng chỉ sinh ra duy nhất một kết quả cố định và không bao giờ tác động ngược lại nguyên nhân.",
+      "Nguyên nhân sinh ra kết quả một cách hoàn toàn thụ động, còn kết quả không có bất kỳ ảnh hưởng nào trở lại nguyên nhân."
+    ],
+    "answer": 0,
+    "explanation": "Quan hệ nhân quả mang tính đa dạng, phức tạp: 1 nguyên nhân -> nhiều kết quả; nhiều nguyên nhân -> 1 kết quả; kết quả có thể tác động trở lại nguyên nhân và trở thành nguyên nhân của một kết quả mới trong chuỗi nhân quả vô tận."
+  },
+  {
+    "id": 27,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Từ cặp phạm trù nguyên nhân – kết quả, bài học phương pháp luận quan trọng nhất khi muốn xóa bỏ một hiện tượng tiêu cực trong thực tiễn là gì?",
+    "options": [
+      "Chờ đợi hiện tượng tiêu cực tự triệt tiêu theo quy luật ngẫu nhiên của thời gian mà không cần sự can thiệp nào.",
+      "Chỉ cần tập trung xử lý phần kết quả biểu hiện bên ngoài mà không cần tốn công truy tìm nguyên nhân sâu xa của nó.",
+      "Tìm đúng và loại bỏ các nguyên nhân cơ bản, chủ yếu sinh ra nó, đồng thời hạn chế điều kiện thuận lợi cho nó.",
+      "Loại bỏ tất cả các nguyên nhân cùng lúc với mức độ ngang nhau mà không cần phân biệt nguyên nhân chính hay phụ."
+    ],
+    "answer": 2,
+    "explanation": "Vì mọi hiện tượng đều có nguyên nhân khách quan, muốn khắc phục triệt để hiện tượng xấu phải triệt tiêu nguyên nhân sinh ra nó, đặc biệt chú trọng nguyên nhân bên trong, cơ bản, chủ yếu."
+  },
+  {
+    "id": 28,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Câu tục ngữ 'Không có lửa làm sao có khói' hoặc 'Gieo gió gặt bão' phản ánh trực tiếp cặp phạm trù triết học nào?",
+    "options": [
+      "Bản chất và hiện tượng.",
+      "Nguyên nhân và kết quả.",
+      "Nội dung và hình thức.",
+      "Cái riêng và cái chung."
+    ],
+    "answer": 1,
+    "explanation": "Các câu tục ngữ này khẳng định tính khách quan, phổ biến và tất yếu của mối liên hệ nhân quả: mọi kết quả (khói, bão) đều bắt nguồn từ những nguyên nhân xác định (lửa, gió)."
+  },
+  {
+    "id": 29,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Theo phép biện chứng duy vật, phạm trù 'tất nhiên' và 'ngẫu nhiên' được phân biệt căn bản dựa trên cơ sở nào?",
+    "options": [
+      "Tất nhiên chỉ tồn tại trong giới tự nhiên vô sinh; ngẫu nhiên chỉ xuất hiện trong hoạt động của xã hội loài người.",
+      "Tất nhiên do nguyên nhân cơ bản bên trong quy định; ngẫu nhiên do nguyên nhân bên ngoài hoặc sự ngẫu hợp quy định.",
+      "Tất nhiên là những hiện tượng có nguyên nhân rõ ràng; ngẫu nhiên là những hiện tượng hoàn toàn không có nguyên nhân.",
+      "Tất nhiên là cái con người đã nhận thức được quy luật; ngẫu nhiên là cái con người chưa thể giải thích được."
+    ],
+    "answer": 1,
+    "explanation": "Bẫy thi rất phổ biến: Cả tất nhiên và ngẫu nhiên ĐỀU CÓ NGUYÊN NHÂN! Điểm khác biệt là tất nhiên do nguyên nhân cơ bản, bên trong quyết định nên nhất định xảy ra như thế; ngẫu nhiên do nguyên nhân bên ngoài, không cơ bản hoặc sự giao cắt các chuỗi nhân quả."
+  },
+  {
+    "id": 30,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Mối quan hệ biện chứng giữa tất nhiên và ngẫu nhiên được Ph. Ăngghen khái quát chính xác qua luận điểm nào?",
+    "options": [
+      "Ngẫu nhiên quyết định hoàn toàn phương hướng của tất nhiên, còn tất nhiên chỉ là sản phẩm phụ của ngẫu nhiên.",
+      "Tất nhiên và ngẫu nhiên là hai lĩnh vực đối lập cứng nhắc, cái đã là tất nhiên thì mãi mãi không thể là ngẫu nhiên.",
+      "Tất nhiên tồn tại ở dạng thuần túy tuyệt đối, hoàn toàn tách biệt khỏi mọi yếu tố ngẫu nhiên trong hiện thực khách quan.",
+      "Tất nhiên vạch đường đi qua vô số ngẫu nhiên; ngẫu nhiên là hình thức biểu hiện và bổ sung cho tất nhiên."
+    ],
+    "answer": 3,
+    "explanation": "Không có cái tất nhiên thuần túy hay cái ngẫu nhiên thuần túy. Cái tất nhiên luôn tự mở đường thông qua vô số cái ngẫu nhiên, còn cái ngẫu nhiên là hình thức biểu hiện và bổ sung cho cái tất nhiên."
+  },
+  {
+    "id": 31,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Nhận định nào sau đây thể hiện đúng tính tương đối trong ranh giới giữa cái tất nhiên và cái ngẫu nhiên?",
+    "options": [
+      "Trong mọi điều kiện và mối quan hệ khác nhau, một hiện tượng đã là ngẫu nhiên thì vĩnh viễn giữ nguyên tính ngẫu nhiên.",
+      "Ranh giới giữa tất nhiên và ngẫu nhiên do ý muốn chủ quan của người nghiên cứu tự quy ước nên không có cơ sở thực tế.",
+      "Tất nhiên chỉ có thể chuyển hóa thành ngẫu nhiên, còn ngẫu nhiên không bao giờ có thể chuyển hóa thành tất nhiên.",
+      "Trong mối quan hệ này sự vật là tất nhiên, nhưng đặt trong mối quan hệ khác chính sự vật đó lại có thể là ngẫu nhiên."
+    ],
+    "answer": 3,
+    "explanation": "Ví dụ kinh điển: Việc trao đổi hàng hóa thời công xã nguyên thủy ban đầu là ngẫu nhiên, nhưng khi sản xuất phát triển lại trở thành tất nhiên. Ranh giới giữa chúng có tính tương đối và có thể chuyển hóa cho nhau."
+  },
+  {
+    "id": 32,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Ý nghĩa phương pháp luận đúng đắn nhất rút ra từ cặp phạm trù tất nhiên – ngẫu nhiên đối với hoạt động thực tiễn là gì?",
+    "options": [
+      "Chỉ cần dựa hoàn toàn vào cái tất nhiên, gạt bỏ mọi suy tính về cái ngẫu nhiên vì ngẫu nhiên không có quy luật nào.",
+      "Phải chờ loại bỏ toàn bộ các yếu tố ngẫu nhiên trong tự nhiên và xã hội rồi mới tiến hành hoạt động thực tiễn.",
+      "Dựa vào cái tất nhiên để định hướng hành động, nhưng không bỏ qua cái ngẫu nhiên mà cần phương án dự phòng.",
+      "Chủ yếu dựa vào các yếu tố ngẫu nhiên may rủi để tạo ra đột phá nhanh chóng hơn là tuân theo cái tất nhiên."
+    ],
+    "answer": 2,
+    "explanation": "Trong thực tiễn, ta phải căn cứ vào cái tất nhiên (vì nó quy định xu hướng cơ bản), nhưng vì tất nhiên biểu hiện qua ngẫu nhiên nên cần nghiên cứu cái ngẫu nhiên và chuẩn bị sẵn phương án dự phòng trước các biến cố bất ngờ."
+  },
+  {
+    "id": 33,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Trong phép biện chứng duy vật, phạm trù 'hình thức' được hiểu chính xác là gì?",
+    "options": [
+      "Tổng thể tất cả các mặt, các yếu tố và các quá trình cấu thành nên bản thân sự vật, hiện tượng trong hiện thực.",
+      "Những quy tắc lễ nghi, thủ tục hành chính do con người tự đặt ra nhằm tạo sự trang trọng trong sinh hoạt xã hội.",
+      "Phương thức tồn tại, phát triển của sự vật, là hệ thống mối liên hệ tương đối bền vững giữa các yếu tố nội dung.",
+      "Chỉ là vẻ bề ngoài, màu sắc và kích thước cảm tính của sự vật mà giác quan con người quan sát được ngay lập tức."
+    ],
+    "answer": 2,
+    "explanation": "Bẫy thi hay nhầm: Hình thức trong triết học không chỉ là 'vẻ bề ngoài' (hình thức bên ngoài), mà trước hết và quan trọng nhất là 'hình thức bên trong' — tức cấu trúc, phương thức liên kết giữa các yếu tố tạo nên nội dung."
+  },
+  {
+    "id": 34,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Mối quan hệ biện chứng giữa nội dung và hình thức thể hiện ở đặc điểm nào sau đây?",
+    "options": [
+      "Nội dung và hình thức luôn biến đổi đồng thời với tốc độ ngang nhau nên không bao giờ nảy sinh mâu thuẫn giữa chúng.",
+      "Nội dung quyết định hình thức và hay biến đổi; hình thức độc lập tương đối và tác động trở lại nội dung.",
+      "Hình thức quyết định nội dung và luôn biến đổi nhanh hơn; nội dung có tính bảo thủ và thường đi sau hình thức.",
+      "Hình thức chỉ là cái vỏ thụ động bao bọc bên ngoài, hoàn toàn không có khả năng thúc đẩy hay kìm hãm nội dung."
+    ],
+    "answer": 1,
+    "explanation": "Nội dung là mặt năng động, thường xuyên biến đổi và giữ vai trò quyết định hình thức. Hình thức tương đối ổn định, có tính độc lập tương đối: nếu phù hợp sẽ thúc đẩy nội dung phát triển; nếu lạc hậu sẽ kìm hãm nội dung."
+  },
+  {
+    "id": 35,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Sự thống nhất giữa nội dung và hình thức có phải là sự tương ứng tuyệt đối một nội dung chỉ đi liền với một hình thức duy nhất không?",
+    "options": [
+      "Không; một nội dung có thể có nhiều hình thức khác nhau và một hình thức có thể chứa nhiều nội dung.",
+      "Đúng; mỗi nội dung xác định trong tự nhiên và xã hội chỉ có thể tồn tại dưới một hình thức duy nhất không thay đổi.",
+      "Không; vì nội dung có thể tồn tại độc lập mà không cần bất kỳ hình thức nào, còn hình thức cũng không cần nội dung.",
+      "Đúng; vì nếu thay đổi hình thức biểu hiện thì toàn bộ nội dung bên trong sự vật cũng lập tức biến mất hoàn toàn."
+    ],
+    "answer": 0,
+    "explanation": "Trong hiện thực, mối quan hệ nội dung – hình thức rất phong phú: cùng một nội dung (ví dụ: sản xuất hàng hóa) có thể tồn tại dưới nhiều hình thức tổ chức doanh nghiệp; ngược lại cùng một hình thức nghệ thuật có thể chuyển tải nhiều nội dung khác nhau."
+  },
+  {
+    "id": 36,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Câu tục ngữ 'Tốt gỗ hơn tốt nước sơn' nhấn mạnh vai trò của yếu tố nào trong cặp phạm trù nội dung – hình thức?",
+    "options": [
+      "Đề cao vai trò quyết định của hiện tượng giả tạo so với bản chất ổn định bên trong của sự vật.",
+      "Khẳng định hình thức bên ngoài quyết định hoàn toàn giá trị thực chất của nội dung bên trong sự vật.",
+      "Đề cao vai trò quyết định của nội dung so với hình thức, đồng thời phê phán bệnh chủ nghĩa hình thức.",
+      "Phủ nhận hoàn toàn vai trò của hình thức và cho rằng sự vật không cần đến bất kỳ hình thức biểu hiện nào."
+    ],
+    "answer": 2,
+    "explanation": "'Gỗ' tượng trưng cho nội dung cốt lõi, 'nước sơn' tượng trưng cho hình thức bên ngoài. Tục ngữ nhấn mạnh phải coi trọng nội dung quyết định, chống chạy theo hình thức hào nhoáng mà rỗng tuếch."
+  },
+  {
+    "id": 37,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Khi nội dung của sự vật đã phát triển mạnh mẽ nhưng hình thức cũ trở nên chật hẹp, kìm hãm nội dung, hoạt động thực tiễn cần làm gì?",
+    "options": [
+      "Kìm hãm tốc độ phát triển của nội dung lại để giữ gìn sự ổn định vĩnh viễn của hình thức tổ chức cũ.",
+      "Kiên quyết cải biến hoặc thay hình thức cũ bằng hình thức mới phù hợp để mở đường cho nội dung.",
+      "Giữ nguyên cả nội dung mới lẫn hình thức cũ vì chúng sẽ tự động dung hòa mà không cần tác động thực tiễn.",
+      "Xóa bỏ hoàn toàn nội dung mới vừa hình thành để quay trở lại trạng thái cân bằng ban đầu với hình thức cũ."
+    ],
+    "answer": 1,
+    "explanation": "Khi hình thức cũ không còn phù hợp với nội dung mới (ví dụ: quan hệ sản xuất cũ kìm hãm lực lượng sản xuất mới), phải chủ động cải tạo, thay đổi hình thức để thúc đẩy nội dung phát triển."
+  },
+  {
+    "id": 38,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Trong phép biện chứng duy vật, phạm trù 'bản chất' được định nghĩa như thế nào?",
+    "options": [
+      "Tổng thể các mối liên hệ khách quan, tất nhiên, tương đối ổn định bên trong quy định sự phát triển sự vật.",
+      "Những khái niệm trừu tượng do tư duy con người tự sáng tạo ra nhằm phân loại sự vật theo mục đích chủ quan.",
+      "Sự biểu hiện ra bên ngoài của các mặt, các mối liên hệ thuộc sự vật trong những điều kiện xác định cụ thể.",
+      "Tổng hợp các đặc điểm ngẫu nhiên, dễ thay đổi mà con người có thể quan sát trực tiếp bằng các giác quan."
+    ],
+    "answer": 0,
+    "explanation": "Bản chất là tổng hợp tất cả những mặt, những mối liên hệ tất nhiên, tương đối ổn định bên trong sự vật, quy định sự vận động và phát triển của sự vật đó; còn hiện tượng là sự biểu hiện ra bên ngoài của bản chất."
+  },
+  {
+    "id": 39,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Khi so sánh đặc điểm của 'bản chất' và 'hiện tượng', nhận định nào sau đây là chính xác?",
+    "options": [
+      "Hiện tượng tồn tại độc lập không phụ thuộc bản chất, còn bản chất có thể tồn tại mà không cần bộc lộ qua hiện tượng.",
+      "Hiện tượng tương đối ổn định, sâu sắc bên trong; bản chất thường xuyên biến đổi, phong phú và luôn bộc lộ trực tiếp ra ngoài.",
+      "Bản chất ổn định, sâu sắc bên trong; hiện tượng hay biến đổi, phong phú bên ngoài và có thể xuyên tạc bản chất.",
+      "Bản chất và hiện tượng luôn trùng khít hoàn toàn với nhau nên chỉ cần quan sát hiện tượng là nắm trọn bản chất."
+    ],
+    "answer": 2,
+    "explanation": "Bản chất ẩn giấu bên trong, tương đối ổn định và sâu sắc; hiện tượng biểu hiện ra bên ngoài, phong phú, dễ biến đổi, và trong những điều kiện nhất định hiện tượng có thể phản ánh sai lệch bản chất (giả tượng)."
+  },
+  {
+    "id": 40,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Vì sao trong nghiên cứu khoa học và thực tiễn, con người không được dừng lại ở hiện tượng mà phải đi sâu khám phá bản chất?",
+    "options": [
+      "Vì hiện tượng hoàn toàn không có mối liên hệ nào với bản chất nên việc quan sát hiện tượng là vô ích.",
+      "Vì hiện tượng chỉ phản ánh một phần bản chất và đôi khi còn xuyên tạc bản chất dưới dạng giả tượng.",
+      "Vì bản chất luôn thay đổi nhanh hơn hiện tượng nên chỉ cần nắm bản chất là biết ngay mọi hiện tượng.",
+      "Vì hiện tượng chỉ là ảo giác chủ quan do giác quan con người tự tạo ra chứ không tồn tại khách quan."
+    ],
+    "answer": 1,
+    "explanation": "C. Mác từng nhấn mạnh: 'Nếu hình thái biểu hiện và bản chất sự vật trực tiếp đồng nhất với nhau, thì mọi khoa học sẽ trở nên thừa'. Nhận thức phải đi từ hiện tượng đến bản chất, từ bản chất cấp một đến bản chất sâu sắc hơn."
+  },
+  {
+    "id": 41,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Câu tục ngữ 'Miệng nam mô, bụng một bồ dao găm' hoặc cảnh báo về lối nhìn 'Trông mặt mà bắt hình dong' nhắc nhở điều gì về bản chất – hiện tượng?",
+    "options": [
+      "Bản chất và hiện tượng luôn thống nhất tuyệt đối, chỉ cần nhìn diện mạo bên ngoài là biết rõ bản chất bên trong.",
+      "Không thể nào nhận thức được bản chất của con người và sự vật vì hiện tượng lúc nào cũng lừa dối giác quan.",
+      "Chỉ cần thay đổi lời nói và vẻ bề ngoài thì bản chất bên trong của con người cũng lập tức thay đổi theo.",
+      "Hiện tượng bên ngoài có thể che giấu hoặc xuyên tạc bản chất, không nên đánh giá vội qua bề ngoài."
+    ],
+    "answer": 3,
+    "explanation": "Những câu tục ngữ này minh họa rõ nét cho mâu thuẫn giữa bản chất và hiện tượng (hiện tượng giả tạo/giả tượng), đòi hỏi phải phân tích tổng hợp nhiều hiện tượng trong thực tiễn để nhận diện đúng bản chất."
+  },
+  {
+    "id": 42,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Trong phép biện chứng duy vật, phạm trù 'khả năng' dùng để chỉ điều gì?",
+    "options": [
+      "Những ước muốn chủ quan thuần túy của con người dù không có bất kỳ tiền đề vật chất nào trong hiện thực khách quan.",
+      "Tất cả những sự vật, hiện tượng hiện đang tồn tại thực sự trong thế giới tự nhiên, xã hội và tư duy con người.",
+      "Tổng thể tiền đề của cái mới, cái hiện chưa có nhưng sẽ xuất hiện và thành hiện thực khi đủ điều kiện.",
+      "Những sự kiện đã từng xảy ra trong quá khứ lịch sử nhưng hiện nay đã hoàn toàn mất đi không còn dấu vết."
+    ],
+    "answer": 2,
+    "explanation": "Hiện thực là cái hiện có, đang tồn tại thực sự; còn khả năng là cái hiện chưa có nhưng đã có tiền đề khách quan trong hiện thực và sẽ trở thành hiện thực khi hội tụ đủ điều kiện tương ứng."
+  },
+  {
+    "id": 43,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Sự khác nhau cơ bản giữa 'khả năng thực tế' (tất nhiên) và 'khả năng hình thức' (trừu tượng) nằm ở điểm nào?",
+    "options": [
+      "Khả năng thực tế chỉ tồn tại trong tự nhiên vô sinh; khả năng hình thức chỉ tồn tại trong lĩnh vực đời sống xã hội.",
+      "Khả năng thực tế do tương tác tất nhiên bên trong tạo nên; khả năng hình thức do yếu tố ngẫu nhiên.",
+      "Khả năng thực tế là cái đã trở thành hiện thực rồi; khả năng hình thức là cái chưa trở thành hiện thực hiện tại.",
+      "Khả năng thực tế không cần điều kiện vẫn thành hiện thực; khả năng hình thức thì vĩnh viễn không bao giờ xảy ra."
+    ],
+    "answer": 1,
+    "explanation": "Khả năng thực tế (tất nhiên) bắt nguồn từ bản chất, quy luật vận động nội tại của sự vật nên có tính hiện thực cao; còn khả năng hình thức (trừu tượng) xuất phát từ các yếu tố ngẫu nhiên, ít cơ sở điều kiện để trở thành hiện thực."
+  },
+  {
+    "id": 44,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Trong lĩnh vực đời sống xã hội, để chuyển hóa một khả năng tích cực thành hiện thực, ngoài điều kiện khách quan cần có vai trò đặc biệt của yếu tố nào?",
+    "options": [
+      "Sự xuất hiện ngẫu nhiên của các biến cố bất ngờ hoàn toàn nằm ngoài dự tính của xã hội.",
+      "Sự vận hành tự phát của các quy luật tự nhiên mà không cần đến sự tham gia của con người.",
+      "Nhân tố chủ quan, tức hoạt động thực tiễn có ý thức, ý chí và năng lực tổ chức của con người.",
+      "Việc tuyệt đối hóa vai trò của tư duy trừu tượng mà không cần tiến hành hoạt động thực tiễn."
+    ],
+    "answer": 2,
+    "explanation": "Trong tự nhiên, khả năng chuyển thành hiện thực diễn ra một cách tự phát khi đủ điều kiện khách quan; còn trong xã hội, quá trình này đòi hỏi vai trò quyết định của nhân tố chủ quan (nhận thức đúng và hành động thực tiễn tích cực)."
+  },
+  {
+    "id": 45,
+    "topic": "Chuyên đề 2: Sáu cặp phạm trù cơ bản",
+    "question": "Nguyên tắc phương pháp luận đúng đắn khi vận dụng cặp phạm trù khả năng – hiện thực vào lập kế hoạch thực tiễn là gì?",
+    "options": [
+      "Lấy hiện thực làm điểm xuất phát, đồng thời tính đến các khả năng và tạo điều kiện hiện thực hóa.",
+      "Chỉ dừng lại ở việc mô tả hiện thực đang có, tuyệt đối không tính đến các khả năng có thể nảy sinh trong tương lai.",
+      "Coi khả năng tích cực đã chắc chắn là hiện thực rồi nên không cần huy động nguồn lực để thực hiện hóa nó.",
+      "Chỉ cần dựa vào những khả năng trừu tượng xa vời để đặt ra mục tiêu thật cao mà không cần xét đến hiện thực."
+    ],
+    "answer": 0,
+    "explanation": "Hoạt động thực tiễn phải xuất phát từ hiện thực khách quan (tránh ảo tưởng), nhưng đồng thời phải dự báo các khả năng (tốt và xấu) để chủ động tạo điều kiện thúc đẩy khả năng tích cực, ngăn chặn khả năng tiêu cực."
+  },
+  {
+    "id": 46,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Trong hệ thống phép biện chứng duy vật, quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại chỉ ra điều gì?",
+    "options": [
+      "Cách thức chung nhất của sự vận động và phát triển của mọi sự vật, hiện tượng.",
+      "Mối liên hệ nhân quả trực tiếp giữa các hiện tượng đơn lẻ trong đời sống xã hội.",
+      "Nguồn gốc và động lực bên trong của mọi sự vận động và phát triển trong thế giới.",
+      "Khuynh hướng đi lên và hình thức đường xoáy ốc của quá trình phát triển sự vật."
+    ],
+    "answer": 0,
+    "explanation": "Ghi nhớ bộ 3 vị trí kinh điển: Quy luật Lượng – Chất chỉ ra CÁCH THỨC phát triển; Quy luật Mâu thuẫn chỉ ra NGUỒN GỐC, ĐỘNG LỰC; Quy luật Phủ định của phủ định chỉ ra KHUYNH HƯỚNG phát triển."
+  },
+  {
+    "id": 47,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Theo phép biện chứng duy vật, phạm trù 'chất' của sự vật được định nghĩa như thế nào?",
+    "options": [
+      "Tổng số cộng dồn một cách cơ học tất cả các đặc điểm bên ngoài có thể cân, đo, đong, đếm được của sự vật.",
+      "Sự đánh giá mang tính chủ quan của con người về mức độ tốt hay xấu, có ích hay có hại của một sản phẩm.",
+      "Tính quy định về mặt quy mô, trình độ phát triển, tốc độ vận động và số lượng các yếu tố cấu thành sự vật.",
+      "Tính quy định khách quan vốn có, sự thống nhất các thuộc tính cơ bản làm sự vật là nó, khác cái khác."
+    ],
+    "answer": 3,
+    "explanation": "Chất trong triết học là phạm trù khách quan, biểu thị sự thống nhất hữu cơ của các thuộc tính cơ bản (không phải mọi thuộc tính), nhờ đó phân biệt sự vật này với sự vật khác."
+  },
+  {
+    "id": 48,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Nhận định nào sau đây phân biệt đúng mối quan hệ giữa 'chất' và 'thuộc tính' của sự vật?",
+    "options": [
+      "Chất được tạo nên từ thuộc tính cơ bản; một sự vật có thể có nhiều chất tùy theo mối quan hệ cụ thể.",
+      "Thuộc tính tồn tại độc lập bên ngoài chất, còn chất của sự vật có thể tồn tại mà không cần bộc lộ qua thuộc tính.",
+      "Chất và thuộc tính hoàn toàn đồng nhất; chỉ cần mất đi một thuộc tính không cơ bản là chất của sự vật lập tức biến đổi.",
+      "Mỗi sự vật khách quan chỉ có duy nhất một chất bất biến dù đặt nó trong bất kỳ mối quan hệ nào với sự vật khác."
+    ],
+    "answer": 0,
+    "explanation": "Bẫy thi kinh điển: Không được đồng nhất chất với mọi thuộc tính! Chỉ những thuộc tính cơ bản mới hợp thành chất; sự thay đổi thuộc tính không cơ bản chưa làm thay đổi chất căn bản. Hơn nữa, một sự vật có nhiều chất (ví dụ: sắt có chất vật lý, chất hóa học...)."
+  },
+  {
+    "id": 49,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Hiện tượng than chì và kim cương đều có thành phần hóa học là nguyên tố Cacbon nhưng lại có chất khác hẳn nhau chứng minh điều gì?",
+    "options": [
+      "Sự thay đổi về lượng của các nguyên tử hóa học không bao giờ có thể dẫn đến sự thay đổi về chất của vật thể.",
+      "Trong thế giới tự nhiên, hai sự vật khác nhau về chất thì nhất thiết phải có thành phần nguyên tố hoàn toàn khác nhau.",
+      "Chất của sự vật không chỉ do yếu tố cấu thành mà còn do phương thức liên kết giữa các yếu tố đó.",
+      "Chất của sự vật hoàn toàn không phụ thuộc vào các yếu tố vật chất cấu thành mà do ý thức con người quy định."
+    ],
+    "answer": 2,
+    "explanation": "Ví dụ kinh điển trong Giáo trình Triết học Mác - Lênin: Than chì và kim cương đều là Cacbon, nhưng do cấu trúc không gian (phương thức liên kết) các nguyên tử khác nhau nên tạo ra hai chất khác nhau hoàn toàn."
+  },
+  {
+    "id": 50,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Trong quy luật Lượng – Chất, các khái niệm 'độ', 'điểm nút' và 'bước nhảy' lần lượt biểu thị nội dung nào?",
+    "options": [
+      "Độ là điểm kết thúc của quá trình phát triển; điểm nút là khởi đầu tích lũy lượng; bước nhảy là sự thay đổi nhỏ về lượng.",
+      "Độ: lượng đổi chưa đổi chất; điểm nút: giới hạn lượng đổi làm chất đổi; bước nhảy: giai đoạn chuyển chất.",
+      "Độ là giai đoạn chuyển hóa về chất; điểm nút là tốc độ tích lũy lượng; bước nhảy là khoảng giới hạn ổn định của sự vật.",
+      "Độ là số lượng yếu tố cấu thành; điểm nút là thuộc tính cơ bản của sự vật; bước nhảy là sự lặp lại nguyên vẹn chất cũ."
+    ],
+    "answer": 1,
+    "explanation": "Trong khoảng 'độ', sự vật vẫn còn là nó dù lượng đang biến đổi; khi lượng tích lũy tới 'điểm nút', sự vật thực hiện 'bước nhảy' để chuyển hóa căn bản từ chất cũ sang chất mới."
+  },
+  {
+    "id": 51,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Căn cứ vào nhịp điệu và quy mô thực hiện, 'bước nhảy' trong quy luật Lượng – Chất được phân thành những loại cơ bản nào?",
+    "options": [
+      "Theo nhịp điệu có bước nhảy đột biến và bước nhảy dần dần; theo quy mô có bước nhảy toàn bộ và bước nhảy cục bộ.",
+      "Theo nhịp điệu có bước nhảy chủ quan và bước nhảy khách quan; theo quy mô có bước nhảy bên trong và bước nhảy bên ngoài.",
+      "Theo nhịp điệu có bước nhảy tự phát và bước nhảy tự giác; theo quy mô có bước nhảy ngắn hạn và bước nhảy dài hạn.",
+      "Theo nhịp điệu có bước nhảy toàn bộ và bước nhảy cục bộ; theo quy mô có bước nhảy đột biến và bước nhảy dần dần."
+    ],
+    "answer": 0,
+    "explanation": "Cẩn thận bẫy đảo tiêu chí phân loại: Nhịp điệu (tốc độ) -> đột biến & dần dần; Quy mô (phạm vi) -> toàn bộ & cục bộ. Lưu ý: bước nhảy dần dần khác với sự thay đổi dần dần về lượng (bước nhảy dần dần là tích lũy từng yếu tố của chất mới, gạt dần yếu tố chất cũ)."
+  },
+  {
+    "id": 52,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Chiều tác động ngược lại của 'chất mới' đối với 'lượng' trong quy luật Lượng – Chất thể hiện như thế nào?",
+    "options": [
+      "Chất mới chỉ là kết quả thụ động của sự thay đổi về lượng nên không có bất kỳ ảnh hưởng nào trở lại đối với lượng.",
+      "Chất mới quy định lượng mới, làm thay đổi quy mô, kết cấu, tốc độ và nhịp điệu vận động của lượng.",
+      "Chất mới ra đời sẽ chấm dứt hoàn toàn quá trình biến đổi về lượng để giữ sự vật đứng im trong trạng thái ổn định.",
+      "Chất mới luôn buộc lượng phải quay ngược trở về mốc ban đầu trước khi tích lũy để lặp lại chu trình cũ nguyên vẹn."
+    ],
+    "answer": 1,
+    "explanation": "Quy luật có hai chiều biện chứng: Lượng đổi dẫn đến chất đổi, và khi chất mới hình thành sẽ tác động trở lại lượng (ví dụ: sinh viên tốt nghiệp trở thành kỹ sư — chất mới — sẽ tạo ra tốc độ, quy mô tích lũy tri thức và năng suất lao động mới)."
+  },
+  {
+    "id": 53,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Bệnh 'tả khuynh' (chủ quan, duy ý chí, nôn nóng, đốt cháy giai đoạn) trong thực tiễn là hệ quả của việc vi phạm yêu cầu nào của quy luật Lượng – Chất?",
+    "options": [
+      "Tuyệt đối hóa vai trò của bước nhảy đột biến trong tự nhiên mà xem nhẹ sự tồn tại của lượng.",
+      "Chỉ chú trọng thực hiện các bước nhảy cục bộ mà không quan tâm đến bước nhảy toàn bộ.",
+      "Đã tích lũy đủ về lượng đến điểm nút nhưng vẫn bảo thủ, trì trệ, không dám thực hiện bước nhảy.",
+      "Muốn thực hiện bước nhảy về chất ngay lập tức khi chưa tích lũy đủ về lượng đến điểm nút."
+    ],
+    "answer": 3,
+    "explanation": "Phân biệt cặp bệnh kinh điển: 'Tả khuynh' = nôn nóng, đốt cháy giai đoạn (chưa đủ lượng đã đòi nhảy chất); 'Hữu khuynh' = bảo thủ, trì trệ (đủ lượng đến điểm nút nhưng sợ không dám nhảy chất)."
+  },
+  {
+    "id": 54,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Biểu hiện nào sau đây thuộc về sai lầm 'hữu khuynh' khi vận dụng quy luật chuyển hóa từ lượng sang chất?",
+    "options": [
+      "Linh hoạt kết hợp giữa bước nhảy cục bộ và bước nhảy toàn bộ tùy theo đặc điểm cụ thể của từng lĩnh vực thực tiễn.",
+      "Bất chấp điều kiện thực tế chưa chín muồi, chủ quan nóng vội muốn nhảy vọt ngay sang trình độ phát triển cao hơn.",
+      "Đã tích lũy đủ điều kiện về lượng đến điểm nút nhưng do dự, bảo thủ, không dám thực hiện bước nhảy thay đổi chất.",
+      "Kiên trì tích lũy từng bước về lượng kết hợp chủ động tạo điều kiện để thực hiện bước nhảy khi thời cơ chín muồi."
+    ],
+    "answer": 2,
+    "explanation": "Hữu khuynh là tư tưởng bảo thủ, trì trệ, ngại đổi mới, không dám quyết đoán thực hiện bước nhảy khi sự tích lũy về lượng đã chín muồi tại điểm nút."
+  },
+  {
+    "id": 55,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Các câu tục ngữ 'Tích tiểu thành đại', 'Góp gió thành bão', 'Dục tốc bất đạt' phản ánh trực tiếp nội dung của quy luật nào?",
+    "options": [
+      "Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại.",
+      "Quy luật phủ định của phủ định chỉ ra tính chu kỳ và khuynh hướng đi lên của sự vật.",
+      "Quy luật thống nhất và đấu tranh giữa các mặt đối lập tạo nên nguồn gốc phát triển.",
+      "Quy luật quan hệ sản xuất phải phù hợp với trình độ phát triển của lực lượng sản xuất."
+    ],
+    "answer": 0,
+    "explanation": "'Tích tiểu thành đại', 'Góp gió thành bão' nhấn mạnh quá trình tích lũy dần về lượng để tạo bước nhảy về chất; 'Dục tốc bất đạt' cảnh báo bệnh tả khuynh, nôn nóng đốt cháy giai đoạn."
+  },
+  {
+    "id": 56,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Vì sao V.I. Lênin khẳng định quy luật thống nhất và đấu tranh của các mặt đối lập là 'hạt nhân' của phép biện chứng duy vật?",
+    "options": [
+      "Vì quy luật này chỉ ra nguồn gốc, động lực bên trong của mọi sự vận động và phát triển trong tự nhiên, xã hội và tư duy.",
+      "Vì quy luật này mô tả đầy đủ hình thức đường xoáy ốc và tính kế thừa biện chứng qua các chu kỳ phát triển.",
+      "Vì quy luật này là quy luật duy nhất tồn tại khách quan, còn hai quy luật kia chỉ là quy luật của tư duy chủ quan.",
+      "Vì quy luật này chỉ ra cách thức tích lũy dần dần về lượng để tạo ra những bước nhảy căn bản về chất của sự vật."
+    ],
+    "answer": 0,
+    "explanation": "Quy luật mâu thuẫn là hạt nhân của phép biện chứng duy vật vì nó giải đáp câu hỏi cốt lõi nhất: nguồn gốc, động lực của sự phát triển đến từ đâu? (Từ chính mâu thuẫn nội tại của sự vật, không phải từ lực lượng bên ngoài)."
+  },
+  {
+    "id": 57,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Trong phép biện chứng duy vật, 'mâu thuẫn biện chứng' được hiểu chính xác là gì?",
+    "options": [
+      "Sự xung đột ngẫu nhiên bên ngoài giữa hai sự vật hoàn toàn xa lạ, không có bất kỳ mối liên hệ nào với nhau.",
+      "Trạng thái liên hệ, tác động vừa thống nhất vừa đấu tranh, bài trừ và chuyển hóa lẫn nhau giữa các mặt đối lập.",
+      "Lỗi sai trong tư duy logic hình thức khi cùng lúc vừa khẳng định vừa phủ định một phán đoán trong cùng điều kiện.",
+      "Sự đối lập tuyệt đối không có bất kỳ điểm tương đồng hay sự nương tựa nào giữa hai mặt của một hiện tượng."
+    ],
+    "answer": 1,
+    "explanation": "Phân biệt mâu thuẫn biện chứng (khách quan, vừa thống nhất vừa đấu tranh, tạo động lực phát triển) với mâu thuẫn logic hình thức (sai lầm chủ quan trong tư duy do vi phạm quy luật cấm mâu thuẫn)."
+  },
+  {
+    "id": 58,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Trong mối quan hệ giữa 'thống nhất' và 'đấu tranh' của các mặt đối lập, tính chất của mỗi quá trình được xác định như thế nào?",
+    "options": [
+      "Cả sự thống nhất và sự đấu tranh đều chỉ có tính tương đối, tạm thời và sẽ tự tiêu biến khi sự vật phát triển.",
+      "Cả sự thống nhất và sự đấu tranh của các mặt đối lập đều có tính tuyệt đối, không phụ thuộc vào điều kiện cụ thể.",
+      "Sự thống nhất có tính tuyệt đối, vĩnh viễn; còn sự đấu tranh chỉ có tính tương đối, tạm thời và có điều kiện.",
+      "Sự thống nhất có tính tương đối, tạm thời, có điều kiện; còn sự đấu tranh có tính tuyệt đối, vô điều kiện."
+    ],
+    "answer": 3,
+    "explanation": "Luận điểm kinh điển của V.I. Lênin: Thống nhất của các mặt đối lập là có điều kiện, tạm thời, thoáng qua, tương đối (gắn với đứng im tương đối); đấu tranh của các mặt đối lập bài trừ lẫn nhau là tuyệt đối (gắn với vận động tuyệt đối)."
+  },
+  {
+    "id": 59,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Khái niệm 'sự thống nhất giữa các mặt đối lập' trong quy luật mâu thuẫn bao gồm những nội hàm cơ bản nào?",
+    "options": [
+      "Nương tựa làm tiền đề tồn tại cho nhau, tác động ngang nhau tạm thời và có sự tương đồng để có thể chuyển hóa nhau.",
+      "Sự dung hòa vô nguyên tắc giữa cái đúng và cái sai nhằm duy trì trạng thái yên ổn lâu dài trong xã hội.",
+      "Sự bài trừ, phủ định và tiêu diệt lẫn nhau liên tục làm phá vỡ kết cấu ổn định của sự vật hiện tại.",
+      "Xóa bỏ hoàn toàn mọi sự khác biệt giữa hai mặt đối lập để hợp nhất thành một mặt duy nhất không còn mâu thuẫn."
+    ],
+    "answer": 0,
+    "explanation": "Thống nhất của các mặt đối lập không có nghĩa là hòa tan hay không có đấu tranh, mà thể hiện ở 3 khía cạnh: (1) cần đến nhau, làm tiền đề tồn tại cho nhau; (2) tác động ngang nhau/cân bằng tạm thời; (3) có yếu tố giống nhau, đồng nhất."
+  },
+  {
+    "id": 60,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Vai trò quyết định của 'sự đấu tranh giữa các mặt đối lập' đối với quá trình phát triển của sự vật là gì?",
+    "options": [
+      "Chỉ làm thay đổi các đặc điểm hình thức bên ngoài mà không tác động đến bản chất bên trong của sự vật.",
+      "Loại bỏ hoàn toàn mâu thuẫn ra khỏi sự vật mới để sự vật mới tồn tại vĩnh viễn trong trạng thái không mâu thuẫn.",
+      "Phá vỡ sự thống nhất cũ đã lỗi thời, giải quyết mâu thuẫn làm sự vật cũ mất đi và sự vật mới tiến bộ ra đời.",
+      "Giữ nguyên sự ổn định tương đối của sự vật cũ để ngăn chặn mọi sự chuyển hóa sang trạng thái chất mới."
+    ],
+    "answer": 2,
+    "explanation": "Đấu tranh giữa các mặt đối lập diễn ra không ngừng; khi đạt đến đỉnh điểm và đủ điều kiện, nó phá vỡ thể thống nhất cũ, giải quyết mâu thuẫn, làm ra đời sự vật mới với những mâu thuẫn mới ở trình độ cao hơn."
+  },
+  {
+    "id": 61,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Khi phân loại thành mâu thuẫn bên trong và mâu thuẫn bên ngoài, mối quan hệ về vai trò giữa hai loại mâu thuẫn này là gì?",
+    "options": [
+      "Mâu thuẫn bên ngoài giữ vai trò quyết định trực tiếp; mâu thuẫn bên trong chỉ có vai trò hỗ trợ thứ yếu.",
+      "Mâu thuẫn bên trong giữ vai trò quyết định trực tiếp; mâu thuẫn bên ngoài phát huy tác dụng thông qua mâu thuẫn bên trong.",
+      "Mâu thuẫn bên trong và mâu thuẫn bên ngoài luôn có vai trò ngang bằng nhau trong mọi giai đoạn phát triển.",
+      "Mâu thuẫn bên ngoài tác động trực tiếp làm thay đổi bản chất sự vật mà không cần thông qua mâu thuẫn bên trong."
+    ],
+    "answer": 1,
+    "explanation": "Mâu thuẫn bên trong (nội tại của sự vật) giữ vai trò quyết định trực tiếp sự vận động, phát triển; mâu thuẫn bên ngoài cũng rất quan trọng nhưng chỉ phát huy tác dụng thông qua việc tác động vào mâu thuẫn bên trong."
+  },
+  {
+    "id": 62,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Điểm khác biệt cốt lõi giữa 'mâu thuẫn cơ bản' và 'mâu thuẫn chủ yếu' là gì?",
+    "options": [
+      "Mâu thuẫn chủ yếu tồn tại xuyên suốt từ đầu đến cuối; mâu thuẫn cơ bản chỉ xuất hiện thoáng qua ở một giai đoạn ngắn.",
+      "Mâu thuẫn cơ bản chỉ tồn tại trong tự nhiên; mâu thuẫn chủ yếu chỉ xuất hiện trong lĩnh vực kinh tế và chính trị.",
+      "Mâu thuẫn cơ bản luôn là mâu thuẫn đối kháng gay gắt; mâu thuẫn chủ yếu luôn là mâu thuẫn không đối kháng.",
+      "Mâu thuẫn cơ bản quy định bản chất xuyên suốt quá trình tồn tại; mâu thuẫn chủ yếu nổi lên hàng đầu ở một giai đoạn nhất định."
+    ],
+    "answer": 3,
+    "explanation": "Mâu thuẫn cơ bản tác động trong suốt quá trình tồn tại của sự vật, quy định bản chất sự vật. Mâu thuẫn chủ yếu là hình thức biểu hiện nổi trội của mâu thuẫn cơ bản ở một giai đoạn phát triển cụ thể, đòi hỏi phải giải quyết trước tiên."
+  },
+  {
+    "id": 63,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Trong đời sống xã hội, tiêu chí căn bản để phân biệt 'mâu thuẫn đối kháng' với 'mâu thuẫn không đối kháng' là gì?",
+    "options": [
+      "Mâu thuẫn đối kháng chỉ được giải quyết bằng giáo dục thuyết phục; không đối kháng phải giải quyết bằng bạo lực cách mạng.",
+      "Mâu thuẫn đối kháng tồn tại giữa các lực lượng có lợi ích cơ bản đối lập nhau; không đối kháng có lợi ích cơ bản thống nhất.",
+      "Mâu thuẫn đối kháng tồn tại phổ biến trong cả giới tự nhiên và xã hội; không đối kháng chỉ có trong tư duy con người.",
+      "Mâu thuẫn đối kháng luôn diễn ra trong nội bộ nhân dân lao động; không đối kháng diễn ra giữa các giai cấp bóc lột và bị bóc lột."
+    ],
+    "answer": 1,
+    "explanation": "Mâu thuẫn đối kháng và không đối kháng là hai loại mâu thuẫn đặc thù của xã hội có giai cấp. Mâu thuẫn đối kháng có lợi ích căn bản trái ngược không thể điều hòa; mâu thuẫn không đối kháng (ví dụ: trong nội bộ nhân dân) có lợi ích cơ bản thống nhất, chỉ khác biệt lợi ích cục bộ."
+  },
+  {
+    "id": 64,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Theo phép biện chứng duy vật, nguyên tắc phương pháp luận đúng đắn nhất để giải quyết mâu thuẫn trong thực tiễn là gì?",
+    "options": [
+      "Áp dụng duy nhất một biện pháp đấu tranh gay gắt, quyết liệt như nhau đối với tất cả mọi loại mâu thuẫn xã hội.",
+      "Giải quyết bằng đấu tranh giữa các mặt đối lập, không điều hòa mâu thuẫn, nhưng phải dùng phương thức phù hợp từng loại mâu thuẫn.",
+      "Luôn cố gắng điều hòa, che giấu hoặc né tránh mâu thuẫn để duy trì bầu không khí yên ổn trong mọi tổ chức.",
+      "Kiên quyết giải quyết mâu thuẫn ngay lập tức khi nó vừa mới manh nha mà không cần chờ điều kiện chín muồi."
+    ],
+    "answer": 1,
+    "explanation": "Mâu thuẫn chỉ được giải quyết bằng đấu tranh (không điều hòa mâu thuẫn), nhưng phải tôn trọng tính khách quan, phân tích cụ thể từng loại mâu thuẫn (đối kháng vs không đối kháng...) để chọn phương thức giải quyết đúng và đúng thời điểm."
+  },
+  {
+    "id": 65,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Trong quản lý kinh tế – xã hội, việc giải quyết mâu thuẫn giữa tăng trưởng kinh tế nhanh với bảo vệ môi trường bền vững đòi hỏi cách tiếp cận nào?",
+    "options": [
+      "Phủ nhận sự tồn tại của mâu thuẫn giữa phát triển kinh tế và môi trường vì cho rằng chúng tự động hài hòa.",
+      "Dừng toàn bộ hoạt động sản xuất công nghiệp để bảo vệ môi trường nguyên sơ và triệt tiêu hoàn toàn mâu thuẫn.",
+      "Tuyệt đối hóa tăng trưởng kinh tế bằng mọi giá và bỏ qua hoàn toàn các hậu quả suy thoái môi trường tự nhiên.",
+      "Nhận diện đúng mâu thuẫn khách quan, kết hợp các giải pháp đồng bộ để thúc đẩy phát triển bền vững, không cực đoan một chiều."
+    ],
+    "answer": 3,
+    "explanation": "Đây là vận dụng quy luật mâu thuẫn kết hợp quan điểm toàn diện: thừa nhận tính khách quan của mâu thuẫn giữa hai mặt đối lập, giải quyết bằng cơ chế chính sách khoa học (kinh tế xanh, tuần hoàn) để biến mâu thuẫn thành động lực phát triển bền vững."
+  },
+  {
+    "id": 66,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Trong hệ thống phép biện chứng duy vật, quy luật phủ định của phủ định làm sáng tỏ phương diện nào của sự phát triển?",
+    "options": [
+      "Cách thức tích lũy dần dần về lượng dẫn đến sự thay đổi căn bản về chất của sự vật.",
+      "Khuynh hướng đi lên, hình thức đường xoáy ốc và kết quả của quá trình phát triển.",
+      "Nguồn gốc và động lực nội tại thúc đẩy mọi sự vận động, biến đổi trong thế giới.",
+      "Mối liên hệ ràng buộc phổ biến giữa các bộ phận cấu thành trong cùng một hệ thống."
+    ],
+    "answer": 1,
+    "explanation": "Quy luật phủ định của phủ định khái quát khuynh hướng (tiến lên), hình thức (đường xoáy ốc) và kết quả (cái mới ra đời kế thừa cái cũ ở trình độ cao hơn) của sự phát triển."
+  },
+  {
+    "id": 67,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Đặc trưng cốt lõi nhất phân biệt 'phủ định biện chứng' với 'phủ định siêu hình' là gì?",
+    "options": [
+      "Phủ định biện chứng là sự bảo tồn nguyên xi mọi yếu tố của cái cũ mà không có bất kỳ sự lọc bỏ hay cải biến nào.",
+      "Phủ định biện chứng là sự xóa bỏ hoàn toàn, sạch trơn cái cũ do tác động phá hủy từ các lực lượng bên ngoài sự vật.",
+      "Phủ định biện chứng là tự thân phủ định, mang tính khách quan và kế thừa yếu tố hợp lý của cái cũ.",
+      "Phủ định biện chứng chỉ diễn ra trong tư duy trừu tượng của con người chứ không xuất hiện trong giới tự nhiên."
+    ],
+    "answer": 2,
+    "explanation": "Phủ định siêu hình là phủ định từ bên ngoài, chấm dứt phát triển, xóa bỏ sạch trơn; còn phủ định biện chứng là tự thân phủ định (do mâu thuẫn nội tại), vừa gạt bỏ cái lỗi thời vừa kế thừa cải biến yếu tố tích cực."
+  },
+  {
+    "id": 68,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Theo Giáo trình Triết học Mác - Lênin (Bộ GD&ĐT, 2021), phủ định biện chứng có bốn tính chất cơ bản nào?",
+    "options": [
+      "Tính khách quan, tính đột biến, tính ngẫu nhiên và tính lặp lại nguyên vẹn.",
+      "Tính khách quan, tính kế thừa, tính phổ biến và tính đa dạng, phong phú.",
+      "Tính khách quan, tính kế thừa, tính tuần hoàn và tính khép kín, bất biến.",
+      "Tính chủ quan, tính kế thừa, tính phổ biến và tính triệt tiêu hoàn toàn."
+    ],
+    "answer": 1,
+    "explanation": "Tương tự tính chất của sự phát triển, Giáo trình 2021 nêu rõ 4 đặc trưng cơ bản của phủ định biện chứng: tính khách quan, tính kế thừa, tính phổ biến và tính đa dạng, phong phú."
+  },
+  {
+    "id": 69,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Sự khác biệt cơ bản giữa 'kế thừa biện chứng' và 'kế thừa siêu hình' thể hiện ở điểm nào?",
+    "options": [
+      "Kế thừa biện chứng diễn ra một cách tự phát không có quy luật; kế thừa siêu hình luôn diễn ra một cách có ý thức.",
+      "Kế thừa biện chứng xóa bỏ sạch trơn toàn bộ cái cũ để xây mới từ đầu; kế thừa siêu hình chọn lọc tinh hoa của cái cũ.",
+      "Kế thừa biện chứng chỉ giữ lại các yếu tố hình thức bên ngoài; kế thừa siêu hình giữ lại các yếu tố nội dung bên trong.",
+      "Kế thừa biện chứng chọn lọc, cải tạo yếu tố tích cực và bỏ cái cũ lỗi thời; kế thừa siêu hình bê nguyên xi."
+    ],
+    "answer": 3,
+    "explanation": "Kế thừa biện chứng mang tính chọn lọc và cải biến (không giữ nguyên xi cái cũ như kế thừa siêu hình, cũng không xóa bỏ sạch trơn như chủ nghĩa hư vô)."
+  },
+  {
+    "id": 70,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Tính chu kỳ của sự phát triển theo quy luật phủ định của phủ định được thể hiện như thế nào?",
+    "options": [
+      "Sau ít nhất hai lần phủ định biện chứng, sự vật hoàn thành chu kỳ, dường như quay lại ban đầu nhưng cao hơn.",
+      "Sau hai lần phủ định biện chứng, sự vật quay trở về đúng điểm xuất phát ban đầu mà không có bất kỳ tiến bộ nào.",
+      "Chỉ cần duy nhất một lần phủ định biện chứng, sự vật đã quay trở lại hoàn toàn giống hệt trạng thái xuất phát ban đầu.",
+      "Mọi sự vật trong tự nhiên và xã hội đều bắt buộc chỉ trải qua đúng hai lần phủ định rồi chấm dứt hoàn toàn phát triển."
+    ],
+    "answer": 0,
+    "explanation": "Lưu ý bẫy thi cực hay: Phải là 'ÍT NHẤT hai lần phủ định biện chứng' (có thể nhiều hơn tùy sự vật phức tạp) và 'DƯỜNG NHƯ quay lại cái ban đầu nhưng trên cơ sở cao hơn' (không phải quay lại nguyên vẹn như vòng tròn khép kín)."
+  },
+  {
+    "id": 71,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Hình ảnh 'đường xoáy ốc' trong quy luật phủ định của phủ định biểu thị đặc điểm nào của quá trình phát triển?",
+    "options": [
+      "Tính kế thừa, tính lặp lại ở trình độ cao hơn và tính tiến lên quanh co, phức tạp chứ không đi theo đường thẳng tắp.",
+      "Tính biến đổi hỗn loạn, ngẫu nhiên không có phương hướng và không có bất kỳ mối liên hệ kế thừa nào.",
+      "Tính phát triển đi lên theo đường thẳng tắp, trơn tru, tuyệt đối không bao giờ gặp bước quanh co hay thụt lùi.",
+      "Tính tuần hoàn khép kín theo vòng tròn lặp đi lặp lại không ngừng mà không tạo ra bước tiến mới nào."
+    ],
+    "answer": 0,
+    "explanation": "Đường xoáy ốc vừa diễn tả sự lặp lại một số đặc trưng của điểm xuất phát (mỗi vòng xoáy), vừa diễn tả sự phát triển đi lên ở trình độ cao hơn (khoảng cách nâng lên giữa các vòng) và tính quanh co phức tạp."
+  },
+  {
+    "id": 72,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Quan điểm 'phủ định sạch trơn' (chủ nghĩa hư vô) trong nhận thức và thực tiễn đã vi phạm trực tiếp đặc trưng nào của phủ định biện chứng?",
+    "options": [
+      "Vi phạm yêu cầu tích lũy dần dần về lượng trước khi thực hiện bước nhảy đột biến.",
+      "Vi phạm nguyên tắc không điều hòa mâu thuẫn đối kháng trong xã hội có giai cấp.",
+      "Vi phạm tính kế thừa biện chứng, cắt đứt mối liên hệ lịch sử giữa cái cũ và cái mới.",
+      "Vi phạm tính khách quan của không gian và thời gian trong nhận thức cảm tính."
+    ],
+    "answer": 2,
+    "explanation": "Phủ định sạch trơn (như thái độ bài trừ toàn bộ di sản văn hóa, khoa học của quá khứ) phủ nhận tính kế thừa biện chứng, khiến cái mới mất đi nền tảng để phát triển."
+  },
+  {
+    "id": 73,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Quy luật phủ định của phủ định trang bị cho con người thái độ phương pháp luận như thế nào trước những bước quanh co, thất bại tạm thời của cái mới?",
+    "options": [
+      "Lập tức từ bỏ cái mới và quay lại bảo vệ cái cũ vì cho rằng cái mới không phù hợp với thực tiễn.",
+      "Phủ nhận hoàn toàn khả năng xuất hiện những bước thụt lùi tạm thời trong lịch sử phát triển xã hội.",
+      "Thụ động ngồi chờ cái mới tự động chiến thắng cái cũ vì sự phát triển đã được quy luật định sẵn.",
+      "Tin tưởng vào xu hướng tất thắng của cái mới, kiên trì ủng hộ và tạo điều kiện giúp cái mới vượt qua khó khăn tạm thời."
+    ],
+    "answer": 3,
+    "explanation": "Vì sự phát triển đi theo đường xoáy ốc quanh co phức tạp, cái mới lúc đầu thường còn non yếu nên có thể gặp thất bại tạm thời; ta cần có niềm tin khoa học, kiên trì bảo vệ và tạo điều kiện cho cái mới trưởng thành."
+  },
+  {
+    "id": 74,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Câu tục ngữ 'Tre già măng mọc' hoặc 'Thất bại là mẹ thành công' phản ánh trực tiếp nội dung của quy luật nào?",
+    "options": [
+      "Quy luật cung – cầu thị trường.",
+      "Quy luật giá trị thặng dư.",
+      "Quy luật phủ định của phủ định.",
+      "Quy luật chuyển hóa lượng – chất."
+    ],
+    "answer": 2,
+    "explanation": "'Tre già măng mọc' phản ánh sự thay thế tất yếu, có tính kế thừa của cái mới đối với cái cũ; 'Thất bại là mẹ thành công' phản ánh tính quanh co, phức tạp và kế thừa bài học kinh nghiệm của quá trình phát triển đi lên."
+  },
+  {
+    "id": 75,
+    "topic": "Chuyên đề 3: Ba quy luật cơ bản của phép biện chứng duy vật",
+    "question": "Chủ trương 'Xây dựng nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc' vận dụng trực tiếp nguyên tắc nào của quy luật phủ định của phủ định?",
+    "options": [
+      "Bảo tồn nguyên vẹn toàn bộ mọi phong tục, tập quán cũ của quá khứ mà không cần chọn lọc hay cải biến.",
+      "Đóng cửa khép kín nền văn hóa dân tộc nhằm ngăn chặn mọi sự giao lưu, tiếp biến với văn hóa thế giới.",
+      "Xóa bỏ hoàn toàn các giá trị văn hóa truyền thống dân tộc để tiếp nhận rập khuôn mô hình văn hóa bên ngoài.",
+      "Kế thừa có chọn lọc giá trị truyền thống tốt đẹp, gạt bỏ hủ tục lạc hậu và tiếp thu tinh hoa văn hóa nhân loại."
+    ],
+    "answer": 3,
+    "explanation": "Đây là vận dụng xuất sắc tính kế thừa biện chứng: vừa giữ gìn, phát huy tinh hoa bản sắc dân tộc (tránh phủ định sạch trơn), vừa gạt bỏ hủ tục lỗi thời và tiếp thu tinh hoa văn hóa nhân loại (tránh bảo thủ, kế thừa nguyên xi)."
+  }
+]
