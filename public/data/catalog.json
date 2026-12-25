@@ -133,8 +133,8 @@
         },
         {
           "id": "luat-dan-su",
-          "title": "02. Luật Dân sự (LAW101)",
-          "subtitle": "Bản rút gọn LAW101: Chủ thể & 4 mốc tuổi NLHV, Tài sản, Giao dịch, Hợp đồng, Quyền sở hữu & Thừa kế.",
+          "title": "02. Luật Dân sự (Bám sát vở học)",
+          "subtitle": "Khái quát & nguyên tắc, Giao dịch dân sự (hiệu lực, vô hiệu, hệ quả), Quyền sở hữu & Thừa kế (chung, di chúc, 2/3 suất, 3 hàng, thế vị).",
           "file": "data/phap-luat-dai-cuong/guides/luat-dan-su.md",
           "mindmaps": [
             {
@@ -185,8 +185,8 @@
         },
         {
           "id": "luat-hon-nhan-gia-dinh",
-          "title": "04. Luật Hôn nhân & Gia đình (LAW101)",
-          "subtitle": "Bản rút gọn LAW101: Kết hôn, Kết hôn trái PL, Tài sản chung/riêng, Cha mẹ - con, Cấp dưỡng & Ly hôn.",
+          "title": "04. Luật Hôn nhân & Gia đình (Bám sát vở học)",
+          "subtitle": "Nguyên tắc cơ bản, Điều kiện & cấm kết hôn (phạm vi 3 đời), Hủy KH trái PL, Quyền/NV vợ chồng & cha mẹ – con, Ly hôn & chia tài sản/nuôi con.",
           "file": "data/phap-luat-dai-cuong/guides/luat-hon-nhan-gia-dinh.md",
           "mindmaps": [
             {
@@ -225,8 +225,8 @@
         },
         {
           "id": "luat-hinh-su",
-          "title": "06. Luật Hình sự (LAW101)",
-          "subtitle": "BLHS 2015: Tội phạm & 4 loại tội phạm, Cấu thành tội phạm, 4 hình thức lỗi, Đồng phạm, Thời hiệu & Hình phạt.",
+          "title": "06. Luật Hình sự (Bám sát vở học)",
+          "subtitle": "Khái quát, Tội phạm (4 dấu hiệu, 4 yếu tố cấu thành, tuổi 14/16, 4 loại tội phạm) & Hình phạt (mục đích, đặc điểm, 7 HP chính + 7 HP bổ sung).",
           "file": "data/phap-luat-dai-cuong/guides/luat-hinh-su.md",
           "mindmaps": [
             {
@@ -251,64 +251,15 @@
         },
         {
           "id": "luat-phong-chong-tham-nhung",
-          "title": "07. Luật Phòng, chống tham nhũng (LAW101)",
-          "subtitle": "Luật PCTN 2018: 12 hành vi khu vực NN, 3 hành vi ngoài NN, 7 tội phạm tham nhũng (Đ.353–359) & 3 trụ cột PCTN.",
+          "title": "07. Luật Phòng, chống tham nhũng (Bám sát vở học)",
+          "subtitle": "Khái niệm & 3 đặc điểm, Hành vi tham nhũng (12 NN / 3 ngoài NN), 7 tội phạm tham nhũng (Đ.353–359) & 3 giải pháp – cơ quan PCTN.",
           "file": "data/phap-luat-dai-cuong/guides/luat-phong-chong-tham-nhung.md"
         },
         {
           "id": "luat-giao-duc-nha-giao",
-          "title": "08. Luật Giáo dục & Nhà giáo (LAW101)",
-          "subtitle": "Luật Giáo dục (cập nhật 01/01/2026) & Luật Nhà giáo 73/2025/QH15: Phổ cập, Quyền/NV người học & nhà giáo, Điều cấm.",
+          "title": "08. Luật Giáo dục & Nhà giáo (Bám sát vở học)",
+          "subtitle": "Mục tiêu – nguyên lý GD, Hệ thống GD quốc dân & các cơ sở GD, Quyền/NV người học, Giáo viên vs Giảng viên & 6 điều cấm (Đ.22).",
           "file": "data/phap-luat-dai-cuong/guides/luat-giao-duc-nha-giao.md"
-        },
-        {
-          "id": "cac-luat-mo-rong-mindmap",
-          "title": "09. Mindmap các luật mở rộng (DN, Đất đai, Thương mại & Tố tụng)",
-          "subtitle": "Trọn bộ 7 sơ đồ tư duy: Luật Doanh nghiệp (2), Luật Đất đai (2), Luật Thương mại (1), Tố tụng Dân sự (1) & Tố tụng Hình sự (1).",
-          "mindmaps": [
-            {
-              "id": "mm-dn-1",
-              "title": "Luật Doanh nghiệp: Các loại hình doanh nghiệp",
-              "subtitle": "So sánh TNHH 1 thành viên (Đ.74), TNHH 2 thành viên trở lên (Đ.46), Công ty Cổ phần (Đ.111), Công ty Hợp danh (Đ.177) & Doanh nghiệp tư nhân (Đ.188).",
-              "image": "data/phap-luat-dai-cuong/mindmaps/doanh-nghiep-01-loai-hinh.webp"
-            },
-            {
-              "id": "mm-dn-2",
-              "title": "Luật Doanh nghiệp: Thành lập, Quản trị & Giải thể, Phá sản",
-              "subtitle": "Đăng ký thành lập & góp vốn 90 ngày, Quyền & nghĩa vụ DN, Tổ chức lại DN (chia/tách/hợp nhất/sáp nhập/chuyển đổi), Giải thể & Phá sản.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/doanh-nghiep-02-thanh-lap-giai-the.webp"
-            },
-            {
-              "id": "mm-dd-1",
-              "title": "Luật Đất đai: Quy hoạch, Giao đất & Đăng ký",
-              "subtitle": "Sở hữu toàn dân & 3 nhóm đất, Quy hoạch & kế hoạch sử dụng đất, Giao đất/cho thuê/chuyển mục đích, Thẩm quyền cấp GCN (Sổ đỏ) & Đăng ký biến động 30 ngày.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/dat-dai-01-quy-hoach-giao-dat.webp"
-            },
-            {
-              "id": "mm-dd-2",
-              "title": "Luật Đất đai: Thu hồi, Bồi thường & Quyền sử dụng đất",
-              "subtitle": "Các trường hợp thu hồi đất, Trình tự thủ tục & thông báo thu hồi, Bồi thường – hỗ trợ – tái định cư, Quyền giao dịch & Giải quyết tranh chấp đất đai.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/dat-dai-02-thu-hoi-boi-thuong.webp"
-            },
-            {
-              "id": "mm-tm-1",
-              "title": "Luật Thương mại: Hoạt động & Chế tài",
-              "subtitle": "Khái quát & thương nhân, Hợp đồng thương mại, Các hoạt động điển hình (xúc tiến, trung gian...), Chế tài (phạt tối đa 8%, bồi thường...) & Miễn trách nhiệm.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/thuong-mai-01-hoat-dong-che-tai.webp"
-            },
-            {
-              "id": "mm-ttds-1",
-              "title": "Luật Tố tụng Dân sự: Thẩm quyền & Thủ tục",
-              "subtitle": "Nguyên tắc cơ bản & đương sự, Thẩm quyền của Tòa án, Chứng cứ & chứng minh, Thủ tục sơ thẩm – hòa giải & Kháng cáo 15 ngày, Phúc thẩm, Giám đốc thẩm.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/to-tung-dan-su-01-tham-quyen-thu-tuc.webp"
-            },
-            {
-              "id": "mm-tths-1",
-              "title": "Luật Tố tụng Hình sự: Cơ quan, Biện pháp & Giai đoạn",
-              "subtitle": "4 cơ quan tiến hành tố tụng & người tham gia, Biện pháp ngăn chặn (tạm giữ 3 ngày, tạm giam), Khởi tố & điều tra, Truy tố VKS & Xét xử – Thi hành án.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/to-tung-hinh-su-01-co-quan-giai-doan.webp"
-            }
-          ]
         }
       ],
       "sections": [
@@ -393,35 +344,40 @@
               "title": "Chương I: Những vấn đề cơ bản về Nhà nước (42 câu)",
               "description": "Nguồn gốc, bản chất, thuộc tính, chức năng, kiểu và hình thức Nhà nước, Nhà nước CHXHCN Việt Nam.",
               "questionCount": 42,
-              "file": "data/phap-luat-dai-cuong/pldc-chuong1-nhanuoc.json"
+              "file": "data/phap-luat-dai-cuong/pldc-chuong1-nhanuoc.json",
+              "guideId": "ly-luan-chung"
             },
             {
               "id": "pldc-chuong2-phapluat",
               "title": "Chương II: Những vấn đề cơ bản về pháp luật (39 câu)",
               "description": "Nguồn gốc, bản chất, thuộc tính, chức năng, kiểu và hình thức của pháp luật.",
               "questionCount": 39,
-              "file": "data/phap-luat-dai-cuong/pldc-chuong2-phapluat.json"
+              "file": "data/phap-luat-dai-cuong/pldc-chuong2-phapluat.json",
+              "guideId": "ly-luan-chung"
             },
             {
               "id": "pldc-chuong3-qppl",
               "title": "Chương III: Quy phạm pháp luật và hệ thống pháp luật (42 câu)",
               "description": "Cơ cấu quy phạm pháp luật (giả định, quy định, chế tài), hệ thống văn bản quy phạm pháp luật và hiệu lực văn bản.",
               "questionCount": 42,
-              "file": "data/phap-luat-dai-cuong/pldc-chuong3-qppl.json"
+              "file": "data/phap-luat-dai-cuong/pldc-chuong3-qppl.json",
+              "guideId": "ly-luan-chung"
             },
             {
               "id": "pldc-chuong4-qhpl",
               "title": "Chương IV: Quan hệ pháp luật (32 câu)",
               "description": "Đặc điểm, thành phần quan hệ pháp luật, năng lực pháp luật - năng lực hành vi và sự kiện pháp lý.",
               "questionCount": 32,
-              "file": "data/phap-luat-dai-cuong/pldc-chuong4-qhpl.json"
+              "file": "data/phap-luat-dai-cuong/pldc-chuong4-qhpl.json",
+              "guideId": "ly-luan-chung"
             },
             {
               "id": "pldc-chuong5-6-vppl-phapche",
               "title": "Chương V & VI: Vi phạm pháp luật, trách nhiệm pháp lý & Pháp chế (62 câu)",
               "description": "Các hình thức thực hiện pháp luật, cấu thành vi phạm pháp luật, trách nhiệm pháp lý và Pháp chế XHCN.",
               "questionCount": 62,
-              "file": "data/phap-luat-dai-cuong/pldc-chuong5-6-vppl-phapche.json"
+              "file": "data/phap-luat-dai-cuong/pldc-chuong5-6-vppl-phapche.json",
+              "guideId": "ly-luan-chung"
             },
             {
               "id": "pldc-chuong7-cac-nganh-luat",
