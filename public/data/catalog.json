@@ -266,7 +266,7 @@
         {
           "id": "pldc-cac-nganh-luat-chuyen-de",
           "name": "Phần 1: Các ngành luật chuyên đề (8 bộ đề chuẩn kiểm định)",
-          "description": "Trọn bộ 8 ngành luật chuyên đề (670 câu chuẩn kiểm định Python, 0 lộ độ dài, đầy đủ bài tập tình huống & căn cứ pháp lý).",
+          "description": "Trọn bộ 8 ngành luật chuyên đề (620 câu chuẩn kiểm định Python, 0 lộ độ dài, đầy đủ bài tập tình huống & căn cứ pháp lý).",
           "quizzes": [
             {
               "id": "pldc-luat-dan-su-v2",
@@ -278,9 +278,9 @@
             },
             {
               "id": "pldc-luat-hanh-chinh-v2",
-              "title": "Luật Hành chính (100 câu • Bản chuẩn kiểm định)",
-              "description": "8 phần theo đúng Bài giảng Luật Hành chính (cập nhật 2025): Khái niệm & nguồn, QHPL hành chính, Cơ quan & CB-CC-VC, VPHC, Độ tuổi & TNHC, Thủ tục & XLHC, Hình thức xử phạt & tính tiền phạt, Thời hiệu & tình huống.",
-              "questionCount": 100,
+              "title": "Luật Hành chính (75 câu • Bám sát vở học)",
+              "description": "4 phần bám sát vở học: Khái quát & Cơ quan HCNN, VPHC & độ tuổi TNHC, 5 hình thức xử phạt – BP XLHC – BP thay thế, Thời hiệu – thời hạn & Đ.11.",
+              "questionCount": 75,
               "file": "data/phap-luat-dai-cuong/luat-hanh-chinh.json",
               "guideId": "luat-hanh-chinh"
             },
@@ -294,9 +294,9 @@
             },
             {
               "id": "pldc-luat-lao-dong-v2",
-              "title": "Luật Lao động (100 câu • Bản chuẩn kiểm định)",
-              "description": "7 phần theo đúng Bài giảng Luật Lao động (BLLĐ 2019 & Luật BHXH 2024): Khái niệm & chủ thể, HĐLĐ & thử việc, Chấm dứt & trợ cấp, Giờ làm & nghỉ, Tiền lương, Kỷ luật, Lao động đặc thù & tranh chấp.",
-              "questionCount": 100,
+              "title": "Luật Lao động (75 câu • Bám sát vở học)",
+              "description": "4 phần bám sát vở học: Khái quát & quyền/NV chủ thể, HĐLĐ – tái ký – thử việc, Tạm hoãn – chấm dứt – đơn phương – kỷ luật, Giờ làm – làm thêm – nghỉ ngơi.",
+              "questionCount": 75,
               "file": "data/phap-luat-dai-cuong/luat-lao-dong.json",
               "guideId": "luat-lao-dong-binh-dang-gioi"
             },

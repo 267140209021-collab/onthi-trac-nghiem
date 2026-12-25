@@ -1,1302 +1,977 @@
 [
   {
     "id": 1,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & chủ thể lao động",
-    "question": "Bộ luật Lao động đang được áp dụng làm căn cứ chính trong bài giảng được ban hành năm nào và có hiệu lực từ ngày nào?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Đối tượng điều chỉnh của Luật Lao động bao gồm hai nhóm quan hệ xã hội nào sau đây?",
     "options": [
-      "Bộ luật Lao động 2012, có hiệu lực từ ngày 01/05/2013.",
-      "Bộ luật Lao động 2015, có hiệu lực từ ngày 01/01/2017.",
-      "Bộ luật Lao động 2019, có hiệu lực từ ngày 01/07/2020.",
-      "Bộ luật Lao động 2019, có hiệu lực từ ngày 01/01/2021."
+      "Quan hệ lao động giữa NLĐ với NSDLĐ và các quan hệ xã hội liên quan trực tiếp.",
+      "Quan hệ mua bán hàng hóa giữa doanh nghiệp với khách hàng và các quan hệ thương mại.",
+      "Quan hệ quản lý hành chính công giữa cơ quan nhà nước với công dân và các đơn vị.",
+      "Quan hệ hôn nhân gia đình, thừa kế tài sản và các giao dịch dân sự ngoài hợp đồng."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo Bài giảng Luật Lao động và Bình đẳng giới (tr. 2), căn cứ áp dụng là Bộ luật Lao động 2019, có hiệu lực từ ngày 01/01/2021 (BLLĐ 2012 trong giáo trình cũ đã hết hiệu lực; 01/01/2017 là ngày có hiệu lực của BLDS 2015)."
+    "answer": 0,
+    "explanation": "[Nhận biết] Đối tượng điều chỉnh của Luật Lao động gồm hai nhóm: (1) quan hệ lao động giữa người lao động (NLĐ) và người sử dụng lao động (NSDLĐ); (2) các quan hệ xã hội liên quan trực tiếp đến quan hệ lao động."
   },
   {
     "id": 2,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & chủ thể lao động",
-    "question": "Phương pháp điều chỉnh đặc thù của Luật Lao động là sự kết hợp giữa ba yếu tố nào sau đây?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Phương pháp điều chỉnh đặc thù của Luật Lao động là sự kết hợp giữa ba yếu tố nào?",
     "options": [
-      "Mệnh lệnh hành chính, cưỡng chế nhà nước và xử phạt vi phạm.",
-      "Bình đẳng, tự định đoạt và ưu tiên hòa giải thương lượng.",
-      "Thỏa thuận, mệnh lệnh và sự tham gia của tổ chức công đoàn.",
-      "Thỏa thuận tự nguyện, độc lập tài sản và tự chịu trách nhiệm."
+      "Bình đẳng tuyệt đối, độc lập tài sản và tự chịu trách nhiệm dân sự của các bên.",
+      "Mệnh lệnh đơn phương, phân cấp hành chính và bảo đảm thi hành bằng biện pháp hình sự.",
+      "Thỏa thuận, mệnh lệnh và sự tham gia của tổ chức đại diện NLĐ (Công đoàn).",
+      "Cưỡng chế hành chính, xử phạt vi phạm và kiểm tra thanh tra định kỳ của nhà nước."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Bài 1 (mục 1.2, tr. 3), Luật Lao động kết hợp 3 yếu tố: thỏa thuận (giao kết, sửa đổi HĐ, thương lượng tập thể), mệnh lệnh (quản lý, điều hành, giám sát khi làm việc) và sự tham gia của công đoàn bảo vệ NLĐ."
+    "answer": 2,
+    "explanation": "[Nhận biết] Phương pháp điều chỉnh của Luật Lao động kết hợp ba yếu tố: thỏa thuận (khi giao kết, sửa đổi HĐLĐ), mệnh lệnh (NSDLĐ quản lý, điều hành trong quá trình làm việc) và sự tham gia của tổ chức đại diện NLĐ (Công đoàn)."
   },
   {
     "id": 3,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & chủ thể lao động",
-    "question": "Theo BLLĐ 2019, độ tuổi lao động tối thiểu của người lao động (trong điều kiện chung, trừ một số ngoại lệ luật định) là bao nhiêu?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Nhóm quan hệ nào sau đây thuộc các quan hệ xã hội liên quan trực tiếp đến quan hệ lao động?",
     "options": [
-      "Từ đủ 13 tuổi trở lên.",
-      "Từ đủ 15 tuổi trở lên.",
-      "Từ đủ 16 tuổi trở lên.",
-      "Từ đủ 18 tuổi trở lên."
+      "Quan hệ thừa kế di sản theo di chúc, tặng cho tài sản và bồi thường ngoài hợp đồng.",
+      "Quan hệ việc làm, học nghề, bảo hiểm xã hội, công đoàn và tranh chấp lao động.",
+      "Quan hệ đăng ký kết hôn, xác định cha mẹ cho con và phân chia tài sản chung vợ chồng.",
+      "Quan hệ vay vốn ngân hàng, thế chấp quyền sử dụng đất và mua bán cổ phiếu trên sàn."
     ],
     "answer": 1,
-    "explanation": "[Nhận biết] Theo Bài 1 (mục 1.3, tr. 3–4), độ tuổi lao động tối thiểu là đủ 15 tuổi (trừ các trường hợp đặc biệt 13–dưới 15 tuổi làm công việc nhẹ theo danh mục và dưới 13 tuổi làm nghệ thuật, thể dục thể thao)."
+    "explanation": "[Nhận biết] Các quan hệ xã hội liên quan trực tiếp đến quan hệ lao động do Luật Lao động điều chỉnh bao gồm quan hệ về việc làm, học nghề, bảo hiểm xã hội, công đoàn và giải quyết tranh chấp lao động."
   },
   {
     "id": 4,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & chủ thể lao động",
-    "question": "Khi người sử dụng lao động là cá nhân trực tiếp thuê mướn người lao động thì cá nhân đó bắt buộc phải đáp ứng điều kiện nào?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Nội dung nào sau đây thuộc nhóm QUYỀN cơ bản của người lao động trong quan hệ lao động?",
     "options": [
-      "Phải có bằng đại học hoặc chứng chỉ quản trị doanh nghiệp.",
-      "Phải đăng ký thành lập doanh nghiệp tư nhân tại sở kế hoạch.",
-      "Phải từ đủ 25 tuổi trở lên và có hộ khẩu thường trú tại địa phương.",
-      "Phải có năng lực hành vi dân sự đầy đủ theo pháp luật."
+      "Tuyển dụng nhân sự mới, ban hành nội quy lao động và áp dụng hình thức sa thải.",
+      "Chấp hành kỷ luật lao động, nội quy lao động và tuân theo sự điều hành của NSDLĐ.",
+      "Trích nộp phần đóng BHXH, BHYT bắt buộc cho toàn bộ nhân viên đang làm việc tại đơn vị.",
+      "Tự do chọn việc, hưởng lương theo thỏa thuận, nghỉ ngơi, hưởng BHXH, BHYT."
     ],
     "answer": 3,
-    "explanation": "[Nhận biết] Theo Bài 1 (mục 1.3, tr. 3), NSDLĐ gồm doanh nghiệp, cơ quan, tổ chức, hợp tác xã, hộ gia đình, cá nhân có thuê mướn NLĐ; nếu là cá nhân thì phải có năng lực hành vi dân sự đầy đủ."
+    "explanation": "[Nhận biết] Quyền cơ bản của NLĐ gồm: tự do lựa chọn việc làm; hưởng lương phù hợp thỏa thuận; làm việc trong điều kiện an toàn, vệ sinh LĐ; nghỉ ngơi; tham gia công đoàn, hưởng BHXH, BHYT; đơn phương chấm dứt HĐLĐ theo luật."
   },
   {
     "id": 5,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & chủ thể lao động",
-    "question": "Hành vi nào sau đây thuộc nhóm hành vi bị nghiêm cấm trong lĩnh vực lao động theo Bài 1 (mục 1.4)?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Nội dung nào sau đây thuộc nhóm NGHĨA VỤ cơ bản của người sử dụng lao động?",
     "options": [
-      "Phân biệt đối xử về hôn nhân, nhiễm HIV hoặc quấy rối tình dục.",
-      "NSDLĐ kiểm tra tay nghề chuyên môn ứng viên trước khi ký hợp đồng chính thức.",
-      "NSDLĐ đóng cửa tạm thời nơi làm việc theo đúng trình tự pháp luật quy định.",
-      "NSDLĐ ban hành nội quy lao động sau khi tham khảo ý kiến đại diện NLĐ."
+      "Thực hiện đúng HĐLĐ, trả lương đầy đủ đúng hạn, trích đóng BHXH, BHYT.",
+      "Chấp hành nội quy công ty, tham gia tổ chức công đoàn cơ sở và thực hiện lệnh điều hành.",
+      "Đơn phương chấm dứt hợp đồng lao động bất cứ lúc nào khi doanh nghiệp muốn giảm chi phí.",
+      "Tự do tuyển dụng nhân sự, giám sát quá trình làm việc và khen thưởng người có thành tích."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo Bài 1 (mục 1.4, tr. 4), pháp luật nghiêm cấm phân biệt đối xử trong lao động (giới tính, dân tộc, tôn giáo, tình trạng hôn nhân, nhiễm HIV, khuyết tật...), ngược đãi, cưỡng bức lao động, quấy rối tình dục tại nơi làm việc, lợi dụng dạy nghề để bóc lột và sử dụng lao động chưa thành niên trái luật."
+    "answer": 0,
+    "explanation": "[Nhận biết] Nghĩa vụ cơ bản của NSDLĐ là thực hiện đúng HĐLĐ; trả lương đầy đủ, đúng hạn; bảo đảm an toàn, vệ sinh LĐ; trích đóng BHXH, BHYT đầy đủ cho NLĐ."
   },
   {
     "id": 6,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & chủ thể lao động",
-    "question": "Vì sao pháp luật lao động quy định mức sàn về tiền lương, thời giờ nghỉ ngơi mà hai bên chỉ được thỏa thuận có lợi hơn cho người lao động?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Trong cơ chế khiếu nại và giải quyết tranh chấp lao động, nguyên tắc ưu tiên hàng đầu là gì?",
     "options": [
-      "Vì người lao động thường yếu thế hơn khi thương lượng với NSDLĐ.",
-      "Vì quan hệ lao động mang tính hành chính nên Nhà nước ấn định toàn bộ điều khoản.",
-      "Vì pháp luật cấm các bên tự thỏa thuận mọi điều khoản trong hợp đồng lao động.",
-      "Vì mức sàn đồng nhất giúp cơ quan thuế dễ tính thuế thu nhập cá nhân hằng tháng."
+      "Để người sử dụng lao động tự ra quyết định cuối cùng mang tính bắt buộc thi hành chung.",
+      "Ưu tiên thương lượng, hòa giải giữa hai bên trước khi đưa ra cơ quan thẩm quyền.",
+      "Khởi kiện thẳng ra Tòa án nhân dân cấp tỉnh mà không cần trao đổi trước với bên kia.",
+      "Yêu cầu cơ quan công an can thiệp ngay lập tức để cưỡng chế thực hiện hợp đồng lao động."
     ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo Bài 1 (mục 1.1, tr. 2), trên thực tế NLĐ thường yếu thế hơn (cần việc làm để sống, ít thông tin hơn), nên Luật Lao động đặt ra chuẩn tối thiểu mà hai bên chỉ được thỏa thuận có lợi hơn cho NLĐ, không được thấp hơn."
+    "answer": 1,
+    "explanation": "[Nhận biết] Trong giải quyết tranh chấp lao động, pháp luật ưu tiên thương lượng, hòa giải; chỉ khi không thành mới giải quyết qua Hòa giải viên lao động, Hội đồng trọng tài lao động hoặc Tòa án nhân dân."
   },
   {
     "id": 7,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & chủ thể lao động",
-    "question": "Nhóm quan hệ nào sau đây thuộc nhóm 'các quan hệ liên quan trực tiếp đến quan hệ lao động' do Luật Lao động điều chỉnh?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Trong phương pháp điều chỉnh của Luật Lao động, yếu tố 'thỏa thuận' và yếu tố 'mệnh lệnh' được áp dụng ở giai đoạn nào?",
     "options": [
-      "Quan hệ đăng ký kết hôn, chia tài sản chung vợ chồng và cấp dưỡng nuôi con sau ly hôn.",
-      "Quan hệ việc làm, học nghề, bảo hiểm xã hội, công đoàn và giải quyết tranh chấp lao động.",
-      "Quan hệ thừa kế di sản, lập di chúc và yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu.",
-      "Quan hệ mua bán hàng hóa, cho thuê nhà xưởng, vay vốn ngân hàng và thế chấp tài sản."
+      "Mệnh lệnh khi giao kết, sửa đổi HĐLĐ; thỏa thuận khi NSDLĐ xử lý kỷ luật lao động.",
+      "Chỉ áp dụng thỏa thuận trong toàn bộ quá trình, không tồn tại yếu tố mệnh lệnh quản lý.",
+      "Thỏa thuận khi giao kết, sửa đổi HĐLĐ; mệnh lệnh khi NSDLĐ quản lý, điều hành.",
+      "Chỉ áp dụng mệnh lệnh từ đầu đến cuối nhằm bảo đảm kỷ cương tuyệt đối tại nơi làm việc."
     ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo Bài 1 (mục 1.2, tr. 2), đối tượng điều chỉnh gồm (1) quan hệ lao động và (2) các quan hệ liên quan trực tiếp: việc làm, học nghề, BHXH, công đoàn, giải quyết tranh chấp lao động, quản lý nhà nước về lao động."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Luật Lao động kết hợp yếu tố thỏa thuận khi giao kết, sửa đổi HĐLĐ và yếu tố mệnh lệnh khi NSDLĐ thực hiện quyền quản lý, điều hành, giám sát NLĐ trong quá trình làm việc."
   },
   {
     "id": 8,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & chủ thể lao động",
-    "question": "Điểm khác biệt về phạm vi công việc giữa người lao động từ đủ 13 đến dưới 15 tuổi và người dưới 13 tuổi là gì?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Vì sao phương pháp điều chỉnh của Luật Lao động phải có thêm sự tham gia của tổ chức đại diện người lao động (Công đoàn)?",
     "options": [
-      "13–dưới 15 làm việc nhẹ theo danh mục; dưới 13 làm nghệ thuật, thể thao.",
-      "13–dưới 15 được tự mình ký hợp đồng; dưới 13 phải có cả cha mẹ và nhà trường ký.",
-      "13–dưới 15 làm mọi việc trừ việc độc hại; dưới 13 làm công việc nhẹ theo danh mục.",
-      "Cả hai nhóm đều bị cấm làm mọi công việc có trả lương kể cả nghệ thuật, thể thao."
+      "Để thay thế hoàn toàn vai trò điều hành sản xuất và trả lương của người sử dụng lao động.",
+      "Để thực hiện chức năng xét xử tranh chấp lao động thay cho hệ thống Tòa án nhân dân.",
+      "Để thay mặt người lao động trực tiếp ký kết mọi hợp đồng lao động cá nhân với công ty.",
+      "Để đại diện, bảo vệ quyền và lợi ích hợp pháp của NLĐ trước vị thế quản lý của NSDLĐ."
     ],
     "answer": 3,
-    "explanation": "[Thông hiểu] Theo bảng 4 nấc tuổi tại Bài 1 (mục 1.3, tr. 3): từ đủ 13 đến dưới 15 tuổi chỉ làm công việc nhẹ theo danh mục (ký văn bản với cả em và người đại diện); dưới 13 tuổi chỉ làm một số việc nghệ thuật, thể dục thể thao không hại sự phát triển (người đại diện đồng ý, ký văn bản)."
+    "explanation": "[Thông hiểu] Do NLĐ thường ở vị thế yếu hơn trong quan hệ lao động và chịu sự quản lý, điều hành của NSDLĐ, sự tham gia của tổ chức đại diện NLĐ (Công đoàn) giúp cân bằng, bảo vệ quyền và lợi ích hợp pháp cho NLĐ."
   },
   {
     "id": 9,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & chủ thể lao động",
-    "question": "Phát biểu nào sau đây ghép ĐÚNG quyền của người sử dụng lao động với nghĩa vụ tương ứng của họ theo Bài 1 (mục 1.5)?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Khi thương lượng trực tiếp giữa hai bên không đạt kết quả, tranh chấp lao động được giải quyết thông qua những chủ thể có thẩm quyền nào?",
     "options": [
-      "Quyền đơn phương đình công; nghĩa vụ trả lương tối thiểu và thưởng cuối năm theo doanh thu.",
-      "Quyền tuyển dụng, điều hành, kỷ luật; nghĩa vụ tôn trọng nhân phẩm NLĐ và đóng bảo hiểm.",
-      "Quyền phạt tiền trực tiếp vào lương NLĐ; nghĩa vụ tham gia tổ chức công đoàn cơ sở công ty.",
-      "Quyền giữ bản chính bằng cấp NLĐ; nghĩa vụ bố trí chỗ ở miễn phí cho mọi công nhân mới."
+      "Hội đồng quản trị công ty, ngân hàng thanh toán lương hoặc viện kiểm sát nhân dân.",
+      "Hòa giải viên lao động, Hội đồng trọng tài lao động hoặc Tòa án nhân dân.",
+      "Ủy ban nhân dân cấp xã, công an phường hoặc văn phòng công chứng tại địa phương.",
+      "Phòng nhân sự doanh nghiệp, cơ quan thuế hoặc trung tâm dịch vụ việc làm cấp tỉnh."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo bảng đối chiếu quyền – nghĩa vụ tại Bài 1 (mục 1.5, tr. 4), NSDLĐ có quyền tuyển dụng, bố trí, điều hành, khen thưởng, xử lý kỷ luật, đóng cửa tạm thời nơi làm việc; và có nghĩa vụ thực hiện HĐ, tôn trọng danh dự, nhân phẩm NLĐ, đóng BHXH, BHYT, BHTN."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo cơ chế giải quyết tranh chấp lao động, nếu thương lượng không thành thì các bên có thể yêu cầu Hòa giải viên lao động, Hội đồng trọng tài lao động hoặc Tòa án nhân dân giải quyết."
   },
   {
     "id": 10,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & chủ thể lao động",
-    "question": "Học sinh 16 tuổi muốn đi làm thêm bán thời gian phục vụ quán cà phê (công việc không nặng nhọc, độc hại) thì việc ký hợp đồng lao động cần đáp ứng yêu cầu nào?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Nhận định nào sau đây đối chiếu ĐÚNG giữa quyền của NSDLĐ và nghĩa vụ tương ứng của NLĐ?",
     "options": [
-      "Không được phép ký hợp đồng lao động dưới bất kỳ hình thức nào khi chưa đủ 18 tuổi.",
-      "Tự ký hợp đồng và có đồng ý bằng văn bản của người đại diện.",
-      "Chỉ cần tự mình ký hợp đồng lao động, không cần hỏi ý kiến người đại diện pháp luật.",
-      "Chỉ cần thỏa thuận miệng với chủ quán nếu thời gian làm việc dưới 4 giờ mỗi ngày."
+      "NSDLĐ quản lý, điều hành, kỷ luật; NLĐ chấp hành nội quy và quản lý hợp pháp.",
+      "NSDLĐ đơn phương bỏ hợp đồng tự do; NLĐ có nghĩa vụ làm việc không hưởng tiền lương.",
+      "NSDLĐ được miễn đóng BHXH theo thỏa thuận; NLĐ có nghĩa vụ tự chi trả toàn bộ bảo hộ.",
+      "NSDLĐ tự ấn định mọi mức phạt tiền; NLĐ có nghĩa vụ từ bỏ quyền khiếu nại lên Tòa án."
     ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo bảng 4 nấc tuổi tại Bài 1 (mục 1.3, tr. 3), người từ đủ 15 đến dưới 18 tuổi được làm việc (trừ công việc nặng nhọc, độc hại theo danh mục) và tự ký hợp đồng lao động khi có sự đồng ý bằng văn bản của người đại diện theo pháp luật."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Quyền và nghĩa vụ của hai chủ thể tương ứng với nhau: NSDLĐ có quyền bố trí, quản lý, điều hành, giám sát, xử lý kỷ luật lao động; tương ứng NLĐ có nghĩa vụ chấp hành kỷ luật lao động, nội quy và sự quản lý hợp pháp."
   },
   {
     "id": 11,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & chủ thể lao động",
-    "question": "Xét hai trường hợp: (1) Bé Minh 10 tuổi được hãng phim ký hợp đồng đóng phim (cha mẹ đồng ý, ký văn bản) không ảnh hưởng học tập; (2) Em Hùng 14 tuổi được chủ thầu thuê phụ hồ khuân vác gạch ở công trường. Đánh giá tính hợp pháp của hai trường hợp này?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Phát biểu nào sau đây ghép ĐÚNG quyền cơ bản của NLĐ với nghĩa vụ tương ứng của NSDLĐ?",
     "options": [
-      "Trường hợp (1) hợp pháp (việc nghệ thuật); trường hợp (2) trái luật (không phải việc nhẹ).",
-      "Cả hai trường hợp đều trái luật vì cả hai em đều chưa đạt tuổi lao động tối thiểu 15 tuổi.",
-      "Trường hợp (1) trái luật vì dưới 13 tuổi bị cấm; trường hợp (2) hợp pháp nếu cha mẹ đồng ý.",
-      "Cả hai trường hợp đều hợp pháp miễn là chủ sử dụng trả đủ lương và không bắt làm ban đêm."
+      "NLĐ trực tiếp quản lý tài chính doanh nghiệp; NSDLĐ có nghĩa vụ chia đều lợi nhuận hằng năm.",
+      "NLĐ được quyền từ chối mọi nội quy lao động; NSDLĐ có nghĩa vụ trả lương gấp đôi thị trường.",
+      "NLĐ tự quyết định ngày trả lương; NSDLĐ có nghĩa vụ cho phép NLĐ nghỉ tùy ý không báo trước.",
+      "NLĐ hưởng lương, an toàn LĐ, BHXH; NSDLĐ trả lương đủ, bảo đảm an toàn, đóng BHXH."
     ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Ví dụ trực tiếp tại Bài 1 (mục 1.3, tr. 3): trẻ dưới 13 tuổi được làm một số việc nghệ thuật, thể dục thể thao không hại sự phát triển khi người đại diện đồng ý, ký văn bản; còn trẻ 13–dưới 15 tuổi chỉ được làm công việc nhẹ theo danh mục, nên thuê em 14 tuổi làm phụ hồ ở công trường là trái luật."
+    "answer": 3,
+    "explanation": "[Thông hiểu] NLĐ có quyền hưởng lương theo thỏa thuận, làm việc trong điều kiện an toàn vệ sinh LĐ và hưởng BHXH, BHYT; tương ứng NSDLĐ có nghĩa vụ trả lương đầy đủ đúng hạn, bảo đảm an toàn vệ sinh LĐ và trích đóng BHXH, BHYT đầy đủ."
   },
   {
     "id": 12,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & chủ thể lao động",
-    "question": "Công ty X ký hợp đồng với nhân viên T trong đó thỏa thuận: 'Thời gian nghỉ phép hằng năm của nhân viên T là 10 ngày/năm (điều kiện bình thường), bù lại công ty trả lương cao hơn lương tối thiểu vùng'. Điều khoản về phép năm này có hợp pháp không?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Quan hệ nào sau đây KHÔNG thuộc đối tượng điều chỉnh của Luật Lao động?",
     "options": [
-      "Hợp pháp vì hai bên đã tự nguyện thỏa thuận rõ ràng khi giao kết hợp đồng lao động.",
-      "Hợp pháp vì mức tiền lương cao hơn lương tối thiểu đã bù đắp cho 2 ngày phép bị cắt.",
-      "Trái luật vì các bên chỉ được thỏa thuận có lợi hơn chuẩn tối thiểu 12 ngày/năm.",
-      "Trái luật trừ khi công ty gửi thông báo điều chỉnh cho công đoàn cơ sở phê duyệt."
+      "Quan hệ học nghề và đóng bảo hiểm xã hội gắn trực tiếp với quá trình làm việc của NLĐ.",
+      "Quan hệ lao động giữa nhân viên kế toán ký HĐLĐ chính thức với doanh nghiệp tư nhân.",
+      "Quan hệ hợp tác góp vốn thành lập công ty trách nhiệm hữu hạn giữa hai cổ đông.",
+      "Quan hệ giải quyết tranh chấp về tiền lương làm thêm giữa công nhân và nhà máy sản xuất."
     ],
-    "answer": 0,
-    "explanation": "[Vận dụng] Theo tinh thần bảo vệ NLĐ ở Bài 1 (mục 1.1, tr. 2) và phép năm ở Bài 4 (tr. 12), luật đặt ra mức sàn tối thiểu (12 ngày phép năm trong điều kiện bình thường) mà các bên chỉ được thỏa thuận cao hơn, có lợi hơn cho NLĐ, không được thỏa thuận thấp hơn."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Quan hệ góp vốn thành lập doanh nghiệp giữa các nhà đầu tư là quan hệ kinh doanh – thương mại/dân sự, không phải quan hệ lao động giữa NLĐ và NSDLĐ hay quan hệ xã hội liên quan trực tiếp đến quan hệ lao động."
   },
   {
     "id": 13,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Theo Điều 17 BLLĐ 2019, hành vi nào sau đây NSDLĐ KHÔNG được làm khi giao kết và thực hiện hợp đồng lao động?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Công ty X ký HĐLĐ với anh K nhưng thường xuyên trả lương trễ hạn và không trích đóng BHXH, BHYT dù hằng tháng vẫn trừ phần đóng của anh. Công ty X đã vi phạm trực tiếp nhóm nghĩa vụ nào?",
     "options": [
-      "Giữ bản chính căn cước, bằng cấp; bắt đặt cọc tiền/tài sản; buộc làm việc để trả nợ.",
-      "Yêu cầu nộp bản sao công chứng bằng cấp; thỏa thuận thời gian thử việc 60 ngày.",
-      "Bố trí công việc theo đúng hợp đồng; kiểm tra giám sát tiến độ thực hiện công việc.",
-      "Thỏa thuận hình thức trả lương qua chuyển khoản ngân hàng vào ngày mùng 5 hằng tháng."
+      "Quyền tuyển dụng, bố trí công việc và giám sát chất lượng lao động tại đơn vị.",
+      "Nghĩa vụ trả lương đầy đủ, đúng hạn và trích đóng BHXH, BHYT đầy đủ cho NLĐ.",
+      "Nghĩa vụ chấp hành nội quy lao động và tuân thủ kỷ luật sản xuất của doanh nghiệp.",
+      "Quyền đơn phương chấm dứt hợp đồng lao động theo căn cứ pháp luật quy định."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Điều 17 BLLĐ 2019 (Bài 2, mục 2.2, tr. 5) cấm 3 hành vi 'trói chân' NLĐ: giữ bản chính giấy tờ tùy thân/văn bằng/chứng chỉ; yêu cầu NLĐ thực hiện biện pháp bảo đảm bằng tiền hoặc tài sản khác; buộc NLĐ thực hiện HĐLĐ để trả nợ cho NSDLĐ."
+    "answer": 1,
+    "explanation": "[Vận dụng] Theo bảng quyền và nghĩa vụ của NSDLĐ, doanh nghiệp có nghĩa vụ thực hiện đúng HĐLĐ, trả lương đầy đủ, đúng hạn và trích đóng BHXH, BHYT đầy đủ cho người lao động."
   },
   {
     "id": 14,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Theo BLLĐ 2019, hợp đồng lao động chỉ được giao kết bằng lời nói đối với hợp đồng có thời hạn bao lâu (không thuộc các nhóm ngoại lệ bắt buộc lập văn bản)?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Trong ca sản xuất, công nhân M tự ý tháo bỏ thiết bị bảo hộ và không chấp hành yêu cầu điều hành công việc hợp pháp của tổ trưởng. Công nhân M đã vi phạm nghĩa vụ cơ bản nào của NLĐ?",
     "options": [
-      "Hợp đồng có thời hạn dưới 01 tháng.",
-      "Hợp đồng có thời hạn dưới 03 tháng.",
-      "Hợp đồng có thời hạn dưới 06 tháng.",
-      "Hợp đồng có thời hạn dưới 12 tháng."
+      "Nghĩa vụ tự tìm kiếm đơn hàng và trích nộp bảo hiểm y tế cho các đồng nghiệp khác.",
+      "Quyền đơn phương chấm dứt hợp đồng lao động theo đúng trình tự pháp luật quy định.",
+      "Quyền tự do lựa chọn việc làm và quyền tham gia tổ chức công đoàn cơ sở tại xưởng.",
+      "Chấp hành nội quy lao động, sự quản lý hợp pháp của NSDLĐ và quy định an toàn LĐ."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Bài 2 (mục 2.3, tr. 6), HĐLĐ bằng lời nói chỉ áp dụng cho hợp đồng có thời hạn dưới 01 tháng, trừ 3 nhóm bắt buộc bằng văn bản (người dưới 15 tuổi, nhóm NLĐ qua người đại diện, người giúp việc gia đình). Mốc 'dưới 3 tháng' là quy định cũ của BLLĐ 2012."
+    "answer": 3,
+    "explanation": "[Vận dụng] Người lao động có nghĩa vụ thực hiện đúng HĐLĐ, chấp hành kỷ luật lao động, nội quy lao động, sự quản lý hợp pháp của NSDLĐ và thực hiện quy định về an toàn, vệ sinh lao động."
   },
   {
     "id": 15,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Theo Điều 20 BLLĐ 2019, hợp đồng lao động hiện nay gồm những loại nào?",
+    "topic": "Phần 1: Khái quát, Đối tượng, Phương pháp & Quyền – Nghĩa vụ chủ thể",
+    "question": "Chị Lan và công ty T phát sinh tranh chấp về việc thanh toán tiền lương tháng cuối trước khi nghỉ việc. Sau khi hai bên thương lượng nhưng không đạt thỏa thuận, chị Lan nên lựa chọn kênh giải quyết hợp pháp nào?",
     "options": [
-      "HĐ không xác định thời hạn, HĐ xác định thời hạn (12–36 tháng) và HĐ mùa vụ dưới 12 tháng.",
-      "HĐ không xác định thời hạn và HĐ xác định thời hạn (tối đa 36 tháng).",
-      "HĐ chính thức có thời hạn tối đa 60 tháng và HĐ thử việc tối đa 6 tháng.",
-      "HĐ toàn thời gian, HĐ bán thời gian và HĐ cộng tác viên theo dự án."
+      "Đề nghị Hòa giải viên lao động, Hội đồng trọng tài lao động hoặc Tòa án nhân dân giải quyết.",
+      "Nhờ công an phường lập biên bản xử phạt hành chính và buộc công ty trả gấp ba số tiền nợ.",
+      "Yêu cầu cơ quan thuế địa phương phong tỏa ngay tài khoản công ty để tự thu hồi tiền lương.",
+      "Chấp nhận mất toàn bộ tiền lương vì pháp luật chỉ cho phép thương lượng nội bộ trong công ty."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Điều 20 BLLĐ 2019 (Bài 2, mục 2.4, tr. 6), BLLĐ 2019 đã bỏ loại HĐ mùa vụ dưới 12 tháng của BLLĐ 2012, nên hiện chỉ còn 2 loại: HĐ không xác định thời hạn và HĐ xác định thời hạn (không quá 36 tháng)."
+    "answer": 0,
+    "explanation": "[Vận dụng] Khi tranh chấp lao động không thể giải quyết bằng thương lượng trực tiếp, NLĐ có quyền yêu cầu giải quyết thông qua Hòa giải viên lao động, Hội đồng trọng tài lao động hoặc Tòa án nhân dân."
   },
   {
     "id": 16,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Theo BLLĐ 2019, thời gian thử việc tối đa đối với công việc cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên là bao nhiêu?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Theo Điều 20 BLLĐ 2019, hợp đồng lao động hiện nay được phân thành những loại nào?",
     "options": [
-      "Không quá 06 ngày làm việc.",
-      "Không quá 30 ngày.",
-      "Không quá 60 ngày.",
-      "Không quá 180 ngày."
+      "HĐLĐ không xác định thời hạn, HĐ xác định 12–36 tháng và HĐ mùa vụ dưới 12 tháng.",
+      "HĐLĐ dài hạn trên 60 tháng, HĐ trung hạn 24 tháng và HĐ ngắn hạn theo dự án.",
+      "HĐLĐ không xác định thời hạn và HĐLĐ xác định thời hạn (không quá 36 tháng).",
+      "HĐLĐ toàn thời gian, HĐLĐ bán thời gian và HĐ thử việc có thời hạn tối đa 06 tháng."
     ],
     "answer": 2,
-    "explanation": "[Nhận biết] Theo bảng thời gian thử việc tại Bài 2 (mục 2.5, tr. 7): 180 ngày (người quản lý doanh nghiệp); 60 ngày (trình độ cao đẳng trở lên); 30 ngày (trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ); 6 ngày làm việc (công việc khác)."
+    "explanation": "[Nhận biết] Theo Điều 20 BLLĐ 2019, HĐLĐ chỉ còn 02 loại: HĐLĐ không xác định thời hạn (KXĐTH) và HĐLĐ xác định thời hạn (XĐTH, thời điểm chấm dứt trong khoảng không quá 36 tháng)."
   },
   {
     "id": 17,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Tiền lương của người lao động trong thời gian thử việc phải đạt ít nhất bao nhiêu phần trăm mức lương của công việc đó?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "So với BLLĐ 2012 trước đây, BLLĐ 2019 đã thay đổi cách phân loại hợp đồng lao động ở điểm nào?",
     "options": [
-      "Ít nhất 70% mức lương của công việc đó.",
-      "Ít nhất 75% mức lương của công việc đó.",
-      "Ít nhất 80% mức lương của công việc đó.",
-      "Ít nhất 85% mức lương của công việc đó."
+      "Gộp loại HĐ mùa vụ hoặc công việc dưới 12 tháng vào HĐ xác định thời hạn.",
+      "Tăng thời hạn tối đa của hợp đồng xác định thời hạn từ 36 tháng lên thành 60 tháng.",
+      "Tách riêng hợp đồng lao động thử việc thành một loại hợp đồng chính thức độc lập.",
+      "Bãi bỏ hoàn toàn HĐ không xác định thời hạn để doanh nghiệp linh hoạt ký từng năm một."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo Bài 2 (mục 2.5, tr. 7), tiền lương thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó."
+    "answer": 0,
+    "explanation": "[Nhận biết] BLLĐ 2012 cũ tách riêng loại thứ ba là HĐ theo mùa vụ hoặc theo một công việc nhất định có thời hạn dưới 12 tháng; BLLĐ 2019 đã gộp chung loại này vào HĐLĐ xác định thời hạn (≤ 36 tháng)."
   },
   {
     "id": 18,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Quy định nào sau đây là đúng về số lần thử việc và phạm vi áp dụng thử việc theo BLLĐ 2019?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Hình thức giao kết HĐLĐ bằng lời nói chỉ được áp dụng trong trường hợp nào (không thuộc nhóm ngoại lệ bắt buộc lập văn bản)?",
     "options": [
-      "Chỉ thử việc 01 lần/công việc và không thử việc với HĐ dưới 01 tháng.",
-      "Được gia hạn thử việc thêm 30 ngày nếu lần đầu NLĐ chưa hoàn thành chỉ tiêu đề ra.",
-      "Chỉ thử việc 01 lần nhưng được thử việc 6 ngày làm việc với hợp đồng dưới 01 tháng.",
-      "Được thử việc tối đa 02 lần cho một công việc và áp dụng cho mọi loại hợp đồng."
+      "Mọi hợp đồng lao động nếu hai bên đều tự nguyện thỏa thuận.",
+      "Hợp đồng lao động xác định thời hạn dưới 03 tháng.",
+      "Hợp đồng lao động xác định thời hạn dưới 06 tháng.",
+      "Hợp đồng lao động có thời hạn dưới 01 tháng."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Bài 2 (mục 2.5, tr. 7), chỉ được thử việc 01 lần đối với một công việc và không áp dụng thử việc đối với NLĐ giao kết hợp đồng lao động có thời hạn dưới 01 tháng."
+    "answer": 3,
+    "explanation": "[Nhận biết] HĐLĐ giao kết bằng lời nói chỉ được áp dụng đối với hợp đồng có thời hạn dưới 01 tháng (trừ một số trường hợp bắt buộc lập văn bản như người dưới 15 tuổi, người giúp việc gia đình)."
   },
   {
     "id": 19,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Trong thời gian thử việc, khi một bên muốn hủy bỏ hợp đồng thử việc thì phải thực hiện nghĩa vụ nào sau đây?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Khi HĐLĐ xác định thời hạn hết hạn mà người lao động vẫn tiếp tục làm việc, hai bên phải ký HĐLĐ mới trong thời hạn bao nhiêu ngày?",
     "options": [
-      "Được hủy bỏ mà không cần báo trước và không phải bồi thường cho bên kia.",
-      "Phải báo trước ít nhất 03 ngày làm việc và bồi thường 01 tuần tiền lương.",
-      "Phải báo trước ít nhất 15 ngày và chỉ được hủy nếu có lý do bất khả kháng.",
-      "Chỉ NSDLĐ được hủy ngay, còn NLĐ muốn nghỉ phải báo trước ít nhất 07 ngày."
+      "Trong thời hạn 07 ngày.",
+      "Trong thời hạn 30 ngày.",
+      "Trong thời hạn 15 ngày.",
+      "Trong thời hạn 60 ngày."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Bài 2 (mục 2.5, tr. 7), trong thời gian thử việc, mỗi bên đều có quyền hủy bỏ hợp đồng thử việc hoặc hợp đồng lao động đã giao kết mà không cần báo trước và không phải bồi thường."
+    "answer": 1,
+    "explanation": "[Nhận biết] Khi HĐLĐ xác định thời hạn hết hạn mà NLĐ vẫn tiếp tục làm việc thì trong thời hạn 30 ngày hai bên phải ký HĐ mới; nếu quá 30 ngày không ký mới thì hợp đồng tự động trở thành HĐ không xác định thời hạn."
   },
   {
     "id": 20,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Công ty M ký với sinh viên A văn bản đặt tên là 'Hợp đồng cộng tác viên' để tránh đóng bảo hiểm, nhưng A làm việc cố định 8 giờ/ngày, hưởng lương tháng và chịu sự quản lý, điều hành, giám sát trực tiếp của trưởng phòng. Văn bản này được xác định là gì?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Tiền lương của người lao động trong thời gian thử việc phải đạt mức tối thiểu bằng bao nhiêu phần trăm mức lương của công việc đó?",
     "options": [
-      "Chỉ trở thành hợp đồng lao động nếu hai bên làm việc với nhau liên tục từ đủ 12 tháng trở lên.",
-      "Vẫn là hợp đồng dịch vụ dân sự vì hai bên đã đặt tên là 'hợp đồng cộng tác viên'.",
-      "Vô hiệu toàn bộ vì pháp luật cấm sử dụng tên gọi 'cộng tác viên' trong doanh nghiệp.",
-      "Được coi là hợp đồng lao động vì bản chất có trả công và chịu sự quản lý, điều hành, giám sát."
+      "Ít nhất bằng 75% mức lương của công việc đó.",
+      "Ít nhất bằng 80% mức lương của công việc đó.",
+      "Ít nhất bằng 85% mức lương của công việc đó.",
+      "Ít nhất bằng 70% mức lương của công việc đó."
     ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo Điều 13 BLLĐ 2019 (Bài 2, mục 2.1, tr. 5), trường hợp hai bên thỏa thuận bằng tên gọi khác nhưng có nội dung thể hiện về việc làm có trả công, tiền lương và sự quản lý, điều hành, giám sát của một bên thì vẫn được coi là hợp đồng lao động."
+    "answer": 2,
+    "explanation": "[Nhận biết] Tiền lương của NLĐ trong thời gian thử việc do hai bên thỏa thuận nhưng ít nhất phải bằng 85% mức lương của công việc đó."
   },
   {
     "id": 21,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Ba dấu hiệu giúp phân biệt hợp đồng lao động với hợp đồng dịch vụ (như thuê thợ sơn lại nhà) nằm ở những điểm nào?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Thời gian thử việc tối đa đối với vị trí người quản lý doanh nghiệp và đối với công việc cần trình độ từ cao đẳng trở lên lần lượt là bao nhiêu?",
     "options": [
-      "HĐLĐ do NLĐ đích danh làm và chịu quản lý; HĐ dịch vụ có thể giao thợ khác, giao kết quả.",
-      "HĐLĐ bắt buộc phải công chứng văn bản; HĐ dịch vụ có thể giao kết tự do bằng lời nói hay tin nhắn.",
-      "HĐLĐ được ký bằng thỏa thuận bình đẳng; HĐ dịch vụ được lập theo quyết định mệnh lệnh hành chính.",
-      "HĐLĐ chỉ áp dụng cho công việc trí óc; HĐ dịch vụ chỉ áp dụng cho công việc chân tay thời vụ."
+      "Không quá 180 ngày và không quá 90 ngày.",
+      "Không quá 120 ngày và không quá 45 ngày.",
+      "Không quá 90 ngày và không quá 60 ngày.",
+      "Không quá 180 ngày và không quá 60 ngày."
     ],
     "answer": 3,
-    "explanation": "[Thông hiểu] Theo bảng so sánh tại Bài 2 (mục 2.1, tr. 5): cả hai đều hình thành trên thỏa thuận bình đẳng, nhưng ở HĐLĐ thì NLĐ phải trực tiếp, đích danh làm và chịu sự quản lý, điều hành, giám sát; còn bên dịch vụ có thể giao người khác làm, tự tổ chức công việc và chỉ bàn giao kết quả."
+    "explanation": "[Nhận biết] Bảng trần thời gian thử việc quy định: quản lý doanh nghiệp ≤ 180 ngày; công việc cần trình độ chuyên môn, kỹ thuật từ cao đẳng trở lên ≤ 60 ngày."
   },
   {
     "id": 22,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Trường hợp nào sau đây BẮT BUỘC phải giao kết hợp đồng lao động bằng văn bản ngay cả khi thời hạn làm việc dưới 01 tháng?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Thời gian thử việc tối đa đối với trình độ trung cấp, công nhân kỹ thuật, nhân viên văn phòng và đối với công việc khác lần lượt là bao nhiêu?",
     "options": [
-      "Nhân viên kỹ thuật có bằng trung cấp làm sửa chữa thiết bị trong vòng 10 ngày.",
-      "Sinh viên đại học trên 18 tuổi làm phục vụ bàn thời vụ trong 2 tuần dịp lễ.",
-      "Người dưới 15 tuổi, nhóm NLĐ qua đại diện hoặc giúp việc gia đình.",
-      "Người lao động đã đủ 25 tuổi làm công việc giao hàng trong thời hạn 15 ngày."
+      "Không quá 30 ngày và không quá 06 ngày làm việc.",
+      "Không quá 45 ngày và không quá 10 ngày làm việc.",
+      "Không quá 60 ngày và không quá 15 ngày làm việc.",
+      "Không quá 15 ngày và không quá 03 ngày làm việc."
     ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo bảng hình thức tại Bài 2 (mục 2.3, tr. 6), HĐ dưới 1 tháng được giao kết bằng lời nói, TRỪ 3 nhóm dễ bị thiệt bắt buộc lập văn bản: ký với người dưới 15 tuổi, ký với nhóm NLĐ qua người đại diện và ký với người giúp việc gia đình."
+    "answer": 0,
+    "explanation": "[Nhận biết] Thời gian thử việc tối đa đối với công việc cần trình độ trung cấp, công nhân kỹ thuật, nhân viên nghiệp vụ/văn phòng là ≤ 30 ngày; đối với công việc khác là ≤ 06 ngày làm việc."
   },
   {
     "id": 23,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Khi hợp đồng lao động xác định thời hạn hết hạn mà người lao động vẫn tiếp tục làm việc, nếu quá 30 ngày hai bên không ký hợp đồng mới thì hợp đồng cũ trở thành gì?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Hợp đồng lao động được giao kết thông qua phương tiện điện tử có giá trị pháp lý như thế nào so với hợp đồng bằng văn bản giấy?",
     "options": [
-      "Tự động trở thành hợp đồng lao động không xác định thời hạn theo Điều 20.",
-      "Tự động gia hạn thêm một kỳ mới có thời hạn bằng đúng thời hạn hợp đồng cũ.",
-      "Trở thành hợp đồng thử việc mới cho đến khi NSDLĐ ra quyết định tuyển chính thức.",
-      "Tự động chấm dứt và NLĐ không được trả lương cho thời gian làm thêm sau 30 ngày."
+      "Chỉ có giá trị tạm thời trong 30 ngày rồi bắt buộc in bản giấy ký tay.",
+      "Có giá trị pháp lý như hợp đồng lao động giao kết bằng văn bản.",
+      "Không có giá trị pháp lý nếu chưa được công chứng tại cơ quan nhà nước.",
+      "Chỉ có giá trị tương đương hợp đồng lời nói đối với việc dưới 01 tháng."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo Điều 20 BLLĐ 2019 (Bài 2, mục 2.4, tr. 6), khi HĐ xác định thời hạn hết hạn mà NLĐ vẫn tiếp tục làm việc thì trong thời hạn 30 ngày hai bên phải ký HĐ mới; nếu hết 30 ngày không ký mới thì HĐ đã giao kết tự động trở thành HĐ không xác định thời hạn."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo quy định về hình thức HĐLĐ, hợp đồng giao kết thông qua phương tiện điện tử có giá trị pháp lý như hợp đồng lao động bằng văn bản."
   },
   {
     "id": 24,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Hợp đồng lao động được giao kết thông qua phương tiện điện tử dưới hình thức thông điệp dữ liệu theo quy định của pháp luật có giá trị pháp lý như thế nào?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Trường hợp nào sau đây BẮT BUỘC phải giao kết hợp đồng lao động bằng văn bản ngay cả khi thời hạn hợp đồng dưới 01 tháng?",
     "options": [
-      "Chỉ có giá trị như hợp đồng giao kết bằng lời nói đối với công việc dưới 01 tháng.",
-      "Chỉ có giá trị tạm thời trong 30 ngày, sau đó bắt buộc phải in ra ký tay bản giấy.",
-      "Không có giá trị pháp lý vì BLLĐ yêu cầu lập 02 bản giấy có dấu đỏ của công ty.",
-      "Có giá trị như hợp đồng lao động bằng văn bản theo quy định của BLLĐ 2019."
+      "Giao kết với nhân viên giao hàng đủ 22 tuổi làm việc trong 20 ngày.",
+      "Giao kết với sinh viên đủ 20 tuổi làm việc bán thời gian trong 02 tuần.",
+      "Giao kết với thợ kỹ thuật đủ 25 tuổi sửa chữa thiết bị trong 10 ngày.",
+      "Giao kết với người dưới 15 tuổi hoặc với người giúp việc gia đình."
     ],
     "answer": 3,
-    "explanation": "[Thông hiểu] Theo bảng hình thức tại Bài 2 (mục 2.3, tr. 6), HĐLĐ giao kết thông qua phương tiện điện tử có giá trị như hợp đồng lao động bằng văn bản."
+    "explanation": "[Thông hiểu] Dù hợp đồng có thời hạn dưới 01 tháng được phép giao kết bằng lời nói, pháp luật vẫn bắt buộc phải lập văn bản đối với một số trường hợp ngoại lệ như người dưới 15 tuổi và người giúp việc gia đình."
   },
   {
     "id": 25,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Chị E (28 tuổi, công dân Việt Nam) ký HĐ 12 tháng với công ty K; hết hạn chị ký tiếp HĐ 24 tháng. Hết HĐ 24 tháng chị vẫn tiếp tục làm việc. Công ty K đề nghị ký tiếp HĐ xác định thời hạn 12 tháng lần thứ ba. Đề nghị của công ty có đúng luật không?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Nội dung chủ yếu của một bản hợp đồng lao động theo quy định KHÔNG bao gồm yếu tố nào sau đây?",
     "options": [
-      "Đúng luật vì tổng thời gian của cả ba hợp đồng cộng lại vẫn chưa vượt quá 60 tháng.",
-      "Trái luật trừ khi chị E tự tay viết đơn đề nghị ký tiếp hợp đồng 12 tháng lần thứ ba.",
-      "Trái luật vì chỉ được ký thêm 01 lần HĐ xác định thời hạn, lần sau phải không xác định.",
-      "Đúng luật vì mỗi lần công ty ký kết đều không vượt quá mức tối đa 36 tháng theo luật."
+      "Thông tin hai chủ thể, công việc, địa điểm làm việc và thời hạn hợp đồng lao động.",
+      "Mức lương, hình thức, thời hạn trả lương, chế độ nâng lương và thời giờ nghỉ ngơi.",
+      "Cam kết bí mật tài sản cá nhân và lịch sử tín dụng ngân hàng của gia đình NLĐ.",
+      "Trang bị bảo hộ lao động cùng các chế độ về BHXH, BHYT và bảo hiểm thất nghiệp."
     ],
-    "answer": 0,
-    "explanation": "[Vận dụng] Ví dụ trực tiếp tại Bài 2 (mục 2.4, tr. 6): trường hợp ký HĐ mới là HĐ xác định thời hạn thì chỉ được ký thêm 01 lần (trừ một số trường hợp đặc biệt như NLĐ cao tuổi, NLĐ nước ngoài...); sau đó nếu NLĐ vẫn tiếp tục làm việc thì phải ký HĐ không xác định thời hạn."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Nội dung chủ yếu của HĐLĐ gồm: thông tin hai chủ thể; công việc và địa điểm làm việc; thời hạn HĐLĐ; mức lương, hình thức và thời hạn trả lương; chế độ nâng lương; thời giờ làm việc, nghỉ ngơi; trang bị bảo hộ LĐ; BHXH, BHYT, BHTN."
   },
   {
     "id": 26,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Sinh viên tốt nghiệp đại học Sư phạm Toán được một trường THPT tư thục tuyển làm giáo viên (công việc cần trình độ đại học) với mức lương chính thức 10 triệu đồng/tháng. Theo BLLĐ 2019, thời gian thử việc tối đa và mức lương thử việc tối thiểu của giáo viên này là bao nhiêu?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Khi HĐLĐ xác định thời hạn hết hạn mà người lao động vẫn tiếp tục làm việc quá 30 ngày không ký mới, hệ quả pháp lý là gì?",
     "options": [
-      "Tối đa 180 ngày; lương thử việc tối thiểu 8,5 triệu đồng/tháng.",
-      "Tối đa 30 ngày; lương thử việc tối thiểu 8,5 triệu đồng/tháng.",
-      "Tối đa 60 ngày; lương thử việc tối thiểu 8,0 triệu đồng/tháng.",
-      "Tối đa 60 ngày; lương thử việc tối thiểu 8,5 triệu đồng/tháng."
+      "Hợp đồng đã giao kết tự động trở thành HĐLĐ không xác định thời hạn.",
+      "Quan hệ lao động tự chấm dứt và hai bên phải quay lại ký hợp đồng thử việc.",
+      "Hợp đồng chuyển thành hợp đồng dịch vụ dân sự cho đến khi công ty thông báo mới.",
+      "Hợp đồng tự động gia hạn thêm một kỳ mới bằng đúng thời hạn hợp đồng cũ."
     ],
-    "answer": 3,
-    "explanation": "[Vận dụng] Bước 1: Công việc giáo viên cần trình độ cao đẳng trở lên → thử việc tối đa 60 ngày (Bài 2, mục 2.5, tr. 7). Bước 2: Lương thử việc tối thiểu = 85% × 10 triệu = 8,5 triệu đồng/tháng. (Lỗi sai phổ biến: nhầm 30 ngày của trình độ trung cấp, hoặc nhầm 80% ra 8,0 triệu)."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo quy tắc chuyển loại HĐ, nếu HĐLĐ xác định thời hạn hết hạn mà NLĐ vẫn tiếp tục làm việc quá 30 ngày hai bên không ký HĐ mới thì HĐ đã giao kết tự động trở thành HĐLĐ không xác định thời hạn."
   },
   {
     "id": 27,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Công ty Z tuyển cùng lúc: ông P làm Giám đốc điều hành (người quản lý doanh nghiệp) và chị Q làm nhân viên tạp vụ (không cần bằng cấp chuyên môn). Thời gian thử việc tối đa hợp pháp của ông P và chị Q lần lượt là bao nhiêu?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Theo quy tắc tái ký HĐLĐ, chỉ được ký tối đa 02 lần HĐ xác định thời hạn rồi phải chuyển sang không xác định thời hạn, TRỪ nhóm ngoại lệ nào sau đây?",
     "options": [
-      "Ông P tối đa 60 ngày; chị Q tối đa 30 ngày.",
-      "Ông P tối đa 180 ngày; chị Q tối đa 30 ngày.",
-      "Ông P tối đa 180 ngày; chị Q tối đa 06 ngày làm việc.",
-      "Ông P tối đa 90 ngày; chị Q tối đa 06 ngày làm việc."
+      "Người lao động làm việc tại doanh nghiệp tư nhân quy mô dưới 50 nhân viên chính thức.",
+      "Người cao tuổi, người nước ngoài tại VN, giám đốc DN vốn NN, lãnh đạo đại diện NLĐ.",
+      "Nhân viên văn phòng có bằng đại học, kỹ sư phần mềm và công nhân kỹ thuật bậc cao.",
+      "Tất cả người lao động dưới 25 tuổi mới tốt nghiệp lần đầu tham gia thị trường lao động."
     ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Theo bảng thời gian thử việc tại Bài 2 (mục 2.5, tr. 7): người quản lý doanh nghiệp tối đa 180 ngày; công việc khác (không đòi hỏi trình độ trung cấp trở lên, như tạp vụ) tối đa 06 ngày làm việc."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Quy tắc tối đa 02 lần HĐ xác định thời hạn (chỉ ký thêm tối đa 01 lần) có các ngoại lệ: người lao động cao tuổi, người nước ngoài làm việc tại Việt Nam, giám đốc doanh nghiệp có vốn nhà nước, thành viên ban lãnh đạo tổ chức đại diện NLĐ."
   },
   {
     "id": 28,
-    "topic": "Phần 2 (Bài 2): Hợp đồng lao động và thử việc",
-    "question": "Cô giáo H ký HĐ 12 tháng với trung tâm ngoại ngữ T (trung tâm thu giữ bản chính bằng đại học của cô để 'làm tin'). Hết 12 tháng, cô H vẫn tiếp tục giảng dạy bình thường suốt 45 ngày sau đó mà trung tâm không ký HĐ mới; đến ngày thứ 46 trung tâm yêu cầu cô ký HĐ thử việc 60 ngày cho cùng vị trí giảng dạy đó. Đánh giá pháp lý nào sau đây là ĐÚNG?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Quy tắc chung về số lần thử việc và phạm vi không áp dụng thử việc được pháp luật quy định như thế nào?",
     "options": [
-      "Trung tâm chỉ sai khi giữ bằng gốc; vẫn được yêu cầu ký HĐ thử việc lại vì HĐ cũ hết hạn.",
-      "HĐ tự gia hạn thêm 12 tháng; trung tâm được giữ bằng gốc nếu cô H đã đồng ý bằng văn bản.",
-      "Do quá 30 ngày không ký mới nên quan hệ lao động chấm dứt, hai bên ký lại từ giai đoạn thử việc.",
-      "HĐ đã thành không xác định thời hạn; trung tâm sai cả giữ bằng gốc lẫn yêu cầu thử việc lại."
+      "Được thử việc tối đa 02 lần cho một công việc và áp dụng cho mọi hợp đồng lao động.",
+      "Chỉ thử việc 01 lần nhưng được thử việc 06 ngày làm việc với hợp đồng dưới 01 tháng.",
+      "Chỉ thử việc 01 lần cho một công việc và không thử việc với HĐLĐ dưới 01 tháng.",
+      "Được gia hạn thử việc thêm 30 ngày nếu lần thử việc đầu chưa đạt chỉ tiêu doanh số."
     ],
-    "answer": 0,
-    "explanation": "[Vận dụng cao] Kết hợp 3 quy định ở Bài 2: (1) Đ.17 cấm tuyệt đối NSDLĐ giữ bản chính văn bằng, chứng chỉ của NLĐ; (2) Đ.20 quy định hết hạn HĐ xác định thời hạn mà NLĐ vẫn làm việc quá 30 ngày (ở đây 45 ngày) không ký mới thì HĐ cũ tự động trở thành HĐ không xác định thời hạn; (3) chỉ được thử việc 01 lần cho một công việc nên yêu cầu thử việc lại cùng vị trí là trái luật."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Quy tắc chung về thử việc: chỉ được thử việc 01 lần đối với một công việc và không áp dụng thử việc đối với NLĐ giao kết HĐLĐ có thời hạn dưới 01 tháng."
   },
   {
     "id": 29,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Theo Điều 29 BLLĐ 2019, khi gặp khó khăn đột xuất hoặc do nhu cầu sản xuất kinh doanh, NSDLĐ được tạm thời chuyển NLĐ sang làm công việc khác so với HĐLĐ tối đa bao lâu trong một năm (khi chưa có sự đồng ý bằng văn bản của NLĐ)?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Trong thời gian thử việc, khi một bên không muốn tiếp tục thực hiện thử việc nữa thì phải tuân theo quy định nào?",
     "options": [
-      "Tối đa 30 ngày làm việc cộng dồn trong một năm.",
-      "Tối đa 45 ngày làm việc cộng dồn trong một năm.",
-      "Tối đa 60 ngày làm việc cộng dồn trong một năm.",
-      "Tối đa 90 ngày làm việc cộng dồn trong một năm."
+      "Mỗi bên đều có quyền hủy bỏ mà không cần báo trước và không phải bồi thường.",
+      "Chỉ NSDLĐ được hủy ngay; NLĐ muốn nghỉ phải báo trước ít nhất 07 ngày làm việc.",
+      "Hai bên bắt buộc phải làm hết thời gian thử việc mới được chấm dứt thỏa thuận.",
+      "Bên muốn hủy phải báo trước ít nhất 03 ngày làm việc và bồi thường 01 tuần lương."
     ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Điều 29 (Bài 3, mục 3.1, tr. 8), NSDLĐ chỉ được tạm thời chuyển NLĐ làm công việc khác tối đa 60 ngày làm việc cộng dồn/năm (quá 60 ngày phải được NLĐ đồng ý bằng văn bản), phải báo trước ít nhất 3 ngày làm việc."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Trong thời gian thử việc, mỗi bên đều có quyền hủy bỏ thỏa thuận thử việc hoặc HĐLĐ đã giao kết mà không cần báo trước và không phải bồi thường."
   },
   {
     "id": 30,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Sau khi hết thời hạn tạm hoãn thực hiện hợp đồng lao động (ví dụ hoàn thành nghĩa vụ quân sự), trong thời hạn bao nhiêu ngày người lao động phải có mặt tại nơi làm việc?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Chị Mai (28 tuổi, công dân Việt Nam, không thuộc nhóm ngoại lệ) đã ký HĐ xác định thời hạn 12 tháng rồi ký tiếp HĐ xác định thời hạn 24 tháng với công ty H. Hết HĐ 24 tháng chị vẫn làm việc thì công ty phải ký loại hợp đồng nào?",
     "options": [
-      "Trong thời hạn 05 ngày kể từ ngày hết thời hạn tạm hoãn.",
-      "Trong thời hạn 10 ngày kể từ ngày hết thời hạn tạm hoãn.",
-      "Trong thời hạn 15 ngày kể từ ngày hết thời hạn tạm hoãn.",
-      "Trong thời hạn 30 ngày kể từ ngày hết thời hạn tạm hoãn."
+      "Bắt buộc ký lại hợp đồng thử việc 30 ngày trước khi chuyển sang hợp đồng chính thức.",
+      "Được ký thêm HĐ xác định thời hạn 12 tháng nữa vì tổng thời gian chưa quá 60 tháng.",
+      "Được ký thêm HĐ xác định thời hạn 36 tháng vì mỗi lần ký không vượt quá trần luật định.",
+      "Phải ký HĐLĐ không xác định thời hạn vì đã đủ tối đa 02 lần HĐ xác định thời hạn."
     ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Điều 30–31 (Bài 3, mục 3.1, tr. 8), trong thời gian tạm hoãn NLĐ không hưởng lương; hết hạn tạm hoãn thì trong 15 ngày NLĐ phải có mặt tại nơi làm việc và NSDLĐ phải nhận lại (nếu NLĐ không có mặt sau 15 ngày thì NSDLĐ được đơn phương chấm dứt không cần báo trước)."
+    "answer": 3,
+    "explanation": "[Vận dụng] Với NLĐ không thuộc trường hợp ngoại lệ, chỉ được ký thêm tối đa 01 lần HĐ xác định thời hạn (tổng 02 lần HĐ XĐTH); sau đó nếu NLĐ vẫn tiếp tục làm việc thì phải chuyển sang HĐLĐ không xác định thời hạn."
   },
   {
     "id": 31,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Thời hạn báo trước khi đơn phương chấm dứt hợp đồng lao động (không xác định thời hạn / xác định 12–36 tháng / dưới 12 tháng) theo BLLĐ 2019 lần lượt là bao nhiêu?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Ông Hùng (người lao động cao tuổi) đã hoàn thành 02 lần ký HĐLĐ xác định thời hạn 12 tháng liên tiếp với doanh nghiệp D. Hết hạn hợp đồng thứ hai, hai bên có thể ký tiếp HĐ xác định thời hạn lần thứ ba không?",
     "options": [
-      "60 ngày / 30 ngày / 07 ngày làm việc.",
-      "45 ngày / 30 ngày / 03 ngày làm việc.",
-      "30 ngày / 15 ngày / 03 ngày làm việc.",
-      "45 ngày / 15 ngày / 05 ngày làm việc."
+      "Không thể, vì mọi chủ thể đều bắt buộc chuyển sang HĐ không xác định thời hạn sau 02 lần.",
+      "Có thể, vì người cao tuổi thuộc diện ngoại lệ được ký nhiều lần HĐ xác định thời hạn.",
+      "Không thể, vì người lao động cao tuổi chỉ được giao kết hợp đồng dưới 01 tháng bằng lời nói.",
+      "Có thể, nhưng chỉ khi doanh nghiệp trả mức lương cao hơn ít nhất 150% so với hợp đồng cũ."
     ],
     "answer": 1,
-    "explanation": "[Nhận biết] Theo bảng thời hạn báo trước tại Bài 3 (mục 3.3, tr. 9): 45 ngày đối với HĐ không xác định thời hạn; 30 ngày đối với HĐ xác định thời hạn 12–36 tháng; 03 ngày làm việc đối với HĐ dưới 12 tháng."
+    "explanation": "[Vận dụng] Người lao động cao tuổi là một trong bốn nhóm ngoại lệ được phép giao kết nhiều lần HĐLĐ xác định thời hạn mà không bắt buộc chuyển sang HĐ không xác định thời hạn sau 02 lần."
   },
   {
     "id": 32,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "NSDLĐ được quyền đơn phương chấm dứt hợp đồng lao động mà KHÔNG cần báo trước trong trường hợp nào sau đây?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Một cửa hàng thuê anh Nam (21 tuổi) làm nhân viên kiểm kê hàng hóa trong thời hạn 20 ngày bằng lời nói, đồng thời yêu cầu anh thử việc 06 ngày làm việc với mức lương 85%. Đánh giá nào sau đây là ĐÚNG?",
     "options": [
-      "NLĐ thường xuyên không hoàn thành công việc theo đúng tiêu chí đánh giá trong quy chế.",
-      "NLĐ bị ốm đau đã điều trị 06 tháng liên tục theo hợp đồng xác định thời hạn 24 tháng.",
-      "NLĐ tự ý bỏ việc 05 ngày làm việc liên tục không có lý do chính đáng.",
-      "Doanh nghiệp gặp thiên tai, hỏa hoạn buộc phải thu hẹp sản xuất và giảm chỗ làm."
+      "Giao kết bằng lời nói là trái luật, còn yêu cầu thử việc 06 ngày làm việc là hoàn toàn đúng.",
+      "Cả hai đều trái luật vì mọi hợp đồng lao động đều phải lập thành văn bản giấy có đóng dấu.",
+      "Cả hai thỏa thuận đều hợp pháp vì đã tuân thủ đúng trần thử việc 06 ngày và mức lương 85%.",
+      "Giao kết bằng lời nói hợp pháp (dưới 01 tháng), nhưng yêu cầu thử việc là trái luật."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Điều 36 (Bài 3, mục 3.3b, tr. 10), NSDLĐ chỉ được miễn báo trước trong 2 trường hợp: (1) NLĐ không có mặt sau 15 ngày hết hạn tạm hoãn; (2) NLĐ tự ý bỏ việc 05 ngày làm việc liên tục không có lý do chính đáng."
+    "answer": 3,
+    "explanation": "[Vận dụng] HĐLĐ 20 ngày (< 01 tháng) với người đủ 21 tuổi làm kiểm kê được giao kết bằng lời nói là đúng luật; tuy nhiên pháp luật quy định không áp dụng thử việc đối với HĐLĐ dưới 01 tháng nên yêu cầu thử việc là trái luật."
   },
   {
     "id": 33,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Theo Điều 37 BLLĐ 2019, NSDLĐ KHÔNG được thực hiện quyền đơn phương chấm dứt hợp đồng lao động đối với trường hợp nào sau đây?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Anh Quang tốt nghiệp đại học được công ty phần mềm tuyển làm lập trình viên (cần trình độ từ cao đẳng trở lên) với mức lương chính thức 16 triệu đồng/tháng. Thời gian thử việc tối đa và lương thử việc tối thiểu của anh là bao nhiêu?",
     "options": [
-      "NLĐ đang nuôi con nhỏ trong độ tuổi từ 18 tháng đến dưới 36 tháng tuổi.",
-      "Lao động nữ mang thai, nghỉ thai sản hoặc nuôi con dưới 12 tháng tuổi.",
-      "NLĐ đã đạt đủ độ tuổi nghỉ hưu theo lộ trình quy định hiện hành của luật.",
-      "NLĐ cung cấp bằng cấp không trung thực làm ảnh hưởng đến việc tuyển dụng."
+      "Tối đa 180 ngày; lương thử việc tối thiểu 13,6 triệu đồng/tháng.",
+      "Tối đa 30 ngày; lương thử việc tối thiểu 13,6 triệu đồng/tháng.",
+      "Tối đa 60 ngày; lương thử việc tối thiểu 13,6 triệu đồng/tháng.",
+      "Tối đa 60 ngày; lương thử việc tối thiểu 12,8 triệu đồng/tháng."
     ],
     "answer": 2,
-    "explanation": "[Nhận biết] Theo Điều 37 (Bài 3, mục 3.3c, tr. 10), NSDLĐ không được đơn phương khi NLĐ đang ốm đau/tai nạn lao động/bệnh nghề nghiệp đang điều trị; đang nghỉ hằng năm, nghỉ việc riêng, nghỉ được đồng ý; hoặc lao động nữ mang thai, nghỉ thai sản, nuôi con dưới 12 tháng."
+    "explanation": "[Vận dụng] Công việc yêu cầu trình độ từ cao đẳng trở lên có thời gian thử việc tối đa 60 ngày. Tiền lương thử việc tối thiểu = 85% × 16 triệu = 13,6 triệu đồng/tháng."
   },
   {
     "id": 34,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Mức chi trả của trợ cấp thôi việc (Đ.46) và trợ cấp mất việc làm (Đ.47) đối với mỗi năm làm việc được tính trợ cấp lần lượt là bao nhiêu?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Chị Trang có bằng trung cấp kế toán được tuyển làm nhân viên văn phòng với lương chính thức 8 triệu đồng/tháng. Công ty ký thỏa thuận thử việc 45 ngày, lương thử việc 6,8 triệu đồng/tháng. Nhận xét nào chính xác?",
     "options": [
-      "Trợ cấp thôi việc: 01 tháng lương/năm; trợ cấp mất việc làm: 1/2 tháng lương/năm (ít nhất 01 tháng).",
-      "Cả hai khoản trợ cấp đều chi trả 1/2 tháng lương cho mỗi năm làm việc (ít nhất 02 tháng).",
-      "Trợ cấp thôi việc: 1/2 tháng lương/năm (ít nhất 02 tháng); mất việc làm: 02 tháng lương/năm.",
-      "Trợ cấp thôi việc: 1/2 tháng lương/năm; trợ cấp mất việc làm: 01 tháng lương/năm (ít nhất 02 tháng)."
+      "Lương 6,8 triệu đạt chuẩn 85%, nhưng thời gian thử việc 45 ngày vượt trần 30 ngày.",
+      "Cả thời gian thử việc và mức lương thử việc trong thỏa thuận này đều hoàn toàn đúng luật.",
+      "Thời gian thử việc 45 ngày đúng luật (dưới 60 ngày), nhưng mức lương thấp hơn mức sàn 85%.",
+      "Cả thời gian thử việc lẫn mức lương thử việc đều vi phạm quy định của Bộ luật Lao động."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo bảng so sánh tại Bài 3 (mục 3.5, tr. 10): trợ cấp thôi việc = 1/2 tháng lương cho mỗi năm làm việc; trợ cấp mất việc làm = 01 tháng lương cho mỗi năm làm việc nhưng ít nhất phải bằng 02 tháng tiền lương."
+    "answer": 0,
+    "explanation": "[Vận dụng] Với nhân viên văn phòng/trình độ trung cấp, thử việc tối đa 30 ngày (45 ngày là vượt trần). Lương thử việc tối thiểu = 85% × 8 triệu = 6,8 triệu đồng/tháng nên mức lương đạt chuẩn."
   },
   {
     "id": 35,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Cơ quan nào sau đây có thẩm quyền tuyên bố hợp đồng lao động vô hiệu theo Điều 50 BLLĐ 2019?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Công ty Z tuyển cùng lúc anh Bình làm tạp vụ (không yêu cầu bằng cấp chuyên môn, lương chính thức 6 triệu đồng/tháng) và bà Nga làm Giám đốc điều hành (người quản lý doanh nghiệp). Trần thử việc của hai người và lương thử việc tối thiểu của anh Bình là bao nhiêu?",
     "options": [
-      "Ban Chấp hành Công đoàn cơ sở tại doanh nghiệp.",
-      "Tòa án nhân dân.",
-      "Hội đồng trọng tài lao động cấp tỉnh.",
-      "Thanh tra Sở Lao động – Thương binh và Xã hội."
+      "Anh Bình tối đa 06 ngày làm việc (lương ≥ 4,8 triệu); bà Nga tối đa 60 ngày.",
+      "Anh Bình tối đa 06 ngày làm việc (lương ≥ 5,1 triệu); bà Nga tối đa 180 ngày.",
+      "Anh Bình tối đa 30 ngày làm việc (lương ≥ 4,8 triệu); bà Nga tối đa 90 ngày.",
+      "Anh Bình tối đa 30 ngày làm việc (lương ≥ 5,1 triệu); bà Nga tối đa 180 ngày."
     ],
     "answer": 1,
-    "explanation": "[Nhận biết] Theo Điều 50 BLLĐ 2019 (Bài 3, tr. 11), chỉ Tòa án nhân dân mới có quyền tuyên bố hợp đồng lao động vô hiệu (toàn bộ hoặc từng phần)."
+    "explanation": "[Vận dụng] Công việc khác (tạp vụ) có thời gian thử việc tối đa 06 ngày làm việc; lương thử việc tối thiểu của anh Bình = 85% × 6 triệu = 5,1 triệu đồng/tháng. Vị trí quản lý doanh nghiệp (bà Nga) có thời gian thử việc tối đa 180 ngày."
   },
   {
     "id": 36,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Sự khác biệt căn bản giữa quyền đơn phương chấm dứt HĐLĐ của NLĐ (Đ.35) và của NSDLĐ (Đ.36) theo BLLĐ 2019 là gì?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Anh Tuấn (30 tuổi, kiến trúc sư trình độ đại học) ký HĐ xác định thời hạn 12 tháng với công ty S. Hết 12 tháng, anh vẫn làm việc thêm 40 ngày mà công ty chưa ký HĐ mới; đến ngày thứ 41, công ty yêu cầu anh ký thử việc 60 ngày cho đúng vị trí kiến trúc sư đó rồi mới ký tiếp HĐ 12 tháng. Đánh giá pháp lý nào sau đây ĐÚNG?",
     "options": [
-      "Cả NLĐ và NSDLĐ đều phải chứng minh có lý do chính đáng theo luật mới được đơn phương chấm dứt.",
-      "NLĐ chỉ được đơn phương không cần lý do với HĐ không xác định thời hạn; với HĐ xác định thời hạn phải có lý do.",
-      "NSDLĐ được đơn phương bất cứ lúc nào nếu báo trước 45 ngày; NLĐ phải được NSDLĐ đồng ý mới được nghỉ.",
-      "NLĐ được đơn phương không cần lý do (chỉ cần báo trước); NSDLĐ chỉ được đơn phương khi có căn cứ luật định."
+      "Công ty được quyền ký HĐ 12 tháng lần hai, chỉ cần bỏ điều khoản thử việc 60 ngày.",
+      "HĐ cũ tự gia hạn thêm 12 tháng; công ty chỉ sai ở yêu cầu thử việc lại vị trí kiến trúc sư.",
+      "HĐ đã tự chuyển thành không xác định thời hạn; yêu cầu thử việc lại cùng việc là trái luật.",
+      "Do quá 30 ngày chưa ký mới nên quan hệ lao động chấm dứt, công ty được yêu cầu thử việc lại."
     ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo quy tắc vàng tại Bài 3 (mục 3.3, tr. 9): theo BLLĐ 2019, NLĐ không cần lý do khi đơn phương chấm dứt (kể cả HĐ xác định thời hạn, chỉ cần báo trước đúng hạn 45/30/3 ngày), còn NSDLĐ bắt buộc phải có căn cứ thuộc Đ.36."
+    "answer": 2,
+    "explanation": "[Vận dụng cao] Kết hợp hai quy tắc: (1) Hết hạn HĐ XĐTH mà NLĐ vẫn tiếp tục làm việc quá 30 ngày (40 ngày) không ký mới → HĐ tự động thành HĐ không xác định thời hạn; (2) Chỉ được thử việc 01 lần đối với một công việc nên bắt thử việc lại cùng vị trí là trái luật."
   },
   {
     "id": 37,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Theo khoản 2 Điều 35 BLLĐ 2019, người lao động được nghỉ việc ngay không phải báo trước khi gặp tình huống nào sau đây?",
+    "topic": "Phần 2: Hợp đồng lao động – Phân loại, Tái ký, Hình thức & Thử việc",
+    "question": "Công ty P (doanh nghiệp có vốn nhà nước) muốn ký HĐ xác định thời hạn lần thứ ba với ông An (Giám đốc doanh nghiệp) và với ông Alex (chuyên gia nước ngoài làm việc tại Việt Nam); đồng thời thuê chị Chi làm giúp việc gia đình 20 ngày bằng lời nói. Đánh giá nào sau đây chính xác?",
     "options": [
-      "NLĐ tìm được công việc mới tại công ty khác với mức thu nhập cao hơn 50%.",
-      "NLĐ muốn chuyển nơi sinh sống sang tỉnh khác để thuận tiện chăm sóc gia đình.",
-      "Không được trả đủ lương, trả chậm, bị ngược đãi hoặc bị quấy rối tình dục.",
-      "NLĐ cảm thấy áp lực công việc quá lớn và không phù hợp với văn hóa doanh nghiệp."
+      "Chỉ ông Alex được ký HĐ xác định thời hạn lần ba; cả ông An và chị Chi đều vi phạm quy định.",
+      "Cả ba trường hợp đều hợp pháp vì ông An, ông Alex thuộc ngoại lệ còn chị Chi làm dưới 01 tháng.",
+      "Việc thuê chị Chi bằng lời nói hợp pháp; cả ông An lẫn ông Alex phải chuyển sang HĐ không xác định.",
+      "Ký HĐ xác định lần ba với ông An, ông Alex hợp pháp; thuê giúp việc bằng lời nói là sai."
     ],
     "answer": 3,
-    "explanation": "[Thông hiểu] Theo Điều 35 khoản 2 (Bài 3, mục 3.3a, tr. 9), NLĐ được nghỉ ngay không cần báo trước khi NSDLĐ có lỗi (không bố trí đúng việc/điều kiện, không trả đủ/đúng hạn lương, ngược đãi, cưỡng bức, quấy rối tình dục, cung cấp thông tin không trung thực) hoặc lao động nữ mang thai nghỉ theo chỉ định y tế, NLĐ đủ tuổi nghỉ hưu."
+    "explanation": "[Vận dụng cao] Giám đốc doanh nghiệp có vốn nhà nước và người nước ngoài làm việc tại Việt Nam đều thuộc diện ngoại lệ được ký HĐ XĐTH quá 02 lần. Ngược lại, HĐ với người giúp việc gia đình dù dưới 01 tháng vẫn bắt buộc lập bằng văn bản nên thỏa thuận bằng lời nói là trái luật."
   },
   {
     "id": 38,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Khi bị NSDLĐ điều chuyển tạm thời sang công việc khác có mức lương thấp hơn công việc cũ, tiền lương của người lao động được bảo vệ như thế nào?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Thời hạn báo trước tối thiểu khi đơn phương chấm dứt HĐLĐ đối với HĐ không xác định thời hạn / HĐ xác định 12–36 tháng / HĐ dưới 12 tháng lần lượt là bao nhiêu?",
     "options": [
-      "Giữ nguyên lương cũ 30 ngày làm việc đầu; sau đó lương mới đạt ít nhất 85% lương cũ.",
-      "Hưởng mức 75% tiền lương công việc cũ trong thời gian điều chuyển để chia sẻ khó khăn.",
-      "Hưởng ngay mức lương của công việc mới kể từ ngày đầu tiên chuyển sang làm việc khác.",
-      "Giữ nguyên 100% tiền lương công việc cũ trong suốt tối đa 60 ngày làm việc điều chuyển."
+      "45 ngày / 30 ngày / 03 ngày làm việc.",
+      "30 ngày / 15 ngày / 03 ngày làm việc.",
+      "45 ngày / 15 ngày / 05 ngày làm việc.",
+      "60 ngày / 30 ngày / 07 ngày làm việc."
     ],
     "answer": 0,
-    "explanation": "[Thông hiểu] Theo Điều 29 (Bài 3, mục 3.1, tr. 8), nếu lương công việc mới thấp hơn thì NLĐ được giữ nguyên tiền lương công việc cũ trong thời hạn 30 ngày làm việc; sau đó lương mới ít nhất phải bằng 85% tiền lương công việc cũ (và không thấp hơn lương tối thiểu)."
+    "explanation": "[Nhận biết] Thời hạn báo trước khi đơn phương chấm dứt HĐLĐ: HĐ KXĐTH ít nhất 45 ngày; HĐ XĐTH từ 12 đến 36 tháng ít nhất 30 ngày; HĐ XĐTH dưới 12 tháng ít nhất 03 ngày làm việc."
   },
   {
     "id": 39,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "So sánh nghĩa vụ bồi thường khi đơn phương chấm dứt HĐLĐ trái pháp luật giữa NSDLĐ và NLĐ, nhận định nào sau đây là đúng?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Sau khi hết thời hạn tạm hoãn thực hiện hợp đồng lao động, người lao động phải trở lại nơi làm việc trong thời hạn bao nhiêu ngày?",
     "options": [
-      "NSDLĐ nhận lại, trả lương và đóng BH ngày nghỉ cộng ≥ 2 tháng lương; NLĐ mất trợ cấp và đền 1/2 tháng.",
-      "NLĐ đơn phương trái luật phải bồi thường ít nhất 02 tháng lương; NSDLĐ chỉ phải bồi thường 1/2 tháng lương.",
-      "Cả hai bên đều chịu mức bồi thường ngang bằng nhau là 02 tháng tiền lương cộng lương ngày không báo trước.",
-      "NSDLĐ đơn phương trái luật chỉ cần bồi thường 02 tháng tiền lương mà không phải nhận NLĐ trở lại làm việc."
+      "Trong thời hạn 30 ngày.",
+      "Trong thời hạn 05 ngày.",
+      "Trong thời hạn 15 ngày.",
+      "Trong thời hạn 10 ngày."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo bảng so sánh tại Bài 3 (mục 3.4, tr. 10): NSDLĐ sai phải nhận NLĐ trở lại, trả lương + đóng BH những ngày không được làm + ít nhất 2 tháng lương + lương những ngày không báo trước; NLĐ sai bị mất trợ cấp thôi việc, bồi thường 1/2 tháng lương + lương những ngày không báo trước + hoàn trả chi phí đào tạo."
+    "answer": 2,
+    "explanation": "[Nhận biết] Khi hết thời hạn tạm hoãn thực hiện HĐLĐ, trong thời hạn 15 ngày người lao động phải trở lại làm việc."
   },
   {
     "id": 40,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Một nhân viên ký HĐ xác định thời hạn 24 tháng bị tai nạn phải điều trị liên tục 4 tháng và chưa hồi phục. Công ty muốn đơn phương chấm dứt hợp đồng với nhân viên này có được không?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Trong thời gian tạm hoãn thực hiện hợp đồng lao động (như đi nghĩa vụ quân sự), người lao động có được hưởng tiền lương không?",
     "options": [
-      "Được, miễn là công ty gửi thông báo trước cho nhân viên đủ 30 ngày và trả đủ trợ cấp thôi việc.",
-      "Không được, vì HĐ 12–36 tháng phải điều trị đủ 06 tháng liên tục chưa hồi phục mới đơn phương.",
-      "Không được, vì pháp luật yêu cầu phải điều trị đủ 12 tháng liên tục cho tất cả các loại hợp đồng.",
-      "Được, vì nhân viên đã nghỉ điều trị quá 3 tháng làm ảnh hưởng nghiêm trọng tiến độ công ty."
+      "Được hưởng nguyên 100% mức lương ghi trong hợp đồng lao động đã ký.",
+      "Không được hưởng lương trong thời gian tạm hoãn hợp đồng lao động.",
+      "Được hưởng tối thiểu 85% mức lương cơ bản hằng tháng từ doanh nghiệp.",
+      "Được hưởng 50% tiền lương tháng trong suốt thời gian tạm hoãn hợp đồng."
     ],
     "answer": 1,
-    "explanation": "[Thông hiểu] Theo Điều 36 và 37 (Bài 3, mục 3.3b–c, tr. 9–10), mốc điều trị ốm đau/tai nạn chưa hồi phục để NSDLĐ được đơn phương là: 12 tháng liên tục (HĐ không xác định thời hạn), 06 tháng liên tục (HĐ 12–36 tháng), quá nửa thời hạn (HĐ dưới 12 tháng). Mới điều trị 4 tháng chưa đủ 6 tháng nên thuộc diện cấm đơn phương theo Đ.37."
+    "explanation": "[Nhận biết] Trong thời gian tạm hoãn thực hiện HĐLĐ, NLĐ không hưởng lương (trừ trường hợp hai bên có thỏa thuận khác có lợi hơn)."
   },
   {
     "id": 41,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Trường hợp nào sau đây người lao động đã làm việc thường xuyên từ đủ 12 tháng trở lên sẽ được hưởng 'trợ cấp mất việc làm' (Đ.47) thay vì 'trợ cấp thôi việc' (Đ.46)?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Bốn hình thức xử lý kỷ luật lao động xếp theo thứ tự từ nhẹ đến nặng theo Bộ luật Lao động là gì?",
     "options": [
-      "Người lao động mất việc do công ty thay đổi cơ cấu, công nghệ hoặc vì lý do kinh tế.",
-      "Hai bên cùng ký văn bản thỏa thuận chấm dứt hợp đồng lao động trước thời hạn.",
-      "Hợp đồng lao động hết hạn và hai bên không thỏa thuận ký tiếp hợp đồng mới.",
-      "Người lao động tự nguyện đơn phương chấm dứt hợp đồng đúng thời hạn báo trước."
+      "Khiển trách; kéo dài thời hạn nâng lương không quá 06 tháng; cách chức; sa thải.",
+      "Cảnh cáo bằng văn bản; kéo dài thời hạn nâng lương 12 tháng; giáng chức; sa thải ngay.",
+      "Khiển trách bằng văn bản; cảnh cáo toàn công ty; cắt tiền thưởng cuối năm; cách chức.",
+      "Nhắc nhở bằng miệng; phạt tiền trừ vào lương; hạ bậc lương 12 tháng; buộc thôi việc."
     ],
     "answer": 0,
-    "explanation": "[Thông hiểu] Theo bảng đối chiếu tại Bài 3 (mục 3.5, tr. 10), trợ cấp mất việc làm (Đ.47) áp dụng khi NLĐ mất việc do NSDLĐ thay đổi cơ cấu, công nghệ, vì lý do kinh tế (hoặc chia, tách, hợp nhất, sáp nhập); các trường hợp hết hạn, thỏa thuận, đơn phương đúng luật hưởng trợ cấp thôi việc (Đ.46)."
+    "explanation": "[Nhận biết] Pháp luật lao động quy định đúng 04 hình thức kỷ luật lao động từ nhẹ đến nặng: (1) Khiển trách; (2) Kéo dài thời hạn nâng lương không quá 06 tháng; (3) Cách chức; (4) Sa thải."
   },
   {
     "id": 42,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Anh K đang làm việc theo HĐ không xác định thời hạn thì nhận lệnh gọi nhập ngũ đi nghĩa vụ quân sự 2 năm. Khi xuất ngũ, sau 10 ngày anh K quay lại công ty xin tiếp tục làm việc. Quyền lợi của anh K được giải quyết thế nào?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Trường hợp nào sau đây là căn cứ tạm hoãn thực hiện hợp đồng lao động theo quy định của pháp luật?",
     "options": [
-      "Hợp đồng đã tự động chấm dứt từ lúc nhập ngũ nên công ty không có nghĩa vụ nhận lại.",
-      "Công ty phải trả đủ 100% lương trong 2 năm nhập ngũ và chỉ nhận lại nếu còn vị trí.",
-      "Anh K quay lại quá hạn 07 ngày nên công ty có quyền đơn phương không cần báo trước.",
-      "Hợp đồng tạm hoãn (không lương); trở lại trong 15 ngày nên công ty phải nhận lại."
+      "Người lao động tự ý bỏ việc 05 ngày làm việc liên tục mà không có lý do chính đáng nào.",
+      "Người lao động hết hạn hợp đồng lao động xác định thời hạn và không muốn tái ký tiếp.",
+      "Người lao động bị áp dụng hình thức kỷ luật sa thải do vi phạm nghiêm trọng nội quy công ty.",
+      "Nghĩa vụ quân sự, tạm giữ/tạm giam, lao động nữ mang thai nghỉ theo chỉ định y tế."
     ],
-    "answer": 0,
-    "explanation": "[Vận dụng] Theo Điều 30–31 (Bài 3, mục 3.1, tr. 8), đi nghĩa vụ quân sự là trường hợp tạm hoãn HĐLĐ (không hưởng lương). Anh K có mặt sau 10 ngày (trong hạn 15 ngày kể từ khi hết thời hạn tạm hoãn) nên NSDLĐ bắt buộc phải nhận lại."
+    "answer": 3,
+    "explanation": "[Nhận biết] Các trường hợp tạm hoãn HĐLĐ gồm: thực hiện nghĩa vụ quân sự, bị tạm giữ/tạm giam, lao động nữ mang thai nghỉ theo chỉ định của cơ sở y tế, hoặc thỏa thuận khác giữa hai bên."
   },
   {
     "id": 43,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Chị Lan ký HĐ xác định thời hạn 24 tháng với công ty X. Do công ty liên tục nợ lương chị 2 tháng không trả, chị Lan gửi tin nhắn thông báo nghỉ việc ngay hôm sau mà không báo trước 30 ngày. Công ty kiện đòi chị bồi thường do nghỉ trái luật. Yêu cầu của công ty có cơ sở không?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Hành vi nào sau đây bị pháp luật NGHIÊM CẤM khi xử lý vi phạm kỷ luật lao động?",
     "options": [
-      "Có cơ sở vì với HĐ 24 tháng chị Lan bắt buộc phải báo trước đủ 30 ngày trong mọi hoàn cảnh.",
-      "Không có cơ sở vì khi NSDLĐ không trả lương đúng hạn, NLĐ được quyền nghỉ ngay không cần báo trước.",
-      "Có cơ sở một phần vì chị Lan chỉ được miễn báo trước nếu công ty nợ lương từ đủ 03 tháng trở lên.",
-      "Không có cơ sở nhưng chị Lan vẫn bị mất quyền hưởng trợ cấp thôi việc cho thời gian đã làm."
+      "Áp dụng hình thức khiển trách bằng văn bản đối với nhân viên vi phạm nội quy.",
+      "Kéo dài thời hạn nâng lương không quá 06 tháng theo đúng nội quy đã ban hành.",
+      "Phạt tiền hoặc cắt lương thay cho việc xử lý kỷ luật lao động.",
+      "Áp dụng hình thức cách chức đối với cán bộ quản lý có sai phạm nghiêm trọng."
     ],
-    "answer": 1,
-    "explanation": "[Vận dụng] Theo Điều 35 khoản 2 (Bài 3, mục 3.3a, tr. 9), không được trả đủ lương hoặc trả lương không đúng thời hạn là căn cứ cho phép NLĐ đơn phương chấm dứt hợp đồng ngay lập tức mà không cần báo trước, hoàn toàn đúng pháp luật."
+    "answer": 2,
+    "explanation": "[Nhận biết] Pháp luật lao động nghiêm cấm việc phạt tiền, cắt lương thay cho việc xử lý kỷ luật lao động."
   },
   {
     "id": 44,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Anh T làm việc liên tục tại công ty A được 6 năm, trong đó 4 năm sau đã tham gia bảo hiểm thất nghiệp (2 năm đầu không đóng BHTN). Nay anh T đơn phương chấm dứt HĐ đúng luật; tiền lương bình quân 6 tháng liền kề là 12 triệu đồng/tháng. Trợ cấp thôi việc công ty phải trả cho anh T là bao nhiêu?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Sự khác biệt căn bản giữa nguyên tắc đơn phương chấm dứt HĐLĐ của NLĐ và của NSDLĐ là gì?",
     "options": [
-      "0 đồng.",
-      "12 triệu đồng.",
-      "24 triệu đồng.",
-      "36 triệu đồng."
+      "NSDLĐ được đơn phương không cần lý do; NLĐ chỉ được nghỉ khi NSDLĐ đồng ý.",
+      "NLĐ không cần lý do (chỉ cần báo trước); NSDLĐ phải có căn cứ luật định.",
+      "NLĐ chỉ được nghỉ không lý do với HĐ không xác định; HĐ xác định phải có lý do.",
+      "Cả NLĐ và NSDLĐ đều phải chứng minh căn cứ luật định mới được đơn phương chấm dứt."
     ],
     "answer": 1,
-    "explanation": "[Vận dụng] Bước 1: Thời gian tính trợ cấp thôi việc phải trừ thời gian đã đóng BHTN (Bài 3, mục 3.5, tr. 10) = 6 - 4 = 2 năm. Bước 2: Mức trợ cấp thôi việc = 1/2 tháng lương/năm = 2 × 0,5 × 12 triệu = 12 triệu đồng. (Lỗi sai phổ biến: quên trừ 4 năm đóng BHTN ra 36 triệu, hoặc nhầm mức 1 tháng/năm của mất việc làm ra 24 triệu)."
+    "explanation": "[Thông hiểu] Theo nguyên tắc đơn phương chấm dứt HĐLĐ: NLĐ không cần lý do, chỉ cần báo trước đúng thời hạn luật định (45/30/03 ngày làm việc); ngược lại NSDLĐ bắt buộc phải có căn cứ do luật quy định."
   },
   {
     "id": 45,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Anh M làm việc tại doanh nghiệp B được 3 năm (trong đó 2 năm đã đóng BHTN, 1 năm chưa đóng BHTN) với mức lương bình quân 6 tháng liền kề là 10 triệu đồng/tháng. Do doanh nghiệp thay đổi công nghệ, anh M bị mất việc làm. Khoản trợ cấp mất việc làm doanh nghiệp phải trả cho anh M là bao nhiêu?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Nhóm tình huống nào sau đây người lao động được quyền đơn phương chấm dứt HĐLĐ NGAY mà KHÔNG cần báo trước?",
     "options": [
-      "5 triệu đồng.",
-      "10 triệu đồng.",
-      "20 triệu đồng.",
-      "30 triệu đồng."
+      "Nợ lương, bố trí sai việc, ngược đãi/quấy rối, mang thai có chỉ định y tế, đủ tuổi nghỉ hưu.",
+      "Hợp đồng lao động xác định thời hạn còn dưới 03 tháng và NLĐ đã hoàn thành toàn bộ chỉ tiêu quý.",
+      "Tìm được công việc mới có mức thu nhập cao hơn nhiều hoặc muốn chuyển sang tỉnh khác sinh sống.",
+      "Cảm thấy áp lực công việc quá lớn, không hài lòng với đồng nghiệp hoặc muốn tự mở cửa hàng riêng."
     ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Bước 1: Thời gian tính trợ cấp = 3 - 2 = 1 năm (trừ 2 năm đã đóng BHTN). Bước 2: Tính theo số năm = 1 × 10 triệu = 10 triệu. Bước 3: Theo Điều 47 (Bài 3, mục 3.5, tr. 10), trợ cấp mất việc làm phải ÍT NHẤT bằng 02 tháng tiền lương = 2 × 10 triệu = 20 triệu đồng. (Lỗi sai phổ biến: quên mức sàn 2 tháng nên chọn 10 triệu, hoặc quên trừ BHTN ra 30 triệu)."
+    "answer": 0,
+    "explanation": "[Thông hiểu] NLĐ được quyền đơn phương chấm dứt HĐLĐ ngay không cần báo trước trong một số trường hợp luật định: bị nợ lương, không bố trí đúng việc, bị ngược đãi/quấy rối, lao động nữ mang thai có chỉ định y tế, đủ tuổi nghỉ hưu..."
   },
   {
     "id": 46,
-    "topic": "Phần 3 (Bài 3): Thực hiện, tạm hoãn, chấm dứt HĐLĐ & trợ cấp",
-    "question": "Cô giáo Hà ký HĐ xác định thời hạn 24 tháng với trường tư thục X, lương 9 triệu đồng/tháng. Khi cô mang thai tháng thứ 7, trường bất ngờ ra quyết định đơn phương chấm dứt HĐ ngay lập tức (không báo trước 30 ngày) vì lý do 'sắp nghỉ sinh'. Sau đúng 3 tháng bị mất việc, Tòa án xử buộc trường nhận cô trở lại làm việc. Ngoài nghĩa vụ đóng BHXH, BHYT, BHTN, tổng số tiền lương tối thiểu trường phải trả và bồi thường cho cô Hà là bao nhiêu (tính 30 ngày = 1 tháng)?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Nhóm trường hợp nào sau đây người sử dụng lao động có căn cứ luật định để đơn phương chấm dứt HĐLĐ?",
     "options": [
-      "27 triệu đồng.",
-      "36 triệu đồng.",
-      "45 triệu đồng.",
-      "54 triệu đồng."
+      "Người lao động đề nghị tăng lương đúng định kỳ hoặc tham gia sinh hoạt công đoàn ngoài giờ làm việc.",
+      "Người lao động nghỉ việc riêng 03 ngày có hưởng lương khi kết hôn theo đúng thông báo gửi công ty.",
+      "Người lao động từ chối làm thêm giờ vào ngày Chủ nhật do không đạt được thỏa thuận với quản lý xưởng.",
+      "Không hoàn thành việc, ốm điều trị quá hạn, thiên tai/thu hẹp SX, bỏ việc 05 ngày liên tục."
     ],
     "answer": 3,
-    "explanation": "[Vận dụng cao] Trường vi phạm Điều 37 (cấm đơn phương với lao động nữ mang thai) và vi phạm thời hạn báo trước 30 ngày đối với HĐ 24 tháng. Theo bảng hậu quả tại Bài 3 (mục 3.4, tr. 10): (1) Tiền lương 3 tháng không được làm việc = 3 × 9 = 27 triệu; (2) Bồi thường ít nhất 02 tháng tiền lương = 2 × 9 = 18 triệu; (3) Tiền lương tương ứng 30 ngày không báo trước = 1 × 9 = 9 triệu. Tổng tối thiểu = 27 + 18 + 9 = 54 triệu đồng. (Lỗi sai phổ biến: quên cộng 30 ngày không báo trước ra 45 triệu, hoặc quên 2 tháng bồi thường ra 36 triệu)."
+    "explanation": "[Thông hiểu] NSDLĐ chỉ được đơn phương chấm dứt HĐLĐ khi có căn cứ luật định như: NLĐ thường xuyên không hoàn thành công việc, ốm đau điều trị dài ngày quá hạn, thiên tai/thu hẹp sản xuất, NLĐ tự ý bỏ việc 05 ngày làm việc liên tục không lý do chính đáng."
   },
   {
     "id": 47,
-    "topic": "Phần 4 (Bài 4): Thời giờ làm việc và thời giờ nghỉ ngơi",
-    "question": "Theo Điều 105 BLLĐ 2019, thời giờ làm việc bình thường của người lao động trong điều kiện bình thường là bao nhiêu?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Người sử dụng lao động KHÔNG được quyền đơn phương chấm dứt HĐLĐ đối với trường hợp nào sau đây?",
     "options": [
-      "Không quá 09 giờ/ngày và không quá 44 giờ/tuần.",
-      "Không quá 08 giờ/ngày và không quá 48 giờ/tuần.",
-      "Không quá 08 giờ/ngày và không quá 40 giờ/tuần.",
-      "Không quá 10 giờ/ngày và không quá 50 giờ/tuần."
+      "Người lao động đã đạt đủ độ tuổi nghỉ hưu theo quy định hiện hành của pháp luật.",
+      "Lao động nữ đang mang thai, nghỉ thai sản hoặc đang nuôi con dưới 12 tháng tuổi.",
+      "Người lao động đang nuôi con từ đủ 24 tháng tuổi trở lên và vi phạm nặng công việc.",
+      "Người lao động tự ý bỏ việc 05 ngày làm việc liên tục không có lý do chính đáng."
     ],
     "answer": 1,
-    "explanation": "[Nhận biết] Theo Điều 105 (Bài 4, mục 4.1, tr. 11), giờ làm việc bình thường không quá 08 giờ/ngày và 48 giờ/tuần (nếu quy định theo tuần thì không quá 10 giờ/ngày nhưng vẫn không quá 48 giờ/tuần; 40 giờ/tuần là mức Nhà nước khuyến khích, không phải trần bắt buộc)."
+    "explanation": "[Thông hiểu] Pháp luật bảo vệ lao động nữ: NSDLĐ không được đơn phương chấm dứt HĐLĐ đối với lao động nữ đang mang thai, đang nghỉ thai sản hoặc đang nuôi con dưới 12 tháng tuổi."
   },
   {
     "id": 48,
-    "topic": "Phần 4 (Bài 4): Thời giờ làm việc và thời giờ nghỉ ngơi",
-    "question": "Theo BLLĐ 2019, giờ làm việc ban đêm được tính trong khung thời gian nào?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Nhóm sự kiện nào sau đây làm CHẤM DỨT hợp đồng lao động theo quy định pháp luật?",
     "options": [
-      "Từ 21 giờ đến 05 giờ sáng ngày hôm sau.",
-      "Từ 22 giờ đến 06 giờ sáng ngày hôm sau.",
-      "Từ 23 giờ đến 06 giờ sáng ngày hôm sau.",
-      "Từ 20 giờ đến 06 giờ sáng ngày hôm sau."
+      "NLĐ nghỉ phép hằng năm 12 ngày hoặc nghỉ việc riêng 03 ngày khi cha mẹ qua đời.",
+      "NLĐ đi nghĩa vụ quân sự, bị tạm giữ hoặc lao động nữ mang thai nghỉ theo chỉ định y tế.",
+      "Hết hạn HĐ, hoàn thành công việc, hai bên thỏa thuận, NLĐ bị sa thải hoặc bị phạt tù.",
+      "NLĐ bị xử lý kỷ luật khiển trách lần đầu hoặc bị kéo dài thời hạn nâng lương 06 tháng."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Bài 4 (mục 4.1, tr. 11), giờ làm việc ban đêm được tính từ 22 giờ đến 06 giờ sáng hôm sau (cùng mốc với khung giờ ban đêm trong Luật Hành chính)."
+    "answer": 2,
+    "explanation": "[Thông hiểu] HĐLĐ chấm dứt khi hết hạn HĐ, hoàn thành công việc, hai bên thỏa thuận chấm dứt, NLĐ bị xử lý kỷ luật sa thải, một bên đơn phương chấm dứt đúng luật, NLĐ chết hoặc bị phạt tù. Nghĩa vụ quân sự và tạm giữ chỉ làm tạm hoãn HĐLĐ."
   },
   {
     "id": 49,
-    "topic": "Phần 4 (Bài 4): Thời giờ làm việc và thời giờ nghỉ ngơi",
-    "question": "Theo Điều 107 BLLĐ 2019, trần giới hạn số giờ làm thêm theo tháng và theo năm (điều kiện bình thường, ngoài các ngành đặc biệt) là bao nhiêu?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "So sánh giữa hình thức 'kéo dài thời hạn nâng lương' và 'phạt tiền' trong xử lý kỷ luật lao động, nhận định nào là ĐÚNG?",
     "options": [
-      "Không quá 40 giờ/tháng và không quá 300 giờ/năm.",
-      "Không quá 60 giờ/tháng và không quá 250 giờ/năm.",
-      "Không quá 40 giờ/tháng và không quá 200 giờ/năm.",
-      "Không quá 30 giờ/tháng và không quá 200 giờ/năm."
+      "Kéo dài nâng lương (≤ 06 tháng) là kỷ luật hợp pháp; phạt tiền thay xử lý kỷ luật bị cấm.",
+      "Cả hai hình thức đều hợp pháp miễn là được ghi rõ trong nội quy lao động của công ty.",
+      "Phạt tiền dưới 10% lương tháng là hợp pháp; kéo dài thời hạn nâng lương bị cấm hoàn toàn.",
+      "Kéo dài nâng lương được áp dụng tối đa 12 tháng; phạt tiền chỉ áp dụng với lỗi đi làm muộn."
     ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo bảng 4 trần làm thêm giờ tại Bài 4 (mục 4.2, tr. 11–12): không quá 50% số giờ làm bình thường/ngày, tổng không quá 12 giờ/ngày, không quá 40 giờ/tháng và không quá 200 giờ/năm (chỉ một số ngành đặc biệt như dệt may, da giày, điện tử... mới được tới 300 giờ/năm)."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Kéo dài thời hạn nâng lương không quá 06 tháng là một trong 04 hình thức kỷ luật lao động hợp pháp; còn phạt tiền, cắt lương thay cho việc xử lý kỷ luật lao động bị pháp luật nghiêm cấm."
   },
   {
     "id": 50,
-    "topic": "Phần 4 (Bài 4): Thời giờ làm việc và thời giờ nghỉ ngơi",
-    "question": "Người lao động làm việc từ 06 giờ trở lên trong một ngày được nghỉ giữa giờ ít nhất bao lâu (tính vào giờ làm việc)?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Chị Hương ký HĐLĐ xác định thời hạn 18 tháng với công ty X. Muốn tìm cơ hội mới, chị gửi đơn xin nghỉ việc trước 30 ngày mà không trình bày lý do cá nhân. Việc đơn phương chấm dứt của chị Hương có hợp pháp không?",
     "options": [
-      "Ít nhất 60 phút liên tục cho cả ca làm việc ban ngày lẫn ban đêm.",
-      "Ít nhất 30 phút liên tục ban ngày và ít nhất 45 phút liên tục ban đêm.",
-      "Ít nhất 45 phút liên tục ban ngày và ít nhất 60 phút liên tục ban đêm.",
-      "Ít nhất 20 phút liên tục ban ngày và ít nhất 30 phút liên tục ban đêm."
+      "Trái luật, vì thời hạn báo trước bắt buộc đối với hợp đồng trên 12 tháng phải là 45 ngày.",
+      "Hợp pháp chỉ khi giám đốc công ty X ký văn bản đồng ý chấp thuận đơn xin nghỉ của chị.",
+      "Trái luật, vì với HĐ xác định thời hạn thì NLĐ bắt buộc phải chứng minh lý do chính đáng.",
+      "Hợp pháp, vì NLĐ không cần lý do và đã báo trước đủ 30 ngày cho HĐ 12–36 tháng."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo bảng các loại nghỉ tại Bài 4 (mục 4.3, tr. 12), làm từ 06 giờ/ngày được nghỉ giữa giờ ít nhất 30 phút liên tục (nếu làm việc ban đêm thì ít nhất 45 phút liên tục), tính vào giờ làm việc."
+    "answer": 3,
+    "explanation": "[Vận dụng] NLĐ đơn phương chấm dứt HĐLĐ không cần lý do, chỉ cần bảo đảm thời hạn báo trước. Với HĐ xác định thời hạn 18 tháng (nhóm 12–36 tháng), báo trước đủ 30 ngày là hoàn toàn hợp pháp."
   },
   {
     "id": 51,
-    "topic": "Phần 4 (Bài 4): Thời giờ làm việc và thời giờ nghỉ ngơi",
-    "question": "Theo Điều 112 BLLĐ 2019 (quy định hiện hành trước mốc 01/3/2027), người lao động được nghỉ lễ, tết hưởng nguyên lương tổng cộng bao nhiêu ngày trong một năm?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Anh Dũng ký HĐLĐ xác định thời hạn 09 tháng với doanh nghiệp M. Khi muốn đơn phương chấm dứt hợp đồng trước hạn để về quê giải quyết việc gia đình, anh cần báo trước tối thiểu bao lâu?",
     "options": [
-      "10 ngày (gồm 01 ngày nghỉ Quốc khánh 2/9).",
-      "12 ngày (tương ứng số ngày nghỉ phép năm chuẩn).",
-      "13 ngày (đã cộng sẵn 27/7 và 24/11 từ năm 2021).",
-      "11 ngày (gồm 02 ngày nghỉ dịp Quốc khánh 2/9)."
+      "Ít nhất 45 ngày liên tục.",
+      "Ít nhất 03 ngày làm việc.",
+      "Ít nhất 15 ngày liên tục.",
+      "Ít nhất 30 ngày liên tục."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo bảng nghỉ lễ tại Bài 4 (mục 4.3, tr. 12–13): Tết Dương lịch (1), Tết Âm lịch (5), 30/4 (1), 1/5 (1), Quốc khánh (2), Giỗ Tổ 10/3 ÂL (1) → tổng hiện hành là 11 ngày (giáo trình cũ BLLĐ 2012 là 10 ngày; từ 01/3/2027 mới bổ sung 27/7 và 24/11 thành 13 ngày)."
+    "answer": 1,
+    "explanation": "[Vận dụng] Đối với HĐLĐ xác định thời hạn dưới 12 tháng (ở đây là 09 tháng), thời hạn báo trước tối thiểu khi đơn phương chấm dứt là 03 ngày làm việc."
   },
   {
     "id": 52,
-    "topic": "Phần 4 (Bài 4): Thời giờ làm việc và thời giờ nghỉ ngơi",
-    "question": "Thời giờ làm việc tối đa của người lao động dưới 15 tuổi theo BLLĐ 2019 là bao nhiêu?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Anh Kiên đang làm việc theo HĐ không xác định thời hạn thì đi thực hiện nghĩa vụ quân sự 02 năm. Ngày thứ 12 sau khi hoàn thành nghĩa vụ, anh quay lại công ty xin tiếp tục làm việc. Quyền lợi của anh được giải quyết ra sao?",
     "options": [
-      "Không quá 08 giờ/ngày và 40 giờ/tuần; không được làm việc vào ngày Chủ nhật.",
-      "Không quá 03 giờ/ngày và 15 giờ/tuần; chỉ được làm việc vào dịp nghỉ hè.",
-      "Không quá 04 giờ/ngày và 20 giờ/tuần; không được làm thêm giờ, làm ban đêm.",
-      "Không quá 06 giờ/ngày và 30 giờ/tuần; được làm thêm tối đa 02 giờ mỗi ngày."
+      "HĐ tạm hoãn (không lương); trở lại trong 15 ngày nên công ty phải nhận lại.",
+      "HĐ đã chấm dứt từ lúc anh nhập ngũ nên công ty không còn nghĩa vụ tiếp nhận trở lại.",
+      "Anh Kiên quay lại quá hạn 07 ngày nên công ty được quyền đơn phương chấm dứt hợp đồng.",
+      "Công ty phải trả đủ 100% lương suốt 02 năm nhập ngũ và chỉ nhận lại nếu vẫn còn vị trí."
     ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo bảng mục 4.4 (Bài 4, tr. 13): lao động dưới 15 tuổi làm tối đa 04 giờ/ngày và 20 giờ/tuần, không làm thêm, không làm đêm; còn nhóm 15–dưới 18 tuổi làm tối đa 08 giờ/ngày và 40 giờ/tuần (làm thêm, làm đêm chỉ ở một số nghề)."
+    "answer": 0,
+    "explanation": "[Vận dụng] Thực hiện nghĩa vụ quân sự là trường hợp tạm hoãn HĐLĐ (không hưởng lương). Hết hạn tạm hoãn, anh Kiên có mặt ở ngày thứ 12 (trong thời hạn 15 ngày) nên công ty có trách nhiệm nhận lại."
   },
   {
     "id": 53,
-    "topic": "Phần 4 (Bài 4): Thời giờ làm việc và thời giờ nghỉ ngơi",
-    "question": "Nguyên tắc chung muốn huy động NLĐ làm thêm giờ phải có sự đồng ý của NLĐ, nhưng trong trường hợp ngoại lệ nào NSDLĐ được yêu cầu làm thêm KHÔNG giới hạn và NLĐ không được từ chối?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Chị Mai ký HĐ không xác định thời hạn với công ty Y nhưng liên tục bị công ty nợ lương và không bố trí đúng công việc như đã thỏa thuận. Chị Mai nghỉ việc ngay mà không báo trước 45 ngày thì có đúng luật không?",
     "options": [
-      "Khi doanh nghiệp nhận được đơn hàng xuất khẩu gấp có giá trị kinh tế đặc biệt lớn.",
-      "Thực hiện lệnh động viên hoặc bảo vệ tính mạng, tài sản khi thiên tai, hỏa hoạn, dịch bệnh.",
-      "Khi nhiều nhân viên cùng xin nghỉ phép vào dịp cuối năm gây thiếu hụt nhân sự đột xuất.",
-      "Khi doanh nghiệp cam kết trả tiền lương làm thêm cao gấp 300% đơn giá ngày thường."
+      "Trái luật, vì chị Mai vẫn phải báo trước ít nhất 03 ngày làm việc để bàn giao hồ sơ.",
+      "Đúng luật chỉ khi chị Mai gửi đơn khiếu nại và chờ Tòa án tuyên bố công ty có lỗi.",
+      "Đúng luật, vì bị nợ lương và không bố trí đúng việc được nghỉ ngay không cần báo trước.",
+      "Trái luật, vì HĐ không xác định thời hạn bắt buộc báo trước 45 ngày trong mọi tình huống."
     ],
     "answer": 2,
-    "explanation": "[Thông hiểu] Theo ngoại lệ tại Bài 4 (mục 4.2, tr. 12), chỉ trong các trường hợp đặc biệt như thực hiện lệnh động viên, huy động bảo đảm nhiệm vụ quốc phòng an ninh hoặc bảo vệ tính mạng, tài sản khi phòng ngừa, khắc phục hậu quả thiên tai, hỏa hoạn, dịch bệnh thì NSDLĐ mới được yêu cầu làm thêm không giới hạn và NLĐ không được từ chối."
+    "explanation": "[Vận dụng] Bị nợ lương và không được bố trí đúng công việc là các căn cứ cho phép NLĐ đơn phương chấm dứt HĐLĐ ngay lập tức mà không cần tuân thủ thời hạn báo trước 45 ngày."
   },
   {
     "id": 54,
-    "topic": "Phần 4 (Bài 4): Thời giờ làm việc và thời giờ nghỉ ngơi",
-    "question": "Trường hợp nào sau đây người lao động được nghỉ việc riêng HƯỞNG NGUYÊN LƯƠNG theo Bài 4 (mục 4.3)?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Nhân viên T đi làm muộn 03 buổi trong tháng nên quản lý lập phiếu trừ thẳng 1 triệu đồng tiền lương tháng của T để 'thay cho việc xử lý kỷ luật'. Biện pháp này của quản lý có hợp pháp không?",
     "options": [
-      "Anh ruột hoặc chị ruột của người lao động tổ chức lễ kết hôn.",
-      "Ông nội hoặc bà ngoại của người lao động qua đời tại quê nhà.",
-      "Con kết hôn (1 ngày) hoặc cha mẹ hai bên, vợ/chồng, con chết (3 ngày).",
-      "Cha đẻ hoặc mẹ đẻ của người lao động tổ chức kết hôn lần thứ hai."
+      "Trái luật chỉ khi tổng số tiền phạt vượt quá 50% thu nhập thực nhận của nhân viên T.",
+      "Hợp pháp, vì mức phạt 1 triệu đồng nhẹ hơn hình thức kéo dài thời hạn nâng lương 06 tháng.",
+      "Hợp pháp, miễn là nội quy công ty có ghi sẵn mức phạt tiền cho mỗi lần nhân viên đi muộn.",
+      "Trái luật, vì cấm phạt tiền hoặc cắt lương thay cho xử lý kỷ luật lao động."
     ],
     "answer": 3,
-    "explanation": "[Thông hiểu] Theo bảng mục 4.3 (Bài 4, tr. 12): nghỉ việc riêng CÓ LƯƠNG gồm bản thân kết hôn (3 ngày), con kết hôn (1 ngày), cha mẹ hai bên/vợ chồng/con chết (3 ngày). Còn ông bà, anh chị em ruột chết hoặc cha/mẹ/anh chị em ruột kết hôn chỉ được nghỉ 01 ngày KHÔNG HƯỞNG LƯƠNG."
+    "explanation": "[Vận dụng] Pháp luật lao động cấm tuyệt đối việc phạt tiền, cắt lương thay cho việc xử lý kỷ luật lao động; vi phạm chỉ được xử lý bằng một trong 04 hình thức kỷ luật luật định."
   },
   {
     "id": 55,
-    "topic": "Phần 4 (Bài 4): Thời giờ làm việc và thời giờ nghỉ ngơi",
-    "question": "Nhóm đối tượng nào sau đây được hưởng 14 ngày nghỉ hằng năm (khi làm đủ 12 tháng cho một NSDLĐ)?",
+    "topic": "Phần 3: Tạm hoãn, Chấm dứt, Đơn phương chấm dứt & Kỷ luật lao động",
+    "question": "Xét ba quyết định của công ty Q: (1) Đơn phương chấm dứt HĐ với anh A do anh tự ý bỏ việc 05 ngày làm việc liên tục không lý do chính đáng; (2) Đơn phương chấm dứt HĐ với chị B đang nuôi con 09 tháng tuổi với lý do thu hẹp sản xuất; (3) Kỷ luật anh C bằng hình thức kéo dài thời hạn nâng lương 09 tháng. Đánh giá nào ĐÚNG?",
     "options": [
-      "Lao động chưa thành niên, người khuyết tật hoặc làm nghề nặng nhọc, độc hại.",
-      "Người lao động làm công việc trong điều kiện bình thường tại khối văn phòng.",
-      "Người lao động làm nghề, công việc đặc biệt nặng nhọc, độc hại và nguy hiểm.",
-      "Người lao động mới làm việc đủ 06 tháng và hiện đang trong thời gian thử việc."
+      "Quyết định (1) và (2) đều hợp pháp vì có căn cứ luật định; chỉ quyết định (3) trái luật.",
+      "Quyết định (1) có căn cứ hợp pháp; quyết định (2) và quyết định (3) đều trái pháp luật.",
+      "Quyết định (1) và (3) đều hợp pháp; chỉ quyết định (2) vi phạm quy định bảo vệ lao động nữ.",
+      "Cả ba quyết định của công ty Q đều trái pháp luật lao động hiện hành."
     ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo bảng mục 4.3 (Bài 4, tr. 12) và mục 7.2 (tr. 19): phép năm chuẩn khi làm đủ 12 tháng là 12 ngày (bình thường), 14 ngày (chưa thành niên, khuyết tật, nghề nặng nhọc độc hại) và 16 ngày (đặc biệt nặng nhọc độc hại nguy hiểm)."
+    "answer": 1,
+    "explanation": "[Vận dụng cao] (1) Tự ý bỏ việc 05 ngày làm việc liên tục không lý do chính đáng là căn cứ hợp pháp để NSDLĐ đơn phương; (2) Trái luật vì cấm đơn phương với lao động nữ đang nuôi con dưới 12 tháng; (3) Trái luật vì hình thức kéo dài thời hạn nâng lương tối đa chỉ 06 tháng."
   },
   {
     "id": 56,
-    "topic": "Phần 4 (Bài 4): Thời giờ làm việc và thời giờ nghỉ ngơi",
-    "question": "Mỗi tuần người lao động được nghỉ ít nhất bao nhiêu giờ liên tục, và trường hợp đặc biệt không thể nghỉ hằng tuần thì phải bảo đảm điều kiện nào?",
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Thời giờ làm việc bình thường của người lao động và khung giờ làm việc ban đêm được quy định như thế nào?",
     "options": [
-      "Ít nhất 24 giờ liên tục/tuần; trường hợp đặc biệt phải bảo đảm bình quân ít nhất 04 ngày/tháng.",
-      "Ít nhất 48 giờ liên tục/tuần; trường hợp đặc biệt phải bảo đảm bình quân ít nhất 06 ngày/tháng.",
-      "Ít nhất 12 giờ liên tục/tuần; trường hợp đặc biệt phải bảo đảm bình quân ít nhất 02 ngày/tháng.",
-      "Ít nhất 24 giờ liên tục/tuần; trường hợp đặc biệt có thể quy đổi toàn bộ sang tiền lương."
+      "Không quá 08 giờ/ngày, 40 giờ/tuần; ban đêm tính từ 23 giờ đến 06 giờ sáng hôm sau.",
+      "Không quá 10 giờ/ngày, 50 giờ/tuần; ban đêm tính từ 20 giờ đến 05 giờ sáng hôm sau.",
+      "Không quá 08 giờ/ngày, 48 giờ/tuần; ban đêm tính từ 22 giờ đến 06 giờ sáng hôm sau.",
+      "Không quá 09 giờ/ngày, 44 giờ/tuần; ban đêm tính từ 21 giờ đến 05 giờ sáng hôm sau."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo bảng mục 4.3 (Bài 4, tr. 12), nghỉ hằng tuần tối thiểu 24 giờ liên tục mỗi tuần; trong trường hợp đặc biệt do chu kỳ lao động không thể nghỉ hằng tuần thì NSDLĐ phải bảo đảm cho NLĐ nghỉ bình quân ít nhất 04 ngày/tháng. (Không nhầm với nghỉ chuyển ca ít nhất 12 giờ)."
+    "answer": 2,
+    "explanation": "[Nhận biết] Thời giờ làm việc bình thường không quá 08 giờ/ngày và không quá 48 giờ/tuần; thời giờ làm việc ban đêm tính từ 22 giờ đến 06 giờ sáng hôm sau."
   },
   {
     "id": 57,
-    "topic": "Phần 4 (Bài 4): Thời giờ làm việc và thời giờ nghỉ ngơi",
-    "question": "Công ty X áp dụng chế độ làm việc theo tuần: bố trí nhân viên làm 10 giờ/ngày từ thứ Hai đến thứ Năm, thứ Sáu làm 8 giờ, nghỉ thứ Bảy và Chủ nhật. Cách bố trí này có đúng Điều 105 BLLĐ 2019 không?",
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Giới hạn số giờ làm thêm theo ngày, theo tháng và theo năm (điều kiện bình thường) lần lượt là bao nhiêu?",
     "options": [
-      "Đúng luật vì khi quy định theo tuần được làm tối đa 10 giờ/ngày và tổng tuần bằng 48 giờ.",
-      "Sai luật vì nhân viên làm 10 giờ/ngày bắt buộc phải trả thêm tiền làm thêm cho 2 giờ dư.",
-      "Đúng luật chỉ khi doanh nghiệp thuộc nhóm ngành đặc biệt như dệt may hoặc điện tử.",
-      "Sai luật vì thời giờ làm việc bình thường không được vượt quá 08 giờ trong một ngày."
+      "≤ 50% giờ chuẩn/ngày (tổng ≤ 12 giờ/ngày), ≤ 40 giờ/tháng và ≤ 200 giờ/năm.",
+      "≤ 60% giờ chuẩn/ngày (tổng ≤ 12 giờ/ngày), ≤ 40 giờ/tháng và ≤ 300 giờ/năm.",
+      "≤ 50% giờ chuẩn/ngày (tổng ≤ 14 giờ/ngày), ≤ 60 giờ/tháng và ≤ 250 giờ/năm.",
+      "≤ 30% giờ chuẩn/ngày (tổng ≤ 10 giờ/ngày), ≤ 30 giờ/tháng và ≤ 180 giờ/năm."
     ],
     "answer": 0,
-    "explanation": "[Thông hiểu] Theo Điều 105 (Bài 4, mục 4.1, tr. 11), NSDLĐ có quyền quy định thời giờ làm việc theo tuần; khi đó thời giờ làm việc bình thường không quá 10 giờ trong 01 ngày và không quá 48 giờ trong 01 tuần (ở đây 10×4 + 8 = 48 giờ/tuần → đúng luật)."
+    "explanation": "[Nhận biết] Giới hạn làm thêm giờ (điều kiện bình thường): không quá 50% số giờ làm bình thường/ngày (tổng giờ bình thường + làm thêm ≤ 12 giờ/ngày), không quá 40 giờ/tháng và không quá 200 giờ/năm."
   },
   {
     "id": 58,
-    "topic": "Phần 4 (Bài 4): Thời giờ làm việc và thời giờ nghỉ ngơi",
-    "question": "Một xưởng sản xuất áp dụng chế độ làm việc theo tuần là 10 giờ/ngày (48 giờ/tuần). Do đơn hàng tăng, xưởng hỏi ý kiến và công nhân đồng ý làm thêm 3 giờ vào một ngày làm 10 giờ đó (tổng 13 giờ/ngày). Việc làm thêm 3 giờ này có hợp pháp không?",
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Đối với một số ngành, nghề đặc biệt theo quy định pháp luật, tổng số giờ làm thêm trong 01 năm không được vượt quá mức nào?",
     "options": [
-      "Hợp pháp vì 3 giờ nhỏ hơn 50% của 10 giờ và đã có sự đồng ý tự nguyện của công nhân.",
-      "Hợp pháp miễn là tổng số giờ làm thêm trong cả tháng của công nhân đó không vượt quá 40 giờ.",
-      "Trái luật vì khi làm theo tuần, tổng số giờ làm thường cộng giờ làm thêm không quá 12 giờ/ngày.",
-      "Trái luật vì công nhân làm theo chế độ tuần 10 giờ/ngày thì không được làm thêm bất kỳ giờ nào."
+      "Không quá 200 giờ/năm giống như mọi ngành, nghề bình thường khác.",
+      "Không quá 360 giờ/năm nếu doanh nghiệp có sự đồng ý của công đoàn.",
+      "Không giới hạn số giờ/năm miễn là người lao động tự nguyện đồng ý.",
+      "Không quá 300 giờ trong 01 năm."
     ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Theo bảng trần làm thêm giờ tại Bài 4 (mục 4.2, tr. 11), khi áp dụng làm việc theo tuần, tổng giờ làm bình thường + giờ làm thêm không được quá 12 giờ trong 01 ngày. Ở đây 10 + 3 = 13 giờ > 12 giờ nên trái luật (chỉ được thêm tối đa 2 giờ)."
+    "answer": 3,
+    "explanation": "[Nhận biết] Trần làm thêm giờ trong năm là 200 giờ/năm, nhưng đối với một số ngành, nghề đặc biệt được phép làm thêm không quá 300 giờ/năm."
   },
   {
     "id": 59,
-    "topic": "Phần 4 (Bài 4): Thời giờ làm việc và thời giờ nghỉ ngơi",
-    "question": "Cô giáo F đã làm việc liên tục 17 năm tại một trường phổ thông trong điều kiện lao động bình thường. Theo BLLĐ 2019, tổng số ngày nghỉ hằng năm (phép năm) cô F được hưởng trong năm hiện tại là bao nhiêu ngày?",
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Mức tiền lương làm thêm giờ ít nhất vào ngày thường / ngày nghỉ hằng tuần / ngày nghỉ lễ, Tết (chưa kể lương ngày lễ) lần lượt là bao nhiêu?",
     "options": [
-      "12 ngày.",
+      "Ít nhất 150% / 250% / 300%.",
+      "Ít nhất 200% / 250% / 400%.",
+      "Ít nhất 150% / 200% / 300%.",
+      "Ít nhất 120% / 150% / 200%."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] Tiền lương làm thêm giờ tối thiểu: ngày thường ≥ 150%; ngày nghỉ hằng tuần ≥ 200%; ngày nghỉ lễ, Tết, ngày nghỉ có hưởng lương ≥ 300% (chưa kể tiền lương ngày lễ)."
+  },
+  {
+    "id": 60,
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Khi làm việc từ 06 giờ trở lên trong ngày, thời gian nghỉ trong giờ làm việc liên tục tối thiểu đối với ca ban ngày và ca ban đêm lần lượt là bao nhiêu?",
+    "options": [
+      "Ít nhất 15 phút (ban ngày) và ít nhất 30 phút (ban đêm).",
+      "Ít nhất 30 phút (ban ngày) và ít nhất 45 phút (ban đêm).",
+      "Ít nhất 20 phút (ban ngày) và ít nhất 30 phút (ban đêm).",
+      "Ít nhất 45 phút (ban ngày) và ít nhất 50 phút (ban đêm)."
+    ],
+    "answer": 1,
+    "explanation": "[Nhận biết] Người lao động làm việc từ 06 giờ trở lên được nghỉ trong giờ ít nhất 30 phút liên tục; nếu làm việc vào ban đêm thì được nghỉ ít nhất 45 phút liên tục."
+  },
+  {
+    "id": 61,
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Tổng số ngày nghỉ lễ, Tết hưởng nguyên lương trong năm của người lao động là bao nhiêu ngày và phân bổ như thế nào?",
+    "options": [
+      "11 ngày: Tết Dương lịch (1), Tết Âm lịch (5), Giỗ Tổ (1), 30/4 và 1/5 (2), Quốc khánh 2/9 (2).",
+      "10 ngày: Tết Dương lịch (1), Tết Âm lịch (5), Giỗ Tổ (1), 30/4 và 1/5 (2), Quốc khánh 2/9 (1).",
+      "12 ngày: Tết Dương lịch (2), Tết Âm lịch (5), Giỗ Tổ (1), 30/4 và 1/5 (2), Quốc khánh 2/9 (2).",
+      "11 ngày: Tết Dương lịch (1), Tết Âm lịch (6), Giỗ Tổ (1), 30/4 và 1/5 (2), Quốc khánh 2/9 (1)."
+    ],
+    "answer": 0,
+    "explanation": "[Nhận biết] Nghỉ lễ, Tết hưởng nguyên lương gồm 11 ngày/năm: Tết Dương lịch 1 ngày, Tết Âm lịch 5 ngày, Giỗ Tổ Hùng Vương 1 ngày, 30/4 và 1/5 là 2 ngày, Quốc khánh 2/9 là 2 ngày."
+  },
+  {
+    "id": 62,
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Thời gian nghỉ chuyển ca tối thiểu và thời gian nghỉ hằng tuần tối thiểu của người lao động lần lượt là bao nhiêu?",
+    "options": [
+      "Nghỉ chuyển ca ít nhất 12 giờ; nghỉ hằng tuần ít nhất 48 giờ liên tục.",
+      "Nghỉ chuyển ca ít nhất 24 giờ; nghỉ hằng tuần ít nhất 36 giờ liên tục.",
+      "Nghỉ chuyển ca ít nhất 12 giờ; nghỉ hằng tuần ít nhất 24 giờ liên tục.",
+      "Nghỉ chuyển ca ít nhất 08 giờ; nghỉ hằng tuần ít nhất 24 giờ liên tục."
+    ],
+    "answer": 2,
+    "explanation": "[Nhận biết] NLĐ được nghỉ chuyển ca ít nhất 12 giờ trước khi chuyển sang ca làm việc khác và nghỉ hằng tuần ít nhất 24 giờ liên tục mỗi tuần."
+  },
+  {
+    "id": 63,
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Nguyên tắc bắt buộc khi người sử dụng lao động muốn tổ chức cho người lao động làm thêm giờ là gì?",
+    "options": [
+      "Chỉ cần được trưởng phòng sản xuất ký duyệt lệnh tăng ca là NLĐ phải chấp hành.",
+      "Chỉ cần thông báo trước 24 giờ bằng văn bản mà không cần sự đồng ý của NLĐ.",
+      "Chỉ cần trả đủ mức lương 150% là NSDLĐ được quyền ép buộc NLĐ làm thêm.",
+      "Phải có sự thỏa thuận và đồng ý giữa người sử dụng lao động và người lao động."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Việc làm thêm giờ bắt buộc phải dựa trên sự thỏa thuận, đồng ý giữa NSDLĐ và NLĐ, đồng thời tuân thủ các giới hạn giờ làm thêm theo luật."
+  },
+  {
+    "id": 64,
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Trong trường hợp đặc biệt không thể bố trí nghỉ hằng tuần 24 giờ liên tục mỗi tuần, NSDLĐ phải bảo đảm chế độ nghỉ cho NLĐ như thế nào?",
+    "options": [
+      "Bảo đảm cho NLĐ được nghỉ tính bình quân ít nhất 02 ngày trong 01 tháng.",
+      "Bảo đảm cho NLĐ được nghỉ tính bình quân ít nhất 04 ngày trong 01 tháng.",
+      "Quy đổi toàn bộ ngày nghỉ hằng tuần sang tiền lương với mức 100% đơn giá.",
+      "Cộng dồn toàn bộ ngày nghỉ hằng tuần sang năm sau để cộng vào phép năm."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Trường hợp đặc biệt không thể bố trí nghỉ hằng tuần liên tục 24 giờ thì NSDLĐ phải bảo đảm cho NLĐ được nghỉ bình quân ít nhất 04 ngày/tháng."
+  },
+  {
+    "id": 65,
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Số ngày nghỉ phép hằng năm hưởng nguyên lương theo 03 nhóm điều kiện làm việc (bình thường / chưa thành niên, khuyết tật, nghề nặng nhọc độc hại / nghề đặc biệt nặng nhọc độc hại) lần lượt là bao nhiêu?",
+    "options": [
+      "12 ngày / 14 ngày / 16 ngày (cứ đủ 05 năm làm cho 1 NSDLĐ cộng thêm 01 ngày).",
+      "12 ngày / 15 ngày / 18 ngày (cứ đủ 03 năm làm cho 1 NSDLĐ cộng thêm 01 ngày).",
+      "12 ngày / 14 ngày / 16 ngày (cứ đủ 10 năm làm cho 1 NSDLĐ cộng thêm 02 ngày).",
+      "10 ngày / 12 ngày / 14 ngày (cứ đủ 05 năm làm cho 1 NSDLĐ cộng thêm 01 ngày)."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Nghỉ phép hằng năm hưởng nguyên lương là 12 ngày (bình thường), 14 ngày (người chưa thành niên, khuyết tật, nghề nặng nhọc/độc hại) và 16 ngày (nghề đặc biệt nặng nhọc/độc hại); cứ đủ 05 năm làm việc cho 01 NSDLĐ được cộng thêm 01 ngày."
+  },
+  {
+    "id": 66,
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Người lao động làm việc vào ban đêm (từ 22 giờ đến 06 giờ sáng hôm sau) được hưởng chế độ tiền lương nào sau đây?",
+    "options": [
+      "Được trả thêm 50% tiền lương nếu làm đủ từ 08 giờ trở lên trong ca.",
+      "Được trả thêm ít nhất 20% tiền lương cho phần giờ sau 24 giờ.",
+      "Được trả nguyên 100% lương như ban ngày, chỉ cộng phụ cấp ăn ca.",
+      "Được trả thêm ít nhất 30% tiền lương."
+    ],
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo quy định về tiền lương làm việc ban đêm (22 giờ – 06 giờ), người lao động được trả thêm ít nhất 30% tiền lương."
+  },
+  {
+    "id": 67,
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Trường hợp nào sau đây người lao động được nghỉ việc riêng HƯỞNG NGUYÊN LƯƠNG theo đúng số ngày luật định?",
+    "options": [
+      "Bản thân kết hôn (05 ngày), anh chị em ruột kết hôn (01 ngày), ông bà nội ngoại chết (03 ngày).",
+      "Bản thân kết hôn (03 ngày), con kết hôn (01 ngày), cha mẹ hai bên/vợ chồng/con chết (03 ngày).",
+      "Bản thân kết hôn (03 ngày), cha hoặc mẹ kết hôn (01 ngày), anh chị em ruột chết (03 ngày).",
+      "Con kết hôn (03 ngày), bản thân kết hôn (01 ngày), cha mẹ hai bên hoặc vợ chồng chết (02 ngày)."
+    ],
+    "answer": 1,
+    "explanation": "[Thông hiểu] Nghỉ việc riêng có hưởng lương gồm: bản thân kết hôn (03 ngày), con kết hôn (01 ngày), cha mẹ hai bên / vợ chồng / con chết (03 ngày)."
+  },
+  {
+    "id": 68,
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Nhóm sự kiện gia đình nào sau đây người lao động được nghỉ 01 ngày KHÔNG HƯỞNG LƯƠNG theo quy định của pháp luật?",
+    "options": [
+      "Khi cha đẻ, mẹ đẻ, cha vợ, mẹ vợ hoặc vợ, chồng của người lao động chết.",
+      "Khi người lao động tự xin nghỉ đi du lịch cá nhân cùng bạn bè trong 01 tuần.",
+      "Khi ông bà, anh chị em ruột chết hoặc khi cha, mẹ, anh chị em ruột kết hôn.",
+      "Khi bản thân người lao động kết hôn hoặc con đẻ của người lao động kết hôn."
+    ],
+    "answer": 2,
+    "explanation": "[Thông hiểu] NLĐ được nghỉ không hưởng lương 01 ngày khi ông bà, anh chị em ruột chết hoặc khi cha/mẹ, anh chị em ruột kết hôn (ngoài ra có thể nghỉ không lương theo thỏa thuận với NSDLĐ)."
+  },
+  {
+    "id": 69,
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Đối với người lao động hưởng lương tháng, quy định làm thêm ngày lễ, Tết được trả 'ít nhất 300% chưa kể tiền lương ngày lễ' có nghĩa là gì?",
+    "options": [
+      "Ngoài lương ngày lễ nguyên lương, NLĐ nhận thêm ít nhất 300% lương giờ làm thêm.",
+      "Người lao động chỉ được tính 300% nếu đồng thời làm việc trong khung giờ ban đêm.",
+      "Người lao động chỉ được nhận đúng 300% tiền lương của ngày đó và mất tiền lương ngày lễ.",
+      "Người lao động nhận 200% tiền lương làm thêm cộng thêm 100% tiền lương ngày lễ gốc."
+    ],
+    "answer": 0,
+    "explanation": "[Thông hiểu] Ngày lễ, Tết là ngày nghỉ có hưởng nguyên lương (100%); nếu NLĐ đồng ý đi làm thêm vào ngày lễ thì được trả thêm ít nhất 300% đơn giá giờ làm thêm, chưa kể phần tiền lương ngày lễ vốn có."
+  },
+  {
+    "id": 70,
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Một xưởng sản xuất áp dụng ca chuẩn 08 giờ/ngày. Do cần giao hàng gấp, xưởng thỏa thuận và công nhân đồng ý làm thêm 05 giờ trong một ngày thường (tổng 13 giờ/ngày). Việc làm thêm này có hợp pháp không?",
+    "options": [
+      "Hợp pháp, vì đã có sự thỏa thuận tự nguyện và đồng ý trực tiếp của người công nhân.",
+      "Trái luật, vì làm thêm vượt 50% giờ chuẩn (≤ 04 giờ) và tổng vượt 12 giờ/ngày.",
+      "Hợp pháp, miễn là tổng số giờ làm thêm cả tháng không vượt quá 40 giờ theo quy định.",
+      "Trái luật chỉ khi xưởng không chi trả mức lương làm thêm tối thiểu 150% cho 05 giờ đó."
+    ],
+    "answer": 1,
+    "explanation": "[Vận dụng] Dù có sự đồng ý của NLĐ, việc làm thêm vẫn phải tuân thủ trần ngày: không quá 50% giờ chuẩn (50% × 8 = 4 giờ) và tổng giờ làm bình thường + làm thêm không quá 12 giờ/ngày. Làm thêm 5 giờ (tổng 13 giờ) là trái luật."
+  },
+  {
+    "id": 71,
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Chị Linh làm việc trong điều kiện bình thường tại cùng một công ty liên tục được 17 năm. Tổng số ngày nghỉ phép hằng năm hưởng nguyên lương chị Linh được hưởng trong năm hiện tại là bao nhiêu?",
+    "options": [
+      "14 ngày.",
+      "16 ngày.",
+      "15 ngày.",
+      "12 ngày."
+    ],
+    "answer": 2,
+    "explanation": "[Vận dụng] Điều kiện bình thường được 12 ngày phép năm. Cứ đủ 05 năm làm việc cho một NSDLĐ được cộng thêm 01 ngày → 17 năm có 3 lần đủ 05 năm (17 : 5 = 3 dư 2) → cộng thêm 3 ngày. Tổng = 12 + 3 = 15 ngày."
+  },
+  {
+    "id": 72,
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Anh Hải làm công việc thuộc danh mục nghề nặng nhọc, độc hại tại cùng một nhà máy liên tục được 11 năm. Tổng số ngày nghỉ phép hằng năm hưởng nguyên lương của anh Hải là bao nhiêu?",
+    "options": [
+      "18 ngày.",
       "14 ngày.",
       "15 ngày.",
       "16 ngày."
     ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Bước 1: Số ngày phép chuẩn trong điều kiện bình thường = 12 ngày (Bài 4, mục 4.3, tr. 12). Bước 2: Cứ đủ 5 năm làm việc cho một NSDLĐ được cộng thêm 1 ngày phép → 17 năm có 3 lần đủ 5 năm (17 : 5 = 3 dư 2) → thêm 3 ngày. Bước 3: Tổng phép năm = 12 + 3 = 15 ngày. (Lỗi sai phổ biến: quên thâm niên ra 12, hoặc làm tròn lên 17/5 thành 4 ra 16)."
-  },
-  {
-    "id": 60,
-    "topic": "Phần 4 (Bài 4): Thời giờ làm việc và thời giờ nghỉ ngơi",
-    "question": "Thầy John (quốc tịch Anh) ký HĐLĐ giảng dạy tại một trường quốc tế ở Việt Nam năm 2026. Ngoài 11 ngày nghỉ lễ, tết theo quy định hiện hành của Việt Nam, thầy John còn được nghỉ thêm ngày nào hưởng nguyên lương?",
-    "options": [
-      "Không được nghỉ thêm vì làm việc tại Việt Nam chỉ áp dụng lịch nghỉ lễ của Việt Nam.",
-      "Được nghỉ toàn bộ các ngày lễ quốc gia của nước Anh cộng với 11 ngày lễ của Việt Nam.",
-      "Được nghỉ thêm 01 ngày Tết cổ truyền dân tộc và 01 ngày Quốc khánh của nước họ.",
-      "Được nghỉ thêm 02 ngày nhưng phải trừ trực tiếp vào số ngày nghỉ phép hằng năm."
-    ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Theo Bài 4 (mục 4.3, tr. 13), ngoài các ngày nghỉ lễ, tết chung của Việt Nam (hiện hành 11 ngày), lao động là công dân nước ngoài làm việc tại Việt Nam còn được nghỉ thêm 01 ngày Tết cổ truyền dân tộc và 01 ngày Quốc khánh của nước họ."
-  },
-  {
-    "id": 61,
-    "topic": "Phần 5 (Bài 5): Tiền lương, làm thêm giờ, ngừng việc & khấu trừ",
-    "question": "Theo Điều 90 BLLĐ 2019, tiền lương NSDLĐ trả cho người lao động bao gồm ba bộ phận nào?",
-    "options": [
-      "Mức lương theo công việc hoặc chức danh, phụ cấp lương và các khoản bổ sung khác.",
-      "Lương cơ sở nhân hệ số, phụ cấp thâm niên và tiền làm thêm giờ hằng tháng.",
-      "Mức lương thử việc, tiền trợ cấp thôi việc và phần đóng bảo hiểm xã hội.",
-      "Lương tối thiểu vùng, tiền thưởng cuối năm và tiền hỗ trợ ăn trưa tại cơ quan."
-    ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Điều 90 (Bài 5, mục 5.1, tr. 14), Tiền lương = mức lương theo công việc/chức danh + phụ cấp lương + các khoản bổ sung khác."
-  },
-  {
-    "id": 62,
-    "topic": "Phần 5 (Bài 5): Tiền lương, làm thêm giờ, ngừng việc & khấu trừ",
-    "question": "Theo Điều 91 BLLĐ 2019, mức lương tối thiểu vùng (chia theo 4 vùng, ấn định theo tháng và theo giờ) do cơ quan nào quy định?",
-    "options": [
-      "Chính phủ quy định trên cơ sở khuyến nghị của Hội đồng tiền lương quốc gia.",
-      "Quốc hội quyết định hằng năm theo đề nghị của Tổng Liên đoàn Lao động.",
-      "UBND cấp tỉnh tự quyết định căn cứ vào mức sống thực tế tại địa phương.",
-      "Bộ Tài chính ban hành theo đề xuất của các hiệp hội doanh nghiệp."
-    ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Điều 91 (Bài 5, mục 5.2, tr. 14), mức lương tối thiểu chia theo 4 vùng, ấn định theo tháng và theo giờ, do Chính phủ quy định sau khi Hội đồng tiền lương quốc gia khuyến nghị."
-  },
-  {
-    "id": 63,
-    "topic": "Phần 5 (Bài 5): Tiền lương, làm thêm giờ, ngừng việc & khấu trừ",
-    "question": "Ba nguyên tắc trả lương cơ bản và ba hình thức trả lương được quy định tại Điều 94, 95 BLLĐ 2019 là gì?",
-    "options": [
-      "Trả qua công đoàn, đủ mức sàn, cuối quý; theo hình thức tiền mặt, hiện vật hoặc cổ phiếu.",
-      "Trả trực tiếp, gián tiếp, đúng hẹn; theo hình thức lương cơ sở, hoa hồng hoặc thưởng.",
-      "Trả trực tiếp, đầy đủ, đúng hạn; theo hình thức thời gian, sản phẩm hoặc khoán.",
-      "Trả định kỳ, linh hoạt, bảo mật; theo hình thức ngày công, doanh số hoặc lợi nhuận."
-    ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Bài 5 (mục 5.3, tr. 14), nguyên tắc trả lương là trực tiếp, đầy đủ, đúng hạn (có bảng kê, không can thiệp việc tiêu lương); hình thức trả lương gồm theo thời gian, theo sản phẩm và theo khoán."
-  },
-  {
-    "id": 64,
-    "topic": "Phần 5 (Bài 5): Tiền lương, làm thêm giờ, ngừng việc & khấu trừ",
-    "question": "Theo Điều 98 BLLĐ 2019, mức trả tiền lương làm thêm giờ ban ngày vào ngày thường / ngày nghỉ hằng tuần / ngày nghỉ lễ, tết (chưa kể lương ngày lễ) ít nhất lần lượt là bao nhiêu?",
-    "options": [
-      "150% / 200% / 300%.",
-      "120% / 150% / 200%.",
-      "150% / 250% / 300%.",
-      "200% / 250% / 400%."
-    ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo bảng Điều 98 tại Bài 5 (mục 5.4, tr. 15): làm thêm ngày thường ít nhất 150%; ngày nghỉ hằng tuần ít nhất 200%; ngày nghỉ lễ, tết, ngày nghỉ có hưởng lương ít nhất 300% (chưa kể tiền lương ngày lễ vốn được hưởng)."
-  },
-  {
-    "id": 65,
-    "topic": "Phần 5 (Bài 5): Tiền lương, làm thêm giờ, ngừng việc & khấu trừ",
-    "question": "Khi người lao động làm hư hỏng dụng cụ, thiết bị phải bồi thường thiệt hại, NSDLĐ chỉ được khấu trừ hằng tháng tối đa bao nhiêu phần trăm tiền lương thực trả của người lao động?",
-    "options": [
-      "Không quá 15% tiền lương thực trả hằng tháng.",
-      "Không quá 20% tiền lương thực trả hằng tháng.",
-      "Không quá 30% tiền lương thực trả hằng tháng.",
-      "Không quá 50% tiền lương thực trả hằng tháng."
-    ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Bài 5 (mục 5.5, tr. 15) và Bài 6 (mục 6.5, tr. 17), NSDLĐ chỉ được khấu trừ tiền lương để bồi thường thiệt hại làm hư hỏng dụng cụ, thiết bị, tài sản của NSDLĐ và mức khấu trừ hằng tháng không quá 30% tiền lương thực trả hằng tháng (sau khi trích nộp BHXH, BHYT, BHTN, thuế TNCN)."
-  },
-  {
-    "id": 66,
-    "topic": "Phần 5 (Bài 5): Tiền lương, làm thêm giờ, ngừng việc & khấu trừ",
-    "question": "Sự khác biệt về đối tượng áp dụng giữa 'lương tối thiểu vùng' và 'lương cơ sở' đối với nghề giáo viên là gì?",
-    "options": [
-      "Giáo viên trường công tính theo lương cơ sở; trường tư theo HĐLĐ không thấp hơn lương tối thiểu vùng.",
-      "Cả giáo viên trường công và giáo viên trường tư đều bắt buộc tính lương tối thiểu vùng nhân hệ số bằng.",
-      "Giáo viên trường công tính theo lương tối thiểu vùng; giáo viên trường tư bắt buộc tính theo lương cơ sở.",
-      "Lương tối thiểu vùng chỉ áp dụng cho công nhân nhà máy, không áp dụng đối với giáo viên trường tư thục."
-    ],
     "answer": 3,
-    "explanation": "[Thông hiểu] Theo mục 'Dễ nhầm' tại Bài 5 (mục 5.2, tr. 14): lương tối thiểu vùng áp dụng cho NLĐ làm theo HĐLĐ (như giáo viên trường tư); còn lương cơ sở dùng để tính lương cán bộ, công chức, viên chức (như giáo viên trường công lập)."
-  },
-  {
-    "id": 67,
-    "topic": "Phần 5 (Bài 5): Tiền lương, làm thêm giờ, ngừng việc & khấu trừ",
-    "question": "Theo Điều 90 BLLĐ 2019, ngoài ràng buộc không được thấp hơn mức lương tối thiểu, NSDLĐ còn phải tuân thủ nguyên tắc nào về mức trả lương giữa các nhân viên?",
-    "options": [
-      "Trả lương theo thâm niên tuổi đời mà không phụ thuộc vào giá trị công việc được giao.",
-      "Trả lương bình đẳng, không phân biệt giới tính đối với NLĐ làm công việc có giá trị như nhau.",
-      "Trả lương cao hơn cho lao động nam đã lập gia đình vì họ có trách nhiệm kinh tế lớn hơn.",
-      "Trả lương hoàn toàn bằng nhau cho mọi nhân viên trong công ty bất kể vị trí hay khối lượng việc."
-    ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo Bài 5 (mục 5.1, tr. 14), hai ràng buộc về tiền lương là: (1) không thấp hơn mức lương tối thiểu và (2) trả lương bình đẳng, không phân biệt giới tính đối với NLĐ làm công việc có giá trị như nhau."
-  },
-  {
-    "id": 68,
-    "topic": "Phần 5 (Bài 5): Tiền lương, làm thêm giờ, ngừng việc & khấu trừ",
-    "question": "Tiền lương ngừng việc của người lao động được giải quyết như thế nào trong ba trường hợp: do lỗi NSDLĐ / do lỗi NLĐ / do sự cố khách quan như bão lũ?",
-    "options": [
-      "Lỗi NSDLĐ hưởng 50% lương; lỗi NLĐ không được trả lương; sự cố khách quan hưởng đủ 100% lương.",
-      "Lỗi NSDLĐ được đủ lương; lỗi NLĐ không được trả lương; sự cố khách quan do hai bên thỏa thuận.",
-      "Cả ba trường hợp người lao động đều được trả tối thiểu bằng mức lương tối thiểu vùng.",
-      "Lỗi NSDLĐ và sự cố khách quan được trả đủ 100% lương; lỗi NLĐ hưởng 70% tiền lương."
-    ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo bảng tình huống tại Bài 5 (mục 5.5, tr. 15): ngừng việc do lỗi của NSDLĐ → NLĐ được trả đủ tiền lương; do lỗi của NLĐ → NLĐ đó không được trả lương; do sự cố khách quan (bão lũ, thiên tai...) → hai bên thỏa thuận."
-  },
-  {
-    "id": 69,
-    "topic": "Phần 5 (Bài 5): Tiền lương, làm thêm giờ, ngừng việc & khấu trừ",
-    "question": "Người lao động làm việc vào ban đêm (22h–6h) và người lao động làm thêm giờ vào ban đêm được trả thêm những khoản tối thiểu nào theo Điều 98 BLLĐ 2019?",
-    "options": [
-      "Làm ban đêm trả thêm ít nhất 20%; nếu làm thêm giờ vào ban đêm được trả thêm 30% nữa.",
-      "Làm ban đêm trả thêm ít nhất 50%; nếu làm thêm giờ vào ban đêm không cộng thêm khoản nào khác.",
-      "Làm ban đêm trả thêm ít nhất 30%; nếu làm thêm giờ vào ban đêm còn được trả thêm 20% nữa.",
-      "Chỉ khi làm thêm vào ban đêm ngày lễ mới được cộng 30%, làm đêm ngày thường không cộng thêm."
-    ],
-    "answer": 2,
-    "explanation": "[Thông hiểu] Theo Bài 5 (mục 5.4, tr. 15): làm việc vào ban đêm (22h–6h) được trả thêm ít nhất 30% tiền lương; làm thêm giờ vào ban đêm thì ngoài khoản làm thêm và khoản làm đêm, còn được trả thêm 20% nữa."
-  },
-  {
-    "id": 70,
-    "topic": "Phần 5 (Bài 5): Tiền lương, làm thêm giờ, ngừng việc & khấu trừ",
-    "question": "Cuối tháng, thay vì trả đủ 8 triệu đồng tiền lương cho công nhân, công ty may Y chỉ chuyển 6 triệu đồng và buộc mỗi công nhân phải nhận 2 triệu đồng quy đổi thành quần áo tồn kho do công ty sản xuất. Cách trả lương này có hợp pháp không?",
-    "options": [
-      "Hợp pháp nếu giá quần áo quy đổi bằng đúng giá bán lẻ niêm yết trên thị trường.",
-      "Hợp pháp vì doanh nghiệp đang gặp khó khăn tiêu thụ hàng hóa nên có quyền trả lương bằng hiện vật.",
-      "Trái luật vì NSDLĐ không được can thiệp việc tiêu lương hay ép NLĐ mua hàng hóa của công ty.",
-      "Trái luật chỉ khi phần hàng hóa quy đổi vượt quá 30% tổng tiền lương hằng tháng của công nhân."
-    ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Theo Điều 94–95 (Bài 5, mục 5.3, tr. 14), NSDLĐ phải trả lương trực tiếp, đầy đủ bằng tiền mặt hoặc chuyển khoản, không được can thiệp vào quyền tự quyết chi tiêu lương của NLĐ và cấm ép NLĐ mua hàng hóa, dịch vụ của NSDLĐ."
-  },
-  {
-    "id": 71,
-    "topic": "Phần 5 (Bài 5): Tiền lương, làm thêm giờ, ngừng việc & khấu trừ",
-    "question": "Công ty X bị cắt điện suốt 2 ngày làm việc do bộ phận kế toán quên đóng hóa đơn tiền điện, khiến toàn bộ 40 nhân viên phải ngồi chờ không làm việc được. Tiền lương 2 ngày ngừng việc này giải quyết ra sao?",
-    "options": [
-      "Công ty trừ thẳng 2 ngày ngừng việc này vào quỹ ngày nghỉ phép năm của từng nhân viên.",
-      "Chỉ trả 50% tiền lương vì thực tế nhân viên không tạo ra sản phẩm trong 2 ngày đó.",
-      "Hai bên thỏa thuận lại tiền lương vì mất điện được coi là sự cố điện nước khách quan.",
-      "Trả đủ 100% tiền lương vì việc ngừng việc xuất phát từ lỗi của NSDLĐ."
-    ],
-    "answer": 1,
-    "explanation": "[Vận dụng] Ví dụ trực tiếp tại Bài 5 (mục 5.5, tr. 15): công ty mất điện do quên đóng tiền điện là lỗi của NSDLĐ (không phải sự cố điện khách quan từ bên ngoài) → NLĐ phải được trả đủ tiền lương theo hợp đồng."
-  },
-  {
-    "id": 72,
-    "topic": "Phần 5 (Bài 5): Tiền lương, làm thêm giờ, ngừng việc & khấu trừ",
-    "question": "Đơn giá tiền lương theo giờ bình thường của anh G là 50.000 đồng/giờ. Anh G đồng ý làm thêm 4 giờ ban ngày vào ngày Chủ nhật (ngày nghỉ hằng tuần của anh). Số tiền lương làm thêm giờ tối thiểu anh G nhận được là bao nhiêu?",
-    "options": [
-      "200.000 đồng.",
-      "300.000 đồng.",
-      "400.000 đồng.",
-      "600.000 đồng."
-    ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Theo Điều 98 (Bài 5, mục 5.4, tr. 15), làm thêm vào ngày nghỉ hằng tuần được trả ít nhất 200%. Cách tính: 4 giờ × 50.000 đ × 200% = 400.000 đồng. (Lỗi sai phổ biến: nhân 150% của ngày thường ra 300.000 đ, hoặc nhân 300% của ngày lễ ra 600.000 đ)."
+    "explanation": "[Vận dụng] Nghề nặng nhọc, độc hại có mức phép năm chuẩn là 14 ngày. Với 11 năm làm việc cho cùng một NSDLĐ (11 : 5 = 2 dư 1), anh được cộng thêm 02 ngày thâm niên. Tổng = 14 + 2 = 16 ngày."
   },
   {
     "id": 73,
-    "topic": "Phần 5 (Bài 5): Tiền lương, làm thêm giờ, ngừng việc & khấu trừ",
-    "question": "Anh H có mức lương thực trả hằng tháng (sau khi trừ bảo hiểm, thuế) là 12 triệu đồng. Do sơ suất, anh H làm hỏng thiết bị của công ty thiệt hại 15 triệu đồng (dưới 10 tháng lương tối thiểu vùng) và đồng ý bồi thường trừ dần vào lương. Mỗi tháng công ty chỉ được khấu trừ tối đa bao nhiêu tiền?",
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Đơn giá tiền lương giờ bình thường của anh Phong là 60.000 đồng/giờ. Anh đồng ý làm thêm 04 giờ ban ngày vào ngày Chủ nhật (ngày nghỉ hằng tuần). Tiền lương làm thêm giờ tối thiểu anh nhận được là bao nhiêu?",
     "options": [
-      "2,4 triệu đồng.",
-      "3,6 triệu đồng.",
-      "6,0 triệu đồng.",
-      "12 triệu đồng."
+      "240.000 đồng.",
+      "480.000 đồng.",
+      "360.000 đồng.",
+      "720.000 đồng."
     ],
     "answer": 1,
-    "explanation": "[Vận dụng] Theo Bài 5 (mục 5.5, tr. 15) và Điều 129 (Bài 6, mục 6.5, tr. 17), mức khấu trừ tiền lương hằng tháng để bồi thường thiệt hại không được quá 30% tiền lương thực trả hằng tháng của NLĐ. Cách tính: 30% × 12 triệu = 3,6 triệu đồng/tháng."
+    "explanation": "[Vận dụng] Làm thêm vào ngày nghỉ hằng tuần được trả ít nhất 200%. Tiền lương làm thêm tối thiểu = 4 giờ × 60.000 đồng × 200% = 480.000 đồng."
   },
   {
     "id": 74,
-    "topic": "Phần 5 (Bài 5): Tiền lương, làm thêm giờ, ngừng việc & khấu trừ",
-    "question": "Đơn giá tiền lương giờ bình thường của anh G là 50.000 đồng/giờ. Trong tháng 4, ngoài giờ làm bình thường, anh G đồng ý làm thêm ban ngày: 2 giờ vào ngày thường, 3 giờ vào Chủ nhật (ngày nghỉ hằng tuần) và 2 giờ vào ngày lễ 30/4. Tổng tiền lương làm thêm giờ tối thiểu (chưa tính tiền lương ngày lễ 30/4 vốn được hưởng) anh G nhận được là bao nhiêu?",
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Đơn giá tiền lương giờ bình thường của chị Thảo là 50.000 đồng/giờ. Trong một tuần, chị đồng ý làm thêm ban ngày 03 giờ vào ngày thường và 02 giờ vào ngày lễ 01/5. Tổng tiền lương làm thêm giờ tối thiểu (chưa kể lương ngày lễ) là bao nhiêu?",
     "options": [
       "525.000 đồng.",
-      "650.000 đồng.",
-      "750.000 đồng.",
-      "850.000 đồng."
+      "425.000 đồng.",
+      "625.000 đồng.",
+      "375.000 đồng."
     ],
-    "answer": 2,
-    "explanation": "[Vận dụng cao] Áp dụng 3 mức làm thêm ban ngày tại Điều 98 (Bài 5, mục 5.4, tr. 15): (1) 2 giờ ngày thường (150%): 2 × 50.000 × 150% = 150.000 đ; (2) 3 giờ Chủ nhật (200%): 3 × 50.000 × 200% = 300.000 đ; (3) 2 giờ ngày lễ 30/4 (300%, chưa kể lương ngày lễ): 2 × 50.000 × 300% = 300.000 đ. Tổng = 150.000 + 300.000 + 300.000 = 750.000 đồng. (Lỗi sai phổ biến: nhân toàn bộ 7 giờ với 150% ra 525.000 đ; tính nhầm ngày lễ 200% ra 650.000 đ; hoặc cộng thêm 100% lương ngày lễ vào 2 giờ lễ ra 850.000 đ)."
+    "answer": 0,
+    "explanation": "[Vận dụng] (1) 03 giờ ngày thường (150%): 3 × 50.000 × 150% = 225.000 đồng; (2) 02 giờ ngày lễ 01/5 (300%, chưa kể lương ngày lễ): 2 × 50.000 × 300% = 300.000 đồng. Tổng = 225.000 + 300.000 = 525.000 đồng."
   },
   {
     "id": 75,
-    "topic": "Phần 6 (Bài 6): Kỷ luật lao động và trách nhiệm vật chất",
-    "question": "Người sử dụng lao động sử dụng từ bao nhiêu người lao động trở lên thì BẮT BUỘC phải ban hành nội quy lao động bằng văn bản và đăng ký với cơ quan lao động cấp tỉnh?",
+    "topic": "Phần 4: Thời giờ làm việc, Làm thêm giờ & Thời giờ nghỉ ngơi",
+    "question": "Anh Minh có đơn giá 80.000 đồng/giờ (ca chuẩn 08 giờ/ngày). Trong tháng, anh đồng ý làm thêm ban ngày: 04 giờ ngày thường, 04 giờ Chủ nhật (ngày nghỉ hằng tuần) và 02 giờ ngày lễ 02/9; ngoài ra anh có 01 ca bình thường 08 giờ làm vào ban đêm (22h–06h) được trả thêm 30%. Tổng tiền lương làm thêm giờ tối thiểu (chưa kể lương ngày lễ) cộng với khoản trả thêm ca ban đêm là bao nhiêu?",
     "options": [
-      "Từ 05 người lao động trở lên.",
-      "Từ 10 người lao động trở lên.",
-      "Từ 20 người lao động trở lên.",
-      "Từ 50 người lao động trở lên."
-    ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Bài 6 (mục 6.1, tr. 16), NSDLĐ sử dụng từ 10 người lao động trở lên phải có nội quy lao động bằng văn bản (tham khảo ý kiến tổ chức đại diện NLĐ) và đăng ký tại cơ quan chuyên môn về lao động thuộc UBND cấp tỉnh."
-  },
-  {
-    "id": 76,
-    "topic": "Phần 6 (Bài 6): Kỷ luật lao động và trách nhiệm vật chất",
-    "question": "Theo Điều 124 BLLĐ 2019, bốn hình thức xử lý kỷ luật lao động xếp theo thứ tự từ nhẹ đến nặng là gì?",
-    "options": [
-      "Khiển trách; kéo dài thời hạn nâng lương không quá 06 tháng; cách chức; sa thải.",
-      "Nhắc nhở; phạt tiền trừ lương; hạ bậc lương trong 12 tháng; sa thải.",
-      "Cảnh cáo; chuyển làm việc khác mức lương thấp hơn; giáng chức; buộc thôi việc.",
-      "Khiển trách; cảnh cáo bằng văn bản; kéo dài nâng lương 12 tháng; sa thải."
-    ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo bảng Điều 124 tại Bài 6 (mục 6.2, tr. 16), có đúng 4 hình thức kỷ luật lao động: (1) Khiển trách; (2) Kéo dài thời hạn nâng lương không quá 06 tháng; (3) Cách chức; (4) Sa thải. Lưu ý không có 'cảnh cáo' hay 'phạt tiền'."
-  },
-  {
-    "id": 77,
-    "topic": "Phần 6 (Bài 6): Kỷ luật lao động và trách nhiệm vật chất",
-    "question": "Nếu không tái phạm, người lao động bị kỷ luật 'khiển trách' / 'kéo dài thời hạn nâng lương' / 'cách chức' sẽ đương nhiên được xóa kỷ luật sau thời hạn lần lượt là bao lâu?",
-    "options": [
-      "06 tháng / 12 tháng / 02 năm.",
-      "03 tháng / 06 tháng / 03 năm.",
-      "03 tháng / 12 tháng / 05 năm.",
-      "01 tháng / 03 tháng / 01 năm."
-    ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo bảng mục 6.2 (Bài 6, tr. 16): Khiển trách được xóa sau 03 tháng; Kéo dài thời hạn nâng lương ≤ 6 tháng được xóa sau 06 tháng; Cách chức được xóa sau 03 năm kể từ ngày bị xử lý nếu không tiếp tục vi phạm."
-  },
-  {
-    "id": 78,
-    "topic": "Phần 6 (Bài 6): Kỷ luật lao động và trách nhiệm vật chất",
-    "question": "Theo Điều 123 BLLĐ 2019, thời hiệu xử lý kỷ luật lao động kể từ ngày xảy ra hành vi vi phạm là bao lâu?",
-    "options": [
-      "06 tháng; nếu liên quan tài chính, tài sản, bí mật công nghệ kinh doanh là 12 tháng.",
-      "12 tháng; nếu liên quan tài chính, tài sản, bí mật công nghệ kinh doanh là 24 tháng.",
-      "01 tháng; nếu liên quan tài chính, tài sản, bí mật công nghệ kinh doanh là 03 tháng.",
-      "03 tháng; nếu liên quan tài chính, tài sản, bí mật công nghệ kinh doanh là 06 tháng."
-    ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Điều 123 (Bài 6, mục 6.3, tr. 17), thời hiệu xử lý kỷ luật là 06 tháng kể từ ngày xảy ra vi phạm; riêng hành vi liên quan trực tiếp đến tài chính, tài sản, tiết lộ bí mật công nghệ, bí mật kinh doanh của NSDLĐ thì thời hiệu là 12 tháng."
-  },
-  {
-    "id": 79,
-    "topic": "Phần 6 (Bài 6): Kỷ luật lao động và trách nhiệm vật chất",
-    "question": "Theo Điều 127 BLLĐ 2019, hành vi nào sau đây bị NGHIÊM CẤM khi xử lý kỷ luật lao động?",
-    "options": [
-      "Phạt tiền, cắt lương thay kỷ luật; kỷ luật hành vi không có trong nội quy, HĐLĐ, luật.",
-      "Lập biên bản cuộc họp xử lý kỷ luật có đầy đủ chữ ký xác nhận của các bên tham gia.",
-      "Mời đại diện tổ chức đại diện NLĐ tại cơ sở tham dự cuộc họp xem xét xử lý kỷ luật.",
-      "Cho phép người lao động tự bào chữa hoặc mời luật sư tham gia bảo vệ trong phiên họp."
-    ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo Điều 127 (Bài 6, mục 6.4, tr. 17), 3 điều bị cấm là: (1) xâm phạm sức khỏe, danh dự, nhân phẩm NLĐ; (2) phạt tiền, cắt lương thay cho xử lý kỷ luật; (3) xử lý kỷ luật đối với hành vi không được quy định trong nội quy lao động, HĐLĐ hoặc pháp luật."
-  },
-  {
-    "id": 80,
-    "topic": "Phần 6 (Bài 6): Kỷ luật lao động và trách nhiệm vật chất",
-    "question": "Sự khác biệt về hệ quả pháp lý giữa việc NLĐ tự ý bỏ việc '05 ngày làm việc liên tục' và '05 ngày cộng dồn trong 30 ngày' (không có lý do chính đáng) là gì?",
-    "options": [
-      "5 ngày làm việc liên tục → áp dụng kỷ luật sa thải; 5 ngày cộng dồn/30 ngày → đơn phương chấm dứt HĐ.",
-      "5 ngày liên tục → NSDLĐ đơn phương chấm dứt không báo trước; 5 ngày cộng dồn/30 ngày → sa thải.",
-      "Cả hai trường hợp đều chỉ cho phép NSDLĐ áp dụng hình thức khiển trách hoặc kéo dài thời hạn nâng lương.",
-      "Nghỉ 5 ngày cộng dồn trong 30 ngày chưa bị sa thải mà chỉ khi đủ 20 ngày cộng dồn trong năm mới sa thải."
-    ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Điểm 'Dễ nhầm (đề rất hay hỏi)' tại Bài 6 (mục 6.2, tr. 16–17): tự ý bỏ việc 05 ngày làm việc liên tục → NSDLĐ đơn phương chấm dứt HĐ không cần báo trước (chế định chấm dứt HĐ, Đ.36); tự ý bỏ việc 05 ngày cộng dồn/30 ngày hoặc 20 ngày cộng dồn/365 ngày → Sa thải (chế định kỷ luật lao động, Đ.125)."
-  },
-  {
-    "id": 81,
-    "topic": "Phần 6 (Bài 6): Kỷ luật lao động và trách nhiệm vật chất",
-    "question": "Khi một người lao động đồng thời có nhiều hành vi vi phạm kỷ luật lao động cùng lúc (ví dụ vừa đi muộn bị khiển trách vừa làm hỏng quy trình bị kéo dài nâng lương), NSDLĐ xử lý như thế nào?",
-    "options": [
-      "Chỉ áp dụng hình thức kỷ luật cao nhất tương ứng với hành vi vi phạm nặng nhất.",
-      "Nâng lên một bậc kỷ luật nặng hơn là cách chức hoặc sa thải để tăng tính răn đe.",
-      "Áp dụng hình thức khiển trách cho hành vi nhẹ trước, sau 3 tháng mới xử lý hành vi nặng.",
-      "Cộng dồn áp dụng đồng thời cả hai hình thức khiển trách và kéo dài thời hạn nâng lương."
-    ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo nguyên tắc xử lý kỷ luật tại Điều 122 (Bài 6, mục 6.3, tr. 17): một hành vi chỉ chịu một hình thức kỷ luật; khi có nhiều hành vi vi phạm đồng thời thì chỉ áp dụng hình thức kỷ luật cao nhất tương ứng với hành vi vi phạm nặng nhất."
-  },
-  {
-    "id": 82,
-    "topic": "Phần 6 (Bài 6): Kỷ luật lao động và trách nhiệm vật chất",
-    "question": "Trong khoảng thời gian nào sau đây người sử dụng lao động CHƯA được phép tiến hành xử lý kỷ luật đối với người lao động có hành vi vi phạm?",
-    "options": [
-      "Đang nghỉ ốm, nghỉ được đồng ý, tạm giữ/tạm giam, chờ điều tra, mang thai, nuôi con dưới 12 tháng.",
-      "Đang trong thời gian làm việc bình thường nhưng xin hoãn phiên họp kỷ luật vì bận việc gia đình.",
-      "Đang có con học bậc tiểu học hoặc mới đăng ký kết hôn hợp pháp trong khoảng thời gian dưới 06 tháng.",
-      "Đã làm việc liên tục tại doanh nghiệp trên 10 năm hoặc đang giữ chức vụ quản lý từ trưởng phòng."
-    ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo Điều 122 (Bài 6, mục 6.3, tr. 17), chưa được xử lý kỷ luật khi NLĐ đang nghỉ ốm, điều dưỡng, nghỉ việc được NSDLĐ đồng ý; đang bị tạm giữ, tạm giam; đang chờ kết quả cơ quan có thẩm quyền điều tra xác minh; lao động nữ mang thai, nghỉ thai sản, NLĐ nuôi con dưới 12 tháng."
-  },
-  {
-    "id": 83,
-    "topic": "Phần 6 (Bài 6): Kỷ luật lao động và trách nhiệm vật chất",
-    "question": "Trong phiên họp xử lý kỷ luật lao động, ai là bên có trách nhiệm chứng minh lỗi của người lao động?",
-    "options": [
-      "Người lao động phải tự chứng minh mình vô tội trước hội đồng kỷ luật.",
-      "Tổ chức công đoàn cơ sở có trách nhiệm điều tra và chứng minh lỗi thay hai bên.",
-      "Cơ quan thanh tra lao động cấp tỉnh phải ra kết luận lỗi trước khi công ty họp.",
-      "Người sử dụng lao động phải chứng minh được lỗi của người lao động."
-    ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo Điều 122 (Bài 6, mục 6.3, tr. 17), NSDLĐ phải chứng minh được lỗi của NLĐ (giống nguyên tắc người xử phạt chứng minh bên Luật Hành chính); ngoài ra phải có tổ chức đại diện NLĐ tham gia, lập biên bản và NLĐ có quyền tự bào chữa hoặc nhờ luật sư."
-  },
-  {
-    "id": 84,
-    "topic": "Phần 6 (Bài 6): Kỷ luật lao động và trách nhiệm vật chất",
-    "question": "Theo Điều 129 BLLĐ 2019, trường hợp NLĐ do sơ suất làm hư hỏng dụng cụ, thiết bị với giá trị thiệt hại không quá 10 tháng lương tối thiểu vùng thì mức bồi thường tối đa là bao nhiêu?",
-    "options": [
-      "Được miễn hoàn toàn trách nhiệm bồi thường vì lỗi xuất phát từ sự sơ suất vô ý.",
-      "Bồi thường toàn bộ 100% giá trị thiết bị theo hóa đơn mua mới ban đầu của công ty.",
-      "Bồi thường nhiều nhất là 03 tháng tiền lương (trừ dần hằng tháng tối đa 30% lương).",
-      "Bồi thường nhiều nhất là 01 tháng tiền lương và trừ thẳng một lần vào kỳ lương gần nhất."
+      "1.952.000 đồng.",
+      "1.600.000 đồng.",
+      "1.792.000 đồng.",
+      "1.632.000 đồng."
     ],
     "answer": 2,
-    "explanation": "[Thông hiểu] Theo Điều 129 (Bài 6, mục 6.5, tr. 17): nếu do sơ suất gây thiệt hại không quá 10 tháng lương tối thiểu vùng thì NLĐ phải bồi thường nhiều nhất 03 tháng tiền lương và bị khấu trừ hằng tháng không quá 30% lương thực trả. Trường hợp do thiên tai, dịch bệnh, bất khả kháng đã phòng ngừa đủ thì không phải bồi thường."
-  },
-  {
-    "id": 85,
-    "topic": "Phần 6 (Bài 6): Kỷ luật lao động và trách nhiệm vật chất",
-    "question": "Tháng 1, nhân viên A bị kỷ luật 'khiển trách' vì đi muộn nhiều lần. Đến tháng 6 cùng năm (5 tháng sau), nhân viên A lại tái phạm hành vi đi muộn đó. Công ty áp dụng hình thức 'sa thải' đối với nhân viên A có đúng Điều 125 BLLĐ 2019 không?",
-    "options": [
-      "Đúng luật vì nhân viên A đã tái phạm cùng một hành vi vi phạm trong cùng năm dương lịch.",
-      "Trái luật vì khiển trách đã xóa sau 3 tháng và sa thải tái phạm chỉ áp dụng sau kéo dài lương/cách chức.",
-      "Đúng luật miễn là trong nội quy lao động có ghi đi muộn lần thứ hai sẽ áp dụng ngay hình thức sa thải.",
-      "Trái luật chỉ do công ty chưa gửi văn bản thông báo quyết định kỷ luật lên cơ quan lao động cấp tỉnh."
-    ],
-    "answer": 3,
-    "explanation": "[Vận dụng] Theo Điều 125–126 (Bài 6, mục 6.2, tr. 16), có 2 lý do công ty sa thải trái luật: (1) căn cứ sa thải do tái phạm chỉ áp dụng với người đã bị 'kéo dài thời hạn nâng lương' hoặc 'cách chức' mà tái phạm khi chưa được xóa kỷ luật (không áp dụng cho khiển trách); (2) hình thức khiển trách cũng đã được xóa sau 03 tháng."
-  },
-  {
-    "id": 86,
-    "topic": "Phần 6 (Bài 6): Kỷ luật lao động và trách nhiệm vật chất",
-    "question": "Anh K là thủ kho của công ty X, đã thực hiện đầy đủ mọi quy trình che chắn, kê cao hàng hóa theo đúng hướng dẫn phòng bão. Tuy nhiên cơn bão lịch sử gây ngập sâu bất thường làm hư hỏng một số máy móc trong kho. Anh K có phải bồi thường thiệt hại vật chất cho công ty không?",
-    "options": [
-      "Phải bồi thường tối đa 03 tháng tiền lương vì anh là người trực tiếp giữ chìa khóa kho.",
-      "Phải bồi thường 50% giá trị máy móc hư hỏng theo nguyên tắc chia sẻ rủi ro với công ty.",
-      "Không phải bồi thường vì thiệt hại xảy ra do thiên tai, bất khả kháng dù đã phòng ngừa đủ.",
-      "Phải bồi thường toàn bộ theo giá thị trường nếu giá trị máy móc vượt quá 10 tháng lương tối thiểu."
-    ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Theo Điều 129–130 (Bài 6, mục 6.5, tr. 18), người lao động không phải bồi thường thiệt hại trong trường hợp xảy ra do thiên tai, hỏa hoạn, địch họa, dịch bệnh nguy hiểm, thảm họa, sự kiện xảy ra khách quan không thể lường trước được và không thể khắc phục được mặc dù đã áp dụng mọi biện pháp cần thiết."
-  },
-  {
-    "id": 87,
-    "topic": "Phần 6 (Bài 6): Kỷ luật lao động và trách nhiệm vật chất",
-    "question": "Nhân viên nam D có hành vi quấy rối tình dục đồng nghiệp nữ tại văn phòng (hành vi này đã được quy định cụ thể trong nội quy lao động hợp pháp của công ty). Công ty có thể áp dụng hình thức kỷ luật cao nhất nào đối với D?",
-    "options": [
-      "Chỉ được khiển trách lần đầu, nếu tái phạm lần thứ hai mới được áp dụng sa thải.",
-      "Phạt tiền 5 triệu đồng trừ thẳng vào kỳ lương gần nhất và chuyển D sang bộ phận khác.",
-      "Không được xử lý kỷ luật lao động vì đây là vấn đề đời tư ngoài phạm vi công việc.",
-      "Có quyền áp dụng hình thức kỷ luật sa thải theo đúng trình tự, thủ tục tại Điều 125."
-    ],
-    "answer": 3,
-    "explanation": "[Vận dụng] Theo Điều 125 BLLĐ 2019 (Bài 6, mục 6.2, tr. 16), hành vi quấy rối tình dục tại nơi làm việc được quy định trong nội quy lao động là một trong các căn cứ trực tiếp để NSDLĐ áp dụng hình thức kỷ luật sa thải (đảm bảo đúng trình tự Đ.122)."
-  },
-  {
-    "id": 88,
-    "topic": "Phần 6 (Bài 6): Kỷ luật lao động và trách nhiệm vật chất",
-    "question": "Trong tháng 5, nhân viên T đi muộn 2 lần nên quản lý tự ý trừ 200.000 đồng/lần vào lương theo 'quy định miệng' của phòng. Ngoài ra, trong vòng 25 ngày của tháng 5, T tự ý nghỉ rải rác tổng cộng 5 ngày (không liên tục) mà không có lý do chính đáng. Đánh giá pháp lý nào sau đây chính xác?",
-    "options": [
-      "Cả hai vi phạm của T chỉ được xử lý bằng hình thức khiển trách vì tổng số ngày nghỉ chưa đủ 20 ngày/năm.",
-      "Cả hai cách xử lý đều hợp pháp nếu công ty ra quyết định đơn phương chấm dứt ngay không cần họp kỷ luật.",
-      "Trừ 200.000đ/lần hợp pháp nếu công đoàn cơ sở đồng ý; còn nghỉ 5 ngày không liên tục thì không thể sa thải.",
-      "Trừ 200.000đ/lần trái Đ.127 (cấm phạt tiền); nghỉ rải rác 5 ngày/25 ngày thuộc sa thải (Đ.125), không phải Đ.36."
-    ],
-    "answer": 2,
-    "explanation": "[Vận dụng cao] Kết hợp hai quy định trọng tâm của Bài 6: (1) Đ.127 (tr. 17) nghiêm cấm phạt tiền, cắt lương thay xử lý kỷ luật và cấm kỷ luật hành vi không có trong nội quy; (2) T nghỉ rải rác 5 ngày trong 25 ngày (tức 5 ngày cộng dồn trong 30 ngày, không phải 5 ngày liên tục) nên thuộc căn cứ SA THẢI theo Đ.125 (phải họp kỷ luật đúng thủ tục Đ.122), chứ không thuộc trường hợp đơn phương chấm dứt không cần báo trước tại Đ.36."
-  },
-  {
-    "id": 89,
-    "topic": "Phần 7 (Bài 7): Lao động đặc thù, quan hệ tập thể, tranh chấp & BHXH",
-    "question": "Theo Bài 7 (mục 7.1), thời gian nghỉ thai sản của lao động nữ sinh một con và thời gian nghỉ hưởng chế độ thai sản của lao động nam khi vợ sinh con lần lượt là bao nhiêu?",
-    "options": [
-      "Lao động nữ: 06 tháng (trước sinh không quá 02 tháng); lao động nam: 05 – 14 ngày làm việc.",
-      "Lao động nữ: 04 tháng (trước sinh không quá 01 tháng); lao động nam: 03 – 07 ngày làm việc.",
-      "Lao động nữ: 06 tháng (trước sinh không quá 03 tháng); lao động nam: 15 – 30 ngày làm việc.",
-      "Lao động nữ: 09 tháng (trước sinh không quá 02 tháng); lao động nam: 05 – 10 ngày làm việc."
-    ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo bảng mục 7.1 (Bài 7, tr. 18): lao động nữ nghỉ thai sản 06 tháng (trước sinh không quá 02 tháng; sinh đôi trở lên từ con thứ hai mỗi con thêm 01 tháng); lao động nam khi vợ sinh con được nghỉ hưởng chế độ thai sản 05–14 ngày làm việc theo BHXH."
-  },
-  {
-    "id": 90,
-    "topic": "Phần 7 (Bài 7): Lao động đặc thù, quan hệ tập thể, tranh chấp & BHXH",
-    "question": "Lao động nữ trong thời gian hành kinh và lao động nữ đang nuôi con dưới 12 tháng tuổi được nghỉ trong ngày (vẫn hưởng đủ lương) lần lượt bao nhiêu phút mỗi ngày?",
-    "options": [
-      "Hành kinh: 15 phút/ngày; nuôi con dưới 12 tháng: 45 phút/ngày.",
-      "Hành kinh: 45 phút/ngày; nuôi con dưới 12 tháng: 90 phút/ngày.",
-      "Hành kinh: 30 phút/ngày; nuôi con dưới 12 tháng: 30 phút/ngày.",
-      "Hành kinh: 30 phút/ngày; nuôi con dưới 12 tháng: 60 phút/ngày."
-    ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo bảng mục 7.1 (Bài 7, tr. 18): lao động nữ trong thời gian hành kinh được nghỉ 30 phút/ngày; nuôi con dưới 12 tháng tuổi được nghỉ 60 phút/ngày trong thời gian làm việc và vẫn hưởng đủ tiền lương."
-  },
-  {
-    "id": 91,
-    "topic": "Phần 7 (Bài 7): Lao động đặc thù, quan hệ tập thể, tranh chấp & BHXH",
-    "question": "Thỏa ước lao động tập thể có thời hạn bao lâu và chỉ được ký kết khi có tỷ lệ người lao động tán thành là bao nhiêu?",
-    "options": [
-      "Thời hạn từ 06 tháng đến 01 năm; chỉ ký khi có 100% người lao động tán thành.",
-      "Thời hạn từ 01 đến 03 năm; chỉ ký khi có trên 50% người lao động tán thành.",
-      "Thời hạn không xác định; chỉ cần Ban Chấp hành Công đoàn và Giám đốc đồng ý.",
-      "Thời hạn cố định 05 năm; chỉ ký khi có từ 75% người lao động trở lên tán thành."
-    ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Bài 7 (mục 7.3, tr. 19), thỏa ước lao động tập thể lập bằng văn bản, có thời hạn từ 01 đến 03 năm và chỉ được ký kết khi có trên 50% người lao động của doanh nghiệp biểu quyết tán thành."
-  },
-  {
-    "id": 92,
-    "topic": "Phần 7 (Bài 7): Lao động đặc thù, quan hệ tập thể, tranh chấp & BHXH",
-    "question": "Thời hiệu yêu cầu giải quyết tranh chấp lao động cá nhân tại Hòa giải viên lao động / Hội đồng trọng tài lao động / Tòa án nhân dân lần lượt là bao nhiêu?",
-    "options": [
-      "03 tháng / 06 tháng / 01 năm.",
-      "06 tháng / 09 tháng / 01 năm.",
-      "06 tháng / 01 năm / 02 năm.",
-      "01 năm / 02 năm / 03 năm."
-    ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Bài 7 (mục 7.4, tr. 19), thời hiệu yêu cầu giải quyết tranh chấp lao động cá nhân là: Hòa giải viên lao động 06 tháng; Hội đồng trọng tài lao động 09 tháng; Tòa án nhân dân 01 năm."
-  },
-  {
-    "id": 93,
-    "topic": "Phần 7 (Bài 7): Lao động đặc thù, quan hệ tập thể, tranh chấp & BHXH",
-    "question": "Theo Luật Bảo hiểm xã hội 2024 (hiệu lực từ 01/7/2025), người lao động đủ tuổi nghỉ hưu cần có tối thiểu bao nhiêu năm đóng BHXH để được hưởng lương hưu hằng tháng?",
-    "options": [
-      "Đủ 10 năm đóng BHXH.",
-      "Đủ 15 năm đóng BHXH.",
-      "Đủ 20 năm đóng BHXH.",
-      "Đủ 25 năm đóng BHXH."
-    ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Bài 7 (mục 7.6, tr. 20), Luật BHXH 2024 (hiệu lực 01/7/2025) giảm điều kiện hưởng lương hưu xuống đủ tuổi nghỉ hưu và có đủ 15 năm đóng BHXH (luật cũ trước đây là 20 năm)."
-  },
-  {
-    "id": 94,
-    "topic": "Phần 7 (Bài 7): Lao động đặc thù, quan hệ tập thể, tranh chấp & BHXH",
-    "question": "Vì sao tranh chấp lao động tập thể về quyền có thể đưa ra Tòa án xét xử, còn tranh chấp tập thể về lợi ích lại KHÔNG đưa ra Tòa án mà có thể dẫn tới đình công?",
-    "options": [
-      "Tranh chấp tập thể về lợi ích thường có giá trị nhỏ hơn nên thuộc thẩm quyền UBND cấp xã giải quyết.",
-      "Tranh chấp tập thể về quyền không cần qua hòa giải viên còn tranh chấp về lợi ích bắt buộc ra Tòa trước.",
-      "Pháp luật cấm người lao động khởi kiện doanh nghiệp nếu số người tham gia tranh chấp từ 10 người trở lên.",
-      "Tòa án chỉ xét xử theo quy định đã có; còn đòi điều kiện mới (tăng lương) là việc thương lượng."
-    ],
-    "answer": 2,
-    "explanation": "[Thông hiểu] Giải thích trực tiếp tại Bài 7 (mục 7.4, tr. 19): tranh chấp về quyền liên quan đến hiểu và thực hiện quy định ĐÃ CÓ (VD không trả tiền ăn ca ghi trong thỏa ước → ra Tòa án); tranh chấp về lợi ích là đòi điều kiện MỚI chưa có (VD đòi tăng lương 10% → Tòa không có điều luật phán xử → thương lượng, hòa giải, trọng tài, có thể đình công)."
-  },
-  {
-    "id": 95,
-    "topic": "Phần 7 (Bài 7): Lao động đặc thù, quan hệ tập thể, tranh chấp & BHXH",
-    "question": "Cuộc đình công nào sau đây bị coi là BẤT HỢP PHÁP theo BLLĐ 2019?",
-    "options": [
-      "Đình công do tổ chức đại diện NLĐ có quyền thương lượng tập thể lãnh đạo trong tranh chấp tập thể về lợi ích sau khi hòa giải không thành.",
-      "Một nhóm công nhân tự phát kêu gọi nhau ngừng việc ngay để phản đối công ty chậm trả tiền thưởng đã ghi trong quy chế.",
-      "Đình công được tiến hành sau khi Hội đồng trọng tài lao động không giải quyết được tranh chấp tập thể về lợi ích.",
-      "Đình công tự nguyện, tạm thời tại doanh nghiệp may mặc không thuộc danh mục nơi cấm đình công sau khi đủ trình tự."
-    ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo Bài 7 (mục 7.5, tr. 20), trường hợp này vi phạm đồng thời 3 điều kiện: (1) tự phát, không do tổ chức đại diện NLĐ có quyền thương lượng tập thể lãnh đạo; (2) sai loại tranh chấp (chậm trả khoản đã ghi trong quy chế là tranh chấp về QUYỀN, không được đình công); (3) không qua trình tự hòa giải/trọng tài."
-  },
-  {
-    "id": 96,
-    "topic": "Phần 7 (Bài 7): Lao động đặc thù, quan hệ tập thể, tranh chấp & BHXH",
-    "question": "Theo BLLĐ 2019, hệ thống tổ chức đại diện người lao động tại cơ sở có điểm mới nào so với quy định cũ, và việc đối thoại tại nơi làm việc phải thực hiện định kỳ ít nhất bao lâu một lần?",
-    "options": [
-      "Gồm tổ chức của NLĐ tại doanh nghiệp thay thế hoàn toàn công đoàn; đối thoại mỗi tháng 01 lần.",
-      "Gồm công đoàn cơ sở và tổ chức của NLĐ tại doanh nghiệp; đối thoại ít nhất 01 năm 01 lần.",
-      "Gồm hội đồng công nhân do ban giám đốc thành lập; đối thoại định kỳ ít nhất 02 năm 01 lần.",
-      "Chỉ gồm công đoàn cơ sở trực thuộc công đoàn cấp trên; đối thoại định kỳ ít nhất 03 tháng 01 lần."
-    ],
-    "answer": 2,
-    "explanation": "[Thông hiểu] Theo Bài 7 (mục 7.3, tr. 19), điểm mới của BLLĐ 2019 là công nhận song song công đoàn cơ sở và tổ chức của NLĐ tại doanh nghiệp; đối thoại tại nơi làm việc được tổ chức định kỳ ít nhất 01 năm 01 lần."
-  },
-  {
-    "id": 97,
-    "topic": "Phần 7 (Bài 7): Lao động đặc thù, quan hệ tập thể, tranh chấp & BHXH",
-    "question": "Theo Luật BHXH 2024 (Bài 7, mục 7.6), điểm khác biệt về các chế độ được hưởng giữa BHXH bắt buộc và BHXH tự nguyện là gì?",
-    "options": [
-      "BHXH tự nguyện chỉ bao gồm chế độ hưu trí hằng tháng, không có chế độ tử tuất và không có trợ cấp thai sản.",
-      "BHXH bắt buộc và BHXH tự nguyện đều bao gồm đầy đủ 5 chế độ giống nhau kể cả ốm đau và tai nạn lao động.",
-      "Bắt buộc gồm 5 chế độ (ốm đau, thai sản, hưu trí, tử tuất, TNLĐ–BNN); tự nguyện có hưu trí, tử tuất và trợ cấp thai sản.",
-      "BHXH bắt buộc do người sử dụng lao động đóng toàn bộ 100%, còn BHXH tự nguyện do Nhà nước hỗ trợ đóng toàn bộ."
-    ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo bảng mục 7.6 (Bài 7, tr. 20), BHXH bắt buộc (NLĐ và NSDLĐ cùng đóng) gồm 5 chế độ: ốm đau, thai sản, hưu trí, tử tuất, TNLĐ–BNN; còn BHXH tự nguyện (người tham gia tự chọn mức đóng) gồm hưu trí, tử tuất và Luật BHXH 2024 mới bổ sung thêm trợ cấp thai sản."
-  },
-  {
-    "id": 98,
-    "topic": "Phần 7 (Bài 7): Lao động đặc thù, quan hệ tập thể, tranh chấp & BHXH",
-    "question": "Theo lộ trình tăng tuổi nghỉ hưu trong điều kiện lao động bình thường nêu trong Bài 7 (mục 7.2), độ tuổi nghỉ hưu của nam và nữ sẽ đạt mốc nào và vào năm nào?",
-    "options": [
-      "Nam đạt 62 tuổi vào năm 2028; nữ đạt 60 tuổi vào năm 2035.",
-      "Nam đạt 65 tuổi vào năm 2030; nữ đạt 60 tuổi vào năm 2030.",
-      "Nam đạt 62 tuổi vào năm 2026; nữ đạt 58 tuổi vào năm 2032.",
-      "Nam đạt 60 tuổi vào năm 2028; nữ đạt 55 tuổi vào năm 2035."
-    ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo Bài 7 (mục 7.2, tr. 19), tuổi nghỉ hưu tăng dần theo lộ trình: nam đến đủ 62 tuổi vào năm 2028, nữ đến đủ 60 tuổi vào năm 2035 (năm 2026 là nam 61 tuổi 6 tháng, nữ 57 tuổi)."
-  },
-  {
-    "id": 99,
-    "topic": "Phần 7 (Bài 7): Lao động đặc thù, quan hệ tập thể, tranh chấp & BHXH",
-    "question": "Cô giáo Mai công tác tại một trường ở vùng cao, biên giới và đang mang thai tháng thứ 6. Ban giám hiệu phân công cô đi công tác xa và dạy thêm buổi tối (sau 22 giờ) mà cô không đồng ý. Việc phân công này có đúng quy định của BLLĐ 2019 không?",
-    "options": [
-      "Đúng luật nếu nhà trường chi trả đầy đủ 150% lương làm thêm giờ và 30% phụ cấp làm ban đêm cho cô Mai.",
-      "Trái luật vì ở vùng cao, biên giới mốc bảo vệ là mang thai từ tháng thứ 6 không bị buộc làm đêm, thêm giờ.",
-      "Đúng luật vì chỉ khi lao động nữ mang thai từ tháng thứ 7 trở lên mới được miễn làm thêm và công tác xa.",
-      "Trái luật chỉ đối với phần làm việc ban đêm, còn lịch đi công tác xa ban ngày cô Mai vẫn phải chấp hành."
-    ],
-    "answer": 1,
-    "explanation": "[Vận dụng] Theo bảng mục 7.1 (Bài 7, tr. 18), mốc thông thường là mang thai từ tháng thứ 7, NHƯNG đối với lao động nữ làm việc ở vùng cao, vùng sâu, vùng xa, biên giới, hải đảo thì mốc bảo vệ sớm hơn là TỪ THÁNG THỨ 6 (không được sử dụng làm ban đêm, làm thêm giờ, đi công tác xa trừ khi NLĐ đồng ý)."
-  },
-  {
-    "id": 100,
-    "topic": "Phần 7 (Bài 7): Lao động đặc thù, quan hệ tập thể, tranh chấp & BHXH",
-    "question": "Chị Hà (giáo viên Toán trường tư thục) bị nhà trường ra quyết định sa thải trái luật khi đang nuôi con 9 tháng tuổi. Chị Hà muốn bảo vệ quyền lợi nhanh nhất bằng con đường Tòa án. Phương án pháp lý nào sau đây là ĐÚNG theo BLLĐ 2019?",
-    "options": [
-      "Chị Hà bắt buộc phải qua thủ tục hòa giải viên lao động trước; chỉ khi hòa giải không thành mới được nộp đơn ra Tòa trong 06 tháng.",
-      "Chị Hà có thể tự kêu gọi các giáo viên khác tổ chức đình công ngay tại trường để ép ban giám hiệu hủy quyết định sa thải.",
-      "Chị Hà có quyền khởi kiện thẳng ra Tòa án mà không bắt buộc qua hòa giải viên, trong thời hiệu 01 năm kể từ ngày phát hiện vi phạm.",
-      "Chị Hà phải chờ đến khi con đủ 12 tháng tuổi mới được khởi kiện, trong thời hiệu 03 năm giống tranh chấp hợp đồng dân sự."
-    ],
-    "answer": 2,
-    "explanation": "[Vận dụng cao] Kết hợp các quy định tại Bài 7 (mục 7.1, 7.4, 7.5 và Tình huống tổng kết tr. 32–33): (1) sa thải lao động nữ nuôi con dưới 12 tháng tuổi là trái luật; (2) tranh chấp cá nhân về bị xử lý kỷ luật sa thải hoặc đơn phương chấm dứt HĐLĐ thuộc nhóm ĐƯỢC KHỞI KIỆN THẲNG RA TÒA ÁN không bắt buộc qua hòa giải viên; (3) thời hiệu khởi kiện Tòa án là 01 năm (không phải 06 tháng của hòa giải viên hay 03 năm của hợp đồng dân sự); và không được tổ chức đình công vì đây là tranh chấp cá nhân."
+    "explanation": "[Vận dụng cao] (1) 04 giờ ngày thường (150%): 4 × 80.000 × 150% = 480.000 đ; (2) 04 giờ Chủ nhật (200%): 4 × 80.000 × 200% = 640.000 đ; (3) 02 giờ ngày lễ 02/9 (300%, chưa kể lương lễ): 2 × 80.000 × 300% = 480.000 đ; (4) Khoản trả thêm 30% cho 08 giờ làm ban đêm: 8 × 80.000 × 30% = 192.000 đ. Tổng = 480.000 + 640.000 + 480.000 + 192.000 = 1.792.000 đồng."
   }
 ]
