@@ -265,14 +265,14 @@
       "sections": [
         {
           "id": "pldc-cac-nganh-luat-chuyen-de",
-          "name": "Phần 1: Các ngành luật chuyên đề (8 bộ đề chuẩn kiểm định)",
-          "description": "Trọn bộ 8 ngành luật chuyên đề (620 câu chuẩn kiểm định Python, 0 lộ độ dài, đầy đủ bài tập tình huống & căn cứ pháp lý).",
+          "name": "Phần 1: Các ngành luật chuyên đề (8 bộ đề bám sát vở học)",
+          "description": "Trọn bộ 8 ngành luật chuyên đề (525 câu chuẩn kiểm định Python, bám sát 100% nội dung vở học, 0 câu dư ngoài phạm vi, 0 lộ độ dài).",
           "quizzes": [
             {
               "id": "pldc-luat-dan-su-v2",
-              "title": "Luật Dân sự (100 câu • Bản chuẩn kiểm định)",
-              "description": "6 phần theo đúng Bài giảng Luật Dân sự (BLDS 2015): Khái niệm & nguyên tắc, Chủ thể & tài sản, Giao dịch vô hiệu, Hợp đồng, Quyền sở hữu, Thừa kế & bài tập chia di sản.",
-              "questionCount": 100,
+              "title": "Luật Dân sự (75 câu • Bám sát vở học)",
+              "description": "4 phần bám sát vở học (BLDS 2015): Khái quát & chủ thể, Giao dịch dân sự & vô hiệu, Quyền sở hữu, Thừa kế & bài tập chia di sản.",
+              "questionCount": 75,
               "file": "data/phap-luat-dai-cuong/luat-dan-su.json",
               "guideId": "luat-dan-su"
             },
@@ -286,9 +286,9 @@
             },
             {
               "id": "pldc-luat-hon-nhan-gia-dinh-v2",
-              "title": "Luật Hôn nhân và gia đình (85 câu • Bản chuẩn kiểm định)",
-              "description": "6 chủ đề theo đúng Tổng hợp Luật HN&GĐ (cập nhật 2025): Nguyên tắc, Điều kiện kết hôn & phạm vi 3 đời, Kết hôn trái PL, Tài sản chung/riêng & nghĩa vụ nợ, Cha mẹ - con - cấp dưỡng, Ly hôn - chia tài sản - nuôi con.",
-              "questionCount": 85,
+              "title": "Luật Hôn nhân và gia đình (70 câu • Bám sát vở học)",
+              "description": "4 phần bám sát vở học (Luật HN&GĐ 2014): Nguyên tắc cơ bản, Kết hôn – phạm vi 3 đời – hủy KH trái PL, Quyền/NV vợ chồng & cha mẹ – con, Ly hôn – chia tài sản – nuôi con.",
+              "questionCount": 70,
               "file": "data/phap-luat-dai-cuong/luat-hon-nhan-gia-dinh.json",
               "guideId": "luat-hon-nhan-gia-dinh"
             },
@@ -302,33 +302,33 @@
             },
             {
               "id": "pldc-luat-binh-dang-gioi-v2",
-              "title": "Luật Bình đẳng giới (65 câu • Bản chuẩn kiểm định)",
-              "description": "4 phần theo Bài giảng Phần II (Bài 8–11): Khái niệm giới/giới tính, 6 nguyên tắc & biện pháp thúc đẩy, 8 lĩnh vực BĐG, Trách nhiệm & xử lý vi phạm.",
-              "questionCount": 65,
+              "title": "Luật Bình đẳng giới (55 câu • Bám sát vở học)",
+              "description": "3 phần bám sát vở học: Khái niệm – 6 nguyên tắc – biện pháp thúc đẩy BĐG, 8 lĩnh vực (4 có thúc đẩy), Hành vi bị nghiêm cấm & trách nhiệm thực hiện.",
+              "questionCount": 55,
               "file": "data/phap-luat-dai-cuong/luat-binh-dang-gioi.json",
               "guideId": "luat-lao-dong-binh-dang-gioi"
             },
             {
               "id": "pldc-luat-hinh-su",
-              "title": "Luật Hình sự (90 câu • Bản chuẩn kiểm định)",
-              "description": "5 phần theo BLHS 2015: Khái quát, 4 loại tội phạm (Đ.9), Cấu thành tội phạm & 4 hình thức lỗi, Giai đoạn/đồng phạm/thời hiệu, Hình phạt & tội phạm điển hình.",
-              "questionCount": 90,
+              "title": "Luật Hình sự (65 câu • Bám sát vở học)",
+              "description": "3 phần bám sát vở học (BLHS 2015): Khái quát, Tội phạm (4 dấu hiệu, 4 yếu tố cấu thành, tuổi 14/16, 4 hình thức lỗi, 4 loại tội phạm) & Hình phạt chính/bổ sung.",
+              "questionCount": 65,
               "file": "data/phap-luat-dai-cuong/luat-hinh-su.json",
               "guideId": "luat-hinh-su"
             },
             {
               "id": "pldc-luat-phong-chong-tham-nhung",
-              "title": "Luật Phòng, chống tham nhũng (65 câu • Bản chuẩn kiểm định)",
-              "description": "4 phần theo Luật PCTN 2018 & BLHS 2015: Khái quát, 12 hành vi khu vực NN vs 3 ngoài NN, 7 tội phạm tham nhũng (Đ.353–359) & tài sản tham nhũng, 3 trụ cột PCTN.",
-              "questionCount": 65,
+              "title": "Luật Phòng, chống tham nhũng (55 câu • Bám sát vở học)",
+              "description": "3 phần bám sát vở học (Luật PCTN 2018 & BLHS 2015): Khái niệm & 3 đặc điểm, Hành vi tham nhũng (12 NN / 3 ngoài NN) & 7 tội phạm tham nhũng, 3 giải pháp & cơ quan PCTN.",
+              "questionCount": 55,
               "file": "data/phap-luat-dai-cuong/luat-phong-chong-tham-nhung.json",
               "guideId": "luat-phong-chong-tham-nhung"
             },
             {
               "id": "pldc-luat-giao-duc-nha-giao",
-              "title": "Luật Giáo dục & Luật Nhà giáo (65 câu • Bản chuẩn kiểm định)",
-              "description": "Cập nhật hiệu lực 01/01/2026 (Luật 123/2025/QH15 & Luật Nhà giáo 73/2025/QH15): Hệ thống GD, Phổ cập, Văn bằng số, Người học, Chức danh & Quyền/NV nhà giáo, Điều cấm.",
-              "questionCount": 65,
+              "title": "Luật Giáo dục & Nhà giáo (55 câu • Bám sát vở học)",
+              "description": "4 phần bám sát vở học (Luật Giáo dục 2019): Mục tiêu – 3 nguyên lý, Hệ thống GD quốc dân & các cơ sở GD, Người học (5 tên gọi, quyền/NV), Giáo viên vs Giảng viên & 6 điều cấm Đ.22.",
+              "questionCount": 55,
               "file": "data/phap-luat-dai-cuong/luat-giao-duc-nha-giao.json",
               "guideId": "luat-giao-duc-nha-giao"
             }

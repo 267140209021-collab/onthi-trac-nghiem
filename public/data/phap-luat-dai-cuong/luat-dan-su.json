@@ -1,1302 +1,977 @@
 [
   {
     "id": 1,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & nguyên tắc",
-    "question": "Bộ luật Dân sự năm 2015 được Quốc hội thông qua và chính thức có hiệu lực từ mốc thời gian nào?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Luật Dân sự được định nghĩa là ngành luật điều chỉnh các quan hệ xã hội cơ bản nào?",
     "options": [
-      "Thông qua ngày 24/11/2015, có hiệu lực từ ngày 01/01/2017.",
-      "Thông qua ngày 19/06/2015, có hiệu lực từ ngày 01/01/2016.",
-      "Thông qua ngày 24/11/2015, có hiệu lực từ ngày 01/07/2016.",
-      "Thông qua ngày 27/11/2015, có hiệu lực từ ngày 01/07/2017."
+      "Quan hệ giữa Nhà nước với người phạm tội cùng trình tự xét xử hình sự tại Tòa.",
+      "Quan hệ quản lý hành chính nhà nước và xử phạt vi phạm của cơ quan công quyền.",
+      "Quan hệ thu chi ngân sách nhà nước, thuế, phí và phân bổ nguồn lực tài chính giữa các địa phương.",
+      "Quan hệ tài sản và quan hệ nhân thân, xác định địa vị pháp lý cho cá nhân, pháp nhân."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Bài giảng Luật Dân sự (Bài 1, mục 1.1, tr. 2), BLDS 2015 được Quốc hội thông qua ngày 24/11/2015 và có hiệu lực từ ngày 01/01/2017. Mốc 01/07/2016 thường bị nhầm với thời điểm có hiệu lực dự kiến ban đầu của một số bộ luật khác thông qua cùng kỳ họp."
+    "answer": 3,
+    "explanation": "[Nhận biết] Luật Dân sự là ngành luật điều chỉnh các quan hệ tài sản và quan hệ nhân thân, xác định địa vị pháp lý và chuẩn mực ứng xử cho cá nhân, pháp nhân trong giao lưu dân sự."
   },
   {
     "id": 2,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & nguyên tắc",
-    "question": "Cơ sở hình thành đặc trưng của các quan hệ do Luật Dân sự điều chỉnh gồm bốn yếu tố nào sau đây?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Theo BLDS 2015, đối tượng điều chỉnh của Luật Dân sự bao gồm hai nhóm quan hệ nào sau đây?",
     "options": [
-      "Bình đẳng, phục tùng mệnh lệnh, độc lập tài sản và tự thỏa thuận.",
-      "Tự nguyện, công khai minh bạch, liên đới tài sản và tự chịu trách nhiệm.",
-      "Bình đẳng, ưu tiên hòa giải, bảo vệ bên yếu thế và bồi thường thiệt hại.",
-      "Bình đẳng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm."
+      "Quan hệ lao động làm công ăn lương và bảo hiểm xã hội.",
+      "Quan hệ tài sản và quan hệ nhân thân phát sinh trong giao lưu dân sự.",
+      "Quan hệ tổ chức bộ máy nhà nước và giám sát công vụ.",
+      "Quan hệ điều tra, truy tố, xét xử và thi hành án hình sự của Tòa án."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Định nghĩa Luật Dân sự (Bài 1, mục 1.1, tr. 2) xác định bốn yếu tố nền tảng của quan hệ dân sự là: bình đẳng, tự do ý chí, độc lập về tài sản và tự chịu trách nhiệm. Ý 'phục tùng mệnh lệnh' thuộc Luật Hành chính; ý 'ưu tiên hòa giải, bồi thường' là biểu hiện của phương pháp điều chỉnh."
+    "answer": 1,
+    "explanation": "[Nhận biết] Đối tượng điều chỉnh của Luật Dân sự gồm hai nhóm: quan hệ tài sản (gắn với vật, tiền, giấy tờ có giá, quyền tài sản) và quan hệ nhân thân (gắn với giá trị tinh thần)."
   },
   {
     "id": 3,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & nguyên tắc",
-    "question": "Đối tượng điều chỉnh của Luật Dân sự bao gồm hai nhóm quan hệ xã hội nào?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Theo BLDS 2015, tài sản trong quan hệ tài sản bao gồm bốn loại cụ thể nào?",
     "options": [
-      "Quan hệ quản lý hành chính và quan hệ bồi thường thiệt hại.",
-      "Quan hệ kinh doanh thương mại và quan hệ hôn nhân gia đình.",
-      "Quan hệ tài sản và quan hệ nhân thân giữa các chủ thể bình đẳng.",
-      "Quan hệ sở hữu tài sản và quan hệ hợp đồng lao động."
+      "Động sản, bất động sản và bí mật đời tư.",
+      "Vật, tiền mặt, danh dự cá nhân và đất đai.",
+      "Vật, tiền, giấy tờ có giá và quyền tài sản.",
+      "Tiền, giấy tờ tùy thân, quyền tác giả nhân thân và vật."
     ],
     "answer": 2,
-    "explanation": "[Nhận biết] Theo Bài 1 (mục 1.2, tr. 2), đối tượng điều chỉnh của Luật Dân sự gồm hai nhóm: quan hệ tài sản và quan hệ nhân thân hình thành trên cơ sở bình đẳng. Hợp đồng lao động thuộc Luật Lao động; quản lý hành chính thuộc Luật Hành chính."
+    "explanation": "[Nhận biết] Quan hệ tài sản trong Luật Dân sự gắn với tài sản cụ thể gồm bốn loại: vật, tiền, giấy tờ có giá và quyền tài sản."
   },
   {
     "id": 4,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & nguyên tắc",
-    "question": "Phương pháp điều chỉnh đặc trưng của ngành Luật Dân sự là phương pháp nào?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Điểm khác biệt cơ bản giữa quan hệ tài sản và quan hệ nhân thân trong Luật Dân sự là gì?",
     "options": [
-      "Quyền uy – cưỡng chế theo trình tự tư pháp.",
-      "Mệnh lệnh – phục tùng kết hợp thuyết phục.",
-      "Tập trung thống nhất kết hợp phân cấp quản lý.",
-      "Bình đẳng – thỏa thuận giữa các chủ thể."
+      "Quan hệ tài sản trị giá được bằng tiền và chuyển giao được; quan hệ nhân thân không chuyển giao được.",
+      "Quan hệ tài sản chỉ phát sinh giữa tổ chức; quan hệ nhân thân chỉ giữa cá nhân.",
+      "Quan hệ tài sản phát sinh khi lập văn bản công chứng; quan hệ nhân thân phát sinh từ hợp đồng mua bán.",
+      "Quan hệ tài sản không giải quyết bằng hòa giải; quan hệ nhân thân luôn ra Tòa."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Do các bên trong quan hệ dân sự có vị thế ngang hàng nhau, Luật Dân sự sử dụng phương pháp bình đẳng – thỏa thuận (Bài 1, mục 1.3, tr. 3). Mệnh lệnh – phục tùng là phương pháp của Luật Hành chính; quyền uy – cưỡng chế gắn với Luật Hình sự."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Quan hệ tài sản trị giá được bằng tiền và có thể chuyển giao giữa các chủ thể (mua bán, tặng cho, thừa kế); quan hệ nhân thân gắn liền với cá nhân, không chuyển giao được."
   },
   {
     "id": 5,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & nguyên tắc",
-    "question": "Theo Điều 5 và Điều 6 BLDS 2015, khi phát sinh vụ việc dân sự mà các bên không có thỏa thuận và pháp luật không quy định, thứ tự ưu tiên áp dụng tiếp theo là gì?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Nhận định nào sau đây là ĐÚNG về quan hệ nhân thân trong Luật Dân sự?",
     "options": [
-      "Nguyên tắc cơ bản → tập quán → tương tự pháp luật, án lệ, lẽ công bằng.",
-      "Tập quán → tương tự pháp luật → nguyên tắc cơ bản, án lệ, lẽ công bằng.",
-      "Tương tự pháp luật → tập quán → nguyên tắc cơ bản, án lệ, lẽ công bằng.",
-      "Án lệ, lẽ công bằng → tập quán → tương tự pháp luật, nguyên tắc cơ bản."
+      "Chỉ bao gồm quyền sở hữu nhà ở, quyền thừa kế di sản và quyền đòi nợ giữa các cá nhân trong giao lưu dân sự.",
+      "Hoàn toàn không phát sinh bồi thường tiền ngay cả khi bị chủ thể khác xâm phạm nghiêm trọng.",
+      "Gắn với giá trị tinh thần, không chuyển giao được nhưng khi bị xâm phạm vẫn có thể bồi thường bằng tiền.",
+      "Có thể tự do mua bán, tặng cho người khác nếu hai bên lập văn bản thỏa thuận tự nguyện."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Điều 5, Điều 6 BLDS 2015 (Bài 1, mục 1.5, tr. 4), thứ tự ưu tiên gồm 4 bậc: (1) Thỏa thuận của các bên và quy định của luật; (2) Tập quán (không trái nguyên tắc cơ bản); (3) Áp dụng tương tự pháp luật; (4) Nguyên tắc cơ bản, án lệ, lẽ công bằng."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Quan hệ nhân thân gắn với các giá trị tinh thần (họ tên, hình ảnh, danh dự, nhân phẩm, uy tín), không chuyển giao được, nhưng khi bị xâm phạm thì người vi phạm vẫn có thể phải bồi thường bằng tiền."
   },
   {
     "id": 6,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & nguyên tắc",
-    "question": "Nhận định nào sau đây phản ánh đúng bản chất của quan hệ nhân thân trong Luật Dân sự?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Phương pháp điều chỉnh đặc trưng của Luật Dân sự là phương pháp nào?",
     "options": [
-      "Gắn liền với chủ thể, không thể chuyển giao và không trị giá được bằng tiền.",
-      "Không thể chuyển giao cho người khác nhưng vẫn định giá được bằng tiền khi giao dịch.",
-      "Gắn liền với chủ thể, có thể chuyển giao nếu các bên lập văn bản công chứng.",
-      "Không trị giá được bằng tiền nên khi bị xâm phạm cũng không được yêu cầu bồi thường tiền."
+      "Cưỡng chế hình sự kết hợp hình phạt răn đe xã hội.",
+      "Bình đẳng, thỏa thuận, tự định đoạt và ưu tiên thương lượng, hòa giải.",
+      "Mệnh lệnh hành chính đơn phương buộc cấp dưới phục tùng.",
+      "Áp đặt quyền uy nhà nước không cho phép các bên tự thỏa thuận nội dung."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo Bài 1 (mục 1.2, tr. 2–3), quan hệ nhân thân xoay quanh giá trị tinh thần (danh dự, nhân phẩm, hình ảnh...), gắn với chủ thể, không chuyển giao được và không trị giá được bằng tiền. Điểm dễ nhầm: tuy bản thân quyền nhân thân không trị giá bằng tiền, nhưng khi bị xâm phạm vẫn có thể được bồi thường bằng tiền."
+    "answer": 1,
+    "explanation": "[Nhận biết] Phương pháp điều chỉnh của Luật Dân sự là bình đẳng – thỏa thuận, tự định đoạt, ưu tiên thương lượng – hòa giải; trách nhiệm chủ yếu là trách nhiệm tài sản."
   },
   {
     "id": 7,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & nguyên tắc",
-    "question": "Vì sao bài giảng khẳng định quan hệ tài sản 'thường' mang tính đền bù ngang giá chứ không phải trong mọi trường hợp?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Trong phương pháp điều chỉnh của Luật Dân sự, loại trách nhiệm pháp lý chủ yếu được áp dụng khi có vi phạm là gì?",
     "options": [
-      "Vì quan hệ tài sản giữa cá nhân với cơ quan nhà nước không áp dụng đền bù.",
-      "Vì chỉ những giao dịch có giá trị lớn mới áp dụng nguyên tắc đền bù ngang giá.",
-      "Vì tồn tại những quan hệ tài sản không có đền bù tương ứng như tặng cho, thừa kế.",
-      "Vì giá cả thị trường biến động nên hai bên hiếm khi định giá thật sự ngang bằng."
+      "Trách nhiệm chính trị do cơ quan quyền lực nhà nước xem xét.",
+      "Trách nhiệm kỷ luật buộc thôi việc hoặc hạ bậc lương.",
+      "Trách nhiệm tài sản giữa các bên tham gia quan hệ dân sự.",
+      "Trách nhiệm hình sự với hình phạt tù có thời hạn."
     ],
     "answer": 2,
-    "explanation": "[Thông hiểu] Theo Bài 1 (mục 1.2a, tr. 2), quan hệ tài sản thường mang tính đền bù ngang giá (như mua bán: giao xe nhận tiền), nhưng có ngoại lệ như tặng cho và thừa kế (tài sản chuyển dịch mà bên nhận không phải đền bù lại giá trị tương ứng)."
+    "explanation": "[Thông hiểu] Do các chủ thể bình đẳng và độc lập về tài sản, trách nhiệm pháp lý chủ yếu trong Luật Dân sự là trách nhiệm tài sản (như bồi thường thiệt hại, hoàn trả tài sản)."
   },
   {
     "id": 8,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & nguyên tắc",
-    "question": "Đặc điểm nào sau đây thể hiện trực tiếp tính chất của trách nhiệm pháp lý trong phương pháp điều chỉnh của Luật Dân sự?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Nội dung nào sau đây KHÔNG thuộc năm nguyên tắc cơ bản của pháp luật dân sự quy định tại Đ.3 BLDS 2015?",
     "options": [
-      "Tòa án có thể áp dụng hình phạt cải tạo không giam giữ nếu bên vi phạm không trả nợ.",
-      "Bắt buộc áp dụng phạt tiền sung công quỹ nhà nước kèm biện pháp cưỡng chế hành chính.",
-      "Chủ yếu là trách nhiệm tài sản như bồi thường thiệt hại, phạt vi phạm hợp đồng.",
-      "Chủ yếu là trách nhiệm kỷ luật và cảnh cáo công khai tại nơi cư trú của bên vi phạm."
+      "Nguyên tắc thiện chí, trung thực và tự chịu trách nhiệm dân sự khi vi phạm.",
+      "Tự do, tự nguyện cam kết, thỏa thuận xác lập quyền và nghĩa vụ.",
+      "Mọi cá nhân, pháp nhân đều bình đẳng, không bị phân biệt đối xử.",
+      "Nguyên tắc mệnh lệnh, phục tùng tuyệt đối quyết định của cơ quan quản lý."
     ],
-    "answer": 2,
-    "explanation": "[Thông hiểu] Theo Bài 1 (mục 1.3, tr. 3), trách nhiệm trong Luật Dân sự chủ yếu là trách nhiệm tài sản (bồi thường thiệt hại, phạt vi phạm hợp đồng), khác với phạt tù/cải tạo không giam giữ của Luật Hình sự hay phạt tiền sung công quỹ của Luật Hành chính."
+    "answer": 3,
+    "explanation": "[Nhận biết] Đ.3 BLDS 2015 quy định 5 nguyên tắc cơ bản: (1) Bình đẳng; (2) Tự do, tự nguyện cam kết, thỏa thuận; (3) Thiện chí, trung thực; (4) Không xâm phạm lợi ích quốc gia, công cộng, quyền lợi hợp pháp của người khác; (5) Tự chịu trách nhiệm dân sự. 'Mệnh lệnh, phục tùng' là đặc trưng của Luật Hành chính."
   },
   {
     "id": 9,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & nguyên tắc",
-    "question": "Trong năm nguyên tắc cơ bản tại Điều 3 BLDS 2015, hai nguyên tắc nào đóng vai trò đặt ra giới hạn cho quyền tự do thỏa thuận của các bên?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Hai doanh nghiệp thỏa thuận chia thị trường nhằm ép giá người tiêu dùng, gây thiệt hại lợi ích công cộng. Thỏa thuận này vi phạm trực tiếp nguyên tắc nào tại Đ.3 BLDS 2015?",
     "options": [
-      "Bình đẳng trước pháp luật và tự chịu trách nhiệm dân sự khi vi phạm.",
-      "Thiện chí, trung thực và không xâm phạm lợi ích chung, quyền người khác.",
-      "Tự do cam kết thỏa thuận và bình đẳng giữa các cá nhân, pháp nhân.",
-      "Ưu tiên hòa giải, thương lượng và tự chịu trách nhiệm bằng tài sản riêng."
+      "Cá nhân tự do lập di chúc định đoạt toàn bộ tài sản thuộc quyền sở hữu của mình.",
+      "Ưu tiên sử dụng hình thức văn bản có công chứng cho mọi thỏa thuận thương mại giữa các bên.",
+      "Mọi cá nhân có năng lực pháp luật dân sự như nhau từ khi sinh ra đến khi chết.",
+      "Không xâm phạm lợi ích quốc gia, lợi ích công cộng và quyền lợi hợp pháp của người khác."
     ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo Bài 1 (mục 1.4, tr. 4), nguyên tắc 1–2 (bình đẳng; tự do, tự nguyện cam kết) trao quyền tự do; nguyên tắc 3–4 (thiện chí, trung thực; không xâm phạm lợi ích quốc gia, công cộng, quyền người khác) đặt giới hạn cho tự do; nguyên tắc 5 nói về hậu quả tự chịu trách nhiệm khi làm sai."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Đ.3 BLDS 2015, việc xác lập, thực hiện, chấm dứt quyền và nghĩa vụ dân sự không được xâm phạm đến lợi ích quốc gia, dân tộc, lợi ích công cộng, quyền và lợi ích hợp pháp của người khác."
   },
   {
     "id": 10,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & nguyên tắc",
-    "question": "Khi thụ lý một tranh chấp dân sự mới phát sinh nhưng pháp luật hiện hành chưa có điều luật trực tiếp điều chỉnh, Tòa án phải xử lý như thế nào theo BLDS 2015?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Điểm phân biệt đúng giữa năng lực pháp luật dân sự (NLPLDS) và năng lực hành vi dân sự (NLHVDS) của cá nhân là gì?",
     "options": [
-      "Chuyển hồ sơ sang UBND cấp tỉnh để ban hành quyết định hành chính giải quyết thay.",
-      "Không được từ chối; giải quyết theo tập quán, tương tự pháp luật, án lệ, lẽ công bằng.",
-      "Tạm đình chỉ vụ án và kiến nghị Quốc hội ban hành quy định bổ sung cho phù hợp.",
-      "Trả lại đơn khởi kiện do vụ việc chưa thuộc phạm vi điều chỉnh trực tiếp của luật."
+      "NLPLDS phụ thuộc vào học vấn và tài sản sở hữu; NLHVDS chỉ tồn tại đối với pháp nhân thương mại.",
+      "NLPLDS là khả năng có quyền, nghĩa vụ như nhau từ lúc sinh ra; NLHVDS là khả năng tự xác lập quyền, nghĩa vụ theo tuổi.",
+      "NLPLDS cho phép tự ký mọi hợp đồng mua bán nhà đất; NLHVDS chỉ áp dụng trong trường hợp cá nhân đứng ra lập di chúc miệng.",
+      "NLPLDS chỉ xuất hiện khi cá nhân đủ 18 tuổi; NLHVDS có sẵn từ khi sinh ra và giống nhau ở mọi công dân."
     ],
     "answer": 1,
-    "explanation": "[Thông hiểu] Theo Điều 6 BLDS 2015 và Bài 1 (mục 1.5, tr. 4), Tòa án không được từ chối giải quyết vụ việc dân sự với lý do chưa có điều luật để áp dụng; đây là điểm mới quan trọng của BLDS 2015, giải quyết theo thứ tự tập quán → tương tự pháp luật → nguyên tắc cơ bản, án lệ, lẽ công bằng."
+    "explanation": "[Thông hiểu] NLPLDS là khả năng có quyền, nghĩa vụ dân sự (từ khi sinh ra đến khi chết, như nhau ở mọi cá nhân). NLHVDS là khả năng tự mình xác lập, thực hiện quyền, nghĩa vụ dân sự (phát triển theo độ tuổi và khả năng nhận thức)."
   },
   {
     "id": 11,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & nguyên tắc",
-    "question": "Tình huống nào dưới đây làm phát sinh quan hệ pháp luật dân sự chứ không phải quan hệ pháp luật hành chính?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Theo BLDS 2015, giao dịch dân sự của người chưa đủ 06 tuổi được xác lập và thực hiện như thế nào?",
     "options": [
-      "Sở Giáo dục ra quyết định thu hồi giấy phép hoạt động của một trung tâm gia sư vi phạm quy định.",
-      "Cảnh sát giao thông lập biên bản xử phạt sinh viên M số tiền 500 nghìn đồng do vượt đèn đỏ.",
-      "Chi cục Thuế gửi thông báo truy thu tiền thuế và phạt chậm nộp đối với hộ kinh doanh của bà N.",
-      "UBND xã X ký hợp đồng thuê xe ô tô của anh K với giá 2 triệu đồng để phục vụ chuyến công tác."
+      "Tự mình xác lập giao dịch sinh hoạt nhỏ nếu có người làm chứng.",
+      "Chỉ cần có sự đồng ý bằng lời nói của giáo viên chủ nhiệm hoặc người thân.",
+      "Do người đại diện theo pháp luật của người đó xác lập và thực hiện.",
+      "Tự mình xác lập mọi giao dịch mua bán trừ bất động sản giá trị lớn."
     ],
-    "answer": 3,
-    "explanation": "[Vận dụng] Theo Bài 1 (mục 1.1) và Bài 2 (mục 2.1, tr. 5), khi UBND xã thuê xe thì cơ quan nhà nước tham gia giao dịch trên cơ sở bình đẳng, thỏa thuận như chủ thể bình thường nên đây là quan hệ dân sự. Ba tình huống còn lại đều có một bên nhân danh quyền lực nhà nước ra quyết định đơn phương (quan hệ hành chính)."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Người chưa đủ 06 tuổi chưa có năng lực hành vi dân sự đầy đủ; mọi giao dịch dân sự của người chưa đủ 06 tuổi đều do người đại diện theo pháp luật xác lập, thực hiện."
   },
   {
     "id": 12,
-    "topic": "Phần 1 (Bài 1): Khái niệm, đối tượng, phương pháp & nguyên tắc",
-    "question": "Tại một địa phương có tập quán lâu đời là con gái đã đi lấy chồng thì không được chia phần ruộng đất khi cha mẹ mất không để lại di chúc. Khi xảy ra tranh chấp thừa kế, Tòa án có áp dụng tập quán này không?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Bé Minh 11 tuổi tự lấy tiền tiết kiệm đi mua một chiếc điện thoại trị giá 18 triệu đồng mà không hỏi ý kiến cha mẹ. Giao dịch này được đánh giá thế nào theo BLDS 2015?",
     "options": [
-      "Không, vì pháp luật đã có quy định về thừa kế và tập quán này trái nguyên tắc bình đẳng.",
-      "Có, nếu đa số thành viên trong dòng họ đồng ý lập biên bản xác nhận tập quán đó.",
-      "Không, vì tập quán chỉ được áp dụng trong tranh chấp hợp đồng mua bán chứ không áp dụng cho thừa kế.",
-      "Có, vì tập quán địa phương đã lặp đi lặp lại trong thời gian dài và được thừa nhận rộng rãi."
+      "Cần có sự đồng ý của người đại diện theo pháp luật vì vượt quá nhu cầu sinh hoạt hằng ngày.",
+      "Hoàn toàn hợp lệ vì người từ đủ 06 tuổi được tự mua động sản không đăng ký.",
+      "Hợp lệ vì tiền tiết kiệm thuộc quyền quản lý riêng của bé Minh nên không cần hỏi.",
+      "Chỉ bị coi là không hợp lệ nếu cửa hàng bán điện thoại không xuất hóa đơn giá trị gia tăng cho người mua."
     ],
     "answer": 0,
-    "explanation": "[Vận dụng] Theo Điều 5 BLDS 2015 (Bài 1, mục 1.5, tr. 4), tập quán chỉ được áp dụng khi pháp luật không quy định, các bên không thỏa thuận VÀ tập quán không được trái các nguyên tắc cơ bản tại Điều 3. Ở đây pháp luật đã quy định rõ bình đẳng nam nữ về thừa kế (Bài 6, mục 6.2a), nên tập quán phân biệt đối xử này không được áp dụng."
+    "explanation": "[Vận dụng] Người từ đủ 06 tuổi đến chưa đủ 15 tuổi khi xác lập, thực hiện giao dịch dân sự phải được người đại diện theo pháp luật đồng ý, trừ giao dịch phục vụ nhu cầu sinh hoạt hằng ngày phù hợp với lứa tuổi. Mua điện thoại 18 triệu vượt quá nhu cầu sinh hoạt hằng ngày."
   },
   {
     "id": 13,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Năng lực pháp luật dân sự của cá nhân bắt đầu và chấm dứt vào thời điểm nào?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Bạn Lan 16 tuổi tự mình ký hợp đồng bán một thửa đất đứng tên mình (được ông nội tặng cho trước đó) mà không có sự đồng ý của cha mẹ. Nhận định nào sau đây là ĐÚNG?",
     "options": [
-      "Bắt đầu từ khi đủ 18 tuổi và chấm dứt khi mất khả năng lao động.",
-      "Bắt đầu từ khi thành thai và chấm dứt khi Tòa án tuyên bố mất năng lực.",
-      "Bắt đầu từ khi đủ 6 tuổi và chấm dứt khi người đó chết.",
-      "Bắt đầu từ khi sinh ra và chấm dứt khi người đó chết."
+      "Không đủ điều kiện chủ thể vì người từ đủ 15 đến dưới 18 tuổi giao dịch bất động sản phải có đại diện đồng ý.",
+      "Giao dịch chỉ cần có hai người làm chứng đủ 18 tuổi ký xác nhận là mặc nhiên có hiệu lực pháp lý mà không cần ý kiến cha mẹ.",
+      "Có hiệu lực vì thửa đất đứng tên riêng bạn Lan nên cha mẹ không có quyền can thiệp.",
+      "Giao dịch có hiệu lực vì người từ đủ 15 tuổi tự thực hiện mọi giao dịch dân sự không ngoại lệ."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo Điều 16 BLDS 2015 (Bài 2, mục 2.2, tr. 5), năng lực pháp luật dân sự của cá nhân có từ khi người đó sinh ra và chấm dứt khi người đó chết. Lưu ý không nhầm với ngoại lệ bảo vệ quyền thừa kế của thai nhi (Bài 6, mục 6.2d)."
+    "answer": 0,
+    "explanation": "[Vận dụng] Người từ đủ 15 tuổi đến chưa đủ 18 tuổi tự mình xác lập, thực hiện giao dịch dân sự, TRỪ giao dịch liên quan đến bất động sản, động sản phải đăng ký và giao dịch khác theo luật định phải có sự đồng ý của người đại diện theo pháp luật."
   },
   {
     "id": 14,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Theo BLDS 2015, cá nhân có năng lực hành vi dân sự đầy đủ kể từ độ tuổi nào (nếu không thuộc trường hợp bị Tòa án tuyên bố mất, hạn chế hoặc khó khăn nhận thức)?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Người từ đủ 18 tuổi trở lên có năng lực hành vi dân sự đầy đủ, TRỪ trường hợp nào sau đây?",
     "options": [
-      "Từ đủ 15 tuổi trở lên.",
-      "Từ đủ 16 tuổi trở lên.",
-      "Từ đủ 18 tuổi trở lên.",
-      "Từ đủ 20 tuổi trở lên."
+      "Đang học đại học chưa có thu nhập ổn định và còn phụ thuộc tài chính gia đình.",
+      "Bị cơ quan công an xử phạt vi phạm hành chính về lỗi giao thông đường bộ hoặc đang tranh chấp hợp đồng thuê nhà.",
+      "Bị Tòa án tuyên bố mất, hạn chế NLHVDS hoặc có khó khăn trong nhận thức, làm chủ hành vi.",
+      "Chưa lập gia đình hoặc đang sinh sống tạm thời tại địa phương khác nơi thường trú."
     ],
     "answer": 2,
-    "explanation": "[Nhận biết] Theo Bài 2 (mục 2.2, tr. 6), người từ đủ 18 tuổi trở lên có NLHVDS đầy đủ, trừ các trường hợp bị Tòa án tuyên bố tại Điều 22, 23, 24. Mốc 16 tuổi dễ nhầm với độ tuổi chịu trách nhiệm hành chính/hình sự; mốc 15 tuổi là nấc tự giao dịch có ngoại lệ."
+    "explanation": "[Thông hiểu] Cá nhân từ đủ 18 tuổi trở lên có năng lực hành vi dân sự đầy đủ, trừ trường hợp Tòa án tuyên bố mất năng lực hành vi dân sự, hạn chế năng lực hành vi dân sự hoặc có khó khăn trong nhận thức, làm chủ hành vi."
   },
   {
     "id": 15,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Căn cứ nào sau đây là nguyên nhân để Tòa án tuyên bố một người bị hạn chế năng lực hành vi dân sự theo Điều 24 BLDS 2015?",
+    "topic": "Phần 1: Khái quát Luật Dân sự & Năng lực chủ thể",
+    "question": "Ông K 35 tuổi nghiện ma túy nặng, liên tục bán tài sản gia đình để mua ma túy nên vợ ông yêu cầu Tòa án can thiệp. Tòa án có thể tuyên ông K thuộc tình trạng năng lực hành vi dân sự nào?",
     "options": [
-      "Bị tai nạn thể chất khiến nhận thức không đầy đủ nhưng chưa tới mức mất.",
-      "Mắc bệnh tâm thần dẫn đến không thể nhận thức, làm chủ được hành vi.",
-      "Nghiện ma túy, chất kích thích khác dẫn đến phá tán tài sản của gia đình.",
-      "Đang chấp hành án phạt tù có thời hạn theo bản án hình sự có hiệu lực."
+      "Hạn chế năng lực hành vi dân sự do nghiện ma túy dẫn đến phá tán tài sản gia đình.",
+      "Mất hoàn toàn năng lực pháp luật dân sự trong suốt thời gian cai nghiện.",
+      "Chưa có năng lực hành vi dân sự như nhóm trẻ em dưới 06 tuổi.",
+      "Đầy đủ năng lực hành vi dân sự vì người trên 18 tuổi không thể bị Tòa án hạn chế giao dịch."
     ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Điều 24 BLDS 2015 (Bài 2, mục 2.2, tr. 6), hạn chế NLHVDS áp dụng đối với người nghiện ma túy, chất kích thích khác dẫn đến phá tán tài sản gia đình (không liên quan đến bệnh tâm thần như Đ.22 hay suy giảm nhận thức thể chất/tinh thần như Đ.23)."
+    "answer": 0,
+    "explanation": "[Vận dụng] Người nghiện ma túy, nghiện các chất kích thích khác dẫn đến phá tán tài sản của gia đình thì theo yêu cầu của người có quyền, lợi ích liên quan, Tòa án có thể ra quyết định tuyên bố người này là người bị hạn chế năng lực hành vi dân sự."
   },
   {
     "id": 16,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Theo Điều 105 BLDS 2015, tài sản bao gồm bốn loại nào dưới đây?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Theo Đ.116 BLDS 2015, giao dịch dân sự bao gồm hai hình thức cơ bản nào?",
     "options": [
-      "Vật, tiền, sổ đỏ và quyền sở hữu trí tuệ.",
-      "Bất động sản, động sản, tiền mặt và cổ phiếu.",
-      "Tài sản hữu hình, tài sản vô hình, tiền và nợ.",
-      "Vật, tiền, giấy tờ có giá và quyền tài sản."
+      "Hợp đồng văn bản và hợp đồng lời nói.",
+      "Quan hệ tài sản và quan hệ nhân thân dân sự.",
+      "Hợp đồng và hành vi pháp lý đơn phương.",
+      "Giao dịch có đền bù và không đền bù."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Điều 105 BLDS 2015 (Bài 2, mục 2.3, tr. 6–7) liệt kê đúng 4 loại tài sản: vật, tiền, giấy tờ có giá và quyền tài sản. Bất động sản và động sản là cách phân loại tài sản (Đ.107), còn sổ đỏ không phải là giấy tờ có giá."
+    "answer": 2,
+    "explanation": "[Nhận biết] Theo Đ.116 BLDS 2015, giao dịch dân sự là hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự."
   },
   {
     "id": 17,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Loại tài sản nào sau đây thuộc nhóm bất động sản theo Điều 107 BLDS 2015?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Điểm phân biệt cốt lõi giữa hợp đồng và hành vi pháp lý đơn phương là gì?",
     "options": [
-      "Trái phiếu doanh nghiệp có kỳ hạn 5 năm trị giá 500 triệu đồng.",
-      "Quyền sở hữu trí tuệ đối với một phần mềm dạy học toán.",
-      "Xe ô tô con đã đăng ký biển số thuộc sở hữu cá nhân.",
-      "Nhà ở và công trình xây dựng gắn liền với đất đai."
+      "Hợp đồng không làm phát sinh nghĩa vụ tài sản; hành vi pháp lý đơn phương luôn buộc bên thứ ba phải trả tiền.",
+      "Hợp đồng cần sự thống nhất ý chí của từ hai bên trở lên; hành vi pháp lý đơn phương chỉ cần ý chí của một bên.",
+      "Hợp đồng luôn phải lập bằng văn bản công chứng đầy đủ; hành vi pháp lý đơn phương chỉ được thể hiện bằng lời nói.",
+      "Hợp đồng chỉ phát sinh trong lĩnh vực kinh doanh thương mại; hành vi pháp lý đơn phương chỉ phát sinh trong thừa kế."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo Điều 107 BLDS 2015 (Bài 2, mục 2.3, tr. 7), bất động sản gồm đất đai; nhà, công trình xây dựng gắn liền với đất đai; tài sản khác gắn liền với đất đai, nhà, công trình xây dựng. Xe ô tô là động sản phải đăng ký; trái phiếu là giấy tờ có giá; quyền SHTT là quyền tài sản."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Hợp đồng đòi hỏi sự thống nhất ý chí của hai hay nhiều bên (mua bán, thuê, vay, tặng cho...), còn hành vi pháp lý đơn phương chỉ thể hiện ý chí của một bên (di chúc, hứa thưởng, từ chối nhận di sản...)."
   },
   {
     "id": 18,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Cơ quan nào có thẩm quyền tuyên bố một người mất năng lực hành vi dân sự, có khó khăn trong nhận thức hoặc bị hạn chế năng lực hành vi dân sự?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Trong các giao dịch dân sự sau đây, giao dịch nào là HỢP ĐỒNG chứ KHÔNG phải hành vi pháp lý đơn phương?",
     "options": [
-      "Công an cấp xã lập biên bản xác nhận có sự chứng kiến của gia đình.",
-      "Bệnh viện tâm thần cấp tỉnh nơi trực tiếp điều trị cho người đó.",
-      "UBND cấp xã nơi người đó đăng ký thường trú.",
-      "Tòa án nhân dân theo yêu cầu và trên cơ sở kết luận giám định."
+      "Tặng cho tài sản giữa người tặng và người được tặng.",
+      "Lập di chúc để lại tài sản trước khi chết.",
+      "Từ chối nhận di sản của người thừa kế.",
+      "Thông báo hứa thưởng công khai cho người tìm được vật rơi."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo Bài 2 (mục 2.2, tr. 6), cả ba tình trạng tại Điều 22, 23, 24 đều bắt buộc phải do Tòa án tuyên bố theo yêu cầu (và dựa trên kết luận giám định đối với mất/khó khăn nhận thức); gia đình hoặc cơ sở y tế không thể tự tuyên bố."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Đây là bẫy thi kinh điển: 'Tặng cho' là hợp đồng vì cần sự thống nhất ý chí của cả hai bên (bên tặng muốn cho và bên nhận đồng ý nhận); ngược lại di chúc, hứa thưởng, từ chối nhận di sản chỉ cần ý chí của một bên nên là hành vi pháp lý đơn phương."
   },
   {
     "id": 19,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Điểm khác biệt cơ bản giữa năng lực pháp luật dân sự (NLPLDS) và năng lực hành vi dân sự (NLHVDS) của cá nhân là gì?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Hành vi nào sau đây được phân loại là hành vi pháp lý đơn phương theo BLDS 2015?",
     "options": [
-      "NLPLDS như nhau với mọi cá nhân, còn NLHVDS khác nhau tùy độ tuổi và nhận thức.",
-      "NLPLDS chỉ áp dụng cho tài sản nhỏ, còn NLHVDS áp dụng cho giao dịch bất động sản.",
-      "NLPLDS chỉ có từ đủ 18 tuổi, còn NLHVDS hình thành ngay từ khi cá nhân sinh ra.",
-      "NLPLDS do Tòa án cấp theo yêu cầu, còn NLHVDS do pháp luật mặc nhiên quy định."
+      "Chị C tặng chiếc xe máy cho em gái và em gái vui vẻ đồng ý nhận.",
+      "Ông A cho anh B vay 50 triệu đồng có trả lãi hằng tháng.",
+      "Hai bên ký thỏa thuận thuê căn hộ để ở trong một năm.",
+      "Cá nhân lập di chúc định đoạt tài sản của mình sau khi chết."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo bảng so sánh ở Bài 2 (mục 2.2, tr. 5), NLPLDS ('được có') giống nhau ở mọi cá nhân từ khi sinh ra đến khi chết; trong khi NLHVDS ('được tự làm') phát triển dần theo độ tuổi và khả năng nhận thức nên khác nhau tùy người."
+    "answer": 3,
+    "explanation": "[Nhận biết] Lập di chúc chỉ cần thể hiện ý chí của một bên (người lập di chúc) nên là hành vi pháp lý đơn phương; thuê nhà, vay tiền và tặng cho đều cần sự đồng ý của từ hai bên nên là hợp đồng."
   },
   {
     "id": 20,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Sự khác biệt về hệ quả pháp lý giữa người bị mất NLHVDS (Đ.22) và người bị hạn chế NLHVDS (Đ.24) nằm ở điểm nào?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Theo Đ.117 BLDS 2015, nội dung nào sau đây KHÔNG phải là điều kiện có hiệu lực của giao dịch dân sự?",
     "options": [
-      "Cả hai đều phải nhờ người đại diện xác lập mọi giao dịch kể cả mua đồ sinh hoạt hằng ngày.",
-      "Người mất NLHVDS chỉ cần đại diện đồng ý; người hạn chế phải do đại diện đứng ra làm thay.",
-      "Mọi giao dịch của người mất NLHVDS do đại diện làm; người hạn chế tự làm sinh hoạt hằng ngày.",
-      "Người mất NLHVDS tự làm giao dịch sinh hoạt hằng ngày; người hạn chế thì không được làm."
+      "Chủ thể tham gia giao dịch dân sự hoàn toàn tự nguyện.",
+      "Mục đích và nội dung không vi phạm điều cấm của luật, không trái đạo đức xã hội.",
+      "Giao dịch phải mang lại lợi nhuận kinh tế ngang giá cho cả hai bên tham gia.",
+      "Chủ thể có năng lực pháp luật và hành vi dân sự phù hợp."
     ],
     "answer": 2,
-    "explanation": "[Thông hiểu] Theo bảng đối chiếu tại Bài 2 (mục 2.2, tr. 6): với người mất NLHVDS (Đ.22), mọi giao dịch do người đại diện theo pháp luật thực hiện; còn với người hạn chế NLHVDS (Đ.24), giao dịch liên quan tài sản phải có đại diện đồng ý, TRỪ giao dịch phục vụ nhu cầu sinh hoạt hằng ngày."
+    "explanation": "[Nhận biết] Bốn điều kiện có hiệu lực tại Đ.117 BLDS 2015 gồm: (1) Chủ thể có NLPLDS, NLHVDS phù hợp; (2) Hoàn toàn tự nguyện; (3) Mục đích, nội dung không vi phạm điều cấm của luật, không trái đạo đức xã hội; (4) Hình thức trong trường hợp luật có quy định. Không có yêu cầu bắt buộc phải có lợi nhuận ngang giá."
   },
   {
     "id": 21,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Trường hợp nào sau đây thuộc diện 'có khó khăn trong nhận thức, làm chủ hành vi' (Đ.23) thay vì 'mất NLHVDS' (Đ.22)?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Theo Đ.117 BLDS 2015, hình thức của giao dịch dân sự là điều kiện có hiệu lực của giao dịch trong trường hợp nào?",
     "options": [
-      "Người chưa thành niên từ đủ 6 đến dưới 15 tuổi chưa hiểu hết hậu quả pháp lý của hợp đồng.",
-      "Người thành niên nghiện rượu nặng thường xuyên bán đồ đạc trong nhà lấy tiền uống.",
-      "Người thành niên do tình trạng thể chất, tinh thần mà nhận thức không đầy đủ nhưng chưa tới mức mất.",
-      "Người thành niên bị bệnh tâm thần hoàn toàn không còn khả năng nhận thức và điều khiển hành vi."
+      "Trong tất cả mọi giao dịch dân sự bất kể giá trị tài sản lớn hay nhỏ.",
+      "Chỉ khi giao dịch được xác lập bằng lời nói mà không có người làm chứng trực tiếp.",
+      "Chỉ khi một trong hai bên tham gia giao dịch là cơ quan nhà nước có thẩm quyền.",
+      "Trong trường hợp luật có quy định bắt buộc về hình thức đối với giao dịch đó."
     ],
-    "answer": 2,
-    "explanation": "[Thông hiểu] Theo Bài 2 (mục 2.2, tr. 6), Đ.23 áp dụng cho người thành niên do tình trạng thể chất hoặc tinh thần mà không đủ khả năng nhận thức, làm chủ hành vi nhưng chưa đến mức mất NLHVDS; khi đó Tòa án chỉ định người giám hộ và xác định phạm vi quyền, nghĩa vụ của người giám hộ."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Đ.117 BLDS 2015, hình thức của giao dịch dân sự là điều kiện có hiệu lực của giao dịch dân sự trong trường hợp luật có quy định (ví dụ: mua bán nhà đất phải lập thành văn bản có công chứng hoặc chứng thực)."
   },
   {
     "id": 22,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Nhận định nào sau đây là chính xác về Giấy chứng nhận quyền sử dụng đất ('sổ đỏ') dưới góc độ phân loại tài sản trong BLDS 2015?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Giao dịch dân sự có mục đích và nội dung vi phạm điều cấm của luật hoặc trái đạo đức xã hội thì hậu quả pháp lý là gì?",
     "options": [
-      "Sổ đỏ chỉ là giấy chứng nhận quyền; tài sản thực sự ở đây là quyền sử dụng đất (quyền tài sản).",
-      "Sổ đỏ là bất động sản hữu hình thuộc nhóm vật vì được gắn trực tiếp với mảnh đất.",
-      "Sổ đỏ là giấy tờ có giá đặc biệt do Nhà nước phát hành có giá trị thanh toán như tiền.",
-      "Sổ đỏ là giấy tờ có giá tương tự cổ phiếu và trái phiếu vì có thể đem thế chấp ngân hàng."
+      "Giao dịch vẫn có hiệu lực nếu các bên đã thanh toán xong.",
+      "Giao dịch dân sự đó bị vô hiệu theo quy định của BLDS 2015.",
+      "Giao dịch có hiệu lực bình thường miễn là hai bên ký tên hoàn toàn tự nguyện.",
+      "Chỉ bị hủy bỏ nếu một bên làm đơn khiếu nại lên UBND."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Đây là bẫy kinh điển được nhấn mạnh ở Bài 2 (mục 2.3, tr. 7): sổ đỏ chỉ là giấy chứng nhận quyền, KHÔNG phải giấy tờ có giá (khác cổ phiếu, trái phiếu, séc); tài sản ở đây là quyền sử dụng đất (thuộc nhóm quyền tài sản)."
+    "answer": 1,
+    "explanation": "[Nhận biết] Mục đích và nội dung không vi phạm điều cấm của luật, không trái đạo đức xã hội là điều kiện bắt buộc tại Đ.117; vi phạm điều kiện này khiến giao dịch dân sự vô hiệu."
   },
   {
     "id": 23,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Điểm khác nhau cốt lõi về phạm vi tự giao dịch giữa người từ đủ 6 đến dưới 15 tuổi và người từ đủ 15 đến dưới 18 tuổi là gì?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Khi các bên xác lập một giao dịch dân sự một cách giả tạo nhằm che giấu một giao dịch dân sự khác thì giao dịch giả tạo đó có hiệu lực thế nào?",
     "options": [
-      "Nhóm 6–15 tự mua bán động sản nhỏ; nhóm 15–18 được tự bán xe máy nhưng chưa được tự bán nhà đất.",
-      "Nhóm 6–15 chỉ tự làm sinh hoạt hằng ngày; nhóm 15–18 tự giao dịch trừ BĐS, động sản đăng ký.",
-      "Nhóm 6–15 không tự làm giao dịch nào; nhóm 15–18 chỉ tự làm giao dịch sinh hoạt hằng ngày phù hợp.",
-      "Cả hai nhóm đều cần cha mẹ đồng ý bằng văn bản đối với mọi giao dịch có giá trị trên 1 triệu đồng."
+      "Giao dịch giả tạo bị vô hiệu, còn giao dịch bị che giấu vẫn có hiệu lực nếu hợp pháp.",
+      "Giao dịch giả tạo vẫn có hiệu lực vì đúng văn bản ký kết ban đầu.",
+      "Cả hai giao dịch đều có hiệu lực song song nếu được công chứng.",
+      "Giao dịch giả tạo chỉ vô hiệu khi gây thiệt hại vật chất cho cơ quan công chứng xác nhận hợp đồng."
     ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo bảng nấc tuổi NLHVDS tại Bài 2 (mục 2.2, tr. 5–6): 6–dưới 15 tuổi phải có đại diện đồng ý, trừ sinh hoạt hằng ngày phù hợp lứa tuổi; 15–dưới 18 tuổi tự xác lập giao dịch, trừ giao dịch liên quan BĐS, động sản phải đăng ký (như xe máy) và giao dịch khác luật quy định."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Giao dịch dân sự giả tạo nhằm che giấu giao dịch khác hoặc trốn tránh nghĩa vụ với người thứ ba thì giao dịch giả tạo vô hiệu."
   },
   {
     "id": 24,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Một trường đại học công lập ký hợp đồng mua 50 bộ máy tính của công ty cổ phần Z. Tư cách pháp lý của hai bên trong quan hệ này được xác định như thế nào?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Ông A và ông B thực chất mua bán căn nhà giá 3 tỷ đồng nhưng lại lập hợp đồng tặng cho để trốn thuế chuyển nhượng. Hợp đồng tặng cho này thuộc trường hợp vô hiệu nào?",
     "options": [
-      "Trường đại học là cơ quan quản lý nhà nước cấp trên nên có quyền đơn phương điều chỉnh giá.",
-      "Chỉ công ty cổ phần Z là pháp nhân, còn trường đại học công lập là cá nhân đại diện bởi hiệu trưởng.",
-      "Cả hai đều tham gia với tư cách pháp nhân bình đẳng về quyền và nghĩa vụ trong hợp đồng.",
-      "Đây là quan hệ hành chính công vụ nên không thuộc phạm vi điều chỉnh của BLDS 2015."
+      "Vô hiệu do các bên bị nhầm lẫn về đối tượng tài sản.",
+      "Giao dịch dân sự vô hiệu do giả tạo nhằm che giấu giao dịch mua bán.",
+      "Vô hiệu do người xác lập không có năng lực hành vi.",
+      "Giao dịch dân sự vô hiệu do bị cưỡng ép, đe dọa tinh thần khi ký hợp đồng."
     ],
-    "answer": 2,
-    "explanation": "[Thông hiểu] Theo Bài 2 (mục 2.1, tr. 5), trường đại học và công ty cổ phần đều là pháp nhân; kể cả cơ quan nhà nước khi tham gia quan hệ dân sự cũng bình đẳng với các chủ thể khác, không được dùng quyền lực để áp đặt."
+    "answer": 1,
+    "explanation": "[Vận dụng] Việc lập hợp đồng tặng cho không có thật để che giấu giao dịch mua bán thực tế và trốn nghĩa vụ thuế là điển hình của giao dịch dân sự giả tạo nên bị vô hiệu."
   },
   {
     "id": 25,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Bé An mới 3 tuổi được ông nội làm thủ tục tặng cho một mảnh đất đứng tên riêng. Nhận định pháp lý nào sau đây là đúng?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Nhóm yếu tố nào sau đây làm mất tính tự nguyện của chủ thể, dẫn đến giao dịch dân sự có thể bị tuyên vô hiệu?",
     "options": [
-      "Bé An chỉ được nhận mảnh đất khi đủ 15 tuổi; trước mốc tuổi đó mảnh đất buộc phải đứng tên cha mẹ.",
-      "Bé An tự mình ký nhận tặng cho được vì đây là giao dịch có lợi, nhưng chưa được tự mình ký bán.",
-      "Bé An không thể đứng tên chủ mảnh đất vì dưới 6 tuổi nên chưa phát sinh năng lực pháp luật dân sự.",
-      "Bé An có thể là chủ mảnh đất nhờ NLPLDS, nhưng việc nhận tặng và bán phải do cha mẹ làm thay."
+      "Một bên không còn nhu cầu sử dụng tài sản sau khi đã ký kết hợp đồng.",
+      "Thay đổi giá cả thị trường sau khi giao nhận xong tài sản.",
+      "Nhầm lẫn, lừa dối, đe dọa hoặc cưỡng ép khi xác lập giao dịch.",
+      "Chênh lệch độ tuổi, trình độ học vấn hoặc nơi cư trú."
     ],
-    "answer": 3,
-    "explanation": "[Vận dụng] Ví dụ trực tiếp tại Bài 2 (mục 2.2, tr. 5): bé 3 tuổi đã có NLPLDS từ khi sinh ra nên hoàn toàn có thể là chủ mảnh đất, nhưng vì dưới 6 tuổi nên mọi giao dịch dân sự (nhận tặng cho, mua bán...) phải do người đại diện theo pháp luật (cha mẹ) xác lập, thực hiện."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Các trường hợp vi phạm điều kiện tự nguyện dẫn đến giao dịch dân sự vô hiệu gồm: bị nhầm lẫn, bị lừa dối, bị đe dọa hoặc bị cưỡng ép."
   },
   {
     "id": 26,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Nam 16 tuổi dùng tiền tiết kiệm riêng tự mua một chiếc điện thoại giá 6 triệu đồng, đồng thời tự bán chiếc xe máy (đã đăng ký biển số) mà anh trai cho trước đó mà không hỏi ý kiến bố mẹ. Hiệu lực hai giao dịch này ra sao?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Anh C bị anh D đe dọa sẽ gây thương tích cho con nhỏ của mình nếu không ký giấy bán mảnh đất với giá rẻ bằng một nửa thị trường. Giao dịch bán đất này thuộc trường hợp nào?",
     "options": [
-      "Giao dịch mua điện thoại Nam tự làm được; giao dịch bán xe máy cần có sự đồng ý của bố mẹ.",
-      "Cả hai giao dịch đều hợp pháp vì Nam đã đủ 15 tuổi và tự dùng tài sản của mình.",
-      "Giao dịch bán xe máy hợp pháp vì là tài sản riêng; giao dịch mua điện thoại phải có bố mẹ đồng ý.",
-      "Cả hai giao dịch đều cần bố mẹ đồng ý vì Nam chưa đủ 18 tuổi và giá trị tài sản lớn."
+      "Vô hiệu do giả tạo nhằm che giấu hợp đồng vay tiền.",
+      "Hợp pháp vì anh C đã tự tay ký tên vào giấy mua bán.",
+      "Vô hiệu do bị đe dọa, cưỡng ép làm mất tính tự nguyện.",
+      "Giao dịch dân sự vô hiệu do anh C không có năng lực pháp luật dân sự."
     ],
-    "answer": 0,
-    "explanation": "[Vận dụng] Theo Bài 2 (mục 2.2, tr. 6), người từ đủ 15 đến dưới 18 tuổi tự mình xác lập giao dịch (tự mua điện thoại được), TRỪ giao dịch liên quan đến BĐS và động sản phải đăng ký (xe máy phải đăng ký quyền sở hữu) nên bán xe máy bắt buộc có sự đồng ý của người đại diện theo pháp luật."
+    "answer": 2,
+    "explanation": "[Vận dụng] Anh C ký bán đất vì lo sợ tính mạng, sức khỏe của con bị xâm hại nên không hoàn toàn tự nguyện; giao dịch này vô hiệu do bị đe dọa, cưỡng ép."
   },
   {
     "id": 27,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Anh H 25 tuổi nghiện ma túy và hay bán đồ đạc gia đình, nhưng gia đình chưa bao giờ gửi đơn yêu cầu Tòa án tuyên bố hạn chế NLHVDS. Anh H tự bán chiếc xe máy đứng tên mình cho anh T đúng giá thị trường. Gia đình anh H cho rằng giao dịch đương nhiên vô hiệu do anh H bị hạn chế NLHVDS. Quan điểm này đúng hay sai?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Ông E mua một chiếc đồng hồ cổ giá 150 triệu đồng vì người bán cố tình làm giả giấy kiểm định và cam kết là hàng thật, dù thực tế là hàng nhái. Giao dịch này vô hiệu vì lý do gì?",
     "options": [
-      "Đúng, vì chỉ cần có hành vi nghiện ma túy phá tán tài sản là đương nhiên bị hạn chế NLHVDS.",
-      "Đúng, nếu UBND xã xác nhận anh H có hồ sơ cai nghiện tại địa phương trước ngày bán xe.",
-      "Sai, vì xe máy đứng tên riêng của anh H nên dù Tòa đã tuyên hạn chế anh H vẫn được tự bán.",
-      "Sai, vì hạn chế NLHVDS chỉ phát sinh khi có quyết định tuyên bố của Tòa án nhân dân."
+      "Giao dịch dân sự vô hiệu do bị lừa dối khi xác lập giao dịch.",
+      "Vô hiệu do người mua không làm chủ được hành vi.",
+      "Giao dịch dân sự vô hiệu do giả tạo nhằm trốn tránh nghĩa vụ với người thứ ba.",
+      "Vô hiệu do vi phạm hình thức công chứng bắt buộc."
     ],
-    "answer": 3,
-    "explanation": "[Vận dụng] Theo Bài 2 (mục 2.2, tr. 6), không ai được tự cho rằng người khác mất hay bị hạn chế NLHVDS; tình trạng hạn chế NLHVDS tại Đ.24 chỉ phát sinh khi có quyết định tuyên bố có hiệu lực của Tòa án. Ngoài ra, nếu Tòa đã tuyên hạn chế thì giao dịch tài sản của anh H phải có người đại diện đồng ý (không phụ thuộc đứng tên riêng)."
+    "answer": 0,
+    "explanation": "[Vận dụng] Hành vi cố ý làm giả giấy tờ khiến bên kia hiểu sai lệch về bản chất tài sản để xác lập giao dịch là hành vi lừa dối, khiến giao dịch dân sự vô hiệu."
   },
   {
     "id": 28,
-    "topic": "Phần 2 (Bài 2): Chủ thể, năng lực dân sự và tài sản",
-    "question": "Ông P (40 tuổi) đã bị Tòa án tuyên bố hạn chế NLHVDS theo Điều 24 và chỉ định vợ ông là người đại diện. Trong ngày, ông P tự ra chợ mua 150 nghìn đồng thức ăn cho gia đình và đồng thời tự ký hợp đồng vay 50 triệu đồng của anh Q mà vợ không biết. Theo BLDS 2015, giao dịch nào hợp pháp?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Anh T là người có đầy đủ năng lực hành vi dân sự nhưng đã ký giấy tặng xe trong tình trạng say rượu mất hoàn toàn khả năng nhận thức. Nhận định nào sau đây là ĐÚNG?",
     "options": [
-      "Cả hai giao dịch đều có hiệu lực vì ông P không bị bệnh tâm thần và vẫn tỉnh táo khi ký hợp đồng vay.",
-      "Cả hai giao dịch đều vô hiệu hoàn toàn vì người bị hạn chế NLHVDS không được tự xác lập bất kỳ giao dịch nào.",
-      "Chỉ giao dịch mua thức ăn hợp pháp; hợp đồng vay 50 triệu đồng có thể bị tuyên vô hiệu theo yêu cầu của vợ ông P.",
-      "Chỉ hợp đồng vay 50 triệu đồng hợp pháp vì bằng văn bản; giao dịch mua thức ăn bằng lời nói không có hiệu lực."
+      "Giao dịch có thể bị tuyên vô hiệu vì tại thời điểm xác lập anh T không nhận thức, làm chủ được hành vi.",
+      "Giao dịch không thể bị xem xét vô hiệu vì tình trạng say rượu do chính anh T tự gây ra cho mình.",
+      "Chỉ vô hiệu nếu người nhận xe dưới 15 tuổi mà chưa có sự đồng ý của cha mẹ đẻ.",
+      "Mặc nhiên có hiệu lực vì anh T đã trên 18 tuổi và chưa bị Tòa án tuyên mất NLHVDS."
     ],
-    "answer": 2,
-    "explanation": "[Vận dụng cao] Kết hợp Điều 24 (Bài 2, tr. 6) và Điều 125 (Bài 3, tr. 9): người bị hạn chế NLHVDS vẫn được tự thực hiện giao dịch phục vụ nhu cầu sinh hoạt hằng ngày (mua 150 nghìn tiền thức ăn → hợp pháp); còn giao dịch liên quan đến tài sản khác (vay 50 triệu) phải có sự đồng ý của người đại diện (vợ ông P), nếu không có thể bị Tòa án tuyên vô hiệu theo yêu cầu của người đại diện."
+    "answer": 0,
+    "explanation": "[Thông hiểu] BLDS 2015 quy định giao dịch dân sự do người có năng lực hành vi dân sự xác lập nhưng vào đúng thời điểm xác lập không nhận thức và làm chủ được hành vi của mình thì có quyền yêu cầu Tòa án tuyên bố vô hiệu."
   },
   {
     "id": 29,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Theo Điều 116 BLDS 2015, giao dịch dân sự được hiểu là gì?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Em Hùng 14 tuổi tự ý đem bán chiếc máy tính xách tay trị giá 22 triệu đồng cho anh V mà không có sự đồng ý của cha mẹ. Giao dịch này vô hiệu do vi phạm điều kiện nào?",
     "options": [
-      "Sự kiện tự nhiên hoặc hành vi pháp lý của cá nhân dẫn đến chuyển dịch quyền sở hữu tài sản.",
-      "Hợp đồng hoặc hành vi pháp lý đơn phương làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ.",
-      "Hành vi pháp lý đơn phương được chứng thực nhằm xác lập quyền sở hữu đối với bất động sản.",
-      "Thỏa thuận bằng văn bản có công chứng giữa hai cá nhân trở lên nhằm trao đổi tài sản, dịch vụ."
+      "Vi phạm điều kiện mục đích trái đạo đức xã hội.",
+      "Vi phạm điều kiện năng lực hành vi của người chưa thành niên.",
+      "Vi phạm quy định về giao dịch giả tạo nhằm che giấu giao dịch khác.",
+      "Vi phạm điều kiện hình thức văn bản công chứng."
     ],
     "answer": 1,
-    "explanation": "[Nhận biết] Nguyên văn định nghĩa tại Điều 116 BLDS 2015 (Bài 3, mục 3.1, tr. 7): giao dịch dân sự gồm hai dạng là hợp đồng và hành vi pháp lý đơn phương nhằm làm phát sinh, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự."
+    "explanation": "[Vận dụng] Em Hùng thuộc nhóm từ đủ 06 đến chưa đủ 15 tuổi; việc bán máy tính 22 triệu không phải giao dịch phục vụ nhu cầu sinh hoạt hằng ngày nên bắt buộc phải có sự đồng ý của người đại diện theo pháp luật."
   },
   {
     "id": 30,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Theo Điều 117 BLDS 2015, hình thức của giao dịch dân sự là điều kiện có hiệu lực của giao dịch trong trường hợp nào?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Ông P và bà Q thỏa thuận mua bán một căn nhà ở nhưng chỉ viết giấy tay với nhau, không thực hiện công chứng, chứng thực theo quy định của luật. Giao dịch này vi phạm điều kiện nào tại Đ.117 BLDS 2015?",
     "options": [
-      "Trong mọi giao dịch có giá trị từ 10 triệu đồng trở lên.",
-      "Chỉ khi một trong hai bên tham gia giao dịch là pháp nhân.",
-      "Trong mọi giao dịch dân sự để bảo đảm chứng cứ khi xảy ra tranh chấp.",
-      "Chỉ trong trường hợp luật có quy định bắt buộc về hình thức."
+      "Vi phạm quy định bắt buộc về hình thức của giao dịch dân sự.",
+      "Vi phạm điều kiện năng lực pháp luật của cá nhân.",
+      "Vi phạm điều kiện tự nguyện của các bên giao kết.",
+      "Vi phạm điều cấm về đối tượng tài sản không được phép lưu thông."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo Điều 117 BLDS 2015 (Bài 3, mục 3.3, tr. 8), giao dịch có thể thể hiện bằng lời nói, văn bản hoặc hành vi cụ thể; hình thức chỉ trở thành điều kiện có hiệu lực khi luật có quy định (ví dụ mua bán nhà đất phải lập văn bản có công chứng, chứng thực)."
+    "answer": 0,
+    "explanation": "[Vận dụng] Mua bán nhà đất là giao dịch mà luật quy định bắt buộc phải lập thành văn bản có công chứng hoặc chứng thực; chỉ viết giấy tay là vi phạm quy định về hình thức giao dịch."
   },
   {
     "id": 31,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Theo Điều 129 BLDS 2015, khi giao dịch dân sự vi phạm quy định bắt buộc về công chứng, chứng thực nhưng một bên hoặc các bên đã thực hiện ít nhất bao nhiêu nghĩa vụ thì Tòa án có thể công nhận hiệu lực?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Theo Đ.131 BLDS 2015, hệ quả pháp lý cơ bản về quyền và nghĩa vụ của giao dịch dân sự vô hiệu là gì?",
     "options": [
-      "Ít nhất một phần ba nghĩa vụ trong giao dịch.",
-      "Ít nhất một phần hai nghĩa vụ trong giao dịch.",
-      "Ít nhất hai phần ba nghĩa vụ trong giao dịch.",
-      "Ít nhất ba phần tư nghĩa vụ trong giao dịch."
+      "Giữ nguyên quyền đã thực hiện, chỉ hủy nghĩa vụ chưa làm.",
+      "Chỉ chấm dứt quyền và nghĩa vụ từ ngày bản án có hiệu lực.",
+      "Tự động chuyển giao toàn bộ tài sản giao dịch vào ngân sách nhà nước mà không hoàn trả các bên.",
+      "Không làm phát sinh, thay đổi, chấm dứt quyền và nghĩa vụ từ lúc xác lập."
     ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Ngoại lệ tại Điều 129 BLDS 2015 (Bài 3, mục 3.4, tr. 9): nếu giao dịch vi phạm hình thức bắt buộc nhưng một bên hoặc các bên đã thực hiện ít nhất hai phần ba (2/3) nghĩa vụ thì theo yêu cầu, Tòa án ra quyết định công nhận hiệu lực của giao dịch đó."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Đ.131 BLDS 2015, giao dịch dân sự vô hiệu không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ dân sự của các bên kể từ thời điểm giao dịch được xác lập."
   },
   {
     "id": 32,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Theo Điều 132 BLDS 2015, thời hiệu yêu cầu Tòa án tuyên bố giao dịch dân sự vô hiệu do bị nhầm lẫn, lừa dối, đe dọa hoặc vi phạm hình thức (Đ.125–129) là bao lâu?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Khi giao dịch dân sự bị tuyên vô hiệu nhưng một bên không thể hoàn trả tài sản đã nhận bằng hiện vật thì giải quyết thế nào theo Đ.131 BLDS 2015?",
     "options": [
-      "01 năm kể từ ngày giao dịch được xác lập.",
-      "02 năm theo quy định của Điều 132 BLDS 2015.",
-      "Không bị hạn chế thời hiệu yêu cầu tuyên bố vô hiệu.",
-      "03 năm tương tự thời hiệu khởi kiện tranh chấp hợp đồng."
+      "Các bên bắt buộc tiếp tục thực hiện giao dịch vô hiệu đó.",
+      "Bên không trả được hiện vật được miễn hoàn toàn nghĩa vụ.",
+      "Bên bị mất tài sản chỉ được nhận lời xin lỗi công khai mà không được nhận lại tiền.",
+      "Trị giá thành tiền để hoàn trả cho bên kia nhằm khôi phục lại tình trạng ban đầu."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo bảng thời hiệu tại Bài 3 (mục 3.4, tr. 9), thời hiệu yêu cầu tuyên bố vô hiệu đối với các trường hợp từ Đ.125 đến Đ.129 là 02 năm; còn Đ.123 (điều cấm, đạo đức) và Đ.124 (giả tạo) không bị hạn chế thời hiệu. Đừng nhầm với mốc 03 năm của khởi kiện tranh chấp hợp đồng."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Theo Đ.131 BLDS 2015, khi giao dịch dân sự vô hiệu, các bên khôi phục lại tình trạng ban đầu, hoàn trả cho nhau những gì đã nhận; trường hợp không thể hoàn trả được bằng hiện vật thì trị giá thành tiền để hoàn trả."
   },
   {
     "id": 33,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Cặp trường hợp giao dịch dân sự vô hiệu nào sau đây KHÔNG bị hạn chế về thời hiệu yêu cầu Tòa án tuyên bố vô hiệu?",
+    "topic": "Phần 2: Giao dịch dân sự & Giao dịch vô hiệu",
+    "question": "Hợp đồng mua bán xe giữa anh A và anh B bị Tòa án tuyên vô hiệu do lỗi lừa dối của anh B; anh A đã giao 400 triệu đồng và chịu thêm thiệt hại 20 triệu đồng chi phí sửa chữa. Theo Đ.131 BLDS 2015, hậu quả giải quyết ra sao?",
     "options": [
-      "Giao dịch do người say rượu không làm chủ hành vi (Đ.128) và giao dịch giả tạo (Đ.124).",
-      "Giao dịch do nhầm lẫn (Đ.126) và giao dịch do bị lừa dối, cưỡng ép (Đ.127).",
-      "Giao dịch vi phạm điều cấm của luật, trái đạo đức (Đ.123) và giao dịch giả tạo (Đ.124).",
-      "Giao dịch do người chưa thành niên xác lập (Đ.125) và vi phạm hình thức (Đ.129)."
+      "Anh A bị mất 400 triệu đồng vì hợp đồng vô hiệu không được đòi lại tiền.",
+      "Hoàn trả nhau tiền và xe đã nhận; anh B có lỗi gây thiệt hại phải bồi thường cho anh A.",
+      "Tòa án tịch thu chiếc xe và 400 triệu đồng sung công quỹ vì giao dịch dân sự bị tuyên bố vô hiệu.",
+      "Anh B chỉ trả lại 400 triệu đồng và không phải bồi thường thiệt hại thêm."
     ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Bài 3 (mục 3.4, tr. 9), giao dịch vi phạm điều cấm, trái đạo đức xã hội (Đ.123) và giao dịch giả tạo (Đ.124) xâm phạm lợi ích công cộng, Nhà nước hoặc người thứ ba nên không bị hạn chế thời hiệu yêu cầu tuyên bố vô hiệu."
+    "answer": 1,
+    "explanation": "[Vận dụng] Theo Đ.131 BLDS 2015, các bên khôi phục tình trạng ban đầu, hoàn trả những gì đã nhận (tiền và xe); bên có lỗi gây thiệt hại (anh B) thì phải bồi thường thiệt hại cho bên kia."
   },
   {
     "id": 34,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Theo Điều 131 BLDS 2015, giao dịch dân sự vô hiệu không làm phát sinh, thay đổi, chấm dứt quyền và nghĩa vụ dân sự của các bên kể từ thời điểm nào?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Theo Đ.158 BLDS 2015, nội dung quyền sở hữu bao gồm ba quyền năng nào sau đây?",
     "options": [
-      "Kể từ thời điểm giao dịch đó được xác lập ban đầu.",
-      "Kể từ thời điểm các bên hoàn trả xong tài sản đã nhận cho nhau.",
-      "Kể từ thời điểm bản án tuyên bố vô hiệu của Tòa án có hiệu lực.",
-      "Kể từ thời điểm một bên gửi thông báo yêu cầu hủy bỏ cho bên kia."
+      "Quyền quản lý, khai thác và thu thuế tài sản.",
+      "Quyền thừa kế, quyền tặng cho và quyền trưng mua tài sản.",
+      "Quyền mua bán, cho thuê và thế chấp tài sản.",
+      "Quyền chiếm hữu, quyền sử dụng và quyền định đoạt."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Điều 131 BLDS 2015 (Bài 3, mục 3.5, tr. 10), giao dịch vô hiệu được coi như chưa từng tồn tại: không làm phát sinh, thay đổi, chấm dứt quyền, nghĩa vụ KỂ TỪ THỜI ĐIỂM XÁC LẬP (không phải từ lúc Tòa tuyên)."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Đ.158 BLDS 2015, quyền sở hữu bao gồm ba quyền năng: quyền chiếm hữu, quyền sử dụng và quyền định đoạt tài sản của chủ sở hữu theo quy định của luật."
   },
   {
     "id": 35,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Vì sao 'tặng cho tài sản' được xếp vào loại hợp đồng, còn 'lập di chúc' lại là hành vi pháp lý đơn phương?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Trong ba quyền năng của quyền sở hữu tại Đ.158 BLDS 2015, quyền năng nào được coi là quan trọng nhất và thể hiện rõ nhất tư cách chủ sở hữu?",
     "options": [
-      "Vì tặng cho làm chuyển dịch tài sản ngay lập tức, còn di chúc chỉ có hiệu lực sau khi người lập chết.",
-      "Vì tặng cho cần sự đồng ý của cả bên tặng và bên nhận, còn di chúc chỉ cần ý chí của người lập.",
-      "Vì tặng cho luôn có nghĩa vụ đền bù kèm theo, còn di chúc là chuyển giao không có điều kiện.",
-      "Vì tặng cho phải lập văn bản có công chứng, còn di chúc có thể lập miệng không cần công chứng."
+      "Quyền sử dụng tài sản.",
+      "Quyền chiếm hữu tài sản.",
+      "Quyền trông giữ bảo quản tài sản.",
+      "Quyền định đoạt tài sản."
     ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo Bài 3 (mục 3.2, tr. 7–8), tiêu chí phân biệt là cần bao nhiêu ý chí để giao dịch hình thành: tặng cho là hợp đồng vì bên được tặng có quyền không nhận (phải có sự thống nhất ý chí của hai bên), còn di chúc chỉ cần ý chí của một bên là người lập."
+    "answer": 3,
+    "explanation": "[Nhận biết] Quyền định đoạt là quyền năng quan trọng nhất vì chỉ chủ sở hữu (hoặc người được ủy quyền/luật định) mới có quyền chuyển giao quyền sở hữu, từ bỏ hoặc tiêu dùng, tiêu hủy tài sản."
   },
   {
     "id": 36,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Nhóm giao dịch nào sau đây gồm toàn bộ các hành vi pháp lý đơn phương?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Theo BLDS 2015, quyền chiếm hữu tài sản được hiểu là quyền gì?",
     "options": [
-      "Lập di chúc, hứa thưởng, thi có giải và từ chối nhận di sản.",
-      "Từ chối nhận di sản, cho mượn xe máy, ủy quyền và mua bán.",
-      "Hứa thưởng, gửi giữ tài sản, lập di chúc và cho thuê phòng trọ.",
-      "Lập di chúc, tặng cho tài sản, hứa thưởng và cho vay không lãi."
+      "Nắm giữ, chi phối tài sản trực tiếp hoặc gián tiếp.",
+      "Khai thác công dụng, hưởng hoa lợi, lợi tức.",
+      "Bán, tặng cho, để thừa kế hoặc từ bỏ tài sản.",
+      "Quyền yêu cầu Nhà nước trưng mua tài sản với giá thị trường."
     ],
     "answer": 0,
-    "explanation": "[Thông hiểu] Theo bảng phân loại tại Bài 3 (mục 3.2, tr. 8), di chúc, hứa thưởng, thi có giải và từ chối nhận di sản đều chỉ cần ý chí của một bên nên là hành vi pháp lý đơn phương. Tặng cho, vay không lãi, mượn, gửi giữ, thuê đều là hợp đồng (cần ý chí 2 bên)."
+    "explanation": "[Nhận biết] Quyền chiếm hữu là quyền nắm giữ, chi phối tài sản trực tiếp hoặc gián tiếp (ví dụ: trực tiếp giữ xe hoặc gửi xe cho người khác giữ hộ)."
   },
   {
     "id": 37,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Điểm phân biệt bản chất giữa giao dịch vô hiệu do nhầm lẫn (Đ.126) và giao dịch vô hiệu do bị lừa dối (Đ.127) là gì?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Nội dung cốt lõi của quyền sử dụng trong quyền sở hữu là gì?",
     "options": [
-      "Nhầm lẫn không hạn chế thời hiệu yêu cầu vô hiệu; lừa dối có thời hiệu yêu cầu là 02 năm.",
-      "Nhầm lẫn chỉ làm vô hiệu một phần nội dung; lừa dối làm vô hiệu toàn bộ giao dịch dân sự.",
-      "Nhầm lẫn chỉ xảy ra ở hợp đồng lời nói; lừa dối chỉ xảy ra ở hợp đồng lập thành văn bản.",
-      "Nhầm lẫn là tự hiểu sai không ai cố ý lừa; lừa dối là có người cố ý làm sai lệch nhận thức."
+      "Tiêu hủy hoàn toàn tài sản hoặc tuyên bố từ bỏ quyền sở hữu đối với tài sản.",
+      "Nắm giữ tài sản mà không được khai thác công dụng.",
+      "Chuyển giao quyền sở hữu sang chủ thể khác qua mua bán.",
+      "Khai thác công dụng, hưởng hoa lợi và lợi tức phát sinh từ tài sản."
     ],
     "answer": 3,
-    "explanation": "[Thông hiểu] Theo Bài 3 (mục 3.4, tr. 9), ở Đ.126 (nhầm lẫn) một bên hiểu sai nội dung giao dịch không do ai cố ý lừa; còn ở Đ.127 (lừa dối) có hành vi cố ý của một bên hoặc người thứ ba nhằm làm bên kia hiểu sai lệch để xác lập giao dịch. Cả hai đều có thời hiệu yêu cầu tuyên bố vô hiệu là 02 năm."
+    "explanation": "[Nhận biết] Quyền sử dụng là quyền khai thác công dụng, hưởng hoa lợi, lợi tức từ tài sản."
   },
   {
     "id": 38,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Một người 30 tuổi có đầy đủ NLHVDS nhưng ký giấy bán xe trong tình trạng đang say rượu nặng không còn nhận thức được hành vi. Giao dịch này rơi vào trường hợp vô hiệu nào?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Hành vi nào sau đây là biểu hiện cụ thể của quyền ĐỊNH ĐOẠT tài sản?",
     "options": [
-      "Vô hiệu do bị hạn chế NLHVDS vì sử dụng chất kích thích theo Điều 24.",
-      "Vô hiệu do người mất NLHVDS xác lập theo Điều 125 BLDS 2015 về chủ thể.",
-      "Vô hiệu do giả tạo theo Điều 124 vì chữ ký trên giấy không đúng ý chí.",
-      "Vô hiệu do không nhận thức, làm chủ hành vi đúng lúc xác lập (Đ.128)."
+      "Cất giữ tài sản trong kho riêng và thuê nhân viên bảo vệ trông coi hằng ngày.",
+      "Thu tiền thuê nhà hằng tháng từ hợp đồng cho sinh viên thuê phòng trọ ổn định.",
+      "Chuyển giao quyền sở hữu (bán, tặng, để thừa kế), từ bỏ hoặc tiêu hủy tài sản.",
+      "Đưa máy móc vào vận hành sản xuất để tạo ra sản phẩm phục vụ kinh doanh lâu dài."
     ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo Bài 3 (mục 3.4, tr. 9), Đ.128 áp dụng cho người có NLHVDS bình thường nhưng ĐÚNG LÚC XÁC LẬP giao dịch rơi vào trạng thái không nhận thức, làm chủ được hành vi (như say rượu nặng, sốt cao mê sảng). Không nhầm với Đ.125 (người đã bị Tòa tuyên mất/hạn chế NLHVDS)."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Quyền định đoạt thể hiện qua việc định đoạt số phận pháp lý (bán, tặng, để thừa kế, từ bỏ) hoặc số phận thực tế của tài sản (tiêu dùng, tiêu hủy). Vận hành máy móc và thu tiền thuê là quyền sử dụng."
   },
   {
     "id": 39,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Khi các bên xác lập một giao dịch giả tạo nhằm che giấu một giao dịch dân sự khác, hiệu lực của hai giao dịch được xử lý như thế nào theo Điều 124 BLDS 2015?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "So sánh phạm vi quyền năng giữa chủ sở hữu và người không phải chủ sở hữu tài sản, nhận định nào là ĐÚNG?",
     "options": [
-      "Cả giao dịch giả tạo và giao dịch bị che giấu đều bị tuyên vô hiệu toàn bộ ngay từ đầu.",
-      "Giao dịch giả tạo vô hiệu; giao dịch bị che giấu vẫn có hiệu lực nếu đáp ứng điều kiện.",
-      "Giao dịch giả tạo vẫn giữ hiệu lực nếu đã công chứng; giao dịch bị che giấu bị hủy bỏ.",
-      "Chỉ tuyên bố vô hiệu nếu có đơn yêu cầu của một bên trong thời hạn 02 năm kể từ ngày ký."
+      "Chủ sở hữu có đủ ba quyền; người không phải chủ sở hữu chỉ có quyền chiếm hữu, sử dụng theo thỏa thuận hoặc luật định.",
+      "Người không phải chủ sở hữu tuyệt đối không bao giờ được phép chiếm hữu hay sử dụng tài sản dưới mọi hình thức.",
+      "Chủ sở hữu chỉ có quyền định đoạt; người không phải chủ sở hữu mới có quyền chiếm hữu, sử dụng.",
+      "Cả chủ sở hữu lẫn người thuê đều có đủ ba quyền chiếm hữu, sử dụng và bán tài sản."
     ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo Điều 124 BLDS 2015 (Bài 3, mục 3.4, tr. 9), giao dịch giả tạo vô hiệu, còn giao dịch bị che giấu vẫn có hiệu lực nếu bản thân nó hợp pháp (không vi phạm điều kiện tại Đ.117). Thời hiệu yêu cầu tuyên bố vô hiệu theo Đ.124 là không bị hạn chế."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Chủ sở hữu có đầy đủ cả 3 quyền năng (chiếm hữu, sử dụng, định đoạt); người không phải chủ sở hữu chỉ có thể có quyền chiếm hữu và/hoặc sử dụng theo thỏa thuận với chủ sở hữu hoặc theo luật định."
   },
   {
     "id": 40,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Theo Điều 131 BLDS 2015, khi giao dịch dân sự bị Tòa án tuyên bố vô hiệu, nghĩa vụ hoàn trả hoa lợi, lợi tức của bên chiếm hữu ngay tình được quy định như thế nào?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Chị Minh thuê một căn hộ chung cư của ông Dũng trong một năm để sinh sống. Đối với căn hộ này, chị Minh có những quyền năng nào?",
     "options": [
-      "Bên ngay tình phải hoàn trả toàn bộ tài sản gốc kèm toàn bộ hoa lợi, lợi tức đã thu.",
-      "Bên ngay tình hoàn trả tài sản đã nhận nhưng không phải hoàn trả hoa lợi, lợi tức đã thu.",
-      "Bên ngay tình chỉ được giữ lại một nửa hoa lợi, lợi tức, nửa còn lại phải trả cho bên kia.",
-      "Bên ngay tình không phải hoàn trả tài sản gốc nhưng phải thanh toán phần hoa lợi đã thu."
+      "Có quyền chiếm hữu và quyền sử dụng theo hợp đồng, nhưng không có quyền định đoạt.",
+      "Có đủ cả ba quyền chiếm hữu, sử dụng và bán lại căn hộ cho người khác.",
+      "Chỉ có quyền định đoạt tài sản, không có quyền sinh sống bên trong căn hộ.",
+      "Chỉ có quyền trông giữ căn hộ mà không được phép sử dụng bất kỳ tiện ích nào."
     ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo Điều 131 BLDS 2015 (Bài 3, mục 3.5, tr. 10), khi giao dịch vô hiệu, các bên khôi phục tình trạng ban đầu và hoàn trả cho nhau những gì đã nhận, nhưng bên ngay tình trong việc thu hoa lợi, lợi tức thì KHÔNG phải hoàn trả hoa lợi, lợi tức đó."
+    "answer": 0,
+    "explanation": "[Vận dụng] Người thuê nhà là người không phải chủ sở hữu nên chỉ có quyền chiếm hữu và quyền sử dụng căn hộ trong phạm vi hợp đồng thuê, không có quyền định đoạt."
   },
   {
     "id": 41,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Anh A cho anh B vay 100 triệu đồng trong 1 năm bằng hợp đồng hợp lệ, nhưng thỏa thuận mức lãi suất cao vượt quá trần lãi suất mà BLDS 2015 cho phép. Khi xảy ra tranh chấp, hợp đồng vay này được xử lý thế nào?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Anh K gửi xe máy tại bãi giữ xe của siêu thị có nhận vé gửi xe. Trong thời gian trông giữ, chủ bãi giữ xe có quyền năng nào đối với chiếc xe của anh K?",
     "options": [
-      "Phần lãi vượt trần bị vô hiệu; khoản vay gốc và phần lãi trong mức luật định vẫn có hiệu lực.",
-      "Toàn bộ hợp đồng vay vô hiệu; anh B chỉ trả 100 triệu gốc và không phải trả khoản tiền lãi nào.",
-      "Hợp đồng vô hiệu toàn bộ và số tiền 100 triệu đồng bị cơ quan nhà nước tịch thu sung công quỹ.",
-      "Toàn bộ hợp đồng vẫn giữ nguyên hiệu lực hoàn toàn vì hai bên đã tự nguyện thỏa thuận ký kết."
+      "Không có bất kỳ quyền năng nào kể cả quyền nắm giữ, trông coi chiếc xe trong bãi.",
+      "Chỉ có quyền chiếm hữu để bảo quản xe theo thỏa thuận, không có quyền sử dụng hay định đoạt.",
+      "Có đầy đủ cả ba quyền chiếm hữu, sử dụng và định đoạt nếu anh K gửi xe quá một ngày.",
+      "Có cả quyền chiếm hữu và quyền sử dụng xe để đi lại phục vụ công việc riêng của bãi xe."
     ],
-    "answer": 0,
-    "explanation": "[Vận dụng] Ví dụ trực tiếp của vô hiệu từng phần tại Điều 130 BLDS 2015 (Bài 3, mục 3.4, tr. 10): khi chỉ một phần nội dung vi phạm mà không ảnh hưởng đến phần còn lại thì chỉ phần lãi vượt trần bị vô hiệu, khoản vay vẫn có hiệu lực."
+    "answer": 1,
+    "explanation": "[Vận dụng] Người giữ hộ tài sản theo hợp đồng gửi giữ chỉ được nắm giữ, bảo quản tài sản (quyền chiếm hữu), hoàn toàn không có quyền sử dụng hay quyền định đoạt tài sản."
   },
   {
     "id": 42,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Ông X bán nhà cho bà Y với giá thực tế là 4 tỷ đồng (có giấy biên nhận riêng), nhưng hai bên lập hợp đồng công chứng ghi giá 1,5 tỷ đồng để giảm thuế. Theo Điều 124 BLDS 2015, nhận định nào đúng?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Ông M cho anh H thuê một vườn xoài; đến mùa, anh H thu hoạch xoài bán lấy tiền theo thỏa thuận. Hành vi thu hoạch hoa quả của anh H là biểu hiện của quyền năng nào?",
     "options": [
-      "Hợp đồng ghi giá 1,5 tỷ có hiệu lực vì đã công chứng hợp pháp; giấy biên nhận 4 tỷ bị vô hiệu.",
-      "Cả hợp đồng ghi giá 1,5 tỷ và thỏa thuận thực tế 4 tỷ đều bị hủy bỏ, nhà trả lại cho ông X.",
-      "Chỉ khi cơ quan thuế khởi kiện trong vòng 02 năm thì hợp đồng ghi giá 1,5 tỷ mới bị vô hiệu.",
-      "Hợp đồng 1,5 tỷ vô hiệu vì giả tạo; giao dịch thật 4 tỷ vẫn có thể có hiệu lực nếu hợp pháp."
+      "Chỉ là quyền chiếm hữu đơn thuần không khai thác lợi ích.",
+      "Quyền từ bỏ quyền sở hữu tài sản theo quy định của BLDS 2015.",
+      "Có quyền định đoạt (chuyển giao quyền sở hữu vườn xoài).",
+      "Quyền sử dụng (khai thác công dụng và hưởng hoa lợi từ tài sản)."
     ],
     "answer": 3,
-    "explanation": "[Vận dụng] Theo Điều 124 BLDS 2015 (Bài 3, mục 3.4, tr. 9), việc ghi giá thấp để trốn thuế là giao dịch giả tạo (vô hiệu), còn giao dịch mua bán thực tế bị che giấu vẫn có thể có hiệu lực nếu hợp pháp; thời hiệu yêu cầu tuyên bố vô hiệu do giả tạo không bị hạn chế."
+    "explanation": "[Vận dụng] Thu hoạch trái cây từ vườn cây là hành vi khai thác công dụng và hưởng hoa lợi từ tài sản — biểu hiện đặc trưng của quyền sử dụng."
   },
   {
     "id": 43,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Ông M bán một mảnh đất cho bà N với giá 1,2 tỷ đồng chỉ bằng giấy viết tay (không công chứng). Bà N đã thanh toán 900 triệu đồng và nhận đất sử dụng ổn định. Sau đó giá đất tăng, ông M yêu cầu Tòa tuyên giao dịch vô hiệu vì chưa công chứng. Tòa án có thể xử lý ra sao?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Nhóm nào sau đây liệt kê ĐÚNG các căn cứ xác lập quyền sở hữu hợp pháp theo BLDS 2015?",
     "options": [
-      "Công nhận hiệu lực giao dịch nhưng buộc bà N trả thêm phần chênh lệch giá đất mới cho ông M.",
-      "Công nhận hiệu lực giao dịch theo yêu cầu bà N vì đã thực hiện 75% (trên 2/3) nghĩa vụ.",
-      "Tuyên giao dịch vô hiệu vì hợp đồng chuyển nhượng đất chưa công chứng vi phạm điều kiện hình thức.",
-      "Chỉ công nhận hiệu lực giao dịch nếu bà N đã thanh toán đủ 100% số tiền 1,2 tỷ đồng cho ông M."
+      "Lao động sản xuất hợp pháp; thỏa thuận mua bán, tặng cho; thừa kế; thu hoa lợi, lợi tức; tạo vật mới.",
+      "Chiếm giữ trái phép tài sản; bị tịch thu tài sản; tiêu hủy tài sản; bị cơ quan nhà nước trưng mua tài sản.",
+      "Mượn tài sản của bạn bè ngắn hạn; thuê nhà ở theo hợp đồng; trông giữ hộ xe máy có thu phí gửi giữ.",
+      "Từ bỏ quyền sở hữu tài sản; bị xử lý tài sản để trả nợ; chuyển giao tài sản cho người mua theo hợp đồng."
     ],
-    "answer": 1,
-    "explanation": "[Vận dụng] Tính tỷ lệ nghĩa vụ đã thực hiện: 900 triệu / 1.200 triệu = 3/4 = 75% > 2/3 (≈ 66,7%). Theo ngoại lệ tại Điều 129 BLDS 2015 (Bài 3, mục 3.4, tr. 9), khi một bên đã thực hiện ít nhất 2/3 nghĩa vụ trong giao dịch vi phạm hình thức công chứng, theo yêu cầu của một bên, Tòa án ra quyết định công nhận hiệu lực của giao dịch đó."
+    "answer": 0,
+    "explanation": "[Nhận biết] Căn cứ xác lập quyền sở hữu gồm: lao động, sản xuất, kinh doanh hợp pháp; được chuyển giao theo thỏa thuận (mua bán, tặng cho...); thừa kế; thu hoa lợi, lợi tức; tạo thành vật mới; chiếm hữu tài sản vô chủ/đánh rơi theo luật định."
   },
   {
     "id": 44,
-    "topic": "Phần 3 (Bài 3): Giao dịch dân sự và giao dịch vô hiệu",
-    "question": "Anh A bán căn nhà cho chị B giá 1 tỷ đồng bằng giấy viết tay; chị B đã trả 500 triệu đồng (chưa đủ 2/3) và vào ở. Do anh A cố tình giấu việc nhà chưa đủ điều kiện chuyển nhượng nên Tòa tuyên giao dịch vô hiệu; lúc xét xử giá nhà tăng lên 1,4 tỷ đồng. Theo Điều 131 BLDS 2015, hậu quả giải quyết như thế nào?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Trường hợp nào sau đây KHÔNG phải là căn cứ xác lập quyền sở hữu hợp pháp?",
     "options": [
-      "Chị B trả nhà, anh A trả lại đúng 500 triệu đồng; hai bên không ai phải bồi thường vì cùng ký giấy viết tay.",
-      "Chị B được tiếp tục ở và trả nốt 500 triệu đồng vì anh A là bên có lỗi nên mất quyền yêu cầu vô hiệu.",
-      "Chị B trả nhà, anh A hoàn trả 500 triệu đồng và phải bồi thường thiệt hại tương ứng phần lỗi của anh A.",
-      "Anh A phải trả cho chị B toàn bộ 1,4 tỷ đồng theo giá nhà mới dù chị B mới thanh toán 500 triệu đồng."
+      "Mua lại một chiếc xe ô tô đã qua sử dụng thông qua hợp đồng mua bán hợp pháp.",
+      "Được nhận di sản từ người thân qua đời theo di chúc hoặc theo pháp luật.",
+      "Tự tạo thành một sản phẩm thủ công mới từ nguyên vật liệu thuộc quyền sở hữu hợp pháp của mình.",
+      "Nhặt được tài sản đánh rơi nhưng cố tình cất giấu, không thông báo giao nộp theo luật định."
     ],
-    "answer": 2,
-    "explanation": "[Vận dụng cao] Kết hợp Điều 129 và Điều 131 BLDS 2015 (Bài 3, mục 3.5, tr. 10): chị B mới trả 500/1.000 triệu = 1/2 < 2/3 nên không đủ điều kiện công nhận hiệu lực theo Đ.129. Khi giao dịch vô hiệu: (1) khôi phục tình trạng ban đầu (B trả nhà, A trả lại 500 triệu đã nhận); (2) bên có lỗi gây thiệt hại (ở đây A cố tình giấu thông tin làm hợp đồng vô hiệu trong khi giá nhà tăng) phải bồi thường thiệt hại tương ứng mức độ lỗi."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Việc chiếm hữu tài sản vô chủ hoặc đánh rơi chỉ làm xác lập quyền sở hữu khi tuân thủ đúng trình tự thông báo, giao nộp theo luật định; cố tình cất giấu là chiếm giữ trái pháp luật."
   },
   {
     "id": 45,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Theo Điều 385 BLDS 2015, hợp đồng dân sự được định nghĩa là gì?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Chị H mua một đàn bò về nuôi sinh ra bê con, đồng thời gửi 500 triệu đồng tiết kiệm ngân hàng nhận tiền lãi hằng tháng. Quyền sở hữu của chị H đối với bê con và tiền lãi xác lập theo căn cứ nào?",
     "options": [
-      "Hành vi pháp lý đơn phương của một bên nhằm chuyển giao tài sản cho bên kia.",
-      "Sự thỏa thuận giữa các bên về việc xác lập, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự.",
-      "Quyết định hành chính xác nhận quyền sử dụng tài sản giữa cơ quan nhà nước và công dân.",
-      "Văn bản có công chứng ghi nhận cam kết mua bán tài sản có giá trị giữa hai chủ thể."
+      "Xác lập theo căn cứ chiếm hữu tài sản vô chủ.",
+      "Xác lập quyền sở hữu theo căn cứ thu hoa lợi, lợi tức từ tài sản.",
+      "Xác lập theo căn cứ nhận di sản thừa kế theo pháp luật.",
+      "Xác lập quyền sở hữu theo căn cứ trưng mua tài sản của cơ quan nhà nước."
     ],
     "answer": 1,
-    "explanation": "[Nhận biết] Theo Điều 385 BLDS 2015 (Bài 4, mục 4.1, tr. 10), hợp đồng là sự thỏa thuận giữa các bên về việc xác lập, thay đổi hoặc chấm dứt quyền, nghĩa vụ dân sự. Không bắt buộc mọi hợp đồng đều phải bằng văn bản có công chứng."
+    "explanation": "[Vận dụng] Bê con do bò đẻ ra là hoa lợi (sản vật tự nhiên do tài sản mang lại), tiền lãi gửi tiết kiệm là lợi tức (khoản lợi thu được từ việc khai thác tài sản) — đều thuộc căn cứ thu hoa lợi, lợi tức."
   },
   {
     "id": 46,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Khi các bên không có thỏa thuận khác, địa điểm giao kết hợp đồng dân sự được xác định tại đâu?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Nhóm nào sau đây gồm toàn bộ các căn cứ CHẤM DỨT quyền sở hữu theo BLDS 2015?",
     "options": [
-      "Nơi có tài sản là đối tượng chính của hợp đồng dân sự đó.",
-      "Nơi cư trú hoặc trụ sở của bên chấp nhận đề nghị giao kết.",
-      "Nơi cư trú hoặc trụ sở của bên đưa ra đề nghị giao kết.",
-      "Trụ sở UBND cấp xã nơi các bên ký kết văn bản hợp đồng."
+      "Mua tài sản theo hợp đồng; được tặng cho tài sản; gửi tài sản cho người khác trông giữ hộ có phí.",
+      "Chuyển giao quyền sở hữu; từ bỏ; bị tiêu dùng, tiêu hủy; bị trưng mua hoặc tịch thu.",
+      "Cho người khác thuê tài sản có thời hạn; thế chấp tài sản vay vốn ngân hàng; cho bạn mượn tài sản.",
+      "Thu hoa lợi, lợi tức; được nhận thừa kế; tạo thành vật mới; lao động sản xuất kinh doanh hợp pháp."
     ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Bài 4 (mục 4.2, tr. 11), địa điểm giao kết hợp đồng do các bên thỏa thuận; nếu không thỏa thuận thì là nơi cư trú của cá nhân hoặc trụ sở của pháp nhân đã đưa ra đề nghị giao kết hợp đồng."
+    "answer": 1,
+    "explanation": "[Nhận biết] Các căn cứ chấm dứt quyền sở hữu gồm: chuyển giao quyền sở hữu cho người khác; từ bỏ quyền sở hữu; tài sản bị tiêu dùng/tiêu hủy; bị xử lý để thực hiện nghĩa vụ; bị trưng mua hoặc tịch thu."
   },
   {
     "id": 47,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Đối với hợp đồng dân sự giao kết bằng văn bản, thời điểm giao kết hợp đồng là khi nào?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Điểm khác biệt căn bản giữa 'trưng mua' và 'tịch thu' trong các căn cứ chấm dứt quyền sở hữu là gì?",
     "options": [
-      "Khi bên đầu tiên ký tên vào văn bản hợp đồng trước sự chứng kiến.",
-      "Khi bên sau cùng ký vào văn bản hoặc hình thức chấp nhận trên văn bản.",
-      "Khi bên đưa ra đề nghị soạn thảo xong dự thảo và gửi sang bên kia.",
-      "Khi công chứng viên đóng dấu xác nhận vào bản hợp đồng đã lập."
+      "Cả trưng mua và tịch thu đều không làm chấm dứt quyền sở hữu mà chỉ tạm thời hạn chế quyền sử dụng của chủ tài sản.",
+      "Trưng mua chỉ áp dụng cho động sản; tịch thu áp dụng khi tự từ bỏ.",
+      "Trưng mua là xử phạt tội phạm; tịch thu là mua bán tự nguyện.",
+      "Trưng mua là Nhà nước mua lại có thanh toán; tịch thu là biện pháp xử phạt không bồi hoàn."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo bảng thời điểm giao kết tại Bài 4 (mục 4.3, tr. 12), hợp đồng bằng văn bản được giao kết vào thời điểm bên sau cùng ký vào văn bản (chữ ký cuối cùng hoàn tất sự thống nhất ý chí)."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Trưng mua là việc Nhà nước mua lại tài sản trong trường hợp thật cần thiết (quốc phòng, an ninh, lợi ích quốc gia) và có thanh toán cho chủ sở hữu; tịch thu là biện pháp xử phạt (hình sự/hành chính) tước quyền sở hữu không bồi hoàn."
   },
   {
     "id": 48,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Trong giao kết hợp đồng dân sự, sự im lặng của bên được đề nghị được hiểu như thế nào theo BLDS 2015?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Theo BLDS 2015, chủ sở hữu có các quyền cơ bản nào để bảo vệ quyền sở hữu khi bị người khác xâm phạm?",
     "options": [
-      "Không phải là chấp nhận, trừ khi có thỏa thuận hoặc thói quen đã xác lập giữa các bên.",
-      "Được coi là chấp nhận đề nghị đối với các hợp đồng mua bán hàng hóa thông thường hằng ngày.",
-      "Được coi là một đề nghị giao kết mới với nội dung giữ nguyên như bản đề nghị ban đầu.",
-      "Được coi là đồng ý giao kết nếu quá thời hạn 07 ngày mà bên đó không gửi phản hồi."
+      "Chỉ được gửi đơn kiến nghị hòa giải chứ không có quyền yêu cầu bồi thường thiệt hại vật chất.",
+      "Tự ý đột nhập nhà người vi phạm thu giữ tài sản để bù trừ.",
+      "Áp dụng hình phạt giam giữ hành chính với người xâm phạm.",
+      "Đòi lại tài sản, yêu cầu chấm dứt hành vi cản trở trái pháp luật và yêu cầu bồi thường."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Bài 4 (mục 4.2, tr. 11), im lặng không phải là chấp nhận đề nghị giao kết hợp đồng, trừ khi các bên đã thỏa thuận trước hoặc có thói quen đã được xác lập giữa các bên."
+    "answer": 3,
+    "explanation": "[Nhận biết] Bảo vệ quyền sở hữu được thực hiện thông qua ba biện pháp cơ bản: quyền đòi lại tài sản, quyền yêu cầu chấm dứt hành vi cản trở trái pháp luật và quyền yêu cầu bồi thường thiệt hại."
   },
   {
     "id": 49,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Theo Điều 402 BLDS 2015, hợp đồng mà chỉ một bên có nghĩa vụ (như tặng cho tài sản, vay không có lãi) được gọi là loại hợp đồng nào?",
+    "topic": "Phần 3: Quyền sở hữu",
+    "question": "Hàng xóm tự ý đổ cát, gạch chắn kín lối đi vào nhà anh P suốt nhiều ngày khiến gia đình anh không thể đưa xe ra vào. Anh P có quyền áp dụng biện pháp bảo vệ quyền sở hữu nào?",
     "options": [
-      "Hợp đồng phụ.",
-      "Hợp đồng có điều kiện.",
-      "Hợp đồng đơn vụ.",
-      "Hợp đồng song vụ."
+      "Đòi quyền sở hữu số gạch, cát vì đã đặt gần cửa nhà mình.",
+      "Yêu cầu cơ quan nhà nước tịch thu toàn bộ căn nhà hàng xóm.",
+      "Yêu cầu chấm dứt hành vi cản trở trái pháp luật và yêu cầu bồi thường thiệt hại.",
+      "Tuyên bố từ bỏ quyền sở hữu căn nhà để chuyển sang sống nơi khác và đòi bồi thường toàn bộ giá trị nhà."
     ],
     "answer": 2,
-    "explanation": "[Nhận biết] Theo bảng phân loại 6 loại hợp đồng tại Điều 402 (Bài 4, mục 4.4, tr. 12), hợp đồng đơn vụ là hợp đồng mà chỉ một bên có nghĩa vụ (ví dụ: tặng cho, vay không lãi); còn hợp đồng song vụ là cả hai bên đều có nghĩa vụ đối với nhau (ví dụ: mua bán)."
+    "explanation": "[Vận dụng] Việc đổ vật liệu chắn lối đi là hành vi cản trở trái pháp luật việc thực hiện quyền sở hữu của anh P; anh P có quyền yêu cầu chấm dứt hành vi cản trở đó và yêu cầu bồi thường nếu phát sinh thiệt hại."
   },
   {
     "id": 50,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Thời hiệu khởi kiện để yêu cầu Tòa án giải quyết tranh chấp hợp đồng dân sự theo BLDS 2015 là bao lâu?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Theo BLDS 2015, di sản thừa kế của một cá nhân để lại bao gồm những gì?",
     "options": [
-      "05 năm kể từ ngày xảy ra hành vi vi phạm nghĩa vụ trong hợp đồng.",
-      "03 năm kể từ ngày biết hoặc phải biết quyền, lợi ích bị xâm phạm.",
-      "01 năm kể từ ngày ký kết hợp đồng hoặc ngày phát sinh tranh chấp.",
-      "02 năm kể từ ngày bên bị vi phạm gửi thông báo yêu cầu khắc phục."
+      "Tài sản riêng của người chết và phần tài sản của người chết trong tài sản chung với người khác.",
+      "Chỉ bao gồm tài sản riêng đứng tên một mình người chết, không tính tài sản chung.",
+      "Chỉ bao gồm bất động sản và tiền gửi ngân hàng, không bao gồm động sản hay quyền tài sản khác.",
+      "Toàn bộ tài sản chung của hai vợ chồng cùng toàn bộ tài sản riêng người còn sống."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Bài 4 (mục 4.7, tr. 14), thời hiệu khởi kiện tranh chấp hợp đồng là 03 năm, kể từ ngày người có quyền yêu cầu biết hoặc phải biết quyền và lợi ích hợp pháp của mình bị xâm phạm. Tránh nhầm với mốc 02 năm yêu cầu tuyên bố giao dịch vô hiệu (Đ.132)."
+    "answer": 0,
+    "explanation": "[Nhận biết] Di sản thừa kế bao gồm tài sản riêng của người chết cộng với phần tài sản của người chết trong khối tài sản chung với người khác (ví dụ: tài sản chung vợ chồng 2 tỷ thì di sản của người chồng là 1 tỷ)."
   },
   {
     "id": 51,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Bên đưa ra đề nghị giao kết hợp đồng chỉ được thay đổi hoặc rút lại đề nghị khi nào?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Thời điểm mở thừa kế được xác định là thời điểm nào theo BLDS 2015?",
     "options": [
-      "Khi bên được đề nghị nhận thông báo rút lại trước hoặc cùng lúc nhận đề nghị.",
-      "Bất cứ lúc nào trước khi hai bên chính thức ký vào văn bản hợp đồng.",
-      "Trong vòng 24 giờ sau khi bên được đề nghị đã đọc xong nội dung đề nghị.",
-      "Bất cứ lúc nào miễn là hai bên chưa thực hiện việc giao nhận tiền đặt cọc."
+      "Thời điểm chia xong toàn bộ di sản cho gia đình.",
+      "Thời điểm người có tài sản chết hoặc ngày Tòa án tuyên bố một người đã chết.",
+      "Thời điểm người để lại di sản ký tên hoàn thành bản di chúc bằng văn bản hợp pháp.",
+      "Thời điểm công bố di chúc tại phòng công chứng."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Bài 4 (mục 4.2, tr. 11), bên đề nghị chỉ được thay đổi, rút lại đề nghị nếu bên được đề nghị nhận được thông báo về việc thay đổi hoặc rút lại trước hoặc cùng thời điểm nhận được đề nghị (hoặc khi điều kiện rút lại đã được nêu rõ trong đề nghị)."
+    "answer": 1,
+    "explanation": "[Nhận biết] Thời điểm mở thừa kế là thời điểm người có tài sản chết (hoặc ngày chết được xác định trong quyết định của Tòa án tuyên bố một người đã chết)."
   },
   {
     "id": 52,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Tiêu chí cốt lõi để phân biệt hợp đồng dân sự với hợp đồng lao động là gì?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Địa điểm mở thừa kế được xác định theo nguyên tắc nào của BLDS 2015?",
     "options": [
-      "Hợp đồng dân sự giữa các bên bình đẳng; hợp đồng lao động có bên chịu sự quản lý, điều hành.",
-      "Hợp đồng dân sự thường lập bằng lời nói, còn hợp đồng lao động bắt buộc lập bằng văn bản công chứng.",
-      "Hợp đồng dân sự không có yếu tố tiền bạc, còn hợp đồng lao động bắt buộc trả lương định kỳ hằng tháng.",
-      "Hợp đồng dân sự chỉ giao kết giữa các cá nhân với nhau, còn hợp đồng lao động chỉ ký với doanh nghiệp."
+      "Nơi sinh của người để lại di sản ghi trên giấy khai sinh bất kể sau này họ chuyển đi sống ở đâu.",
+      "Nơi cư trú cuối cùng của người để lại di sản; không xác định được thì nơi có toàn bộ hoặc phần lớn di sản.",
+      "Nơi cư trú hiện tại của người con trưởng hoặc người được hưởng phần di sản lớn nhất trong gia đình.",
+      "Bất kỳ văn phòng công chứng nào do những người thừa kế thỏa thuận lựa chọn trên phạm vi toàn quốc."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo phần mở đầu Bài 4 (tr. 10), hợp đồng dân sự (Chương VII) hình thành giữa các bên hoàn toàn bình đẳng; còn hợp đồng lao động (Chương VIII) có đặc trưng là người lao động chịu sự quản lý, điều hành của người sử dụng lao động nên do Luật Lao động điều chỉnh riêng."
+    "answer": 1,
+    "explanation": "[Nhận biết] Địa điểm mở thừa kế là nơi cư trú cuối cùng của người để lại di sản; nếu không xác định được nơi cư trú cuối cùng thì địa điểm mở thừa kế là nơi có toàn bộ di sản hoặc nơi có phần lớn di sản."
   },
   {
     "id": 53,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Trong quá trình giao kết hợp đồng, việc bên được đề nghị trả lời đồng ý nhưng kèm theo điều kiện sửa đổi nội dung, hoặc trả lời sau khi hết thời hạn đề nghị, được pháp luật coi là gì?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Nhận định nào sau đây là ĐÚNG về điều kiện để cá nhân và tổ chức trở thành người thừa kế?",
     "options": [
-      "Chấp nhận đề nghị có điều kiện và hợp đồng vẫn tự động hình thành.",
-      "Một đề nghị giao kết hợp đồng mới do chính bên trả lời đưa ra.",
-      "Hành vi vi phạm nghĩa vụ giao kết phải bồi thường thiệt hại ngay.",
-      "Sự từ chối hoàn toàn làm chấm dứt vĩnh viễn khả năng giao kết giữa hai bên."
+      "Cả cá nhân lẫn tổ chức đều có quyền hưởng di sản theo di chúc và hưởng di sản theo pháp luật ở hàng thừa kế thứ ba.",
+      "Tổ chức được hưởng thừa kế theo pháp luật nếu người để lại di sản không còn người thân thuộc ba hàng thừa kế.",
+      "Cá nhân còn sống lúc mở thừa kế (hoặc đã thành thai và sinh ra còn sống); tổ chức chỉ hưởng theo di chúc.",
+      "Cá nhân phải từ đủ 18 tuổi trở lên vào thời điểm mở thừa kế mới có tư cách hợp pháp để nhận di sản thừa kế."
     ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo Bài 4 (mục 4.2, tr. 11), chấp nhận phải là đồng ý TOÀN BỘ nội dung đề nghị trong thời hạn. Nếu đồng ý kèm sửa đổi hoặc trả lời chậm sau khi hết hạn thì không phải chấp nhận mà trở thành một đề nghị mới (vai trò bên đề nghị và bên được đề nghị đảo ngược)."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Người thừa kế là cá nhân phải còn sống vào thời điểm mở thừa kế hoặc sinh ra và còn sống sau thời điểm mở thừa kế nhưng đã thành thai trước khi người để lại di sản chết; tổ chức chỉ được hưởng thừa kế theo di chúc (và phải còn tồn tại lúc mở thừa kế)."
   },
   {
     "id": 54,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Đối với hợp đồng theo mẫu (như hợp đồng dịch vụ Internet, điện, bảo hiểm), nếu có điều khoản không rõ ràng hoặc điều khoản miễn trách nhiệm cho bên đưa ra mẫu thì pháp luật xử lý ra sao?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Anh T qua đời do tai nạn vào tháng 3, lúc đó vợ anh đang mang thai 4 tháng; đến tháng 8 người vợ sinh con khỏe mạnh. Đứa trẻ mới sinh có quyền hưởng di sản của anh T không?",
     "options": [
-      "Cả hai loại điều khoản trên đều giữ nguyên hiệu lực vì khách hàng đã tự nguyện ký tên chấp thuận.",
-      "Điều khoản không rõ gây bất lợi cho bên đưa mẫu; điều khoản miễn trách nhiệm cho bên đưa mẫu vô hiệu.",
-      "Toàn bộ hợp đồng theo mẫu bị tuyên vô hiệu ngay và các bên buộc phải thương lượng ký lại từ đầu.",
-      "Điều khoản không rõ được giải thích có lợi cho bên đưa mẫu vì họ là chủ thể soạn thảo hợp đồng."
+      "Chỉ được hưởng một nửa suất thừa kế so với những người con đã sinh ra trước thời điểm mở thừa kế.",
+      "Chỉ hưởng nếu anh T ghi rõ tên thai nhi trong di chúc.",
+      "Có quyền hưởng di sản vì đã thành thai trước khi anh T chết và sinh ra còn sống.",
+      "Không được hưởng vì lúc anh T chết đứa trẻ chưa sinh ra."
     ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo Bài 4 (mục 4.5, tr. 13), luật đứng về phía bên không soạn thảo: điều khoản không rõ ràng trong hợp đồng theo mẫu thì bên đưa ra mẫu phải chịu bất lợi khi giải thích; điều khoản miễn trách nhiệm cho bên đưa mẫu, tăng trách nhiệm hoặc loại bỏ quyền lợi chính đáng của bên kia không có hiệu lực, trừ khi có thỏa thuận khác."
+    "answer": 2,
+    "explanation": "[Vận dụng] Thai nhi đã thành thai trước khi người để lại di sản chết và sinh ra còn sống thì vẫn có đầy đủ quyền của người thừa kế (hàng thừa kế thứ nhất)."
   },
   {
     "id": 55,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Nhận định nào sau đây đúng về mối quan hệ hiệu lực giữa hợp đồng chính và hợp đồng phụ khi một trong hai hợp đồng bị vô hiệu?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Theo Đ.621 BLDS 2015, hành vi nào sau đây khiến một cá nhân KHÔNG được quyền hưởng di sản?",
     "options": [
-      "Hợp đồng phụ vô hiệu làm chấm dứt hợp đồng chính; hợp đồng chính vô hiệu thì hợp đồng phụ giữ nguyên.",
-      "Bất kể hợp đồng chính hay hợp đồng phụ vô hiệu đều mặc nhiên làm chấm dứt hiệu lực hợp đồng còn lại.",
-      "Hợp đồng chính và hợp đồng phụ độc lập về hiệu lực nên một bên vô hiệu không ảnh hưởng bên còn lại.",
-      "Hợp đồng chính vô hiệu làm chấm dứt phụ (trừ ngoại lệ); phụ vô hiệu không làm chấm dứt chính."
+      "Đã đi làm ăn sinh sống ở xa nên ít có điều kiện về thăm nhà trong thời gian trước khi người đó qua đời.",
+      "Bị xử phạt vi phạm hành chính về lỗi trật tự giao thông đường bộ không liên quan đến người để lại di sản.",
+      "Thường xuyên bất đồng quan điểm sống với người để lại di sản nhưng vẫn thực hiện đầy đủ nghĩa vụ chăm sóc.",
+      "Bị kết án xâm phạm tính mạng, sức khỏe, ngược đãi người để lại di sản hoặc giả mạo, hủy di chúc."
     ],
     "answer": 3,
-    "explanation": "[Thông hiểu] Theo Bài 4 (mục 4.6, tr. 13): hợp đồng chính vô hiệu → hợp đồng phụ chấm dứt (ngoại lệ: thỏa thuận phụ thay chính; quy định này không áp dụng với biện pháp bảo đảm thực hiện nghĩa vụ). Ngược lại, hợp đồng phụ vô hiệu → hợp đồng chính vẫn còn (trừ thỏa thuận phụ là phần không thể tách rời)."
+    "explanation": "[Nhận biết] Theo Đ.621 BLDS 2015, người không được quyền hưởng di sản gồm: người bị kết án về hành vi cố ý xâm phạm tính mạng, sức khỏe, ngược đãi, hành hạ, xâm phạm nghiêm trọng danh dự/nhân phẩm người để lại di sản; người vi phạm nghiêm trọng nghĩa vụ nuôi dưỡng; người bị kết án xâm phạm tính mạng người thừa kế khác nhằm hưởng di sản; người lừa dối, cưỡng ép, ngăn cản lập di chúc hoặc giả mạo, sửa chữa, hủy, che giấu di chúc."
   },
   {
     "id": 56,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Khi phụ lục hợp đồng có điều khoản trái với nội dung của hợp đồng đã ký thì hiệu lực của điều khoản đó được xác định thế nào?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Theo ngoại lệ tại Đ.621 BLDS 2015, người từng có hành vi thuộc diện không được quyền hưởng di sản VẪN được hưởng di sản trong trường hợp nào?",
     "options": [
-      "Toàn bộ phụ lục và hợp đồng gốc đều bị tuyên vô hiệu do phát sinh mâu thuẫn nội dung.",
-      "Điều khoản trong phụ lục được ưu tiên áp dụng thay thế cho điều khoản trong hợp đồng gốc.",
-      "Tòa án sẽ tự chọn áp dụng điều khoản nào có lợi hơn cho bên phải thực hiện nghĩa vụ trả tiền.",
-      "Điều khoản trái không có hiệu lực, trừ khi các bên chấp nhận (coi như sửa đổi hợp đồng)."
+      "Người có hành vi vi phạm đã nộp xong tiền phạt và cam kết bằng văn bản không tái phạm.",
+      "Di sản được chia theo pháp luật vì người để lại di sản qua đời đột ngột không kịp lập di chúc.",
+      "Người để lại di sản đã biết hành vi của người đó nhưng vẫn cho họ hưởng di sản theo di chúc.",
+      "Những người thừa kế khác ở hàng thứ nhất đều bỏ phiếu đồng ý tha thứ cho người đó."
     ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo Bài 4 (mục 4.5, tr. 13), phụ lục hợp đồng không được trái với hợp đồng; nếu có điều khoản trái thì điều khoản đó không có hiệu lực, trừ trường hợp các bên chấp nhận (khi đó coi như phần nội dung tương ứng của hợp đồng đã được sửa đổi)."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Ngoại lệ của Đ.621 BLDS 2015: người vi phạm vẫn được hưởng di sản nếu người để lại di sản đã biết hành vi đó nhưng vẫn cho họ hưởng di sản theo di chúc."
   },
   {
     "id": 57,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Điểm khác biệt quan trọng nhất về hiệu lực và hậu quả giữa 'hủy bỏ hợp đồng' và 'đơn phương chấm dứt thực hiện hợp đồng' là gì?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Điều kiện nào sau đây phải được đáp ứng đầy đủ để một bản di chúc được coi là hợp pháp?",
     "options": [
-      "Hủy bỏ dừng hiệu lực từ lúc nhận thông báo; đơn phương chấm dứt xóa toàn bộ hiệu lực từ lúc giao kết.",
-      "Hủy bỏ chỉ áp dụng cho hợp đồng vay tiền; đơn phương chấm dứt chỉ áp dụng cho hợp đồng mua bán tài sản.",
-      "Hủy bỏ xóa hiệu lực từ lúc giao kết, hoàn trả nhau; đơn phương chấm dứt dừng từ lúc nhận thông báo.",
-      "Hủy bỏ không cần báo cho bên kia biết; đơn phương chấm dứt phải có văn bản đồng ý của cả hai bên."
+      "Di chúc bắt buộc phải chia đều tài sản cho tất cả các con đẻ và con nuôi không phân biệt tỷ lệ hay mức độ đóng góp.",
+      "Người lập minh mẫn, sáng suốt, tự nguyện; nội dung không vi phạm điều cấm, đạo đức; hình thức đúng luật.",
+      "Di chúc chỉ hợp pháp khi được lập tại phòng công chứng trước khi người lập di sản bước sang độ tuổi nghỉ hưu.",
+      "Người lập di chúc phải có sự đồng ý bằng văn bản của tất cả những người thuộc hàng thừa kế thứ nhất trong gia đình."
     ],
-    "answer": 2,
-    "explanation": "[Thông hiểu] Theo bảng so sánh tại Bài 4 (mục 4.7, tr. 13–14): hủy bỏ hợp đồng 'tua lại từ đầu' (không có hiệu lực từ lúc giao kết, hoàn trả nhau những gì đã nhận); đơn phương chấm dứt 'dừng từ nay về sau' (chấm dứt từ khi bên kia nhận thông báo, thanh toán phần đã thực hiện). Cả hai đều phải thông báo ngay cho bên kia."
+    "answer": 1,
+    "explanation": "[Nhận biết] Di chúc hợp pháp phải đáp ứng đủ: người lập minh mẫn, sáng suốt, hoàn toàn tự nguyện (không bị lừa dối, đe dọa, cưỡng ép); nội dung không vi phạm điều cấm của luật, không trái đạo đức xã hội; hình thức đúng quy định pháp luật."
   },
   {
     "id": 58,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Ngày thứ Hai, anh A nhắn tin cho anh B: 'Mình bán chiếc laptop này giá 10 triệu, bạn trả lời trước 18h thứ Sáu nhé'. Đến thứ Tư (khi anh B đang thu xếp tiền và chưa hết hạn), anh A lại bán laptop đó cho chị C khiến anh B bị thiệt hại chi phí đi lại, hủy kế hoạch mua chỗ khác. Nhận định nào đúng?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Theo BLDS 2015, nội dung nào sau đây thuộc quyền của người lập di chúc?",
     "options": [
-      "Anh A vi phạm ràng buộc đề nghị trong thời hạn chờ và phải bồi thường thiệt hại cho anh B.",
-      "Anh B chỉ được yêu cầu bồi thường thiệt hại nếu trước đó hai bên đã ký hợp đồng đặt cọc.",
-      "Anh A không phải chịu trách nhiệm bồi thường vì đến thứ Tư anh B vẫn chưa nhắn tin đồng ý.",
-      "Hợp đồng mua bán giữa anh A và chị C vô hiệu, chị C buộc phải hoàn trả máy lại cho anh B."
+      "Chỉ định, truất quyền thừa kế; phân định di sản; di tặng, thờ cúng; sửa đổi, hủy bỏ di chúc bất cứ lúc nào.",
+      "Định đoạt luôn cả phần tài sản riêng của vợ hoặc chồng còn sống để tặng cho người ngoài gia đình theo ý mình.",
+      "Buộc người được chỉ định thừa kế tuyệt đối không được phép từ chối nhận di sản khi mở thừa kế trong mọi trường hợp.",
+      "Tước bỏ hoàn toàn quyền hưởng 2/3 suất thừa kế của con chưa thành niên ngay cả khi con không vi phạm Đ.621 BLDS."
     ],
     "answer": 0,
-    "explanation": "[Vận dụng] Ví dụ trực tiếp tại Bài 4 (mục 4.2, tr. 11): bên đề nghị phải chịu ràng buộc với đề nghị của mình trong thời hạn đã ấn định; nếu giao kết với người thứ ba trong thời hạn chờ làm bên được đề nghị bị thiệt hại thì bên đề nghị phải bồi thường thiệt hại."
+    "explanation": "[Nhận biết] Người lập di chúc có quyền chỉ định, truất quyền người thừa kế; phân định phần di sản; dành một phần di sản để di tặng, thờ cúng; giao nghĩa vụ; sửa đổi, bổ sung, thay thế, hủy bỏ di chúc bất cứ lúc nào."
   },
   {
     "id": 59,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Sinh viên T nhắn tin cho sinh viên K: 'Mình bán chiếc xe đạp điện giá 5 triệu đồng'. K nhắn lại: '4 triệu rưỡi thì mình lấy ngay hôm nay'. Theo BLDS 2015, tin nhắn của K có ý nghĩa pháp lý gì?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Các hình thức di chúc bằng văn bản hợp pháp theo BLDS 2015 bao gồm những loại nào?",
     "options": [
-      "Là sự chấp nhận một phần nên hai bên bắt buộc phải gặp nhau chia đôi mức chênh lệch.",
-      "Là sự chấp nhận đề nghị nên hợp đồng mua bán xe giá 4,5 triệu đã được giao kết.",
-      "Là một đề nghị giao kết hợp đồng mới, lúc này K trở thành bên đề nghị còn T là bên được đề nghị.",
-      "Không có bất kỳ ý nghĩa pháp lý nào vì hai bên trao đổi bằng tin nhắn chứ không nói trực tiếp."
+      "Chỉ duy nhất văn bản có công chứng tại tổ chức hành nghề công chứng mới có giá trị pháp lý theo BLDS 2015.",
+      "Văn bản ghi âm giọng nói trên điện thoại cá nhân có gửi qua tin nhắn cho người thừa kế lưu giữ làm bằng chứng.",
+      "Văn bản đánh máy có chữ ký của một người làm chứng duy nhất mà không cần thực hiện công chứng hay chứng thực.",
+      "Không người làm chứng (tự viết, ký); có ít nhất 02 người làm chứng; có công chứng hoặc chứng thực."
     ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Theo Bài 4 (mục 4.2, tr. 11), trả lời đồng ý nhưng sửa đổi giá ('4 triệu rưỡi thì mình lấy') không phải chấp nhận toàn bộ mà là một đề nghị mới; vai trò lúc này đảo ngược: K thành bên đề nghị, hợp đồng chỉ thành nếu T đồng ý mức 4,5 triệu."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Di chúc bằng văn bản gồm 3 loại: không có người làm chứng (người lập tự viết và ký), có người làm chứng (ít nhất 02 người làm chứng), và có công chứng hoặc chứng thực."
   },
   {
     "id": 60,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Bố nói với con trai đang học lớp 12: 'Nếu con đỗ đại học Sư phạm Toán năm nay, bố sẽ tặng con một chiếc xe máy mới' và con trai vui vẻ đồng ý. Xét theo Điều 402 BLDS 2015, đây là ví dụ điển hình của loại hợp đồng nào?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Điều kiện về người làm chứng, thời hạn chứng thực và thời hạn tự hủy của di chúc miệng theo BLDS 2015 là gì?",
     "options": [
-      "Hợp đồng phụ vì hiệu lực của nó phụ thuộc vào quyết định trúng tuyển của nhà trường.",
-      "Hợp đồng có điều kiện vì việc thực hiện phụ thuộc vào sự kiện đỗ đại học.",
-      "Hợp đồng song vụ vì cả bố và con đều có nghĩa vụ tài sản ngang giá với nhau.",
-      "Hợp đồng vì lợi ích của người thứ ba vì trường đại học là bên nhận sinh viên."
+      "Ít nhất 02 người làm chứng là người thừa kế; công chứng trong 07 ngày làm việc; có hiệu lực vĩnh viễn dù người lập hồi phục hoàn toàn.",
+      "Ít nhất 02 người làm chứng ghi chép, ký; công chứng/chứng thực trong 05 ngày làm việc; sau 03 tháng còn sống, minh mẫn thì tự hủy.",
+      "Chỉ cần 01 người làm chứng ghi âm lại; không cần công chứng chữ ký; sau 01 tháng còn sống, minh mẫn thì mặc nhiên bị hủy.",
+      "Ít nhất 03 người làm chứng ghi chép, ký tên; công chứng chữ ký trong 15 ngày làm việc; sau 06 tháng còn sống thì mặc nhiên bị hủy."
     ],
     "answer": 1,
-    "explanation": "[Vận dụng] Ví dụ trực tiếp trong bảng phân loại Điều 402 tại Bài 4 (mục 4.4, tr. 12): hợp đồng có điều kiện là hợp đồng mà việc thực hiện phụ thuộc vào việc phát sinh, thay đổi hoặc chấm dứt một sự kiện nhất định ('đỗ đại học thì bố tặng xe')."
+    "explanation": "[Nhận biết] Di chúc miệng áp dụng khi tính mạng bị đe dọa không thể lập văn bản: cần ít nhất 02 người làm chứng ghi chép, ký tên; trong 05 ngày làm việc phải công chứng/chứng thực chữ ký hoặc điểm chỉ; sau 03 tháng nếu người lập còn sống, minh mẫn thì di chúc miệng mặc nhiên bị hủy."
   },
   {
     "id": 61,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Bà M cho anh N thuê nhà ở trong thời hạn 1 năm, trả tiền thuê từng tháng. Sau 4 tháng sử dụng bình thường và trả đủ tiền thuê, đến tháng thứ 5 anh N tự ý cải tạo nhà làm kho chứa hàng cấm trái thỏa thuận. Bà M muốn chấm dứt hợp đồng. Cách xử lý nào phù hợp theo BLDS 2015?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Ông Q bị tai nạn nguy kịch nên lập di chúc miệng hợp lệ trước 02 người làm chứng và đã được chứng thực chữ ký trong 05 ngày làm việc. Bốn tháng sau, ông Q bình phục hoàn toàn, minh mẫn, sáng suốt. Hiệu lực của bản di chúc miệng này thế nào?",
     "options": [
-      "Chỉ được đơn phương chấm dứt hợp đồng nếu anh N ký biên bản đồng ý bàn giao lại nhà.",
-      "Không được chấm dứt sớm hợp đồng mà phải đợi hết thời hạn 1 năm mới được lấy lại nhà.",
-      "Đơn phương chấm dứt (báo ngay cho anh N); tiền thuê 4 tháng trước vẫn được thanh toán.",
-      "Hủy bỏ hợp đồng từ đầu và hoàn trả lại toàn bộ tiền thuê 4 tháng trước đó cho anh N."
+      "Di chúc miệng vẫn có hiệu lực đến khi ông Q viết đơn hủy bỏ.",
+      "Di chúc miệng mặc nhiên bị hủy bỏ vì sau 03 tháng ông Q vẫn còn sống, minh mẫn và sáng suốt.",
+      "Di chúc miệng tự chuyển thành di chúc văn bản có hiệu lực dài hạn.",
+      "Di chúc miệng vẫn có hiệu lực một nửa giá trị đối với phần tài sản đã chỉ định cho người thân."
     ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Ví dụ trực tiếp trong bảng so sánh tại Bài 4 (mục 4.7, tr. 14): khi bên thuê vi phạm nghiêm trọng ở tháng thứ 5, bà M có quyền đơn phương chấm dứt thực hiện hợp đồng (dừng từ khi anh N nhận thông báo), phần nghĩa vụ 4 tháng trước đã thực hiện vẫn giữ nguyên và được thanh toán."
+    "answer": 1,
+    "explanation": "[Vận dụng] Theo BLDS 2015, sau 03 tháng kể từ thời điểm di chúc miệng mà người lập di chúc còn sống, minh mẫn, sáng suốt thì di chúc miệng mặc nhiên bị hủy bỏ."
   },
   {
     "id": 62,
-    "topic": "Phần 4 (Bài 4): Hợp đồng dân sự",
-    "question": "Anh P ký hợp đồng bán một chiếc đồng hồ cổ độc bản cho anh Q giá 80 triệu đồng, nhận trước 30 triệu. Thực tế chiếc đồng hồ này đã bị cháy rụi hoàn toàn từ hôm trước, anh P biết rõ nhưng vẫn giấu để ký hợp đồng lấy tiền. Theo Bài 4 (mục 4.6), hợp đồng này được xử lý ra sao?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Theo Đ.644 BLDS 2015, những người thừa kế KHÔNG phụ thuộc vào nội dung di chúc bao gồm các đối tượng nào?",
     "options": [
-      "Hợp đồng vô hiệu nên hai bên chỉ hoàn trả 30 triệu đã nhận, anh P không phải bồi thường vì vật đã cháy.",
-      "Hợp đồng vô hiệu vì đối tượng không thể thực hiện; anh P hoàn trả 30 triệu và bồi thường thiệt hại.",
-      "Hợp đồng vẫn có hiệu lực và anh P có nghĩa vụ tìm mua chiếc đồng hồ khác tương tự giao cho anh Q.",
-      "Hợp đồng chỉ bị hủy bỏ nếu anh Q nộp đơn yêu cầu Tòa án giải quyết trong thời hạn 01 năm kể từ ngày ký."
+      "Con chưa thành niên, cha, mẹ, vợ, chồng và con đã thành niên nhưng không có khả năng lao động.",
+      "Ông bà nội, ông bà ngoại, anh chị em ruột và các cháu ruột chưa thành niên của người lập di chúc.",
+      "Vợ, chồng, cha, mẹ, tất cả các con đẻ, con nuôi và anh, chị, em ruột của người lập.",
+      "Chỉ gồm con chưa thành niên dưới 18 tuổi và vợ hoặc chồng của người lập di chúc."
     ],
-    "answer": 1,
-    "explanation": "[Vận dụng cao] Kết hợp mục 4.6 (Bài 4, tr. 13) và Đ.131 (Bài 3, tr. 10): hợp đồng có đối tượng không thể thực hiện được ngay từ khi giao kết thì bị vô hiệu; bên nào biết (hoặc phải biết) về việc đối tượng không thể thực hiện được mà không thông báo cho bên kia biết nên bên kia đã giao kết hợp đồng thì phải bồi thường thiệt hại, đồng thời hoàn trả 30 triệu đã nhận."
+    "answer": 0,
+    "explanation": "[Nhận biết] Đ.644 BLDS 2015 bảo vệ nhóm người thừa kế không phụ thuộc nội dung di chúc gồm: con chưa thành niên, cha, mẹ, vợ, chồng và con đã thành niên nhưng không có khả năng lao động."
   },
   {
     "id": 63,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Theo Điều 158 BLDS 2015, quyền sở hữu bao gồm ba quyền năng nào?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Mức hưởng tối thiểu của người thừa kế không phụ thuộc nội dung di chúc theo Đ.644 BLDS 2015 là bao nhiêu và khi nào quy định này KHÔNG áp dụng?",
     "options": [
-      "Quyền chiếm hữu, quyền sử dụng và quyền định đoạt tài sản.",
-      "Quyền sở hữu toàn dân, quyền sở hữu riêng và quyền sở hữu chung.",
-      "Quyền quản lý, quyền khai thác hoa lợi và quyền thế chấp tài sản.",
-      "Quyền mua bán, quyền cho thuê và quyền để lại thừa kế tài sản."
+      "Bằng toàn bộ một suất thừa kế theo pháp luật; không áp dụng khi di sản chỉ gồm động sản và tiền gửi ngân hàng.",
+      "Bằng 2/3 suất thừa kế theo pháp luật; không áp dụng nếu họ từ chối nhận hoặc thuộc Đ.621.",
+      "Bằng 3/4 một suất thừa kế theo pháp luật; luôn áp dụng bắt buộc trong mọi trường hợp kể cả khi họ đã từ chối nhận.",
+      "Bằng 1/2 một suất thừa kế theo pháp luật; không áp dụng nếu người lập di chúc ghi rõ lý do truất quyền trong văn bản."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Điều 158 BLDS 2015 (Bài 5, mục 5.1, tr. 14) quy định quyền sở hữu gồm ba quyền năng: quyền chiếm hữu, quyền sử dụng và quyền định đoạt. Sở hữu toàn dân, sở hữu riêng và sở hữu chung là ba hình thức sở hữu chứ không phải ba quyền năng."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Đ.644 BLDS 2015, những người thuộc diện này được hưởng phần di sản bằng 2/3 suất của một người thừa kế theo pháp luật nếu di chúc không cho hưởng hoặc cho hưởng ít hơn 2/3 suất, trừ trường hợp họ từ chối nhận di sản hoặc thuộc Đ.621."
   },
   {
     "id": 64,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Trong ba quyền năng của quyền sở hữu, quyền năng nào được coi là 'mạnh nhất' vì có thể làm chấm dứt chính quyền sở hữu đối với tài sản?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Ông N lập di chúc hợp pháp để lại toàn bộ tài sản cho tổ chức từ thiện. Trong số những người thân sau đây của ông N, ai KHÔNG thuộc diện được hưởng 2/3 suất theo Đ.644 BLDS 2015?",
     "options": [
-      "Quyền chiếm hữu trực tiếp tài sản.",
-      "Quyền định đoạt tài sản.",
-      "Quyền yêu cầu chấm dứt hành vi cản trở.",
-      "Quyền sử dụng để thu hoa lợi, lợi tức."
+      "Con trai 26 tuổi của ông N đang khỏe mạnh, có khả năng lao động.",
+      "Con gái 15 tuổi của ông N đang theo học tại trường trung học phổ thông.",
+      "Người vợ hợp pháp của ông N dù bản thân đang có thu nhập rất ổn định.",
+      "Con trai 30 tuổi của ông N bị khuyết tật nặng mất khả năng lao động."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Bài 5 (mục 5.1, tr. 15), trong ba quyền năng, quyền định đoạt là quyền 'mạnh' nhất vì có thể chuyển giao, từ bỏ, tiêu dùng hoặc tiêu hủy làm chấm dứt chính quyền sở hữu nên luật đặt ra nhiều điều kiện nhất."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Đây là bẫy thi rất phổ biến về Đ.644: con đã thành niên (từ đủ 18 tuổi) và có khả năng lao động bình thường KHÔNG thuộc diện hưởng 2/3 suất; ngược lại vợ/chồng, cha/mẹ, con chưa thành niên và con thành niên mất khả năng lao động đều thuộc Đ.644."
   },
   {
     "id": 65,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Theo Điều 180 BLDS 2015, chiếm hữu ngay tình là việc chiếm hữu mà người chiếm hữu ở trạng thái nào?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Theo Đ.650 BLDS 2015, trường hợp nào sau đây KHÔNG thuộc diện áp dụng thừa kế theo pháp luật?",
     "options": [
-      "Biết rõ tài sản thuộc người khác nhưng vẫn giữ hộ để bảo quản giúp.",
-      "Có hợp đồng công chứng chuyển nhượng quyền sở hữu từ chủ cũ.",
-      "Chiếm hữu tài sản công khai không giấu giếm dù biết đó là tài sản trộm cắp.",
-      "Có căn cứ để tin rằng mình có quyền đối với tài sản đang chiếm hữu."
+      "Người thừa kế theo di chúc chết trước hoặc chết cùng thời điểm với người lập di chúc để lại di sản.",
+      "Di chúc hợp pháp định đoạt toàn bộ di sản và người được chỉ định đều còn sống, đồng ý nhận.",
+      "Người chết không để lại di chúc hoặc bản di chúc để lại không hợp pháp theo quy định của BLDS 2015.",
+      "Phần di sản không được người lập di chúc định đoạt trong bản di chúc hợp pháp đã lập trước khi chết."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo bảng phân loại tại Bài 5 (mục 5.2, tr. 16), chiếm hữu ngay tình (Đ.180) là trường hợp người chiếm hữu có căn cứ để tin rằng mình có quyền đối với tài sản; ngược lại, biết hoặc phải biết mình không có quyền là chiếm hữu không ngay tình (Đ.181)."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Theo Đ.650 BLDS 2015, thừa kế theo pháp luật áp dụng khi: không có di chúc; di chúc không hợp pháp; người thừa kế theo di chúc chết trước/cùng thời điểm; người được chỉ định không có quyền hưởng hoặc từ chối nhận; hoặc đối với phần di sản không được định đoạt trong di chúc."
   },
   {
     "id": 66,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Theo Điều 236 BLDS 2015, người chiếm hữu không có căn cứ pháp luật nhưng ngay tình, liên tục, công khai sẽ trở thành chủ sở hữu sau thời hạn bao lâu?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Theo Đ.651 BLDS 2015, hàng thừa kế thứ nhất bao gồm những người nào?",
     "options": [
-      "10 năm đối với động sản và 30 năm đối với bất động sản.",
-      "10 năm đối với động sản và 20 năm đối với bất động sản.",
-      "05 năm đối với động sản và 15 năm đối với bất động sản.",
-      "03 năm đối với động sản và 10 năm đối với bất động sản."
+      "Vợ, chồng; cha mẹ đẻ; con đẻ, con nuôi và anh, chị, em ruột của người chết.",
+      "Cha đẻ, mẹ đẻ; con đẻ; cháu ruột và con dâu, con rể sống chung nhà với người chết.",
+      "Vợ, chồng; cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi; con đẻ, con nuôi của người chết.",
+      "Vợ, chồng; con đẻ, con nuôi; ông nội, bà nội và ông ngoại, bà ngoại của người chết."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Điều 236 BLDS 2015 (Bài 5, mục 5.5, tr. 20), thời hiệu xác lập quyền sở hữu do chiếm hữu ngay tình, liên tục, công khai là 10 năm đối với động sản và 30 năm đối với bất động sản (trùng cặp số 10 – 30 năm của thời hiệu chia di sản!)."
+    "answer": 2,
+    "explanation": "[Nhận biết] Hàng thừa kế thứ nhất theo Đ.651 BLDS 2015 gồm: vợ, chồng; cha đẻ, mẹ đẻ, cha nuôi, mẹ nuôi; con đẻ, con nuôi của người chết. Anh chị em ruột và ông bà thuộc hàng thứ hai."
   },
   {
     "id": 67,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "BLDS 2015 quy định ba hình thức sở hữu nào sau đây?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Theo Đ.651 BLDS 2015, anh, chị, em ruột của người để lại di sản thuộc hàng thừa kế thứ mấy và khi nào được hưởng di sản theo pháp luật?",
     "options": [
-      "Sở hữu nhà nước, sở hữu tập thể và sở hữu tư nhân.",
-      "Sở hữu toàn dân, sở hữu pháp nhân và sở hữu hợp nhất.",
-      "Sở hữu toàn dân, sở hữu riêng và sở hữu chung.",
-      "Sở hữu công cộng, sở hữu hộ gia đình và sở hữu cá nhân."
+      "Thuộc hàng thừa kế thứ nhất; được chia đều di sản cùng với vợ, chồng, cha mẹ và các con.",
+      "Thuộc hàng thừa kế thứ ba; chỉ được hưởng khi cả hàng thứ nhất và hàng thứ hai đều không còn ai.",
+      "Thuộc hàng thừa kế thứ hai; chỉ được hưởng khi không còn ai ở hàng thừa kế thứ nhất.",
+      "Thuộc hàng thừa kế thứ hai; luôn được hưởng bằng một nửa suất của người thuộc hàng thừa kế thứ nhất."
     ],
     "answer": 2,
-    "explanation": "[Nhận biết] Theo Bài 5 (mục 5.7, tr. 21), BLDS 2015 quy định đúng ba hình thức sở hữu: sở hữu toàn dân, sở hữu riêng và sở hữu chung (gồm sở hữu chung theo phần và sở hữu chung hợp nhất)."
+    "explanation": "[Thông hiểu] Bẫy thi kinh điển: anh, chị, em ruột thuộc hàng thừa kế thứ hai (cùng với ông bà nội/ngoại và cháu ruột mà người chết là ông, bà). Hàng thừa kế sau chỉ được hưởng nếu không còn ai ở hàng thừa kế trước."
   },
   {
     "id": 68,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Khi quyền sở hữu bị xâm phạm, ba công cụ pháp lý chủ sở hữu có thể sử dụng theo Điều 166, 169 và 170 BLDS 2015 là gì?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Những người nào sau đây thuộc hàng thừa kế thứ ba theo Đ.651 BLDS 2015?",
     "options": [
-      "Khởi tố hình sự; cưỡng chế thu hồi bằng vũ lực; yêu cầu phạt vi phạm hành chính.",
-      "Yêu cầu trưng mua tài sản; yêu cầu chấm dứt cản trở; yêu cầu tịch thu sung công quỹ.",
-      "Đòi lại tài sản; yêu cầu chấm dứt hành vi cản trở trái pháp luật; yêu cầu bồi thường thiệt hại.",
-      "Tự ý vào nhà người khác lấy lại tài sản; yêu cầu xin lỗi công khai; hủy bỏ quyền công dân."
+      "Vợ, chồng; ông bà nội ngoại; bác, chú, cậu, cô, dì ruột và tất cả anh chị em con chú con bác, con cô con cậu.",
+      "Cha nuôi, mẹ nuôi; con nuôi; con dâu, con rể; anh, chị, em cùng cha khác mẹ hoặc cùng mẹ khác cha của người để lại di sản.",
+      "Ông nội, bà nội, ông ngoại, bà ngoại; anh, chị, em ruột; cháu ruột mà người chết là ông nội, bà nội, ông ngoại, bà ngoại.",
+      "Cụ nội ngoại; bác, chú, cậu, cô, dì ruột; cháu ruột (gọi bằng bác, chú, cậu, cô, dì); chắt ruột (gọi bằng cụ)."
     ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Bài 5 (mục 5.7, tr. 21), chủ sở hữu có 3 công cụ bảo vệ quyền sở hữu: (1) Đòi lại tài sản (Đ.166); (2) Yêu cầu chấm dứt hành vi cản trở trái pháp luật (Đ.169); (3) Yêu cầu bồi thường thiệt hại (Đ.170)."
+    "answer": 3,
+    "explanation": "[Nhận biết] Đ.651 BLDS 2015 quy định hàng thừa kế thứ ba gồm: cụ nội, cụ ngoại; bác, chú, cậu, cô, dì ruột của người chết; cháu ruột của người chết mà người chết là bác, chú, cậu, cô, dì ruột; chắt ruột của người chết mà người chết là cụ nội, cụ ngoại."
   },
   {
     "id": 69,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Hành vi nào sau đây là định đoạt số phận thực tế của tài sản (khác với định đoạt số phận pháp lý)?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Điều kiện để áp dụng chế định thừa kế thế vị theo Đ.652 BLDS 2015 là gì?",
     "options": [
-      "Bán chiếc xe máy cho bạn học cùng lớp.",
-      "Lập di chúc để lại ngôi nhà cho con gái.",
-      "Tặng cho chiếc đồng hồ đeo tay cho người thân.",
-      "Ăn hết số hoa quả mình mua hoặc đốt bỏ tài liệu cũ."
+      "Chỉ áp dụng theo pháp luật khi con chết trước hoặc cùng thời điểm, để cháu (hoặc chắt) hưởng thay.",
+      "Áp dụng khi vợ hoặc chồng của người để lại di sản chết trước để cha mẹ của người vợ, chồng đó hưởng thay.",
+      "Áp dụng trong cả thừa kế theo di chúc lẫn theo pháp luật khi bất kỳ người thừa kế nào từ chối nhận di sản.",
+      "Chỉ áp dụng khi anh, chị, em ruột chết trước người để lại di sản để các cháu gọi bằng bác, chú hưởng thay."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo Bài 5 (mục 5.4, tr. 17), định đoạt gồm 2 dạng: định đoạt số phận pháp lý làm đổi chủ (bán, trao đổi, tặng cho, để thừa kế, từ bỏ) và định đoạt số phận thực tế làm thay đổi/mất vật (tiêu dùng, tiêu hủy)."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Theo Đ.652 BLDS 2015, thừa kế thế vị chỉ áp dụng trong thừa kế theo pháp luật, theo quan hệ con → cháu → chắt khi con (hoặc cả cháu) chết trước hoặc chết cùng thời điểm với người để lại di sản."
   },
   {
     "id": 70,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Đối với người thuê phòng trọ và người trông giữ xe tại bãi gửi xe, phạm vi quyền năng đối với tài sản được phân biệt như thế nào?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Vợ chồng ông A và bà B có khối tài sản chung là 2,4 tỷ đồng (không có tài sản riêng). Ông A chết không để lại di chúc; cha mẹ ông A đều đã mất; vợ chồng có 2 con là C và D. Phần di sản của ông A mà bà B, C và D mỗi người được hưởng là bao nhiêu?",
     "options": [
-      "Người thuê phòng có chiếm hữu và sử dụng; người giữ hộ xe chỉ có quyền chiếm hữu.",
-      "Người thuê phòng có quyền bán lại phòng nếu trả tiền trước; người giữ hộ xe được tự cho thuê lại xe.",
-      "Cả người thuê phòng và người giữ hộ xe đều có đầy đủ cả ba quyền chiếm hữu, sử dụng, định đoạt.",
-      "Người thuê phòng chỉ có quyền sử dụng mà không có chiếm hữu; người giữ hộ xe có quyền định đoạt."
+      "Mỗi người được hưởng 800 triệu đồng từ di sản của ông A.",
+      "Bà B hưởng 1,2 tỷ đồng; C và D mỗi người hưởng 600 triệu đồng.",
+      "Mỗi người được hưởng 400 triệu đồng từ di sản của ông A.",
+      "Mỗi người được hưởng 600 triệu đồng từ di sản của ông A."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo bảng tách quyền tại Bài 5 (mục 5.1, tr. 15): chủ nhà có đủ 3 quyền; người thuê nhà có quyền chiếm hữu và sử dụng (không có định đoạt); người nhận giữ hộ xe chỉ có quyền chiếm hữu (không được sử dụng trừ khi được chủ cho phép, không có định đoạt)."
+    "answer": 2,
+    "explanation": "[Vận dụng] Tài sản chung vợ chồng là 2,4 tỷ đồng nên phần di sản của ông A là 2,4 / 2 = 1,2 tỷ đồng (bà B giữ 1,2 tỷ là phần sở hữu của mình). Chia di sản 1,2 tỷ theo pháp luật cho hàng thứ nhất gồm 3 người (bà B, C, D) → mỗi người hưởng 1,2 tỷ / 3 = 400 triệu đồng."
   },
   {
     "id": 71,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Cặp ví dụ nào sau đây phân biệt đúng giữa 'hoa lợi' và 'lợi tức' trong quyền sử dụng tài sản?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Ông X và bà Y có tài sản chung 1,8 tỷ đồng; ngoài ra ông X có tài sản riêng 300 triệu đồng. Ông X chết không để lại di chúc; người thân gồm mẹ đẻ là bà M, vợ là bà Y và 2 con đẻ là K và L. Tổng di sản của ông X và phần mỗi người thừa kế nhận được là bao nhiêu?",
     "options": [
-      "Hoa lợi là cổ tức từ cổ phiếu; lợi tức là tiền thu được khi bán chiếc xe máy cũ.",
-      "Hoa lợi là tiền cho thuê nhà trọ; lợi tức là quả xoài thu hoạch từ cây trong vườn.",
-      "Hoa lợi là tiền lương làm thêm hằng tháng; lợi tức là lúa thu hoạch trên ruộng.",
-      "Hoa lợi là con bê do bò mẹ sinh ra; lợi tức là tiền lãi gửi tiết kiệm ngân hàng."
+      "Tổng di sản là 1,2 tỷ đồng; bà M, bà Y, K và L mỗi người hưởng 300 triệu đồng.",
+      "Tổng di sản là 900 triệu đồng; bà M, bà Y, K và L mỗi người hưởng 225 triệu đồng.",
+      "Tổng di sản là 1,2 tỷ đồng; bà Y, K và L mỗi người hưởng 400 triệu đồng, bà M không hưởng.",
+      "Tổng di sản là 2,1 tỷ đồng; bà M, bà Y, K và L mỗi người hưởng 525 triệu đồng."
     ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo bảng phân biệt tại Bài 5 (mục 5.3, tr. 16), hoa lợi là sản vật TỰ NHIÊN mà tài sản mang lại (quả trên cây, lúa trên ruộng, con bê do bò mẹ đẻ); còn lợi tức là khoản lợi thu được từ việc KHAI THÁC tài sản (tiền cho thuê nhà, lãi tiền gửi tiết kiệm)."
+    "answer": 0,
+    "explanation": "[Vận dụng] Di sản của ông X = (1,8 tỷ / 2) + 300 triệu = 1,2 tỷ đồng. Hàng thừa kế thứ nhất gồm 4 người: mẹ đẻ (bà M), vợ (bà Y) và 2 con (K, L). Chia đều: 1,2 tỷ / 4 = 300 triệu đồng/người."
   },
   {
     "id": 72,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Sinh viên X gửi chiếc xe máy của mình tại bãi giữ xe của trường đại học và cầm vé xe trong túi. Xét về mặt pháp lý, lúc này sinh viên X đang ở trạng thái nào đối với chiếc xe?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Ông Nam có tài sản riêng 900 triệu đồng (không có tài sản chung); cha mẹ đã mất; có vợ là bà Hoa và 2 con đã thành niên, khỏe mạnh là An và Bình. Ông lập di chúc hợp pháp để toàn bộ 900 triệu đồng cho bạn thân là ông Dũng. Kết quả chia di sản đúng theo BLDS 2015 là gì?",
     "options": [
-      "Đang chiếm hữu gián tiếp vì vẫn kiểm soát được chiếc xe thông qua vé và quyền lấy lại.",
-      "Đã tạm thời chấm dứt quyền chiếm hữu đối với xe cho đến lúc lấy xe ra khỏi bãi.",
-      "Đang thực hiện quyền định đoạt pháp lý bằng cách chuyển giao chiếc xe cho nhà xe quản lý.",
-      "Đang chiếm hữu không có căn cứ pháp luật vì chiếc xe hiện không nằm trực tiếp bên cạnh mình."
+      "Bà Hoa, An và Bình mỗi người hưởng 200 triệu đồng; ông Dũng hưởng 300 triệu đồng.",
+      "Bà Hoa hưởng 300 triệu đồng; ông Dũng hưởng 600 triệu đồng; An và Bình hưởng 0 đồng.",
+      "Bà Hoa hưởng 200 triệu đồng; ông Dũng hưởng 700 triệu đồng; An và Bình hưởng 0 đồng.",
+      "Ông Dũng hưởng trọn vẹn 900 triệu đồng theo di chúc; bà Hoa, An và Bình hưởng 0 đồng."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Ví dụ trực tiếp tại Bài 5 (mục 5.2, tr. 15): chiếm hữu gồm trực tiếp (tự mình cầm giữ) và gián tiếp (gửi xe ở bãi nhưng vẫn kiểm soát được thông qua vé xe và quyền lấy lại)."
+    "answer": 2,
+    "explanation": "[Vận dụng cao] Hàng thứ nhất gồm 3 người (bà Hoa, An, Bình) nên 1 suất theo pháp luật = 900 / 3 = 300 triệu đồng. Theo Đ.644, An và Bình đã thành niên, khỏe mạnh nên không thuộc diện hưởng 2/3 suất (0 đồng); chỉ bà Hoa (vợ) được hưởng tối thiểu 2/3 × 300 = 200 triệu đồng. Phần còn lại 900 − 200 = 700 triệu đồng thuộc ông Dũng theo di chúc."
   },
   {
     "id": 73,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Điểm khác biệt cơ bản giữa sở hữu chung theo phần và sở hữu chung hợp nhất là gì?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Bà Lan (góa chồng, cha mẹ đã mất) có di sản 1,2 tỷ đồng và 2 con là Minh (25 tuổi, khỏe mạnh) và Mai (15 tuổi). Bà lập di chúc hợp pháp để toàn bộ 1,2 tỷ đồng cho một quỹ từ thiện. Quỹ từ thiện, Mai và Minh thực tế nhận bao nhiêu?",
     "options": [
-      "Chung theo phần không được chia khi đang sử dụng; chung hợp nhất cho phép từng bên tự ý bán tài sản.",
-      "Chung theo phần xác định rõ tỷ lệ từng chủ; chung hợp nhất không xác định phần trước khi chia.",
-      "Chung theo phần chỉ tồn tại đối với động sản thông thường; chung hợp nhất chỉ áp dụng cho đất đai.",
-      "Chung theo phần chỉ áp dụng giữa vợ và chồng; chung hợp nhất áp dụng cho bạn bè góp tiền mua đất."
+      "Quỹ từ thiện hưởng 400 triệu đồng; Minh và Mai mỗi người hưởng 400 triệu đồng.",
+      "Quỹ từ thiện hưởng trọn 1,2 tỷ đồng; Minh và Mai đều hưởng 0 đồng theo di chúc.",
+      "Mai hưởng 600 triệu đồng; quỹ từ thiện hưởng 600 triệu đồng; Minh hưởng 0 đồng.",
+      "Mai hưởng 400 triệu; quỹ từ thiện hưởng 800 triệu; Minh hưởng 0 đồng."
     ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo Bài 5 (mục 5.7, tr. 21), trong sở hữu chung theo phần, phần quyền của mỗi chủ sở hữu được xác định rõ (VD: 3 người góp vốn mua chung mảnh đất theo tỷ lệ); còn trong sở hữu chung hợp nhất, phần của mỗi người không xác định trước (VD: tài sản chung của vợ chồng)."
+    "answer": 3,
+    "explanation": "[Vận dụng cao] Hàng thứ nhất có 2 người (Minh, Mai) → 1 suất theo pháp luật = 1,2 tỷ / 2 = 600 triệu đồng. Minh 25 tuổi khỏe mạnh không thuộc Đ.644 (0 đồng). Mai 15 tuổi (con chưa thành niên) thuộc Đ.644 nên hưởng tối thiểu 2/3 × 600 = 400 triệu đồng. Quỹ từ thiện (tổ chức hưởng theo di chúc) nhận phần còn lại: 1,2 tỷ − 400 triệu = 800 triệu đồng."
   },
   {
     "id": 74,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Trường hợp nào sau đây quyền định đoạt của chủ sở hữu bị pháp luật hạn chế thông qua 'quyền ưu tiên mua'?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Ông Hải (góa vợ, cha mẹ đã mất) có di sản 1,8 tỷ đồng và 3 con đẻ là Thắng, Lợi và Tiến. Anh Thắng chết trước ông Hải và có 2 con ruột là cháu Quân và cháu Quyên. Ông Hải chết không để lại di chúc. Phần di sản mỗi người nhận được là bao nhiêu?",
     "options": [
-      "Chủ sở hữu bán chiếc điện thoại di động cá nhân của mình cho người mua ngoài chợ.",
-      "Chủ sở hữu tiêu dùng hết số lương thực do chính gia đình mình tự trồng trọt, thu hoạch.",
-      "Chủ sở hữu muốn tặng chiếc xe đạp cá nhân của mình cho một tổ chức thiện nguyện.",
-      "Bán di tích lịch sử – văn hóa hoặc bán phần quyền sở hữu trong sở hữu chung theo phần."
+      "Lợi, Tiến, cháu Quân và cháu Quyên chia đều 4 phần, mỗi người hưởng 450 triệu đồng.",
+      "Lợi và Tiến mỗi người hưởng 900 triệu đồng; cháu Quân và cháu Quyên không được hưởng.",
+      "Lợi và Tiến mỗi người hưởng 600 triệu; cháu Quân và Quyên mỗi cháu 300 triệu.",
+      "Lợi và Tiến mỗi người hưởng 450 triệu đồng; cháu Quân và cháu Quyên mỗi cháu hưởng 450 triệu đồng."
     ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo Bài 5 (mục 5.4, tr. 17), quyền định đoạt chỉ bị hạn chế khi luật quy định: khi bán di tích lịch sử – văn hóa thì Nhà nước có quyền ưu tiên mua; khi đồng sở hữu bán phần của mình thì các đồng sở hữu khác có quyền ưu tiên mua trước theo luật."
+    "answer": 2,
+    "explanation": "[Vận dụng cao] Chia di sản 1,8 tỷ theo pháp luật ở hàng thứ nhất thành 3 suất (Thắng, Lợi, Tiến), mỗi suất = 600 triệu đồng. Do anh Thắng chết trước ông Hải, áp dụng thừa kế thế vị (Đ.652), 2 con của anh Thắng là Quân và Quyên hưởng chung suất 600 triệu đồng của cha → mỗi cháu 300 triệu đồng."
   },
   {
     "id": 75,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Anh K thấy một người lạ rao bán chiếc xe tay ga đời mới trị giá thị trường 45 triệu đồng với giá chỉ 3 triệu đồng, không có giấy đăng ký xe, không chứng minh được nguồn gốc. Anh K vẫn mua về dùng. Xét theo Điều 180–181 BLDS 2015, việc chiếm hữu của anh K thuộc loại nào?",
+    "topic": "Phần 4: Thừa kế & Bài tập chia di sản",
+    "question": "Vợ chồng ông Thành và bà Ngọc có tài sản chung 3,6 tỷ đồng (không có tài sản riêng); cha mẹ ông Thành đã mất; có 2 con là Minh (24 tuổi, khỏe mạnh) và Vy (14 tuổi). Ông Thành lập di chúc hợp pháp để lại toàn bộ di sản của mình cho em trai là ông Phú. Tính riêng phần di sản của ông Thành, kết quả chia nào sau đây là ĐÚNG?",
     "options": [
-      "Chiếm hữu có căn cứ pháp luật vì hai bên đã tự nguyện thỏa thuận giao xe và nhận đủ tiền mặt.",
-      "Chiếm hữu ngay tình nhưng không công khai vì anh K chưa đi làm thủ tục sang tên giấy đăng ký xe.",
-      "Chiếm hữu không ngay tình vì với giá bất thường và không giấy tờ, anh K 'phải biết' xe có vấn đề.",
-      "Chiếm hữu ngay tình vì anh K đã bỏ tiền thật ra mua chứ không trực tiếp thực hiện hành vi trộm cắp."
-    ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Ví dụ trực tiếp tại Bài 5 (mục 5.2, tr. 16): chiếm hữu không ngay tình (Đ.181) là 'biết hoặc phải biết' mình không có quyền. Mua chiếc xe tay ga mới chỉ 3 triệu không giấy tờ là trường hợp 'phải biết' có vấn đề nên là chiếm hữu không ngay tình."
-  },
-  {
-    "id": 76,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Ông T tình cờ mua lại một bức tượng gỗ quý không rõ chủ gốc, thực sự tin mình có quyền và trưng bày công khai trong phòng khách suốt 12 năm liên tục không ai tranh chấp. Sau 12 năm, người chủ cũ phát hiện và đòi lại. Theo Điều 236 BLDS 2015, ai là chủ sở hữu hợp pháp của bức tượng?",
-    "options": [
-      "Ông T vì đã chiếm hữu ngay tình, liên tục, công khai trên 10 năm đối với động sản.",
-      "Ông T chưa được sở hữu vì thời hiệu xác lập quyền sở hữu đối với tài sản có giá trị là 30 năm.",
-      "Nhà nước vì bức tượng đã quá 10 năm không có chủ cũ đòi lại nên đương nhiên thuộc sở hữu toàn dân.",
-      "Người chủ cũ vì quyền sở hữu hợp pháp ban đầu vẫn tồn tại kể cả khi chủ cũ không quản lý tài sản."
-    ],
-    "answer": 0,
-    "explanation": "[Vận dụng] Theo Điều 236 BLDS 2015 (Bài 5, mục 5.5, tr. 20), bức tượng gỗ là động sản; ông T chiếm hữu ngay tình, liên tục, công khai trong 12 năm (> 10 năm) nên đã trở thành chủ sở hữu hợp pháp, đồng thời làm chấm dứt quyền sở hữu của chủ cũ (Đ.237)."
-  },
-  {
-    "id": 77,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Anh D mở loa công suất lớn hát karaoke trong chính căn nhà thuộc sở hữu riêng của mình vào lúc 1 giờ sáng khiến hàng xóm mất ngủ. Khi bị nhắc nhở, anh D cho rằng 'nhà của tôi, loa của tôi nên tôi có toàn quyền sử dụng'. Lập luận của anh D sai ở điểm nào?",
-    "options": [
-      "Anh D phải xin phép trước bằng văn bản của tất cả hộ dân trong khu phố mỗi khi sử dụng thiết bị âm thanh.",
-      "Chủ sở hữu nhà ở chỉ có quyền chiếm hữu chứ không có quyền sử dụng thiết bị âm thanh sau 22 giờ.",
-      "Quyền sở hữu có giới hạn, không được lạm dụng làm mất trật tự, ảnh hưởng quyền lợi người khác.",
-      "Loa karaoke công suất lớn là động sản phải đăng ký nên chủ sở hữu không có đầy đủ quyền sử dụng."
-    ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Ví dụ trực tiếp tại Bài 5 (mục 5.6, tr. 21): quyền sở hữu rộng nhưng không tuyệt đối; theo Đ.160, 172, 173, khi thực hiện quyền, chủ sở hữu phải tôn trọng trật tự an toàn xã hội, không gây thiệt hại hoặc ảnh hưởng quyền, lợi ích hợp pháp của người khác."
-  },
-  {
-    "id": 78,
-    "topic": "Phần 5 (Bài 5): Quyền sở hữu",
-    "question": "Ông B vay tiền ngân hàng không trả được nợ nên cơ quan thi hành án dân sự ra quyết định kê biên và tổ chức bán đấu giá chiếc ô tô của ông B để thi hành bản án đã có hiệu lực. Việc cơ quan thi hành án bán chiếc xe có vi phạm quyền định đoạt của ông B không?",
-    "options": [
-      "Có vi phạm vì trong mọi giao dịch chỉ chủ sở hữu mới có quyền chuyển nhượng tài sản đứng tên mình.",
-      "Không vi phạm nhưng quyền sở hữu của ông B chỉ chấm dứt sau 10 năm kể từ ngày bán đấu giá.",
-      "Không vi phạm vì người không phải chủ sở hữu vẫn được định đoạt khi pháp luật quy định.",
-      "Có vi phạm nếu ông B không trực tiếp ký tên vào hợp đồng mua bán xe với người trúng đấu giá."
-    ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Theo Bài 5 (mục 5.4, tr. 17 và mục 5.5, tr. 21), người không phải chủ sở hữu được quyền định đoạt khi có ủy quyền hoặc theo quy định của luật (ví dụ cơ quan thi hành án bán tài sản kê biên để thực hiện nghĩa vụ trả nợ), và sự kiện này làm chấm dứt quyền sở hữu của chủ cũ (Đ.237)."
-  },
-  {
-    "id": 79,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Thời điểm mở thừa kế và địa điểm mở thừa kế theo BLDS 2015 được xác định như thế nào?",
-    "options": [
-      "Thời điểm là lúc người có tài sản chết; địa điểm là nơi cư trú cuối cùng của người để lại di sản.",
-      "Thời điểm là sau 49 ngày kể từ lúc chết; địa điểm là nơi sinh ghi trên giấy khai sinh.",
-      "Thời điểm là ngày họp gia đình chia di sản; địa điểm là nơi người thừa kế lớn tuổi nhất cư trú.",
-      "Thời điểm là ngày lập di chúc; địa điểm là nơi đặt trụ sở văn phòng công chứng di chúc."
-    ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Bài 6 (mục 6.2b, tr. 18), thời điểm mở thừa kế là thời điểm người có tài sản chết (hoặc ngày xác định trong quyết định Tòa tuyên chết); địa điểm mở thừa kế là nơi cư trú cuối cùng của người để lại di sản (nếu không xác định được thì là nơi có toàn bộ hoặc phần lớn di sản)."
-  },
-  {
-    "id": 80,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Đối với người thừa kế là cơ quan, tổ chức, BLDS 2015 quy định điều kiện hưởng di sản như thế nào?",
-    "options": [
-      "Chỉ được hưởng di sản theo di chúc và phải còn tồn tại vào thời điểm mở thừa kế.",
-      "Có thể hưởng cả theo di chúc và theo pháp luật ở hàng thừa kế thứ ba.",
-      "Phải là cơ quan nhà nước mới được nhận di sản, doanh nghiệp tư nhân không được nhận.",
-      "Chỉ được hưởng di sản nếu cơ quan, tổ chức đó đã thành lập ít nhất 05 năm trước khi lập di chúc."
-    ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Bài 6 (mục 6.2d, tr. 18), cơ quan, tổ chức chỉ có thể hưởng thừa kế theo di chúc (không thuộc 3 hàng thừa kế theo pháp luật) và phải còn tồn tại vào thời điểm mở thừa kế."
-  },
-  {
-    "id": 81,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Người thừa kế có trách nhiệm thực hiện nghĩa vụ tài sản (trả nợ) do người chết để lại trong phạm vi nào?",
-    "options": [
-      "Trả toàn bộ khoản nợ của người chết, kể cả phải bán tài sản riêng của mình nếu di sản không đủ.",
-      "Không phải trả nợ thay vì nghĩa vụ tài sản đương nhiên chấm dứt ngay khi người vay qua đời.",
-      "Chỉ phải trả tối đa một nửa số nợ nếu người chết không để lại di chúc hợp pháp bằng văn bản.",
-      "Chỉ trả nợ trong phạm vi di sản do người chết để lại, trừ trường hợp có thỏa thuận khác."
-    ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo Bài 6 (mục 6.2e, tr. 18), người thừa kế trả nợ thay người chết nhưng chỉ trong phạm vi di sản đã nhận (không phải lấy tiền riêng của mình ra bù nếu di sản không đủ trả nợ)."
-  },
-  {
-    "id": 82,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Theo Điều 623 BLDS 2015, thời hiệu để người thừa kế yêu cầu chia di sản (tính từ thời điểm mở thừa kế) là bao lâu?",
-    "options": [
-      "10 năm đối với bất động sản và 03 năm đối với động sản.",
-      "30 năm đối với bất động sản và 10 năm đối với động sản.",
-      "20 năm đối với bất động sản và 10 năm đối với động sản.",
-      "30 năm đối với cả bất động sản và động sản có giá trị lớn."
+      "Bà Ngọc hưởng 800 triệu đồng, Vy hưởng 800 triệu đồng, ông Phú hưởng 2 tỷ đồng, Minh hưởng 0 đồng.",
+      "Bà Ngọc hưởng 400 triệu đồng, Vy hưởng 400 triệu đồng, ông Phú hưởng 1 tỷ đồng, Minh hưởng 0 đồng.",
+      "Bà Ngọc, Minh và Vy mỗi người hưởng 400 triệu đồng; ông Phú hưởng 600 triệu đồng theo di chúc.",
+      "Bà Ngọc hưởng 600 triệu đồng, Vy hưởng 600 triệu đồng, ông Phú hưởng 600 triệu đồng, Minh hưởng 0 đồng."
     ],
     "answer": 1,
-    "explanation": "[Nhận biết] Theo bảng thời hiệu Điều 623 tại Bài 6 (mục 6.2i, tr. 19): thời hiệu chia di sản là 30 năm đối với BĐS và 10 năm đối với động sản; thời hiệu xác nhận/bác bỏ quyền thừa kế là 10 năm; thời hiệu đòi nợ người chết là 03 năm."
-  },
-  {
-    "id": 83,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Người từ đủ 15 tuổi đến chưa đủ 18 tuổi có được lập di chúc không theo BLDS 2015?",
-    "options": [
-      "Không được lập di chúc dưới bất kỳ hình thức nào vì chưa đủ 18 tuổi.",
-      "Chỉ được lập di chúc nếu tài sản để lại là động sản không phải đăng ký.",
-      "Được lập bằng văn bản nếu có cha, mẹ hoặc người giám hộ đồng ý.",
-      "Được tự do lập di chúc miệng hoặc văn bản mà không cần người lớn đồng ý."
-    ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Bài 6 (mục 6.3a, tr. 22), người từ đủ 15 đến dưới 18 tuổi được lập di chúc nếu cha, mẹ hoặc người giám hộ đồng ý về việc lập di chúc và di chúc phải lập thành văn bản. Dưới 15 tuổi không được lập di chúc."
-  },
-  {
-    "id": 84,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Di chúc miệng được công nhận hợp pháp phải đáp ứng những mốc thời gian và số người làm chứng nào theo BLDS 2015?",
-    "options": [
-      "Ít nhất 03 người làm chứng; công chứng/chứng thực trong 15 ngày; giữ hiệu lực vĩnh viễn cho đến khi người lập viết di chúc mới.",
-      "Ít nhất 01 người làm chứng; công chứng/chứng thực chữ ký trong 07 ngày; mặc nhiên hủy sau 06 tháng nếu còn sống.",
-      "Ít nhất 02 người làm chứng; công chứng/chứng thực chữ ký trong 05 ngày làm việc; mặc nhiên hủy sau 03 tháng nếu còn sống, minh mẫn.",
-      "Ít nhất 02 người làm chứng; không cần công chứng/chứng thực; mặc nhiên hủy sau 01 tháng nếu người lập qua cơn nguy kịch."
-    ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Bài 6 (mục 6.3c, tr. 23): di chúc miệng chỉ lập khi tính mạng bị đe dọa không thể lập văn bản; nói trước ít nhất 02 người làm chứng để họ ghi lại, cùng ký/điểm chỉ; trong 05 ngày làm việc phải công chứng/chứng thực chữ ký người làm chứng; và mặc nhiên bị hủy bỏ nếu sau 03 tháng người lập vẫn còn sống, minh mẫn."
-  },
-  {
-    "id": 85,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Ai sau đây KHÔNG được làm người làm chứng cho việc lập di chúc theo BLDS 2015?",
-    "options": [
-      "Đồng nghiệp cùng cơ quan đã đủ 25 tuổi và không có quan hệ họ hàng với người lập.",
-      "Người thừa kế theo di chúc hoặc theo pháp luật của người lập di chúc.",
-      "Tổ trưởng tổ dân phố không hưởng lợi gì từ nội dung bản di chúc.",
-      "Người hàng xóm đã thành niên, minh mẫn và không có quyền lợi gì liên quan đến di sản."
-    ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Bài 6 (mục 6.3c, tr. 23), những người có thể thiên vị hoặc không đủ năng lực không được làm chứng: người thừa kế theo di chúc hoặc theo pháp luật; người có quyền, nghĩa vụ tài sản liên quan đến nội dung di chúc; người chưa thành niên, mất NLHVDS, có khó khăn trong nhận thức."
-  },
-  {
-    "id": 86,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Theo Điều 651 BLDS 2015, 'anh ruột, chị ruột, em ruột' của người để lại di sản thuộc hàng thừa kế thứ mấy?",
-    "options": [
-      "Hàng thừa kế thứ nhất.",
-      "Hàng thừa kế thứ hai.",
-      "Không thuộc diện thừa kế theo pháp luật.",
-      "Hàng thừa kế thứ ba."
-    ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Đây là điểm hay nhầm được lưu ý ở Bài 6 (mục 6.4b, tr. 25): anh, chị, em ruột thuộc HÀNG THỨ HAI (cùng ông bà nội ngoại và cháu ruột khi người chết là ông bà), KHÔNG phải hàng thứ nhất."
-  },
-  {
-    "id": 87,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Nhóm đối tượng nào sau đây được hưởng ít nhất 2/3 suất của một người thừa kế theo pháp luật dù không được người lập di chúc cho hưởng theo Điều 644 BLDS 2015?",
-    "options": [
-      "Vợ hoặc chồng hợp pháp cùng các con dưới 06 tuổi đang sống chung với người lập di chúc.",
-      "Vợ, chồng, anh chị em ruột và ông bà nội ngoại của người lập di chúc theo hàng thừa kế.",
-      "Tất cả con đẻ, con nuôi của người lập di chúc bất kể đã thành niên và khỏe mạnh hay chưa.",
-      "Con chưa thành niên, cha, mẹ, vợ, chồng và con thành niên không có khả năng lao động."
-    ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo Điều 644 BLDS 2015 (Bài 6, mục 6.3f, tr. 24), danh sách gồm: con chưa thành niên, cha, mẹ, vợ, chồng; và con đã thành niên mà không có khả năng lao động (trừ khi họ từ chối hoặc thuộc Đ.621). Con đã thành niên, khỏe mạnh có thể bị truất quyền hoàn toàn."
-  },
-  {
-    "id": 88,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Khi nào thì người thừa kế KHÔNG được phép thực hiện quyền từ chối nhận di sản?",
-    "options": [
-      "Khi việc từ chối nhằm trốn tránh nghĩa vụ tài sản của chính mình đối với người khác.",
-      "Khi giá trị phần di sản được hưởng lớn hơn 100 triệu đồng hoặc là quyền sử dụng đất.",
-      "Khi những người thừa kế khác trong hàng thứ nhất không đồng ý cho người đó từ chối nhận.",
-      "Khi người đó được chỉ định hưởng di sản trong bản di chúc đã được công chứng hợp pháp."
-    ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo Bài 6 (mục 6.2f, tr. 18), người thừa kế có quyền từ chối nhận di sản (bằng văn bản, trước thời điểm phân chia di sản), TRỪ trường hợp việc từ chối nhằm trốn tránh nghĩa vụ tài sản của chính mình đối với người khác (ví dụ đang nợ chủ nợ nên từ chối để tránh bị trả nợ)."
-  },
-  {
-    "id": 89,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Một người thuộc trường hợp không được quyền hưởng di sản tại Điều 621 (như từng vi phạm nghiêm trọng nghĩa vụ nuôi dưỡng người để lại di sản) vẫn được hưởng di sản trong trường hợp ngoại lệ nào?",
-    "options": [
-      "Khi hàng thừa kế thứ nhất không còn ai khác nên phải chia lại cho người đó theo pháp luật.",
-      "Khi người để lại di sản đã biết hành vi của người đó nhưng vẫn cho họ hưởng di sản theo di chúc.",
-      "Khi người đó đã chấp hành xong hình phạt và được xóa án tích trước ngày mở thừa kế.",
-      "Khi tất cả những người thừa kế còn lại lập văn bản đồng ý tha thứ sau khi người đó chết."
-    ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo ngoại lệ Điều 621 tại Bài 6 (mục 6.2g, tr. 19), những người thuộc Đ.621 vẫn được hưởng di sản nếu người để lại di sản ĐÃ BIẾT hành vi đó nhưng vẫn cho họ hưởng theo di chúc (tôn trọng sự tha thứ và ý chí của người để lại di sản)."
-  },
-  {
-    "id": 90,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Năm 2020 ông A lập di chúc có công chứng để lại căn nhà cho con trai; năm 2024 ông A tự viết tay một bản di chúc hợp pháp khác để lại chính căn nhà đó cho con gái rồi năm 2025 ông mất. Bản di chúc nào có hiệu lực?",
-    "options": [
-      "Cả hai bản đều có hiệu lực ngang nhau nên căn nhà phải chia đôi cho con trai và con gái.",
-      "Bản năm 2024 có hiệu lực vì với nhiều di chúc hợp pháp cùng tài sản thì bản sau cùng có hiệu lực.",
-      "Bản năm 2020 có hiệu lực vì đã được công chứng hợp pháp còn bản năm 2024 chỉ viết tay.",
-      "Cả hai bản đều vô hiệu do mâu thuẫn nội dung nên căn nhà phải đem chia đều theo pháp luật."
-    ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo Bài 6 (mục 6.3e, tr. 23), di chúc chỉ có hiệu lực từ thời điểm mở thừa kế; người lập có quyền thay thế di chúc bất cứ lúc nào. Khi có nhiều bản di chúc hợp pháp đối với cùng một tài sản thì bản sau cùng có hiệu lực (không phân biệt bản trước có công chứng hay không, miễn bản sau hợp pháp)."
-  },
-  {
-    "id": 91,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Quy định nào sau đây là đúng về yêu cầu trình bày nội dung của di chúc bằng văn bản theo BLDS 2015?",
-    "options": [
-      "Không viết tắt, không dùng ký hiệu; nhiều trang phải đánh số và ký từng trang.",
-      "Bắt buộc phải viết bằng mực xanh và có dấu xác nhận của UBND cấp xã mới hợp lệ.",
-      "Nếu có chỗ tẩy xóa hoặc sửa chữa thì toàn bộ trang di chúc đó đương nhiên bị vô hiệu.",
-      "Được phép viết tắt các từ thông dụng miễn là người lập ký tên ở trang cuối cùng."
-    ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo Bài 6 (mục 6.3d, tr. 23), di chúc không được viết tắt, không dùng ký hiệu; nhiều trang thì phải đánh số và ký/điểm chỉ từng trang; chỗ tẩy xóa, sửa chữa phải có chữ ký bên cạnh (chứ không mặc nhiên vô hiệu ngay nếu có chữ ký xác nhận cạnh chỗ sửa)."
-  },
-  {
-    "id": 92,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Khi người chết có để lại di chúc hợp pháp nhưng chỉ định đoạt căn nhà, còn khoản tiền gửi tiết kiệm 500 triệu đồng không nhắc đến trong di chúc thì xử lý ra sao?",
-    "options": [
-      "Người được hưởng căn nhà theo di chúc đương nhiên được hưởng luôn khoản 500 triệu đồng.",
-      "Khoản 500 triệu đồng thuộc về Nhà nước vì người chết không có ý chí định đoạt.",
-      "Toàn bộ di chúc bị vô hiệu do thiếu sót nên cả nhà và 500 triệu đều chia theo pháp luật.",
-      "Căn nhà chia theo di chúc, còn khoản 500 triệu đồng không được định đoạt sẽ chia theo pháp luật."
-    ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo Điều 650 BLDS 2015 (Bài 6, mục 6.4a, tr. 25), một di sản hoàn toàn có thể được chia một phần theo di chúc và một phần theo pháp luật (phần di sản không được định đoạt trong di chúc sẽ chia theo pháp luật)."
-  },
-  {
-    "id": 93,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Khi chia thừa kế theo pháp luật mà người chết còn vợ, một con đẻ, một con nuôi hợp pháp và một người em trai ruột (cha mẹ đã mất), những ai được chia di sản và theo tỷ lệ nào?",
-    "options": [
-      "Cả 4 người cùng được hưởng phần bằng nhau vì đều là người thân ruột thịt sống chung.",
-      "Vợ và con đẻ hưởng 2 phần bằng nhau; con nuôi chỉ hưởng 1/2 suất còn em trai không được hưởng.",
-      "Vợ, con đẻ và con nuôi được hưởng 3 phần bằng nhau; em trai ruột ở hàng thứ hai nên không được hưởng.",
-      "Vợ hưởng một nửa di sản; nửa còn lại chia đều cho con đẻ và con nuôi."
-    ],
-    "answer": 2,
-    "explanation": "[Thông hiểu] Theo Điều 651 (Bài 6, mục 6.4b, tr. 25): con nuôi được đối xử ngang bằng con đẻ (cùng ở hàng thứ nhất với vợ), những người cùng hàng hưởng phần bằng nhau; hàng thứ nhất còn người nên hàng thứ hai (em trai ruột) không được hưởng."
-  },
-  {
-    "id": 94,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Sự khác biệt giữa việc cháu nội hưởng di sản của ông nội với tư cách 'thừa kế thế vị' (Đ.652) và với tư cách 'hàng thừa kế thứ hai' (Đ.651) là gì?",
-    "options": [
-      "Thừa kế thế vị áp dụng cho cả thừa kế theo di chúc; còn hàng thứ hai chỉ áp dụng khi không có di chúc.",
-      "Khi thế vị, cháu chỉ được hưởng 2/3 suất của cha mình; còn ở hàng thứ hai cháu được hưởng trọn một suất.",
-      "Không có sự khác biệt nào về thứ tự ưu tiên vì cả hai trường hợp đều chỉ chia khi hàng một không còn ai.",
-      "Khi thế vị, cháu thay cha ở hàng thứ nhất; tư cách hàng thứ hai chỉ xảy ra khi hàng một hết người."
-    ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo phân biệt trực tiếp tại Bài 6 (mục 6.4c, tr. 26): khi thế vị (cha/mẹ chết trước hoặc cùng thời điểm với ông/bà), cháu đứng vào chỗ của cha/mẹ ở hàng thứ nhất để hưởng chung với những người hàng thứ nhất khác; còn hưởng tư cách hàng thứ hai chỉ xảy ra khi hàng thứ nhất không còn ai."
-  },
-  {
-    "id": 95,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Vợ chồng ông Hùng và bà Mai có tài sản chung là 3,6 tỷ đồng (không có tài sản riêng, không nợ). Ông Hùng chết không để lại di chúc; cha mẹ ông đã mất; vợ chồng có 2 người con chung là Lan và Minh. Sau khi chia thừa kế, tổng tài sản bà Mai có (gồm phần của bà trong khối chung và phần thừa kế từ ông Hùng) là bao nhiêu?",
-    "options": [
-      "600 triệu đồng.",
-      "1,2 tỷ đồng.",
-      "1,8 tỷ đồng.",
-      "2,4 tỷ đồng."
-    ],
-    "answer": 3,
-    "explanation": "[Vận dụng] Bước 1: Xác định di sản (Bài 6, mục 6.2c, tr. 18): chia đôi tài sản chung vợ chồng 3,6 tỷ → phần riêng của bà Mai là 1,8 tỷ; di sản của ông Hùng là 1,8 tỷ. Bước 2: Chia di sản 1,8 tỷ theo pháp luật cho hàng thứ nhất gồm 3 người (bà Mai, Lan, Minh) → mỗi suất = 1,8 tỷ : 3 = 600 triệu (0,6 tỷ). Bước 3: Tổng tài sản bà Mai có = 1,8 tỷ + 0,6 tỷ = 2,4 tỷ đồng. (Lỗi sai phổ biến: lấy 3,6 tỷ : 3 = 1,2 tỷ do quên tách tài sản chung vợ chồng, hoặc chỉ lấy 600 triệu mà quên 1,8 tỷ vốn là của bà Mai)."
-  },
-  {
-    "id": 96,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Ông Bình mất để lại di sản riêng 900 triệu đồng (không nợ), di chúc hợp pháp để lại toàn bộ 900 triệu cho người bạn thân là ông Dũng. Cha mẹ ông Bình đã mất; ông còn vợ (bà Hoa), con trai 25 tuổi khỏe mạnh (anh Tuấn) và con gái 14 tuổi (bé Chi). Theo Điều 644 BLDS 2015, bà Hoa và bé Chi mỗi người được hưởng bao nhiêu?",
-    "options": [
-      "150 triệu đồng.",
-      "200 triệu đồng.",
-      "300 triệu đồng.",
-      "450 triệu đồng."
-    ],
-    "answer": 1,
-    "explanation": "[Vận dụng] Bước 1: Xác định người thuộc Đ.644: vợ (bà Hoa) và con chưa thành niên (bé Chi 14 tuổi); anh Tuấn 25 tuổi khỏe mạnh không thuộc Đ.644. Bước 2: Giả sử chia 900 triệu theo pháp luật cho hàng thứ nhất gồm 3 người (bà Hoa, anh Tuấn, bé Chi) → 1 suất = 900 : 3 = 300 triệu. Bước 3: Mức tối thiểu Đ.644 = 2/3 × 300 = 200 triệu/người (ông Dũng nhận phần còn lại 500 triệu). (Lỗi sai phổ biến: chia cho 4 người gồm cả ông Dũng ra 150 triệu, hoặc quên nhân 2/3 ra 300 triệu)."
-  },
-  {
-    "id": 97,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Ông Thành (vợ và cha mẹ đều đã mất) có 2 người con là Nam và Nữ. Anh Nam chết trước ông Thành, để lại 2 người con là cháu Minh và cháu Quang. Khi ông Thành chết không để lại di chúc, di sản là 1,2 tỷ đồng. Theo Điều 652 BLDS 2015, chị Nữ và cháu Minh mỗi người được hưởng bao nhiêu?",
-    "options": [
-      "Chị Nữ hưởng 600 triệu đồng; cháu Minh hưởng 300 triệu đồng.",
-      "Chị Nữ hưởng 1,2 tỷ đồng; cháu Minh hưởng 0 đồng.",
-      "Chị Nữ hưởng 400 triệu đồng; cháu Minh hưởng 400 triệu đồng.",
-      "Chị Nữ hưởng 600 triệu đồng; cháu Minh hưởng 600 triệu đồng."
-    ],
-    "answer": 0,
-    "explanation": "[Vận dụng] Bước 1: Hàng thừa kế thứ nhất gồm 2 suất: chị Nữ và nhánh anh Nam (do anh Nam chết trước ông Thành nên 2 con của anh là Minh và Quang thừa kế thế vị theo Đ.652). Bước 2: Mỗi suất gốc = 1,2 tỷ : 2 = 600 triệu → chị Nữ hưởng 600 triệu. Bước 3: Suất 600 triệu của anh Nam chia đều cho 2 người con thế vị → cháu Minh và cháu Quang mỗi người hưởng 600 : 2 = 300 triệu. (Lỗi sai phổ biến: chia đều 1,2 tỷ cho 3 đầu người ra 400 triệu)."
-  },
-  {
-    "id": 98,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Anh K mất không để lại di chúc, để lại di sản riêng 500 triệu đồng và một khoản nợ hợp pháp 140 triệu đồng chưa trả. Cha mẹ anh K đã mất; vợ anh (chị L) lúc anh K mất đang mang thai tháng thứ 5 và sau đó sinh ra bé M khỏe mạnh; ngoài ra họ có một con trai 4 tuổi là bé N. Sau khi thanh toán nợ, mỗi người thừa kế được hưởng bao nhiêu?",
-    "options": [
-      "120 triệu đồng.",
-      "180 triệu đồng.",
-      "166,7 triệu đồng.",
-      "250 triệu đồng."
-    ],
-    "answer": 0,
-    "explanation": "[Vận dụng] Bước 1: Thanh toán nghĩa vụ tài sản của người chết trước khi chia (Bài 6, mục 6.2e): di sản còn lại = 500 - 140 = 360 triệu. Bước 2: Bé M đã thành thai trước khi anh K chết và sinh ra còn sống nên là người thừa kế hợp pháp (mục 6.2d, tr. 18). Hàng thứ nhất gồm 3 người: chị L, bé N, bé M. Bước 3: Mỗi người hưởng = 360 : 3 = 120 triệu đồng. (Lỗi sai phổ biến: bỏ sót thai nhi → 360 : 2 = 180 triệu; hoặc quên trừ nợ → 500 : 3 ≈ 166,7 triệu)."
-  },
-  {
-    "id": 99,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Vợ chồng ông Sơn và bà Hà có tài sản chung 3,6 tỷ đồng (không có tài sản riêng, không nợ). Cha mẹ ông Sơn đã mất; vợ chồng có 2 con đã thành niên, khỏe mạnh là An và Bình. Trước khi mất, ông Sơn lập di chúc hợp pháp để lại 1,5 tỷ đồng cho anh An, phần di sản còn lại không định đoạt trong di chúc. Xét riêng di sản của ông Sơn (1,8 tỷ đồng), kết quả chia cuối cùng nào sau đây là đúng?",
-    "options": [
-      "Anh An hưởng 1,5 tỷ đồng; bà Hà hưởng 150 triệu đồng; anh Bình hưởng 150 triệu đồng.",
-      "Anh An hưởng 1,2 tỷ đồng; bà Hà hưởng 400 triệu đồng; anh Bình hưởng 200 triệu đồng.",
-      "Anh An hưởng 1,6 tỷ đồng; bà Hà hưởng 100 triệu đồng; anh Bình hưởng 100 triệu đồng.",
-      "Anh An hưởng 1,3 tỷ đồng; bà Hà hưởng 400 triệu đồng; anh Bình hưởng 100 triệu đồng."
-    ],
-    "answer": 3,
-    "explanation": "[Vận dụng cao] Bước 1: Di sản ông Sơn = 3,6 tỷ : 2 = 1,8 tỷ. Bước 2: Phần không định đoạt = 1,8 tỷ - 1,5 tỷ = 300 triệu, chia theo pháp luật (Đ.650) cho hàng 1 gồm bà Hà, An, Bình → mỗi người nhận 100 triệu. Bước 3: Kiểm tra Đ.644 cho bà Hà (vợ): 1 suất theo PL của toàn bộ di sản = 1,8 tỷ : 3 = 600 triệu → mức tối thiểu 2/3 suất = 2/3 × 600 = 400 triệu. Bà Hà mới nhận 100 triệu nên thiếu 300 triệu → trích 300 triệu từ phần di chúc của anh An bù cho bà Hà. Bước 4: Tổng nhận từ di sản ông Sơn: bà Hà = 400 triệu; anh Bình = 100 triệu (đã thành niên khỏe mạnh nên không hưởng Đ.644); anh An = (1,5 tỷ - 300 triệu) + 100 triệu = 1,3 tỷ."
-  },
-  {
-    "id": 100,
-    "topic": "Phần 6 (Bài 6): Thừa kế & Bài tập chia di sản",
-    "question": "Ông Lâm (vợ và cha mẹ đã mất) có di sản riêng 900 triệu đồng và 3 con đã thành niên, khỏe mạnh là Huy, Khánh, Linh. Anh Khánh chết trước ông Lâm, để lại con gái là cháu Vy (10 tuổi). Anh Huy từng bị kết án về hành vi ngược đãi ông Lâm, nhưng ông Lâm biết rõ và vẫn lập di chúc hợp pháp chia toàn bộ 900 triệu: anh Huy 300 triệu, chị Linh 600 triệu. Theo BLDS 2015, ai được hưởng bao nhiêu?",
-    "options": [
-      "Anh Huy hưởng 300 triệu; chị Linh hưởng 600 triệu; cháu Vy hưởng 0 đồng.",
-      "Anh Huy hưởng 300 triệu; chị Linh hưởng 400 triệu; cháu Vy hưởng 200 triệu theo Đ.644.",
-      "Anh Huy hưởng 0 đồng (thuộc Đ.621); chị Linh hưởng 600 triệu; cháu Vy thế vị hưởng 300 triệu.",
-      "Di sản chia đều theo pháp luật: anh Huy 300 triệu, chị Linh 300 triệu, cháu Vy 300 triệu."
-    ],
-    "answer": 0,
-    "explanation": "[Vận dụng cao] Phân tích 3 quy định kết hợp: (1) Theo ngoại lệ Đ.621 (Bài 6, mục 6.2g, tr. 19), dù anh Huy từng ngược đãi nhưng ông Lâm đã biết và vẫn cho hưởng theo di chúc nên anh Huy VẪN được hưởng 300 triệu; (2) Toàn bộ 900 triệu đã được định đoạt bằng di chúc hợp pháp nên không phát sinh chia theo pháp luật → không áp dụng thừa kế thế vị (Đ.652 chỉ áp dụng khi chia theo pháp luật); (3) Cháu nội (dù 10 tuổi và cha đã mất) KHÔNG thuộc diện hưởng 2/3 suất tại Đ.644 (chỉ gồm con chưa thành niên, cha, mẹ, vợ, chồng, con thành niên không có khả năng lao động)."
+    "explanation": "[Vận dụng cao] Tài sản chung 3,6 tỷ → di sản của ông Thành = 1,8 tỷ đồng (bà Ngọc giữ 1,8 tỷ phần của mình). Hàng thứ nhất có 3 người (bà Ngọc, Minh, Vy) → 1 suất theo pháp luật = 1,8 tỷ / 3 = 600 triệu đồng. Áp dụng Đ.644: Minh 24 tuổi khỏe mạnh không được hưởng (0 đồng); bà Ngọc (vợ) và Vy (14 tuổi) mỗi người hưởng tối thiểu 2/3 × 600 = 400 triệu đồng. Phần còn lại thuộc ông Phú = 1,8 tỷ − 400 triệu − 400 triệu = 1 tỷ đồng."
   }
 ]

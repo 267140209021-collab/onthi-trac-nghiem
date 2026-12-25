@@ -1,847 +1,717 @@
 [
   {
     "id": 1,
-    "topic": "Chủ đề 1: Khái quát về Luật Phòng, chống tham nhũng",
-    "question": "Pháp luật về phòng, chống tham nhũng được định nghĩa là tổng thể các quy phạm pháp luật do Nhà nước ban hành nhằm quy định về",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Theo Điều 3 Luật Phòng, chống tham nhũng 2018, tham nhũng được định nghĩa chính xác là gì?",
     "options": [
-      "truy tố hình sự mọi hành vi xâm phạm quyền sở hữu tài sản của công dân và tổ chức kinh tế.",
-      "kê khai thuế thu nhập cá nhân, kiểm toán báo cáo tài chính và giải quyết tranh chấp kinh tế.",
-      "phòng ngừa, phát hiện, xử lý tham nhũng và các hành vi khác vi phạm pháp luật về PCTN.",
-      "tổ chức bộ máy hành chính, tuyển dụng công chức và phân bổ ngân sách cho các địa phương."
+      "Mọi hành vi vi phạm kỷ luật lao động của công chức, viên chức trong giờ hành chính nhà nước.",
+      "Hành vi làm trái quy định gây thất thoát ngân sách của cán bộ do thiếu kinh nghiệm công tác.",
+      "Mọi hành vi xâm phạm tài sản nhà nước do công dân thực hiện nhằm mục đích kiếm lời riêng.",
+      "Hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi."
     ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Mục I Bài giảng Luật PCTN (LAW101), pháp luật về phòng, chống tham nhũng là tổng thể các quy phạm pháp luật do Nhà nước ban hành, quy định về việc phòng ngừa, phát hiện tham nhũng; xử lý tham nhũng và các hành vi khác vi phạm pháp luật về phòng, chống tham nhũng."
+    "answer": 3,
+    "explanation": "[Nhận biết] Theo Điều 3 Luật Phòng, chống tham nhũng 2018, tham nhũng là hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi."
   },
   {
     "id": 2,
-    "topic": "Chủ đề 1: Khái quát về Luật Phòng, chống tham nhũng",
-    "question": "Đối tượng điều chỉnh của Luật Phòng, chống tham nhũng là các quan hệ xã hội phát sinh trong ba quá trình nào sau đây?",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Ba đặc điểm cốt lõi giúp nhận diện một hành vi tham nhũng bao gồm những yếu tố nào?",
     "options": [
-      "Tuyển dụng, bổ nhiệm và đánh giá năng lực cán bộ, công chức.",
-      "Phòng ngừa, phát hiện và xử lý hành vi tham nhũng.",
-      "Khởi tố, điều tra và thi hành bản án hình sự có hiệu lực.",
-      "Lập dự toán, giải ngân và quyết toán nguồn ngân sách công."
+      "Chủ thể có chức vụ, quyền hạn; lợi dụng quyền hạn được giao; mục đích vì vụ lợi.",
+      "Chủ thể là công chức nhà nước; gây thiệt hại tài sản lớn; phạm tội có tổ chức.",
+      "Chủ thể hưởng lương ngân sách; thực hiện hành vi công khai; lỗi cố ý hoặc vô ý.",
+      "Chủ thể là lãnh đạo cấp tỉnh; chiếm đoạt tiền mặt trực tiếp; đã bị xử lý kỷ luật."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Mục I Bài giảng Luật PCTN, đối tượng điều chỉnh của Luật PCTN là các quan hệ xã hội phát sinh trong quá trình phòng ngừa, phát hiện và xử lý hành vi tham nhũng."
+    "answer": 0,
+    "explanation": "[Nhận biết] 3 đặc điểm cốt lõi của hành vi tham nhũng là: (1) Chủ thể là người có chức vụ, quyền hạn; (2) Lợi dụng chức vụ, quyền hạn được giao; (3) Mục đích vì vụ lợi."
   },
   {
     "id": 3,
-    "topic": "Chủ đề 1: Khái quát về Luật Phòng, chống tham nhũng",
-    "question": "Các quan hệ xã hội thuộc đối tượng điều chỉnh của Luật Phòng, chống tham nhũng phát sinh giữa cơ quan nhà nước có thẩm quyền với những chủ thể nào?",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Theo Luật Phòng, chống tham nhũng 2018, chủ thể thực hiện hành vi tham nhũng có thể xuất hiện ở khu vực nào?",
     "options": [
-      "Chỉ giữa các cơ quan tiến hành tố tụng với những bị can phạm tội kinh tế trong doanh nghiệp.",
-      "Chỉ giữa các cơ quan thanh tra, kiểm toán với đội ngũ cán bộ lãnh đạo cấp tỉnh trở lên.",
-      "Cơ quan, tổ chức, đơn vị, doanh nghiệp, người có chức vụ, quyền hạn và công dân.",
-      "Các cơ quan hành chính nhà nước và những tổ chức chính trị có sử dụng ngân sách trung ương."
+      "Chỉ trong các cơ quan hành chính nhà nước và đơn vị sự nghiệp công lập.",
+      "Chỉ trong các cơ quan tư pháp, thanh tra, kiểm toán và lực lượng vũ trang.",
+      "Chỉ trong các doanh nghiệp có phần trăm vốn nhà nước chi phối từ trên 50%.",
+      "Cả khu vực nhà nước và doanh nghiệp, tổ chức khu vực ngoài nhà nước."
     ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Mục I Bài giảng Luật PCTN, đối tượng điều chỉnh gồm các quan hệ xã hội phát sinh giữa cơ quan nhà nước có thẩm quyền với cơ quan, tổ chức, đơn vị, doanh nghiệp, người có chức vụ, quyền hạn và công dân."
+    "answer": 3,
+    "explanation": "[Nhận biết] Người có chức vụ, quyền hạn gồm cán bộ, công chức, viên chức, lực lượng vũ trang, người giữ chức vụ quản lý trong doanh nghiệp nhà nước và cả doanh nghiệp, tổ chức ngoài nhà nước."
   },
   {
     "id": 4,
-    "topic": "Chủ đề 1: Khái quát về Luật Phòng, chống tham nhũng",
-    "question": "Luật Phòng, chống tham nhũng chủ yếu sử dụng phương pháp điều chỉnh nào dưới đây?",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Theo Luật Phòng, chống tham nhũng 2018, người có chức vụ, quyền hạn có bắt buộc phải là người hưởng lương hay không?",
     "options": [
-      "Phương pháp mệnh lệnh – phục tùng (quyền uy) của Nhà nước.",
-      "Phương pháp hòa giải, trọng tài thương mại và bồi thường.",
-      "Phương pháp phân cấp tự quản theo quy ước của cộng đồng.",
-      "Phương pháp bình đẳng, tự nguyện thỏa thuận giữa các bên."
+      "Không bắt buộc, bao gồm cả người có hưởng lương hoặc không hưởng lương.",
+      "Bắt buộc phải là người hưởng lương thường xuyên từ ngân sách nhà nước.",
+      "Bắt buộc phải ký hợp đồng lao động không xác định thời hạn có trả lương.",
+      "Chỉ áp dụng cho người hưởng phụ cấp chức vụ lãnh đạo từ cấp phòng trở lên."
     ],
     "answer": 0,
-    "explanation": "[Nhận biết] Theo Mục I Bài giảng Luật PCTN, Luật Phòng, chống tham nhũng chủ yếu sử dụng phương pháp mệnh lệnh – phục tùng (quyền uy), kết hợp với phương pháp thuyết phục, giáo dục và khuyến khích."
+    "explanation": "[Nhận biết] Người có chức vụ, quyền hạn là người được bổ nhiệm, bầu cử, tuyển dụng, hợp đồng (có hưởng lương hoặc không hưởng lương) được giao nhiệm vụ, công vụ và có quyền hạn nhất định."
   },
   {
     "id": 5,
-    "topic": "Chủ đề 1: Khái quát về Luật Phòng, chống tham nhũng",
-    "question": "Hai nguồn cơ bản của pháp luật về phòng, chống tham nhũng ở Việt Nam hiện nay là văn bản nào?",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Mục đích 'vì vụ lợi' trong hành vi tham nhũng bao gồm những dạng lợi ích không chính đáng nào?",
     "options": [
-      "Luật Kiểm toán nhà nước 2015 và Bộ luật Tố tụng hình sự 2015 cùng các thông tư.",
-      "Luật Cán bộ, công chức 2008 và Bộ luật Dân sự 2015 cùng các nghị định hướng dẫn.",
-      "Luật Thanh tra 2022 và Luật Xử lý vi phạm hành chính 2012 (sửa đổi, bổ sung 2020).",
-      "Luật Phòng, chống tham nhũng 2018 và Bộ luật Hình sự 2015 (sửa đổi, bổ sung 2017)."
+      "Chỉ các khoản tiền mặt và tài sản hữu hình quy đổi được ra tiền.",
+      "Chỉ các lợi ích vật chất mà người phạm tội trực tiếp nhận vào túi mình.",
+      "Chỉ các lợi ích phi vật chất liên quan đến thăng tiến và khen thưởng.",
+      "Cả lợi ích vật chất lẫn lợi ích phi vật chất không chính đáng."
     ],
     "answer": 3,
-    "explanation": "[Nhận biết] Theo Mục I Bài giảng Luật PCTN, hai nguồn cơ bản của pháp luật về phòng, chống tham nhũng là Luật Phòng, chống tham nhũng năm 2018 (số 36/2018/QH14) và Bộ luật Hình sự năm 2015 (sửa đổi, bổ sung 2017)."
+    "explanation": "[Nhận biết] Mục đích vì vụ lợi nhằm đạt lợi ích vật chất (tiền, tài sản) hoặc lợi ích phi vật chất (thăng chức, danh hiệu, tạo lợi thế cho người thân...) không chính đáng."
   },
   {
     "id": 6,
-    "topic": "Chủ đề 1: Khái quát về Luật Phòng, chống tham nhũng",
-    "question": "Luật Phòng, chống tham nhũng năm 2018 mang số hiệu nào và bắt đầu có hiệu lực thi hành từ ngày nào?",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Vì sao yếu tố 'lợi dụng chức vụ, quyền hạn được giao' là dấu hiệu then chốt phân biệt tham nhũng với vi phạm thông thường?",
     "options": [
-      "Số 36/2018/QH14, có hiệu lực từ ngày 01/01/2019.",
-      "Số 36/2018/QH14, có hiệu lực từ ngày 01/7/2019.",
-      "Số 36/2018/QH14, có hiệu lực từ ngày 01/01/2020.",
-      "Số 36/2018/QH14, có hiệu lực từ ngày 01/7/2020."
+      "Vì dấu hiệu này giúp xác định giá trị tài sản bị thất thoát có lớn hay không.",
+      "Vì chủ thể phải dùng chính quyền hạn được giao như công cụ để làm trái quy định.",
+      "Vì người không có chức vụ vẫn có thể lợi dụng quyền hạn để thực hiện tham nhũng.",
+      "Vì chỉ cần giữ chức vụ thì mọi sai phạm đời tư của họ đều tự trở thành tham nhũng."
     ],
     "answer": 1,
-    "explanation": "[Nhận biết] Theo Mục I Bài giảng Luật PCTN, Luật Phòng, chống tham nhũng năm 2018 mang số hiệu 36/2018/QH14 và có hiệu lực thi hành từ ngày 01/7/2019."
+    "explanation": "[Thông hiểu] Hành vi tham nhũng đòi hỏi người có chức vụ, quyền hạn phải sử dụng quyền hạn của mình như công cụ để làm trái quy định; nếu không dùng chức vụ thì không phải tham nhũng."
   },
   {
     "id": 7,
-    "topic": "Chủ đề 1: Khái quát về Luật Phòng, chống tham nhũng",
-    "question": "Nhóm quy định nào sau đây thể hiện trực tiếp phương pháp mệnh lệnh – phục tùng trong Luật Phòng, chống tham nhũng?",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Nhận định nào sau đây là ĐÚNG về phạm vi 'người có chức vụ, quyền hạn' theo Luật Phòng, chống tham nhũng 2018?",
     "options": [
-      "Tuyên truyền đạo đức công vụ và tổ chức các diễn đàn đối thoại giữa lãnh đạo với công dân.",
-      "Khuyến khích doanh nghiệp tư nhân tự nguyện xây dựng bộ quy tắc văn hóa ứng xử nội bộ riêng.",
-      "Biểu dương, tặng bằng khen và trích thưởng cho cá nhân có thành tích phát hiện, tố cáo tiêu cực.",
-      "Bắt buộc công khai minh bạch, kê khai tài sản, chuyển đổi vị trí và chế tài nghiêm."
+      "Gồm cán bộ, công chức, viên chức, lực lượng vũ trang và quản lý ở doanh nghiệp ngoài nhà nước.",
+      "Chỉ bao gồm cán bộ, công chức làm việc trong các cơ quan hành pháp và lập pháp ở trung ương.",
+      "Không bao gồm người giữ chức vụ quản lý trong công ty cổ phần và tổ chức thuộc khu vực tư nhân.",
+      "Chỉ bao gồm người được bổ nhiệm bằng quyết định hành chính, không gồm người được bầu cử."
     ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo Mục I Bài giảng Luật PCTN, phương pháp mệnh lệnh – phục tùng (quyền uy) thể hiện qua việc đặt ra các nghĩa vụ bắt buộc như công khai minh bạch, kê khai tài sản, chuyển đổi vị trí công tác và áp dụng chế tài nghiêm khắc."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Luật PCTN 2018 xác định người có chức vụ, quyền hạn gồm người được bổ nhiệm, bầu cử, tuyển dụng, hợp đồng trong cả khu vực nhà nước và doanh nghiệp, tổ chức ngoài nhà nước."
   },
   {
     "id": 8,
-    "topic": "Chủ đề 1: Khái quát về Luật Phòng, chống tham nhũng",
-    "question": "Biện pháp khen thưởng và bảo vệ người tố cáo tham nhũng trong Luật Phòng, chống tham nhũng phản ánh phương pháp điều chỉnh nào?",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Nếu người có chức vụ, quyền hạn làm sai quy định gây thiệt hại do năng lực chuyên môn yếu kém và không có mục đích vụ lợi thì có phải tham nhũng không?",
     "options": [
-      "Phương pháp xử lý kỷ luật hành chính và thu hồi tài sản.",
-      "Phương pháp thỏa thuận dân sự và bình đẳng về lợi ích.",
-      "Phương pháp mệnh lệnh đơn phương và cưỡng chế thi hành.",
-      "Phương pháp thuyết phục, giáo dục và khuyến khích."
+      "Vẫn là tham nhũng, vì đã có chức vụ, quyền hạn và gây thiệt hại thực tế.",
+      "Vẫn là tham nhũng, nhưng được xếp vào nhóm hành vi tham nhũng do lỗi vô ý.",
+      "Không phải tham nhũng, vì thiếu đặc điểm cốt lõi là mục đích vì vụ lợi.",
+      "Không phải tham nhũng, vì người làm sai chuyên môn không có quyền hạn gì."
     ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo Mục I Bài giảng Luật PCTN, bên cạnh phương pháp mệnh lệnh – phục tùng là chủ yếu, Luật PCTN kết hợp phương pháp thuyết phục, giáo dục và khuyến khích, tiêu biểu là cơ chế khen thưởng và bảo vệ người tố cáo tham nhũng."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Hành vi làm sai do năng lực yếu kém, không có mục đích vụ lợi không phải là tham nhũng vì thiếu một trong 3 đặc điểm cốt lõi (mục đích vì vụ lợi)."
   },
   {
     "id": 9,
-    "topic": "Chủ đề 1: Khái quát về Luật Phòng, chống tham nhũng",
-    "question": "Vì sao bên cạnh phương pháp mệnh lệnh – phục tùng, Luật Phòng, chống tham nhũng vẫn kết hợp phương pháp thuyết phục, giáo dục và khuyến khích?",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Việc lãnh đạo lợi dụng quyền hạn ưu ái xét tặng danh hiệu trái quy định cho người thân mà không nhận tiền bạc có đáp ứng yếu tố 'vì vụ lợi' không?",
     "options": [
-      "Để nâng cao ý thức tự giác phòng ngừa và tạo động lực an toàn giúp công dân dũng cảm tố cáo.",
-      "Để chuyển giao toàn bộ trách nhiệm thanh tra, kiểm toán từ Nhà nước sang các tổ chức xã hội.",
-      "Để cơ quan nhà nước có thể thỏa thuận mức bồi thường tài sản với người có hành vi tham ô.",
-      "Để thay thế hoàn toàn các chế tài hình sự và giảm nhẹ mức xử lý đối với người vi phạm nhẹ."
+      "Không, vì tham nhũng chỉ hình thành khi có sự giao nhận tiền bạc hoặc tài sản cụ thể.",
+      "Có, vì vụ lợi bao gồm cả lợi ích phi vật chất như danh hiệu và ưu ái cho người thân.",
+      "Có, nhưng chỉ khi danh hiệu đó mang lại khoản tiền thưởng vật chất có giá trị rất lớn.",
+      "Không, vì người hưởng lợi trực tiếp là người thân chứ không phải bản thân lãnh đạo đó."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo Mục I Bài giảng Luật PCTN, mệnh lệnh – phục tùng tạo tính bắt buộc và răn đe, còn thuyết phục, giáo dục và khuyến khích (khen thưởng, bảo vệ người tố cáo) giúp nâng cao ý thức phòng ngừa và huy động sự tham gia tích cực, an toàn của xã hội."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Mục đích vì vụ lợi bao gồm cả lợi ích phi vật chất (thăng chức, danh hiệu, tạo lợi thế cho người thân...) không chính đáng, không nhất thiết phải nhận tiền hay tài sản."
   },
   {
     "id": 10,
-    "topic": "Chủ đề 1: Khái quát về Luật Phòng, chống tham nhũng",
-    "question": "Tại một trường đại học công lập, Nhà trường (1) yêu cầu Trưởng phòng Kế hoạch – Tài chính kê khai tài sản, thu nhập theo định kỳ và (2) khen thưởng, bảo mật danh tính cho giảng viên tố cáo sai phạm mua sắm thiết bị. Hai biện pháp này lần lượt thuộc phương pháp điều chỉnh nào?",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Phát biểu nào sau đây là SAI khi phân tích ba đặc điểm cốt lõi của hành vi tham nhũng?",
     "options": [
-      "(1) Bình đẳng – thỏa thuận; (2) Mệnh lệnh – phục tùng.",
-      "Cả hai biện pháp đều thuộc phương pháp thuyết phục, giáo dục và khuyến khích.",
-      "(1) Thuyết phục, giáo dục và khuyến khích; (2) Mệnh lệnh – phục tùng.",
-      "(1) Mệnh lệnh – phục tùng; (2) Thuyết phục, giáo dục và khuyến khích."
+      "Hành vi tham nhũng đòi hỏi chủ thể lợi dụng chức vụ, quyền hạn làm công cụ vi phạm.",
+      "Chủ thể tham nhũng phải là người có chức vụ, quyền hạn trong khu vực công hoặc tư.",
+      "Chỉ những người hưởng lương từ ngân sách nhà nước mới có thể là chủ thể tham nhũng.",
+      "Mục đích vụ lợi trong tham nhũng có thể hướng tới lợi ích vật chất hoặc phi vật chất."
     ],
-    "answer": 3,
-    "explanation": "[Vận dụng] Theo Mục I Bài giảng Luật PCTN, nghĩa vụ bắt buộc kê khai tài sản, thu nhập thể hiện phương pháp mệnh lệnh – phục tùng (quyền uy); còn việc khen thưởng và bảo vệ người tố cáo thể hiện phương pháp thuyết phục, giáo dục và khuyến khích."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Chủ thể tham nhũng bao gồm người có chức vụ, quyền hạn có hưởng lương hoặc không hưởng lương, ở cả khu vực nhà nước và doanh nghiệp, tổ chức ngoài nhà nước."
   },
   {
     "id": 11,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Theo Điều 3 Luật Phòng, chống tham nhũng năm 2018, tham nhũng được định nghĩa là hành vi của",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Ông A là công chức xã, ban đêm lẻn vào nhà một hộ dân cùng thôn lấy trộm chiếc xe máy. Hành vi của ông A có phải là tham nhũng không?",
     "options": [
-      "cơ quan hành chính ban hành quyết định trái thẩm quyền gây thiệt hại.",
-      "doanh nghiệp tư nhân trốn đóng nghĩa vụ thuế đối với ngân sách nhà nước.",
-      "bất kỳ công dân nào chiếm đoạt tài sản thuộc sở hữu của Nhà nước.",
-      "người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi."
+      "Là tham nhũng, vì ông A là công chức nhà nước có chức vụ và mục đích chiếm đoạt.",
+      "Là tham nhũng, vì chiếc xe máy là lợi ích vật chất bất chính mà ông A hướng tới.",
+      "Không phải tham nhũng, vì hành vi xảy ra vào ban đêm ngoài giờ làm việc hành chính.",
+      "Không phải tham nhũng, vì ông A không lợi dụng chức vụ, quyền hạn được giao."
     ],
     "answer": 3,
-    "explanation": "[Nhận biết] Theo Mục II.1 (Điều 3 Luật PCTN 2018), tham nhũng là hành vi của người có chức vụ, quyền hạn đã lợi dụng chức vụ, quyền hạn đó vì vụ lợi."
+    "explanation": "[Vận dụng] Công chức vào nhà dân trộm cắp tài sản chỉ là tội trộm cắp thông thường, không phải tham nhũng vì chủ thể không sử dụng chức vụ, quyền hạn làm công cụ phạm tội."
   },
   {
     "id": 12,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Theo Điều 3 Luật Phòng, chống tham nhũng năm 2018, ba đặc điểm cốt lõi cấu thành hành vi tham nhũng là",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Bà B là kế toán mới tuyển dụng, do nghiệp vụ yếu nên hạch toán nhầm gây thất thoát kinh phí đơn vị và hoàn toàn không vụ lợi. Hành vi này có phải tham nhũng không?",
     "options": [
-      "chủ thể là công chức nhà nước; gây thiệt hại tài sản lớn; lỗi cố ý hoặc vô ý.",
-      "chủ thể là người có chức vụ, quyền hạn; lợi dụng chức vụ, quyền hạn; vì vụ lợi.",
-      "thực hiện trong giờ hành chính; có sự câu kết nhiều người; thu lợi bằng tiền mặt.",
-      "chủ thể hưởng lương từ ngân sách; vi phạm nội quy cơ quan; gây dư luận xã hội xấu."
+      "Không phải tham nhũng, vì kế toán viên không thuộc nhóm người có chức vụ, quyền hạn.",
+      "Không phải tham nhũng, vì sai phạm do năng lực yếu kém và không có mục đích vụ lợi.",
+      "Là tham nhũng, vì bà B đã trực tiếp sử dụng vị trí kế toán để gây thất thoát tài sản.",
+      "Là tham nhũng, vì mọi hành vi làm thất thoát ngân sách nhà nước đều là tham nhũng."
     ],
     "answer": 1,
-    "explanation": "[Nhận biết] Theo Mục II.1 (Điều 3 Luật PCTN 2018), hành vi tham nhũng có 3 đặc điểm cốt lõi: (1) Chủ thể là người có chức vụ, quyền hạn; (2) Lợi dụng chức vụ, quyền hạn được giao; (3) Mục đích là vụ lợi."
+    "explanation": "[Vận dụng] Làm sai do năng lực yếu kém, không có mục đích vụ lợi không đáp ứng đặc điểm thứ 3 của tham nhũng nên không phải hành vi tham nhũng."
   },
   {
     "id": 13,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Theo Điều 3 Luật Phòng, chống tham nhũng năm 2018, người có chức vụ, quyền hạn được xác định theo cách thức nào?",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Ông C là Giám đốc một công ty cổ phần tư nhân đã lợi dụng quyền quản lý tài chính để lập chứng từ khống rút tiền công ty tiêu xài cá nhân. Ông C có thực hiện hành vi tham nhũng không?",
     "options": [
-      "Chỉ gồm người ký hợp đồng lao động không xác định thời hạn tại các doanh nghiệp nhà nước lớn.",
-      "Người do bổ nhiệm, bầu cử, tuyển dụng, hợp đồng hoặc hình thức khác, có hoặc không lương.",
-      "Chỉ gồm người được tuyển dụng vào biên chế chính thức và hưởng lương thường xuyên từ ngân sách.",
-      "Chỉ gồm cán bộ giữ chức vụ lãnh đạo cấp trưởng, phó trong các cơ quan hành chính nhà nước."
+      "Không, vì hành vi tham nhũng chỉ xảy ra trong các cơ quan hành chính nhà nước.",
+      "Có, nhưng chỉ khi công ty cổ phần đó có ký hợp đồng cung cấp dịch vụ công với Nhà nước.",
+      "Có, vì quản lý doanh nghiệp ngoài nhà nước cũng thuộc chủ thể tham nhũng theo luật.",
+      "Không, vì tài sản bị rút là tiền của doanh nghiệp tư nhân chứ không phải ngân sách."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Mục II.1 (Điều 3 Luật PCTN 2018), người có chức vụ, quyền hạn là người do bổ nhiệm, bầu cử, tuyển dụng, hợp đồng hoặc hình thức khác (có hưởng lương hoặc không hưởng lương), được giao thực hiện nhiệm vụ, công vụ nhất định và có quyền hạn nhất định."
+    "answer": 2,
+    "explanation": "[Vận dụng] Người giữ chức vụ quản lý trong doanh nghiệp, tổ chức ngoài nhà nước thuộc chủ thể của tham nhũng theo Luật PCTN 2018; hành vi lợi dụng quyền quản lý rút tiền công ty là tham ô tài sản."
   },
   {
     "id": 14,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Trong ba đặc điểm cốt lõi của hành vi tham nhũng theo Điều 3 Luật Phòng, chống tham nhũng 2018, yếu tố nào được nhấn mạnh là yếu tố cơ bản?",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Chị D được bầu giữ chức vụ có quyền duyệt hỗ trợ trong một tổ chức xã hội (không hưởng lương) và đã lợi dụng quyền này vòi tiền người xin hỗ trợ. Chị D có đủ điều kiện chủ thể tham nhũng không?",
     "options": [
-      "Hưởng lương thường xuyên từ nguồn ngân sách nhà nước hoặc quỹ phúc lợi công.",
-      "Gây thiệt hại trực tiếp về vật chất có thể quy đổi thành tiền cho ngân sách nhà nước.",
-      "Lợi dụng chức vụ, quyền hạn được giao như công cụ, phương tiện làm trái quy định.",
-      "Thực hiện hành vi vi phạm trong phạm vi trụ sở của cơ quan hành chính nhà nước."
+      "Không, vì người làm việc theo hình thức bầu cử không thuộc nhóm có chức vụ, quyền hạn.",
+      "Có, nhưng chỉ khi chị D đồng thời là công chức trong một cơ quan nhà nước.",
+      "Có, vì người có chức vụ, quyền hạn gồm cả người được bầu cử không hưởng lương.",
+      "Không, vì chị D không nhận lương hàng tháng nên không thuộc đối tượng điều chỉnh."
     ],
     "answer": 2,
-    "explanation": "[Nhận biết] Theo Mục II.1 Bài giảng Luật PCTN (Điều 3 Luật PCTN 2018), lợi dụng chức vụ, quyền hạn được giao là yếu tố cơ bản: người thực hiện sử dụng quyền hạn của mình như công cụ, phương tiện để làm trái quy định."
+    "explanation": "[Vận dụng] Người có chức vụ, quyền hạn bao gồm người được bổ nhiệm, bầu cử, tuyển dụng, hợp đồng — dù có hưởng lương hay không hưởng lương — miễn được giao nhiệm vụ và quyền hạn nhất định."
   },
   {
     "id": 15,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Theo Điều 2 Luật Phòng, chống tham nhũng năm 2018, số lượng hành vi tham nhũng trong khu vực nhà nước và khu vực ngoài nhà nước lần lượt là",
+    "topic": "Phần 1: Khái niệm & 3 đặc điểm cốt lõi của tham nhũng",
+    "question": "Xét 4 trường hợp: (1) Công chức trộm đồ nhà dân; (2) Viên chức làm hỏng máy do bất cẩn; (3) Giám đốc công ty tư nhân nhận tiền lót tay chọn nhà thầu; (4) Lãnh đạo xã lợi dụng quyền hạn cấp sai danh hiệu cho người thân. Những trường hợp nào là tham nhũng?",
     "options": [
-      "7 hành vi trong khu vực nhà nước và 2 nhóm hành vi ngoài nhà nước.",
-      "10 hành vi trong khu vực nhà nước và 3 nhóm hành vi ngoài nhà nước.",
-      "12 hành vi trong khu vực nhà nước và 3 nhóm hành vi ngoài nhà nước.",
-      "12 hành vi trong khu vực nhà nước và 5 nhóm hành vi ngoài nhà nước."
+      "Trường hợp (1) và (3) vì đều có người giữ chức vụ chiếm đoạt lợi ích vật chất.",
+      "Trường hợp (3) và (4) vì đủ cả ba đặc điểm cốt lõi của hành vi tham nhũng.",
+      "Trường hợp (2) và (4) vì đều xảy ra ngay trong quá trình thực hiện công vụ nhà nước.",
+      "Chỉ trường hợp (4) vì trường hợp (3) diễn ra trong doanh nghiệp khu vực tư nhân."
     ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Mục II.2 (Điều 2 Luật PCTN 2018), pháp luật quy định cụ thể 12 hành vi tham nhũng trong khu vực nhà nước và 3 nhóm hành vi tham nhũng trong khu vực ngoài nhà nước."
+    "answer": 1,
+    "explanation": "[Vận dụng cao] (1) thiếu lợi dụng chức vụ; (2) thiếu mục đích vụ lợi; (3) đủ 3 yếu tố ở khu vực ngoài nhà nước (nhận hối lộ); (4) đủ 3 yếu tố với mục đích vụ lợi phi vật chất."
   },
   {
     "id": 16,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Tổ chức nào sau đây thuộc phạm vi khu vực nhà nước trong phân loại hành vi tham nhũng theo Điều 2 Luật Phòng, chống tham nhũng 2018?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Theo Điều 2 Luật Phòng, chống tham nhũng 2018, số lượng hành vi tham nhũng trong khu vực nhà nước và khu vực ngoài nhà nước lần lượt là bao nhiêu?",
     "options": [
-      "Công ty trách nhiệm hữu hạn do các cá nhân góp vốn thành lập.",
-      "Công ty cổ phần tư nhân không có phần vốn góp của Nhà nước.",
-      "Hội nghề nghiệp tự nguyện và các tổ chức xã hội khu vực ngoài nhà nước.",
-      "Đơn vị sự nghiệp công lập, doanh nghiệp nhà nước và đơn vị vũ trang."
+      "10 hành vi trong khu vực nhà nước và 05 hành vi trong khu vực ngoài nhà nước.",
+      "12 hành vi trong khu vực nhà nước và 03 hành vi trong khu vực ngoài nhà nước.",
+      "07 hành vi trong khu vực nhà nước và 03 hành vi trong khu vực ngoài nhà nước.",
+      "12 hành vi trong khu vực nhà nước và 07 hành vi trong khu vực ngoài nhà nước."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo bảng phân loại tại Mục II.2 (Điều 2 Luật PCTN 2018), khu vực nhà nước gồm: cơ quan nhà nước, tổ chức chính trị, tổ chức chính trị – xã hội, đơn vị vũ trang nhân dân, đơn vị sự nghiệp công lập, doanh nghiệp nhà nước và tổ chức do Nhà nước thành lập, cấp kinh phí, trực tiếp quản lý."
+    "answer": 1,
+    "explanation": "[Nhận biết] Theo Điều 2 Luật PCTN 2018, có 12 hành vi tham nhũng trong khu vực nhà nước và 03 hành vi tham nhũng trong khu vực ngoài nhà nước."
   },
   {
     "id": 17,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Ba nhóm hành vi tham nhũng trong doanh nghiệp, tổ chức khu vực ngoài nhà nước theo Điều 2 Luật Phòng, chống tham nhũng 2018 gồm",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Ba hành vi tham nhũng trong khu vực ngoài nhà nước theo Điều 2 Luật PCTN 2018 gồm những hành vi nào?",
     "options": [
-      "tham ô tài sản; bao che cho nhân viên vi phạm; cản trở hoạt động thanh tra, kiểm toán vì vụ lợi.",
-      "nhận hối lộ; lạm quyền trong công việc; sử dụng trái phép tài sản của doanh nghiệp mình vì vụ lợi.",
-      "tham ô tài sản; giả mạo trong công tác; nhũng nhiễu khách hàng trong quá trình giao dịch vì vụ lợi.",
-      "tham ô tài sản; nhận hối lộ; đưa hối lộ, môi giới hối lộ giải quyết việc của đơn vị mình vì vụ lợi."
+      "Tham ô tài sản; nhũng nhiễu vì vụ lợi; giả mạo trong công tác giải quyết hồ sơ doanh nghiệp vì vụ lợi.",
+      "Nhận hối lộ; lạm quyền khi thi hành nhiệm vụ được giao; sử dụng trái phép tài sản công vì vụ lợi.",
+      "Tham ô tài sản; bao che cho người vi phạm pháp luật; lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản.",
+      "Tham ô tài sản; nhận hối lộ; đưa hoặc môi giới hối lộ giải quyết việc doanh nghiệp mình vì vụ lợi."
     ],
     "answer": 3,
-    "explanation": "[Nhận biết] Theo Mục II.2 (Điều 2 Luật PCTN 2018), 3 nhóm hành vi tham nhũng trong khu vực ngoài nhà nước gồm: (1) Tham ô tài sản; (2) Nhận hối lộ; (3) Đưa hối lộ, môi giới hối lộ để giải quyết công việc của doanh nghiệp, tổ chức mình vì vụ lợi."
+    "explanation": "[Nhận biết] 3 hành vi tham nhũng trong khu vực ngoài nhà nước gồm: (1) Tham ô tài sản; (2) Nhận hối lộ; (3) Đưa hối lộ, môi giới hối lộ để giải quyết công việc của doanh nghiệp, tổ chức mình vì vụ lợi."
   },
   {
     "id": 18,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Theo Điều 2 Luật Phòng, chống tham nhũng 2018, hành vi \"nhũng nhiễu vì vụ lợi\" trong khu vực nhà nước biểu hiện qua thái độ và việc làm nào?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Hành vi 'nhũng nhiễu vì vụ lợi' được quy định thuộc nhóm hành vi tham nhũng nào tại Điều 2 Luật PCTN 2018?",
     "options": [
-      "Can thiệp trái pháp luật vào quá trình điều tra, truy tố, xét xử của cơ quan tố tụng.",
-      "Cửa quyền, hách dịch, đòi hỏi, gây khó khăn, phiền hà khi giải quyết công việc.",
-      "Chuyển dịch trái phép tài sản công sang mục đích kinh doanh cá nhân để thu lợi.",
-      "Sửa chữa, làm sai lệch giấy tờ, hồ sơ tài chính để hợp thức hóa khoản chi khống."
+      "Nhóm 12 hành vi tham nhũng trong khu vực nhà nước.",
+      "Nhóm 07 tội phạm tham nhũng trong Bộ luật Hình sự 2015.",
+      "Nhóm vi phạm quy tắc ứng xử không phải hành vi tham nhũng.",
+      "Nhóm 03 hành vi tham nhũng trong khu vực ngoài nhà nước."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Mục II.2 (hành vi thứ 10 tại Điều 2 Luật PCTN 2018), nhũng nhiễu vì vụ lợi là hành vi cửa quyền, hách dịch, đòi hỏi, gây khó khăn, phiền hà trong khi thực hiện nhiệm vụ, công vụ."
+    "answer": 0,
+    "explanation": "[Nhận biết] Nhũng nhiễu vì vụ lợi là một trong 12 hành vi tham nhũng trong khu vực nhà nước theo Điều 2 Luật PCTN 2018."
   },
   {
     "id": 19,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Nhận định nào sau đây là đúng khi xác định chủ thể của hành vi tham nhũng theo Luật Phòng, chống tham nhũng năm 2018?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Hành vi 'lợi dụng chức vụ, quyền hạn sử dụng trái phép tài sản công vì vụ lợi' được xếp vào nhóm nào theo Điều 2 Luật PCTN 2018?",
     "options": [
-      "Người được giao thực hiện nhiệm vụ nhưng không hưởng lương không thuộc diện chủ thể này.",
-      "Chỉ cán bộ, công chức trong cơ quan hành chính nhà nước mới là chủ thể của hành vi tham nhũng.",
-      "Chủ thể gồm cả người không hưởng lương và người giữ chức vụ quản lý ở khu vực ngoài nhà nước.",
-      "Người giữ chức vụ quản lý trong công ty tư nhân không thể là chủ thể hành vi tham nhũng."
+      "Hành vi vi phạm dân sự thông thường không thuộc phạm vi Luật PCTN.",
+      "Một trong 03 hành vi tham nhũng trong khu vực ngoài nhà nước.",
+      "Một trong 12 hành vi tham nhũng trong khu vực nhà nước.",
+      "Hành vi thiếu trách nhiệm gây hậu quả nghiêm trọng do lỗi vô ý."
     ],
     "answer": 2,
-    "explanation": "[Thông hiểu] Theo Mục II.1 (Điều 3 Luật PCTN 2018), người có chức vụ, quyền hạn gồm cả người có hưởng lương hoặc không hưởng lương, và bao gồm cả người giữ chức danh, chức vụ quản lý trong doanh nghiệp, tổ chức ngoài nhà nước."
+    "explanation": "[Nhận biết] Lợi dụng chức vụ, quyền hạn sử dụng trái phép tài sản công vì vụ lợi là hành vi thứ 9 trong 12 hành vi tham nhũng khu vực nhà nước."
   },
   {
     "id": 20,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Yếu tố \"mục đích vụ lợi\" trong hành vi tham nhũng theo Điều 3 Luật Phòng, chống tham nhũng năm 2018 được hiểu đầy đủ như thế nào?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Điểm khác nhau giữa hành vi đưa hối lộ, môi giới hối lộ vì vụ lợi ở khu vực nhà nước và khu vực ngoài nhà nước là gì?",
     "options": [
-      "Bao gồm cả lợi ích vật chất (tiền, tài sản) lẫn lợi ích phi vật chất không chính đáng.",
-      "Được suy đoán tự động hễ có thiệt hại vật chất xảy ra cho ngân sách cơ quan, đơn vị.",
-      "Chỉ tính khi người thực hiện trực tiếp nhận được tiền mặt hoặc tài sản có giá trị lớn.",
-      "Chỉ áp dụng khi người vi phạm nhằm mưu cầu lợi ích riêng cho cá nhân, không tính người thân."
+      "Khu vực nhà nước không yêu cầu mục đích vụ lợi; khu vực ngoài nhà nước bắt buộc có mục đích vụ lợi.",
+      "Khu vực nhà nước chỉ có hành vi đưa hối lộ; khu vực ngoài nhà nước chỉ có hành vi môi giới hối lộ.",
+      "Khu vực nhà nước là việc của cơ quan, địa phương; ngoài nhà nước là việc doanh nghiệp mình.",
+      "Khu vực nhà nước luôn bị xử lý hình sự; khu vực ngoài nhà nước chỉ bị xử lý kỷ luật nội bộ."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo Mục II.1 (Điều 3 Luật PCTN 2018), mục đích vụ lợi là nhằm đạt được lợi ích vật chất (tiền, tài sản) hoặc lợi ích phi vật chất (thăng chức, danh hiệu, tạo lợi thế cho người thân...) không chính đáng."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Ở khu vực nhà nước là đưa hối lộ, môi giới hối lộ để giải quyết công việc của cơ quan, tổ chức, địa phương vì vụ lợi; ở khu vực ngoài nhà nước là giải quyết công việc của doanh nghiệp, tổ chức mình vì vụ lợi."
   },
   {
     "id": 21,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Một công chức lợi dụng đêm tối đột nhập vào nhà người hàng xóm trộm cắp tài sản có giá trị lớn. Vì sao hành vi này không phải là hành vi tham nhũng?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Hành vi nào sau đây thuộc 12 hành vi tham nhũng khu vực nhà nước nhưng KHÔNG thuộc 03 hành vi tham nhũng khu vực ngoài nhà nước?",
     "options": [
-      "Vì người này không sử dụng chức vụ, quyền hạn được giao làm công cụ, phương tiện thực hiện.",
-      "Vì hành vi trộm cắp chỉ nhằm thu lợi vật chất mà không nhắm tới lợi ích phi vật chất nào.",
-      "Vì hành vi diễn ra ngoài giờ làm việc hành chính và ở bên ngoài trụ sở của cơ quan công tác.",
-      "Vì tài sản bị chiếm đoạt thuộc sở hữu cá nhân chứ không phải tài sản ngân sách nhà nước."
+      "Nhận hối lộ để làm sai lệch kết quả lựa chọn đối tác.",
+      "Tham ô tài sản trong quá trình quản lý nguồn quỹ.",
+      "Đưa hối lộ để giải quyết công việc của tổ chức vì vụ lợi.",
+      "Lạm quyền trong khi thi hành nhiệm vụ, công vụ vì vụ lợi."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo Mục II.1 Bài giảng Luật PCTN (Điều 3 Luật PCTN 2018), nếu một công chức vào nhà người khác trộm cắp tài sản thì đó là tội trộm cắp thông thường (không phải tham nhũng) vì không dùng chức vụ, quyền hạn được giao như công cụ, phương tiện để thực hiện."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Khu vực ngoài nhà nước chỉ có 3 hành vi (tham ô, nhận hối lộ, đưa/môi giới hối lộ); lạm quyền trong khi thi hành nhiệm vụ, công vụ vì vụ lợi chỉ thuộc 12 hành vi khu vực nhà nước."
   },
   {
     "id": 22,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Một viên chức khi thẩm định hồ sơ mua sắm trang thiết bị đã làm sai quy trình gây thất thoát kinh phí do trình độ chuyên môn yếu kém, hoàn toàn không vì động cơ cá nhân. Hành vi này được xác định ra sao?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Cặp hành vi nào sau đây cùng được quy định là hành vi tham nhũng ở CẢ khu vực nhà nước lẫn khu vực ngoài nhà nước?",
     "options": [
-      "Là tội phạm tham nhũng với hình thức lỗi vô ý do cẩu thả trong khi thi hành công vụ.",
-      "Là hành vi tham nhũng nhẹ vì đã gây thiệt hại thực tế cho tài sản của đơn vị công lập.",
-      "Không phải hành vi tham nhũng vì thiếu đặc điểm cốt lõi về mục đích vụ lợi.",
-      "Là hành vi tham nhũng theo nhóm không thực hiện đúng nhiệm vụ, công vụ được giao."
+      "Nhũng nhiễu vì vụ lợi và giả mạo trong công tác.",
+      "Tham ô tài sản và nhận hối lộ.",
+      "Bao che người vi phạm và sử dụng trái phép tài sản công.",
+      "Lạm quyền khi thi hành công vụ và nhận hối lộ."
     ],
-    "answer": 2,
-    "explanation": "[Thông hiểu] Theo Mục II.1 Bài giảng Luật PCTN (Điều 3 Luật PCTN 2018), nếu làm trái quy định do năng lực yếu kém, không có mục đích vụ lợi thì không phải hành vi tham nhũng (dù có thể bị xem xét trách nhiệm khác theo quy định)."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Tham ô tài sản, nhận hối lộ và đưa/môi giới hối lộ là những hành vi tham nhũng được quy định ở cả khu vực nhà nước và khu vực ngoài nhà nước."
   },
   {
     "id": 23,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Điểm khác biệt trực tiếp về phạm vi công việc giữa hành vi \"đưa hối lộ, môi giới hối lộ\" ở khu vực nhà nước và khu vực ngoài nhà nước theo Điều 2 Luật PCTN 2018 là gì?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Hành vi người có chức vụ, quyền hạn 'bao che cho người vi phạm pháp luật; cản trở, can thiệp trái pháp luật vào thanh tra, kiểm toán, điều tra vì vụ lợi' thuộc nhóm nào?",
     "options": [
-      "Nhà nước gắn việc cơ quan, đơn vị, địa phương; ngoài nhà nước gắn doanh nghiệp, tổ chức mình.",
-      "Khu vực nhà nước chỉ áp dụng cho cơ quan hành chính, còn khu vực ngoài nhà nước chỉ áp dụng công ty cổ phần.",
-      "Khu vực nhà nước chỉ xử lý người trực tiếp đưa tiền, còn khu vực ngoài nhà nước chỉ xử lý người môi giới.",
-      "Khu vực nhà nước không đặt ra yêu cầu vụ lợi, còn khu vực ngoài nhà nước bắt buộc phải có vụ lợi."
+      "Nhóm giải pháp phát hiện tham nhũng của cơ quan chức năng.",
+      "Nhóm hành vi chỉ bị nhắc nhở nội bộ mà không phải tham nhũng.",
+      "Nhóm 03 hành vi tham nhũng trong khu vực ngoài nhà nước.",
+      "Nhóm 12 hành vi tham nhũng trong khu vực nhà nước."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo Mục II.2 (Điều 2 Luật PCTN 2018), ở khu vực nhà nước (hành vi số 8) là đưa hối lộ, môi giới hối lộ để giải quyết công việc của cơ quan, tổ chức, đơn vị hoặc địa phương vì vụ lợi; ở khu vực ngoài nhà nước (nhóm số 3) là để giải quyết công việc của doanh nghiệp, tổ chức mình vì vụ lợi."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Đây là hành vi thứ 12 trong danh mục 12 hành vi tham nhũng trong khu vực nhà nước tại Điều 2 Luật PCTN 2018."
   },
   {
     "id": 24,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Cặp hành vi nào sau đây chỉ được liệt kê trong 12 hành vi tham nhũng khu vực nhà nước mà không thuộc 3 nhóm hành vi khu vực ngoài nhà nước theo Điều 2 Luật PCTN 2018?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Một cán bộ bộ phận một cửa cố tình kéo dài thời hạn giải quyết hồ sơ, yêu cầu bổ sung giấy tờ trái quy định nhằm gây khó dễ để vòi tiền người dân. Đây là hành vi tham nhũng nào?",
     "options": [
-      "Tham ô tài sản và môi giới hối lộ để giải quyết công việc vì vụ lợi.",
-      "Tham ô tài sản và nhận hối lộ của người có chức vụ quản lý.",
-      "Giả mạo trong công tác vì vụ lợi và nhũng nhiễu vì vụ lợi.",
-      "Nhận hối lộ và đưa hối lộ để giải quyết công việc của đơn vị mình."
+      "Tham ô tài sản công.",
+      "Giả mạo trong công tác.",
+      "Nhũng nhiễu vì vụ lợi.",
+      "Sử dụng trái phép tài sản công."
     ],
     "answer": 2,
-    "explanation": "[Thông hiểu] Theo Mục II.2 (Điều 2 Luật PCTN 2018), khu vực ngoài nhà nước chỉ gồm 3 nhóm (tham ô tài sản; nhận hối lộ; đưa/môi giới hối lộ giải quyết việc của doanh nghiệp, tổ chức mình vì vụ lợi). Giả mạo trong công tác (số 7) và nhũng nhiễu vì vụ lợi (số 10) chỉ thuộc 12 hành vi trong khu vực nhà nước."
+    "explanation": "[Vận dụng] Hành vi cố tình gây khó khăn, phiền hà cho người dân khi giải quyết thủ tục nhằm vòi tiền là hành vi nhũng nhiễu vì vụ lợi (thuộc 12 hành vi khu vực nhà nước)."
   },
   {
     "id": 25,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Việc Luật Phòng, chống tham nhũng 2018 mở rộng đối tượng điều chỉnh sang một số hành vi trong doanh nghiệp, tổ chức ngoài nhà nước có ý nghĩa trọng tâm nào?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Trưởng phòng một cơ quan nhà nước nhiều lần lấy xe công vụ và kinh phí nhiên liệu của cơ quan phục vụ việc đi du lịch riêng của gia đình. Đây là hành vi tham nhũng nào?",
     "options": [
-      "Áp dụng đồng loạt toàn bộ 12 hành vi tham nhũng nhà nước cho mọi hộ kinh doanh cá thể.",
-      "Ngăn chặn tham ô, hối lộ gây méo mó cạnh tranh lành mạnh và làm suy yếu môi trường kinh doanh.",
-      "Miễn trừ trách nhiệm phòng ngừa tham nhũng cho các tổ chức xã hội không nhận ngân sách.",
-      "Chuyển hóa tài sản thuộc sở hữu của các công ty tư nhân thành tài sản công do Nhà nước quản lý."
+      "Lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản của người dân.",
+      "Lợi dụng chức vụ, quyền hạn sử dụng trái phép tài sản công vì vụ lợi.",
+      "Đưa hối lộ, môi giới hối lộ để giải quyết công việc của cơ quan vì vụ lợi.",
+      "Lợi dụng chức vụ, quyền hạn gây ảnh hưởng đối với người khác để trục lợi."
     ],
     "answer": 1,
-    "explanation": "[Thông hiểu] Theo Mục II.1 và II.2 (Điều 2, Điều 3 Luật PCTN 2018), Luật chỉ quy định 3 nhóm hành vi cốt lõi (tham ô, nhận hối lộ, đưa/môi giới hối lộ) ở khu vực ngoài nhà nước nhằm phòng ngừa, xử lý các hành vi móc ngoặc, trục lợi làm lành mạnh hóa môi trường quản trị và kinh doanh."
+    "explanation": "[Vận dụng] Việc dùng xe công và kinh phí công vào mục đích tư lợi cá nhân thuộc hành vi lợi dụng chức vụ, quyền hạn sử dụng trái phép tài sản công vì vụ lợi."
   },
   {
     "id": 26,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Theo hành vi thứ 12 trong khu vực nhà nước tại Điều 2 Luật Phòng, chống tham nhũng 2018, việc lợi dụng chức vụ, quyền hạn can thiệp trái pháp luật vì vụ lợi nhằm cản trở nhóm hoạt động nào sau đây?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Theo Mục 1 Chương XXIII Bộ luật Hình sự 2015, có bao nhiêu tội phạm tham nhũng được quy định?",
     "options": [
-      "Giám sát, kiểm tra, thanh tra, kiểm toán, điều tra, truy tố, xét xử, thi hành án.",
-      "Khám chữa bệnh bảo hiểm, cấp phép kinh doanh và đăng ký biến động hộ tịch cư trú.",
-      "Tuyển sinh đầu vào, đánh giá rèn luyện, cấp học bổng và trao đổi sinh viên quốc tế.",
-      "Đấu thầu xây dựng cơ bản, thẩm định giá đất và chuyển nhượng dự án thương mại."
+      "07 tội phạm tham nhũng (từ Điều 353 đến Điều 359).",
+      "12 tội phạm tham nhũng (từ Điều 353 đến Điều 364).",
+      "03 tội phạm tham nhũng (từ Điều 353 đến Điều 355).",
+      "05 tội phạm tham nhũng (từ Điều 353 đến Điều 357)."
     ],
     "answer": 0,
-    "explanation": "[Thông hiểu] Theo Mục II.2 (hành vi thứ 12 tại Điều 2 Luật PCTN 2018), hành vi này gồm lợi dụng chức vụ, quyền hạn bao che cho người vi phạm pháp luật vì vụ lợi; cản trở, can thiệp trái pháp luật vào giám sát, kiểm tra, thanh tra, kiểm toán, điều tra, truy tố, xét xử, thi hành án vì vụ lợi."
+    "explanation": "[Nhận biết] Mục 1 Chương XXIII BLHS 2015 quy định 7 tội phạm tham nhũng từ Điều 353 đến Điều 359."
   },
   {
     "id": 27,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Ông T là chuyên viên phòng công tác sinh viên của một trường đại học công lập. Khi sinh viên đến nộp hồ sơ xin xác nhận miễn giảm học phí đúng quy định, ông T cố tình tỏ thái độ hách dịch, viện cớ kéo dài nhiều lần nhằm gợi ý sinh viên phải \"bồi dưỡng\" tiền mới ký duyệt. Hành vi của ông T thuộc hành vi tham nhũng nào?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Mặt chủ quan của các tội phạm tham nhũng trong Bộ luật Hình sự 2015 bắt buộc phải có hình thức lỗi nào?",
     "options": [
-      "Tham ô tài sản trong đơn vị sự nghiệp công lập.",
-      "Lạm quyền trong khi thi hành nhiệm vụ, công vụ.",
-      "Giả mạo trong công tác vì mục đích vụ lợi.",
-      "Nhũng nhiễu vì vụ lợi trong khu vực nhà nước."
+      "Lỗi cố ý gián tiếp hoặc lỗi vô ý vì quá tự tin.",
+      "Lỗi cố ý hoặc vô ý miễn gây thiệt hại về tài sản.",
+      "Lỗi cố ý trực tiếp kèm động cơ, mục đích vụ lợi.",
+      "Lỗi vô ý do cẩu thả khi thực hiện nhiệm vụ công vụ."
     ],
-    "answer": 3,
-    "explanation": "[Vận dụng] Theo Mục II.2 (Điều 2 Luật PCTN 2018), trường đại học công lập là đơn vị sự nghiệp công lập thuộc khu vực nhà nước; việc ông T cửa quyền, hách dịch, gây khó khăn, phiền hà để đòi hỏi lợi ích là hành vi nhũng nhiễu vì vụ lợi (hành vi số 10)."
+    "answer": 2,
+    "explanation": "[Nhận biết] Tội phạm tham nhũng bắt buộc được thực hiện với lỗi cố ý trực tiếp kèm động cơ, mục đích vụ lợi; không có tội phạm tham nhũng do lỗi vô ý."
   },
   {
     "id": 28,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Bà H là Trưởng phòng Mua hàng của một công ty cổ phần tư nhân chuyên cung cấp học liệu. Bà H thỏa thuận nhận 80 triệu đồng từ đối tác cung ứng giấy in để gạt bỏ nhà cung cấp giá rẻ hơn và ký hợp đồng với đối tác này. Theo Luật Phòng, chống tham nhũng 2018, hành vi của bà H được đánh giá thế nào?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Theo Bộ luật Hình sự 2015, hai tội phạm tham nhũng nào không áp dụng thời hiệu truy cứu trách nhiệm hình sự khi thuộc khoản 3, khoản 4?",
     "options": [
-      "Là hành vi tham nhũng (nhận hối lộ) trong doanh nghiệp ngoài nhà nước.",
-      "Chỉ là vi phạm nội quy lao động nội bộ, không thuộc phạm vi điều chỉnh của Luật PCTN.",
-      "Không phải tham nhũng vì công ty cổ phần tư nhân không dùng vốn ngân sách nhà nước.",
-      "Là hành vi lợi dụng chức vụ, quyền hạn sử dụng trái phép tài sản công vì mục đích vụ lợi."
+      "Tội nhận hối lộ (Đ.354) và tội lạm dụng chức vụ chiếm đoạt (Đ.355).",
+      "Tội giả mạo trong công tác (Đ.359) và tội lạm quyền (Đ.357).",
+      "Tội tham ô tài sản (Đ.353) và tội nhận hối lộ (Đ.354).",
+      "Tội tham ô tài sản (Đ.353) và tội lợi dụng gây ảnh hưởng trục lợi (Đ.358)."
     ],
-    "answer": 0,
-    "explanation": "[Vận dụng] Theo Mục II.1 và II.2 (Điều 2, Điều 3 Luật PCTN 2018), người giữ chức danh, chức vụ quản lý trong doanh nghiệp ngoài nhà nước (công ty cổ phần tư nhân) lợi dụng quyền hạn nhận tiền để làm trái vì vụ lợi đã thực hiện hành vi nhận hối lộ trong khu vực ngoài nhà nước."
+    "answer": 2,
+    "explanation": "[Nhận biết] BLHS 2015 quy định không áp dụng thời hiệu truy cứu trách nhiệm hình sự đối với tội tham ô tài sản (Đ.353) và tội nhận hối lộ (Đ.354) thuộc khoản 3, khoản 4."
   },
   {
     "id": 29,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Ông Q là Trưởng bộ môn tại một trường đại học công lập, được giao phụ trách hội đồng chấm thi cuối kỳ. Ông Q không nhận tiền hay quà tặng, nhưng đã lợi dụng quyền hạn can thiệp nâng điểm bài thi môn Giải tích cho cháu ruột nhằm giúp cháu đạt danh hiệu sinh viên xuất sắc. Hành vi của ông Q có phải tham nhũng không?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Nguyên tắc xử lý đối với tài sản tham nhũng theo Luật Phòng, chống tham nhũng là gì?",
     "options": [
-      "Không phải tham nhũng vì ông Q không thu được bất kỳ khoản tiền hay tài sản vật chất nào.",
-      "Có phải tham nhũng vì đã đủ ba đặc điểm: có chức vụ, lợi dụng quyền hạn và vụ lợi phi vật chất.",
-      "Không phải tham nhũng vì hành vi chỉ diễn ra trong nội bộ bộ môn và chưa gây thiệt hại ngân sách.",
-      "Chỉ được xem là tham nhũng nếu cháu ruột của ông Q nhận được suất học bổng bằng tiền mặt."
+      "Chỉ thu hồi phần tài sản còn lại bằng tiền mặt tại thời điểm phát hiện.",
+      "Phải được thu hồi, trả lại chủ sở hữu hợp pháp hoặc tịch thu.",
+      "Cho phép người vi phạm giữ lại nếu đã chịu hình phạt tù giam.",
+      "Chuyển toàn bộ làm quỹ khen thưởng nội bộ của cơ quan có người vi phạm."
     ],
     "answer": 1,
-    "explanation": "[Vận dụng] Theo Mục II.1 (Điều 3 Luật PCTN 2018), mục đích vụ lợi bao gồm cả lợi ích phi vật chất như danh hiệu, thăng chức, tạo lợi thế cho người thân không chính đáng. Ông Q có chức vụ, quyền hạn và đã lợi dụng quyền hạn đó để tạo lợi thế không chính đáng cho người thân nên là hành vi tham nhũng."
+    "explanation": "[Nhận biết] Tài sản tham nhũng (tài sản có được từ tham nhũng hoặc có nguồn gốc từ tham nhũng) phải được thu hồi, trả lại cho chủ sở hữu hợp pháp hoặc tịch thu."
   },
   {
     "id": 30,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Ông V là Giám đốc Trung tâm bồi dưỡng công lập thuộc tỉnh X. Cuối tuần, ông V tự ý cho công ty gia đình mình sử dụng hội trường và hệ thống thiết bị âm thanh của Trung tâm để tổ chức khóa học thương mại thu học phí riêng mà không nộp đơn vị. Hành vi của ông V thuộc hành vi tham nhũng nào tại Điều 2 Luật PCTN 2018?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Tội danh nào sau đây thuộc danh mục 07 tội phạm tham nhũng quy định từ Điều 353 đến Điều 359 BLHS 2015?",
     "options": [
-      "Lợi dụng chức vụ, quyền hạn bao che cho người vi phạm pháp luật vì vụ lợi.",
-      "Đưa hối lộ, môi giới hối lộ để giải quyết công việc của đơn vị vì vụ lợi.",
-      "Không thực hiện hoặc thực hiện không đầy đủ nhiệm vụ, công vụ vì vụ lợi.",
-      "Lợi dụng chức vụ, quyền hạn sử dụng trái phép tài sản công vì vụ lợi."
+      "Hành vi nhũng nhiễu vì vụ lợi.",
+      "Tội môi giới hối lộ trái phép.",
+      "Tội đưa hối lộ cho cá nhân.",
+      "Tội giả mạo trong công tác."
     ],
     "answer": 3,
-    "explanation": "[Vận dụng] Theo Mục II.2 (hành vi số 9 tại Điều 2 Luật PCTN 2018), việc ông V dùng hội trường và thiết bị thuộc tài sản công của đơn vị sự nghiệp công lập để phục vụ mục đích kinh doanh thu lợi riêng là hành vi lợi dụng chức vụ, quyền hạn sử dụng trái phép tài sản công vì vụ lợi."
+    "explanation": "[Nhận biết] 7 tội phạm tham nhũng (Đ.353–359 BLHS) gồm: tham ô tài sản, nhận hối lộ, lạm dụng chức vụ chiếm đoạt, lợi dụng chức vụ khi thi hành công vụ, lạm quyền khi thi hành công vụ, lợi dụng gây ảnh hưởng trục lợi và giả mạo trong công tác."
   },
   {
     "id": 31,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Xét hai tình huống: (I) Cô M là kế toán mới tuyển tại trường THPT công lập, do thiếu kinh nghiệm nghiệp vụ nên cộng nhầm bảng phụ cấp làm chi sai 5 triệu đồng nhưng không có động cơ tư lợi; (II) Anh N là công chức Sở Tài chính, tối chủ nhật lẻn vào tiệm tạp hóa gần nhà trộm 5 triệu đồng. Theo Luật PCTN 2018, nhận định nào đúng?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "So sánh phạm vi giữa 'hành vi tham nhũng' (Luật PCTN) và 'tội phạm tham nhũng' (BLHS 2015), nhận định nào đúng?",
     "options": [
-      "Chỉ trường hợp (I) là tham nhũng vì gây thiệt hại trực tiếp cho nguồn kinh phí của trường công lập.",
-      "Cả hai trường hợp (I) và (II) đều là hành vi tham nhũng vì chủ thể đều làm việc ở cơ quan nhà nước.",
-      "Cả hai trường hợp (I) và (II) đều không phải hành vi tham nhũng theo ba đặc điểm tại Điều 3.",
-      "Chỉ trường hợp (II) là tham nhũng vì anh N là công chức nhà nước có mục đích chiếm đoạt tiền."
+      "Tội phạm tham nhũng rộng hơn vì bao trùm cả các vi phạm do lỗi vô ý gây thiệt hại nhỏ.",
+      "Hành vi tham nhũng rộng hơn; mức độ nhẹ chưa đến mức hình sự thì xử lý kỷ luật hoặc hành chính.",
+      "Hành vi tham nhũng chỉ áp dụng cho khu vực công, còn tội phạm tham nhũng chỉ áp dụng khu vực tư.",
+      "Hai khái niệm hoàn toàn đồng nhất nên mọi hành vi tham nhũng đều bị truy cứu hình sự."
     ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Theo Mục II.1 (Điều 3 Luật PCTN 2018), trường hợp (I) làm sai do năng lực, kinh nghiệm yếu kém, không có mục đích vụ lợi nên không phải tham nhũng; trường hợp (II) là trộm cắp tài sản thông thường vì anh N không lợi dụng chức vụ, quyền hạn để thực hiện."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Hành vi tham nhũng theo Luật PCTN có phạm vi rộng hơn tội phạm tham nhũng; nếu mức độ nhẹ, chưa đến mức truy cứu TNHS thì xử lý kỷ luật hoặc hành chính."
   },
   {
     "id": 32,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Anh D là Trưởng nhóm hành chính của một công ty TNHH tư nhân. Do bất đồng với một nhân viên, anh D cố tình tỏ thái độ hách dịch, kéo dài thời gian ký giấy xác nhận quá trình công tác cho nhân viên đó để gây khó dễ. Xét theo Điều 2 Luật PCTN 2018, hành vi của anh D",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Có thể truy cứu trách nhiệm hình sự một người về tội phạm tham nhũng với hình thức lỗi vô ý hay không?",
     "options": [
-      "là hành vi nhũng nhiễu vì vụ lợi thuộc nhóm hành vi tham nhũng ngoài nhà nước.",
-      "là hành vi không thực hiện đầy đủ công vụ theo quy định áp dụng cho công ty TNHH.",
-      "là hành vi lạm quyền trong khi thi hành nhiệm vụ, công vụ thuộc khu vực nhà nước.",
-      "không thuộc ba nhóm hành vi tham nhũng trong khu vực ngoài nhà nước theo Điều 2."
+      "Không, vì tội phạm tham nhũng bắt buộc có lỗi cố ý trực tiếp và mục đích vụ lợi.",
+      "Không, vì người có chức vụ, quyền hạn chỉ chịu xử lý hành chính khi phạm lỗi vô ý.",
+      "Có, nếu lỗi vô ý đó gây thất thoát nguồn ngân sách nhà nước ở mức nghiêm trọng.",
+      "Có, nhưng chỉ áp dụng đối với tội tham ô tài sản và tội giả mạo trong công tác."
     ],
-    "answer": 3,
-    "explanation": "[Vận dụng] Theo Mục II.2 (Điều 2 Luật PCTN 2018), trong doanh nghiệp, tổ chức khu vực ngoài nhà nước chỉ quy định 3 nhóm hành vi tham nhũng (tham ô tài sản; nhận hối lộ; đưa/môi giới hối lộ để giải quyết công việc của doanh nghiệp, tổ chức mình vì vụ lợi). Hành vi nhũng nhiễu chỉ áp dụng đối với khu vực nhà nước."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Một trong những dấu hiệu bắt buộc của tội phạm tham nhũng là lỗi cố ý trực tiếp cộng động cơ, mục đích vụ lợi; không tồn tại tội phạm tham nhũng do lỗi vô ý."
   },
   {
     "id": 33,
-    "topic": "Chủ đề 2: Hành vi tham nhũng và phân loại theo khu vực",
-    "question": "Xét ba nhân vật sau: (1) Ông A là cộng tác viên hợp đồng không hưởng lương được UBND xã giao thu hộ quỹ phòng chống thiên tai đã chiếm giữ một phần quỹ để chi tiêu riêng; (2) Bà B là Giám đốc công ty TNHH tư nhân chỉ đạo đưa hối lộ để giành gói thầu cho công ty mình vì vụ lợi; (3) Anh C là viên chức trường công lập chậm xử lý hồ sơ do ốm nặng quá tải, không vụ lợi. Theo Điều 2 và Điều 3 Luật PCTN 2018, ai đã thực hiện hành vi tham nhũng?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Vì sao chủ thể của tội phạm tham nhũng được khoa học pháp lý gọi là 'chủ thể đặc biệt'?",
     "options": [
-      "Chỉ có bà B vì bà B giữ chức danh Giám đốc có thẩm quyền quyết định tài chính doanh nghiệp.",
-      "Ông A và bà B thực hiện hành vi tham nhũng; anh C không thực hiện hành vi tham nhũng.",
-      "Chỉ có ông A vì ông A thực hiện nhiệm vụ thu quỹ trực tiếp do cơ quan hành chính nhà nước giao.",
-      "Cả ông A, bà B và anh C đều đã thực hiện hành vi tham nhũng ở các mức độ thiệt hại khác nhau."
+      "Vì chủ thể phạm tội tham nhũng được áp dụng quy trình xét xử riêng biệt hoàn toàn.",
+      "Vì ngoài năng lực trách nhiệm hình sự, họ còn phải là người có chức vụ, quyền hạn.",
+      "Vì người phạm tội tham nhũng bắt buộc phải từ đủ 30 tuổi trở lên khi gây án.",
+      "Vì chủ thể thực hiện tội phạm tham nhũng chỉ có thể là pháp nhân thương mại."
     ],
     "answer": 1,
-    "explanation": "[Vận dụng cao] Theo Mục II.1 và II.2 (Điều 2, Điều 3 Luật PCTN 2018): (1) Ông A dù không hưởng lương nhưng được giao nhiệm vụ và có quyền hạn thu quỹ công, đã lợi dụng để chiếm đoạt vì vụ lợi nên là tham nhũng (tham ô tài sản); (2) Bà B giữ chức danh quản lý doanh nghiệp ngoài nhà nước chỉ đạo đưa hối lộ giải quyết công việc của doanh nghiệp mình vì vụ lợi thuộc nhóm 3 hành vi ngoài nhà nước; (3) Anh C chậm việc do sức khỏe/quá tải, không có mục đích vụ lợi nên không phải tham nhũng."
+    "explanation": "[Thông hiểu] Tội phạm tham nhũng đòi hỏi chủ thể đặc biệt: ngoài điều kiện chung về năng lực TNHS, người phạm tội bắt buộc phải là người có chức vụ, quyền hạn."
   },
   {
     "id": 34,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Khi so sánh giữa \"hành vi tham nhũng\" (Luật PCTN) và \"tội phạm tham nhũng\" (BLHS), nhận định nào sau đây là chính xác?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Hành vi nào sau đây là hành vi tham nhũng theo Điều 2 Luật PCTN 2018 nhưng KHÔNG nằm trong 07 tội phạm tham nhũng (Đ.353–359 BLHS)?",
     "options": [
-      "Hành vi tham nhũng rộng hơn; nếu thiệt hại nhẹ chưa đến mức hình sự thì xử lý kỷ luật hoặc hành chính.",
-      "Hai khái niệm có phạm vi đồng nhất và mọi hành vi tham nhũng bị phát hiện đều phải truy cứu hình sự.",
-      "Hành vi tham nhũng chỉ áp dụng ở khu vực tư nhân, còn tội phạm tham nhũng chỉ áp dụng ở nhà nước.",
-      "Tội phạm tham nhũng rộng hơn vì bao gồm cả các vi phạm quy tắc ứng xử công vụ chưa gây thiệt hại."
+      "Tham ô tài sản.",
+      "Lạm quyền trong khi thi hành công vụ.",
+      "Lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản.",
+      "Nhũng nhiễu vì vụ lợi."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Mục III.1 Bài giảng Luật PCTN, hành vi tham nhũng (theo Luật PCTN) là khái niệm rộng hơn; nếu mức độ thiệt hại nhẹ chưa đến mức truy cứu trách nhiệm hình sự thì xử lý kỷ luật hoặc xử lý hành chính."
+    "answer": 3,
+    "explanation": "[Thông hiểu] Nhũng nhiễu vì vụ lợi thuộc 12 hành vi tham nhũng theo Điều 2 Luật PCTN 2018 nhưng không phải là một trong 7 tội phạm tham nhũng tại Đ.353–359 BLHS."
   },
   {
     "id": 35,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Trong bốn yếu tố cấu thành tội phạm tham nhũng theo Bộ luật Hình sự, dấu hiệu \"chủ thể\" được xác định là",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Tài sản nào sau đây được xác định là 'tài sản tham nhũng' phải thu hồi, trả lại hoặc tịch thu?",
     "options": [
-      "chủ thể đặc biệt: người có chức vụ, quyền hạn có năng lực trách nhiệm hình sự.",
-      "pháp nhân thương mại thực hiện hành vi trốn thuế hoặc kinh doanh trái phép.",
-      "công dân Việt Nam đang cư trú hợp pháp và có tài sản thuộc diện phải kê khai.",
-      "bất kỳ cá nhân nào từ đủ 14 tuổi trở lên có năng lực trách nhiệm hình sự."
+      "Chỉ tài sản thuộc sở hữu nhà nước, không bao gồm tài sản bị chiếm đoạt của doanh nghiệp.",
+      "Chỉ tài sản đứng tên chính chủ người phạm tội mà không tính tài sản có nguồn gốc tham nhũng.",
+      "Cả tài sản có được trực tiếp từ tham nhũng và tài sản có nguồn gốc từ tham nhũng.",
+      "Chỉ số tiền mặt thu giữ trực tiếp trên bàn làm việc của người phạm tội tham nhũng."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Mục III.1 Bài giảng Luật PCTN, chủ thể của tội phạm tham nhũng là chủ thể đặc biệt — người có chức vụ, quyền hạn và có năng lực trách nhiệm hình sự."
+    "answer": 2,
+    "explanation": "[Thông hiểu] Tài sản tham nhũng là tài sản có được từ tham nhũng hoặc có nguồn gốc từ tham nhũng và phải được thu hồi, trả lại cho chủ sở hữu hợp pháp hoặc tịch thu."
   },
   {
     "id": 36,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Yếu tố \"mặt chủ quan\" bắt buộc trong cấu thành tội phạm tham nhũng theo Bộ luật Hình sự bao gồm những dấu hiệu nào?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Ông K là thủ quỹ cơ quan, lợi dụng quyền hạn quản lý tiền mặt đã lập chứng từ chi khống nhiều lần để chiếm đoạt tiền quỹ. Hành vi này tương ứng tội phạm tham nhũng nào?",
     "options": [
-      "Lỗi cố ý gián tiếp kết hợp với hậu quả thiệt hại vật chất nghiêm trọng cho ngân sách.",
-      "Lỗi bắt buộc là cố ý trực tiếp và bắt buộc có động cơ, mục đích vụ lợi.",
-      "Lỗi vô ý do quá tự tin hoặc vô ý do cẩu thả, không cần xác định động cơ cá nhân.",
-      "Lỗi cố ý trực tiếp hoặc gián tiếp, không yêu cầu chứng minh mục đích vụ lợi."
+      "Tội tham ô tài sản (Điều 353 BLHS).",
+      "Tội giả mạo trong công tác (Điều 359 BLHS).",
+      "Tội nhận hối lộ (Điều 354 BLHS).",
+      "Tội lạm quyền trong khi thi hành công vụ (Điều 357 BLHS)."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Mục III.1 Bài giảng Luật PCTN, mặt chủ quan của tội phạm tham nhũng yêu cầu lỗi bắt buộc là cố ý trực tiếp và bắt buộc có động cơ, mục đích vụ lợi."
+    "answer": 0,
+    "explanation": "[Vận dụng] Thủ quỹ lợi dụng chức vụ, quyền hạn quản lý tiền quỹ cơ quan để chiếm đoạt chính tài sản mình có trách nhiệm quản lý là tội tham ô tài sản (Đ.353 BLHS)."
   },
   {
     "id": 37,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Khách thể bị xâm phạm bởi các tội phạm tham nhũng theo Bộ luật Hình sự là",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Cán bộ M phụ trách thẩm định đấu thầu đã trực tiếp thỏa thuận nhận 300 triệu đồng từ một nhà thầu để giúp đơn vị này trúng thầu trái quy định. Hành vi này thuộc tội nào?",
     "options": [
-      "hoạt động đúng đắn, uy tín của cơ quan, tổ chức và quyền sở hữu tài sản.",
-      "danh dự, nhân phẩm của cá nhân và quan hệ hôn nhân, gia đình được pháp luật bảo vệ.",
-      "quyền tự do kinh doanh của doanh nghiệp và trật tự quản lý thị trường chứng khoán.",
-      "trật tự an toàn giao thông công cộng và kỷ cương quản lý cư trú ở địa phương."
+      "Tội tham ô tài sản (Điều 353 BLHS).",
+      "Tội giả mạo trong công tác (Điều 359 BLHS).",
+      "Tội lạm dụng chức vụ chiếm đoạt tài sản (Điều 355 BLHS).",
+      "Tội nhận hối lộ (Điều 354 BLHS)."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Mục III.1 Bài giảng Luật PCTN, khách thể của tội phạm tham nhũng là hoạt động đúng đắn, uy tín của cơ quan, tổ chức và quyền sở hữu tài sản của Nhà nước, tổ chức, cá nhân."
+    "answer": 3,
+    "explanation": "[Vận dụng] Lợi dụng chức vụ, quyền hạn trực tiếp nhận tiền để làm hoặc không làm một việc vì lợi ích của người đưa tiền là tội nhận hối lộ (Đ.354 BLHS)."
   },
   {
     "id": 38,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Bộ luật Hình sự năm 2015 quy định bao nhiêu tội phạm tham nhũng và được sắp xếp tại vị trí nào?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Công chức tư pháp H vì vụ lợi đã cố ý sửa chữa, làm sai lệch nội dung sổ hộ tịch và cấp giấy xác nhận giả cho người không đủ điều kiện. Hành vi này thuộc tội danh nào?",
     "options": [
-      "5 tội phạm tham nhũng tại Mục 1, Chương XXIII (từ Điều 353 đến Điều 357).",
-      "7 tội phạm tham nhũng tại Mục 1, Chương XXIII (từ Điều 353 đến Điều 359).",
-      "10 tội phạm tham nhũng tại Mục 2, Chương XXIII (từ Điều 353 đến Điều 362).",
-      "12 tội phạm tham nhũng tại Mục 1, Chương XXIII (từ Điều 353 đến Điều 364)."
+      "Tội nhận hối lộ (Điều 354 BLHS).",
+      "Tội giả mạo trong công tác (Điều 359 BLHS).",
+      "Tội tham ô tài sản (Điều 353 BLHS).",
+      "Tội lạm dụng chức vụ chiếm đoạt tài sản (Điều 355 BLHS)."
     ],
     "answer": 1,
-    "explanation": "[Nhận biết] Theo Mục III.2 Bài giảng Luật PCTN, Mục 1, Chương XXIII Bộ luật Hình sự 2015 quy định 7 tội phạm tham nhũng, trải từ Điều 353 đến Điều 359."
+    "explanation": "[Vận dụng] Hành vi lợi dụng chức vụ, quyền hạn vì vụ lợi để sửa chữa, làm sai lệch nội dung giấy tờ, tài liệu và cấp giấy giả tương ứng với tội giả mạo trong công tác (Đ.359 BLHS)."
   },
   {
     "id": 39,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Cặp tội danh và điều luật tương ứng nào sau đây được ghi nhận chính xác theo Mục 1, Chương XXIII Bộ luật Hình sự 2015?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Một viên chức có hành vi nhũng nhiễu vì vụ lợi ở mức độ nhẹ, chưa đến mức phải truy cứu trách nhiệm hình sự. Biện pháp xử lý đúng quy định là gì?",
     "options": [
-      "Tội lạm quyền trong khi thi hành công vụ (Điều 356) và Tội tham ô (Điều 358).",
-      "Tội tham ô tài sản (Điều 353) và Tội nhận hối lộ (Điều 354).",
-      "Tội nhận hối lộ (Điều 353) và Tội tham ô tài sản (Điều 354).",
-      "Tội giả mạo trong công tác (Điều 355) và Tội lạm quyền (Điều 359)."
+      "Áp dụng hình thức xử lý kỷ luật hoặc xử lý vi phạm hành chính tương ứng.",
+      "Miễn toàn bộ mọi hình thức xử lý vì chưa cấu thành tội phạm tham nhũng.",
+      "Chỉ yêu cầu viết bản cam kết nội bộ và giữ bí mật hoàn toàn hồ sơ vi phạm.",
+      "Bắt buộc khởi tố về một trong 07 tội phạm tham nhũng trong BLHS 2015."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Mục III.2 Bài giảng Luật PCTN, trong 7 tội phạm tham nhũng tại BLHS 2015: Tội tham ô tài sản là Điều 353, Tội nhận hối lộ là Điều 354 (còn Đ.355 là Lạm dụng chức vụ chiếm đoạt TS, Đ.356 là Lợi dụng chức vụ trong khi thi hành công vụ, Đ.357 là Lạm quyền, Đ.358 là Gây ảnh hưởng để trục lợi, Đ.359 là Giả mạo trong công tác)."
+    "answer": 0,
+    "explanation": "[Vận dụng] Hành vi tham nhũng có phạm vi rộng hơn tội phạm tham nhũng; nếu mức độ nhẹ chưa đến mức truy cứu TNHS thì xử lý kỷ luật hoặc xử lý hành chính."
   },
   {
     "id": 40,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Theo Mục III.3 Bài giảng Luật Phòng, chống tham nhũng, tài sản tham nhũng là gì và được xử lý theo nguyên tắc nào?",
+    "topic": "Phần 2: Hành vi tham nhũng & Tội phạm tham nhũng",
+    "question": "Sau 22 năm kể từ ngày thực hiện hành vi nhận hối lộ thuộc khoản 4 Điều 354 BLHS, ông T mới bị phát hiện và cho rằng đã hết thời hiệu truy cứu. Lập luận của ông T đúng hay sai?",
     "options": [
-      "Chỉ gồm tiền mặt thu giữ quả tang tại hiện trường; chuyển giao toàn bộ cho cơ quan công tác giữ.",
-      "Tài sản đứng tên riêng của người vi phạm trước khi bổ nhiệm; toàn bộ sung quỹ khen thưởng nội bộ.",
-      "Tài sản có giá trị trên một tỷ đồng của gia đình người phạm tội; buộc bán đấu giá chia đều cho nhân viên.",
-      "Tài sản có được hoặc có nguồn gốc từ tham nhũng; phải thu hồi, trả lại chủ hợp pháp hoặc tịch thu."
+      "Sai, vì tội nhận hối lộ khoản 3, khoản 4 không áp dụng thời hiệu truy cứu TNHS.",
+      "Đúng, vì quy định không áp dụng thời hiệu chỉ đặt ra cho tội tham ô tài sản.",
+      "Đúng, vì mọi tội phạm theo BLHS đều hết thời hiệu truy cứu sau thời hạn 20 năm.",
+      "Sai, nhưng chỉ khi ông T vẫn đang giữ nguyên chức vụ cũ tại thời điểm bị phát hiện."
     ],
-    "answer": 3,
-    "explanation": "[Nhận biết] Theo Mục III.3 Bài giảng Luật PCTN, tài sản tham nhũng là tài sản có được từ tham nhũng hoặc tài sản có nguồn gốc từ tham nhũng; nguyên tắc xử lý là phải được thu hồi, trả lại cho chủ sở hữu, người quản lý hợp pháp hoặc tịch thu theo quy định pháp luật."
+    "answer": 0,
+    "explanation": "[Vận dụng cao] Theo BLHS 2015, tội tham ô tài sản (Đ.353) và tội nhận hối lộ (Đ.354) thuộc khoản 3, khoản 4 không áp dụng thời hiệu truy cứu trách nhiệm hình sự."
   },
   {
     "id": 41,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Theo lưu ý đặc biệt tại Bộ luật Hình sự 2015, quy định không áp dụng thời hiệu truy cứu trách nhiệm hình sự được đặt ra đối với trường hợp nào?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Ba nhóm giải pháp (trụ cột) trọng tâm trong công tác phòng, chống tham nhũng là gì?",
     "options": [
-      "Khoản 3, khoản 4 Điều 353 (Tội tham ô tài sản) và Điều 354 (Tội nhận hối lộ).",
-      "Tất cả 7 tội phạm tham nhũng từ Điều 353 đến Điều 359 ở mọi khung hình phạt.",
-      "Tội lạm quyền trong khi thi hành công vụ (Điều 357) và Tội giả mạo công tác (Điều 359).",
-      "Khoản 1, khoản 2 Điều 353 (Tội tham ô tài sản) và Điều 355 (Tội lạm dụng chức vụ)."
+      "Tuyển dụng, bổ nhiệm và luân chuyển cán bộ.",
+      "Tuyên truyền, khen thưởng và bảo vệ nhân chứng.",
+      "Thanh tra, kiểm toán và xét xử hình sự.",
+      "Phòng ngừa, phát hiện và xử lý tham nhũng."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo phần Lưu ý tại Mục III.2 Bài giảng Luật PCTN, Tội tham ô tài sản và Tội nhận hối lộ thuộc khoản 3, khoản 4 Điều 353, Điều 354 BLHS 2015 không áp dụng thời hiệu truy cứu trách nhiệm hình sự."
+    "answer": 3,
+    "explanation": "[Nhận biết] Ba nhóm giải pháp trọng tâm của công tác phòng, chống tham nhũng gồm: (1) Phòng ngừa; (2) Phát hiện; (3) Xử lý."
   },
   {
     "id": 42,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Tại sao một cán bộ tuy để xảy ra thất thoát tài sản nhà nước nghiêm trọng nhưng chỉ có lỗi vô ý (thiếu trách nhiệm, sơ suất) thì không bị kết tội phạm tham nhũng?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Tập hợp biện pháp nào sau đây thuộc nhóm giải pháp PHÒNG NGỪA tham nhũng?",
     "options": [
-      "Vì hành vi thiếu trách nhiệm không xâm phạm tới hoạt động đúng đắn của cơ quan.",
-      "Vì tội phạm tham nhũng đòi hỏi bắt buộc lỗi cố ý trực tiếp và động cơ, mục đích vụ lợi.",
-      "Vì cán bộ đó không thuộc nhóm chủ thể đặc biệt có năng lực trách nhiệm hình sự.",
-      "Vì các sai phạm gây thất thoát tài sản chỉ được xử lý bằng biện pháp kỷ luật hành chính."
+      "Khởi tố điều tra hình sự, truy tố trước tòa án và thu hồi tài sản tham nhũng.",
+      "Tự kiểm tra nội bộ, thanh tra chuyên ngành và kiểm toán tài chính định kỳ.",
+      "Xử lý kỷ luật người đứng đầu, xử phạt hành chính và tiếp nhận đơn tố cáo.",
+      "Công khai minh bạch, chuyển đổi vị trí công tác và kiểm soát tài sản, thu nhập."
     ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo Mục III.1 Bài giảng Luật PCTN, một trong 4 yếu tố cấu thành tội phạm tham nhũng là mặt chủ quan với lỗi bắt buộc là cố ý trực tiếp và bắt buộc có động cơ, mục đích vụ lợi; do đó lỗi vô ý không cấu thành tội phạm tham nhũng."
+    "answer": 3,
+    "explanation": "[Nhận biết] Nhóm giải pháp phòng ngừa gồm: công khai minh bạch; định mức, tiêu chuẩn, quy tắc ứng xử; chuyển đổi vị trí công tác; cải cách hành chính; kiểm soát tài sản, thu nhập."
   },
   {
     "id": 43,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Hành vi nào sau đây thuộc danh mục 12 hành vi tham nhũng khu vực nhà nước (Điều 2 Luật PCTN 2018) nhưng không có tên tội danh riêng trong 7 tội phạm tham nhũng tại Mục 1 Chương XXIII BLHS 2015?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Tập hợp hoạt động nào sau đây thuộc nhóm giải pháp PHÁT HIỆN tham nhũng?",
     "options": [
-      "Lợi dụng chức vụ, quyền hạn gây ảnh hưởng đối với người khác trục lợi.",
-      "Lạm dụng chức vụ, quyền hạn để chiếm đoạt tài sản của người khác.",
-      "Giả mạo trong công tác khi lập, cấp giấy tờ nhằm mục đích vụ lợi.",
-      "Lợi dụng chức vụ sử dụng trái phép tài sản công vì vụ lợi."
+      "Tịch thu tài sản tham nhũng, xử lý trách nhiệm người đứng đầu và tuyên hình phạt.",
+      "Xây dựng quy tắc ứng xử công vụ, chuyển đổi vị trí công tác và kê khai tài sản.",
+      "Tự kiểm tra nội bộ, thanh tra, kiểm toán và tiếp nhận tố cáo của công dân, báo chí.",
+      "Ban hành định mức chi tiêu, cải cách thủ tục hành chính và công khai quy trình."
     ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo Mục II.2 và III.2 Bài giảng Luật PCTN, 7 tội phạm tham nhũng tại Mục 1 Chương XXIII BLHS 2015 tương ứng các hành vi số 1 đến số 7 của Điều 2 Luật PCTN; 5 hành vi còn lại (số 8 đến số 12, trong đó có sử dụng trái phép tài sản công vì vụ lợi ở số 9) không có tội danh riêng trong 7 tội này."
+    "answer": 2,
+    "explanation": "[Nhận biết] Nhóm giải pháp phát hiện gồm: tự kiểm tra nội bộ; giám sát, thanh tra, kiểm toán, điều tra; phát hiện qua phản ánh, tố cáo của công dân và báo chí."
   },
   {
     "id": 44,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Điểm mấu chốt phân biệt Tội tham ô tài sản (Điều 353) với Tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản (Điều 355) trong BLHS 2015 nằm ở dấu hiệu nào?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Tập hợp biện pháp nào sau đây thuộc nhóm giải pháp XỬ LÝ tham nhũng?",
     "options": [
-      "Điều 353 chiếm đoạt tài sản mình quản lý; Điều 355 vượt quyền chiếm đoạt tài sản người khác.",
-      "Điều 353 chỉ nhắm tới lợi ích phi vật chất cá nhân; còn Điều 355 nhắm tới tiền mặt và bất động sản lớn.",
-      "Điều 353 chỉ áp dụng cho công chức giữ chức vụ cao; còn Điều 355 chỉ áp dụng cho nhân viên doanh nghiệp.",
-      "Điều 353 có thể thực hiện bằng lỗi vô ý; còn Điều 355 yêu cầu lỗi cố ý trực tiếp kèm mục đích vụ lợi."
+      "Xử lý người tham nhũng, xử lý trách nhiệm người đứng đầu và thu hồi tài sản tham nhũng.",
+      "Xây dựng tiêu chuẩn định mức, quy tắc ứng xử và kiểm soát thu nhập cán bộ.",
+      "Cải cách thủ tục hành chính, công khai minh bạch ngân sách và luân chuyển cán bộ.",
+      "Giám sát hoạt động công vụ, kiểm toán dự án và khuyến khích báo chí phản ánh."
     ],
     "answer": 0,
-    "explanation": "[Thông hiểu] Theo Mục III.2 Bài giảng Luật PCTN (Đ.353 và Đ.355 BLHS 2015), Tội tham ô tài sản (Đ.353) là lợi dụng chức vụ, quyền hạn chiếm đoạt tài sản mà mình có trách nhiệm quản lý; còn Tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản (Đ.355) là vượt quá quyền hạn được giao để chiếm đoạt tài sản của người khác."
+    "explanation": "[Nhận biết] Nhóm giải pháp xử lý gồm: xử lý nghiêm người có hành vi tham nhũng (kỷ luật, hành chính, hình sự); xử lý trách nhiệm người đứng đầu; thu hồi tài sản tham nhũng."
   },
   {
     "id": 45,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "So với Tội lợi dụng chức vụ, quyền hạn trong khi thi hành công vụ (Điều 356), Tội lạm quyền trong khi thi hành công vụ (Điều 357) có nét đặc trưng nào?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Theo pháp luật phòng, chống tham nhũng, công dân có quyền cơ bản nào sau đây?",
     "options": [
-      "Người phạm tội trực tiếp nhận tiền hối lộ từ cá nhân, tổ chức để bỏ qua vi phạm.",
-      "Người phạm tội cố ý hành động vượt quá phạm vi quyền hạn được pháp luật giao.",
-      "Người phạm tội sử dụng mối quan hệ xã hội tác động người có thẩm quyền khác.",
-      "Người phạm tội làm giả giấy tờ, văn bằng hoặc chứng chỉ để trục lợi cá nhân."
+      "Tự ý khám xét nơi ở và thu giữ tài sản của người có dấu hiệu tham nhũng.",
+      "Phát hiện, phản ánh, tố cáo, báo tin tham nhũng và được bảo vệ, khen thưởng.",
+      "Trực tiếp ra quyết định kỷ luật hoặc đình chỉ công tác đối với cán bộ bị nghi ngờ.",
+      "Từ chối cung cấp thông tin, không cần hợp tác với cơ quan chức năng khi điều tra."
     ],
     "answer": 1,
-    "explanation": "[Thông hiểu] Theo Mục III.2 Bài giảng Luật PCTN (Đ.356 và Đ.357 BLHS 2015), nếu Điều 356 là dùng chính quyền hạn được giao làm trái công vụ thì Điều 357 (lạm quyền) đặc trưng ở việc cố ý làm vượt quá phạm vi quyền hạn được giao vì vụ lợi."
+    "explanation": "[Nhận biết] Công dân có quyền phát hiện, phản ánh, tố cáo, báo tin về hành vi tham nhũng và được bảo vệ, khen thưởng theo quy định."
   },
   {
     "id": 46,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Cặp định danh nào mô tả đúng sự khác nhau giữa Điều 358 và Điều 359 Bộ luật Hình sự 2015?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Mục đích chủ yếu của biện pháp 'chuyển đổi vị trí công tác' trong phòng ngừa tham nhũng là gì?",
     "options": [
-      "Điều 358 là gây ảnh hưởng đối với người khác để trục lợi; Điều 359 là giả mạo trong công tác.",
-      "Điều 358 là lạm quyền vượt quá thẩm quyền công vụ được giao; Điều 359 là nhũng nhiễu gây phiền hà.",
-      "Điều 358 là nhận tiền hối lộ trực tiếp khi thi hành công vụ; Điều 359 là chiếm đoạt tài sản quản lý.",
-      "Điều 358 là làm giả hồ sơ, tài liệu trong công tác công vụ; Điều 359 là sử dụng trái phép tài sản công."
+      "Thay thế hoàn toàn hoạt động thanh tra, kiểm toán và điều tra các vụ án tham nhũng.",
+      "Hạn chế việc giữ quá lâu vị trí nhạy cảm dễ nảy sinh móc nối và lạm dụng quyền hạn.",
+      "Giảm bớt trách nhiệm kiểm soát tài sản, thu nhập của đội ngũ cán bộ lãnh đạo.",
+      "Áp dụng như một hình thức kỷ luật hành chính đối với cán bộ đã vi phạm pháp luật."
     ],
-    "answer": 0,
-    "explanation": "[Thông hiểu] Theo Mục III.2 Bài giảng Luật PCTN, Điều 358 BLHS 2015 là Tội lợi dụng chức vụ, quyền hạn gây ảnh hưởng đối với người khác để trục lợi, còn Điều 359 là Tội giả mạo trong công tác."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Chuyển đổi vị trí công tác thuộc nhóm giải pháp phòng ngừa nhằm ngăn chặn nguy cơ cán bộ lợi dụng vị trí công tác lâu năm để móc nối, nhũng nhiễu, trục lợi."
   },
   {
     "id": 47,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Việc pháp luật xác định tài sản tham nhũng gồm cả \"tài sản có được từ tham nhũng\" và \"tài sản có nguồn gốc từ tham nhũng\" nhằm bảo đảm điều gì trong thực tiễn xử lý?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Bên cạnh quyền phản ánh, tố cáo tham nhũng, công dân có nghĩa vụ pháp lý nào trong công tác phòng, chống tham nhũng?",
     "options": [
-      "Cho phép cơ quan thanh tra tịch thu toàn bộ tài sản hợp pháp có từ trước khi người đó công tác.",
-      "Chỉ thu hồi phần tiền gốc ban đầu, còn phần lợi nhuận phát sinh để lại cho người vi phạm.",
-      "Ngăn chặn hành vi chuyển hóa tiền tham nhũng thành nhà đất, cổ phiếu hay tài sản khác để tẩu tán.",
-      "Chuyển toàn bộ nghĩa vụ bồi thường thiệt hại từ người phạm tội sang đơn vị quản lý trực tiếp."
+      "Hợp tác, giúp đỡ cơ quan, tổ chức, cá nhân có thẩm quyền phòng, chống tham nhũng.",
+      "Đóng góp kinh phí bắt buộc để chi trả thưởng cho các vụ án phát hiện tham nhũng.",
+      "Trực tiếp công bố kết luận thanh tra tài sản của cán bộ tại nơi mình cư trú.",
+      "Tự mình xác minh đầy đủ chứng cứ hình sự trước khi gửi tin báo cho cơ quan chức năng."
     ],
-    "answer": 2,
-    "explanation": "[Thông hiểu] Theo Mục III.3 Bài giảng Luật PCTN, tài sản tham nhũng bao gồm cả tài sản có được trực tiếp từ tham nhũng lẫn tài sản có nguồn gốc từ tham nhũng (tài sản đã chuyển hóa, sinh lời từ tài sản tham nhũng), nhờ đó bảo đảm thu hồi triệt để, chống tẩu tán tài sản."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Công dân có quyền phát hiện, tố cáo tham nhũng đồng thời có nghĩa vụ hợp tác, giúp đỡ cơ quan chức năng trong công tác phòng, chống tham nhũng."
   },
   {
     "id": 48,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Bà L là kế toán kiêm thủ quỹ của một trường THPT công lập, trực tiếp quản lý quỹ học phí của nhà trường. Bà L đã cố ý lập phiếu chi khống tiền sửa chữa phòng học để rút 350 triệu đồng từ quỹ này chi tiêu cá nhân. Hành vi của bà L có dấu hiệu cấu thành tội phạm nào theo BLHS 2015?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Hành vi nào sau đây bị pháp luật phòng, chống tham nhũng NGHIÊM CẤM đối với mọi tổ chức và cá nhân?",
     "options": [
-      "Tội lạm quyền trong khi thi hành công vụ theo Điều 357 BLHS 2015.",
-      "Tội lợi dụng chức vụ gây ảnh hưởng đối với người khác theo Điều 358.",
-      "Tội tham ô tài sản theo Điều 353 Bộ luật Hình sự 2015.",
-      "Tội nhận hối lộ theo Điều 354 Bộ luật Hình sự 2015."
+      "Công dân gửi đơn phản ánh hành vi nhũng nhiễu đến cơ quan thanh tra.",
+      "Trả thù người tố cáo, vu khống hoặc bao che cho hành vi tham nhũng.",
+      "Báo chí đăng tải thông tin phản ánh dấu hiệu tham nhũng đúng sự thật.",
+      "Cơ quan tiến hành tự kiểm tra nội bộ định kỳ về sử dụng ngân sách công."
     ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Theo Mục III.1 và III.2 Bài giảng Luật PCTN, bà L là chủ thể đặc biệt có chức vụ, quyền hạn trực tiếp quản lý quỹ học phí, đã cố ý trực tiếp lợi dụng quyền hạn chiếm đoạt tài sản mình đang quản lý vì vụ lợi — đây là dấu hiệu đặc trưng của Tội tham ô tài sản (Điều 353 BLHS 2015)."
+    "answer": 1,
+    "explanation": "[Thông hiểu] Pháp luật phòng, chống tham nhũng nghiêm cấm các hành vi trả thù người tố cáo, lợi dụng tố cáo để vu khống hoặc bao che hành vi tham nhũng."
   },
   {
     "id": 49,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Năm 2026, cơ quan điều tra phát hiện ông P (nguyên giám đốc dự án nhà nước) từng thực hiện hành vi nhận hối lộ đặc biệt nghiêm trọng thuộc khoản 4 Điều 354 BLHS từ hơn 20 năm trước. Luật sư của ông P cho rằng vụ việc đã hết thời hiệu truy cứu trách nhiệm hình sự. Lập luận này đúng hay sai?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Nhóm cơ quan nào sau đây đều là cơ quan có trách nhiệm trong công tác phòng, chống tham nhũng?",
     "options": [
-      "Đúng, vì mọi tội phạm kinh tế và chức vụ đều hết thời hiệu sau mười lăm năm kể từ ngày phạm tội.",
-      "Sai, vì Tội nhận hối lộ thuộc khoản 3, khoản 4 Điều 354 BLHS không áp dụng thời hiệu truy cứu TNHS.",
-      "Đúng, vì ông P hiện nay đã nghỉ hưu và không còn giữ chức vụ, quyền hạn trong cơ quan nhà nước.",
-      "Sai, vì chỉ những hành vi phạm tội lần đầu và đã nộp lại một phần tài sản mới được tính thời hiệu."
+      "Chính phủ, Thanh tra, Kiểm toán nhà nước, Công an, Viện kiểm sát, Tòa án, Ban Chỉ đạo PCTN.",
+      "Chỉ cơ quan Thanh tra Chính phủ và Kiểm toán nhà nước, không bao gồm cơ quan tiến hành tố tụng.",
+      "Chỉ các tổ chức xã hội dân sự và cơ quan báo chí hoạt động độc lập ngoài bộ máy nhà nước.",
+      "Chỉ riêng Cơ quan điều tra Công an nhân dân và Tòa án nhân dân các cấp có thẩm quyền xét xử."
     ],
-    "answer": 1,
-    "explanation": "[Vận dụng] Theo phần Lưu ý tại Mục III.2 Bài giảng Luật PCTN, Tội tham ô tài sản và Tội nhận hối lộ thuộc khoản 3, khoản 4 Điều 353, 354 BLHS 2015 không áp dụng thời hiệu truy cứu trách nhiệm hình sự; do đó lập luận của luật sư là sai."
+    "answer": 0,
+    "explanation": "[Thông hiểu] Các cơ quan có trách nhiệm PCTN gồm: Chính phủ, Thanh tra các cấp, Kiểm toán nhà nước, Cơ quan điều tra (Công an), Viện kiểm sát, Tòa án, các cơ quan Đảng/Ban Chỉ đạo PCTN và người đứng đầu cơ quan, đơn vị."
   },
   {
     "id": 50,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Ông K dùng toàn bộ 2 tỷ đồng chiếm đoạt được từ hành vi tham ô để mua một căn hộ chung cư, sau đó cho thuê thu thêm 200 triệu đồng tiền lãi. Khi bị xử lý, ông K lập luận căn hộ và tiền cho thuê là kết quả đầu tư dân sự hợp pháp nên không thể bị thu hồi. Theo nguyên tắc xử lý tài sản tham nhũng, nhận định nào đúng?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Vai trò của người đứng đầu cơ quan, tổ chức, đơn vị trong công tác phòng, chống tham nhũng thể hiện rõ nhất ở hai mặt nào?",
     "options": [
-      "Cơ quan chức năng chỉ được thu hồi căn hộ nếu ông K tự nguyện ký giấy giao nộp cho ngân sách nhà nước.",
-      "Lập luận của ông K đúng một phần; chỉ thu hồi đúng 2 tỷ đồng tiền gốc còn giữ lại 200 triệu đồng lãi.",
-      "Lập luận của ông K sai; căn hộ và tiền lãi đều có nguồn gốc từ tham nhũng nên phải thu hồi, xử lý.",
-      "Lập luận của ông K đúng; căn hộ đã chuyển sang quan hệ dân sự nên chỉ phạt tiền hành chính thay thế."
+      "Được miễn xem xét trách nhiệm quản lý nếu đơn vị đã nộp lại đủ tài sản thất thoát.",
+      "Chỉ có nghĩa vụ ký báo cáo hàng năm mà không có thẩm quyền tự kiểm tra nội bộ.",
+      "Tổ chức phòng ngừa, kiểm tra nội bộ và chịu xử lý trách nhiệm nếu để xảy ra tham nhũng.",
+      "Chỉ chịu trách nhiệm khi trực tiếp tham gia nhận tiền cùng nhân viên cấp dưới."
     ],
     "answer": 2,
-    "explanation": "[Vận dụng] Theo Mục III.3 Bài giảng Luật PCTN, tài sản tham nhũng bao gồm cả tài sản có được từ tham nhũng và tài sản có nguồn gốc từ tham nhũng; nguyên tắc xử lý là phải được thu hồi, trả lại cho chủ sở hữu, người quản lý hợp pháp hoặc tịch thu theo quy định pháp luật."
+    "explanation": "[Thông hiểu] Người đứng đầu vừa thuộc nhóm chủ thể có trách nhiệm tổ chức phòng, chống tham nhũng tại đơn vị, vừa bị xử lý trách nhiệm người đứng đầu trong nhóm giải pháp xử lý khi để xảy ra tham nhũng."
   },
   {
     "id": 51,
-    "topic": "Chủ đề 3: Tội phạm tham nhũng và tài sản tham nhũng",
-    "question": "Trong một chuyên án thanh tra, cơ quan chức năng phát hiện: (1) Ông X phạm Tội giả mạo trong công tác (Điều 359 BLHS); (2) Ông Y phạm Tội tham ô tài sản thuộc khoản 3 Điều 353 BLHS và dùng tiền tham ô mua đất đứng tên em trai; (3) Bà Z có hành vi nhũng nhiễu mức độ nhẹ chưa đủ yếu tố cấu thành tội phạm. Kết luận pháp lý nào sau đây chính xác toàn diện?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Sở X công khai toàn bộ thủ tục hành chính, định mức chi tiêu và thực hiện luân chuyển định kỳ cán bộ phụ trách đấu thầu. Các biện pháp này thuộc nhóm giải pháp nào?",
     "options": [
-      "Cả ông X và ông Y đều không áp dụng thời hiệu truy cứu TNHS; bà Z cũng phải chịu án hình sự.",
-      "Ông Y thuộc diện không áp dụng thời hiệu và thửa đất phải thu hồi; bà Z xử lý kỷ luật hoặc hành chính.",
-      "Cả ba nhân vật đều thuộc 7 tội phạm tham nhũng tại Mục 1 Chương XXIII và bị tịch thu toàn bộ tài sản.",
-      "Chỉ thu hồi phần tiền mặt còn lại của ông Y; thửa đất đứng tên em trai không phải tài sản tham nhũng."
+      "Nhóm giải pháp phòng ngừa tham nhũng.",
+      "Nhóm giải pháp xử lý tham nhũng.",
+      "Nhóm biện pháp tố tụng hình sự.",
+      "Nhóm giải pháp phát hiện tham nhũng."
     ],
-    "answer": 1,
-    "explanation": "[Vận dụng cao] Theo Mục III.1, III.2 và III.3 Bài giảng Luật PCTN: (1) Quy định không áp dụng thời hiệu truy cứu TNHS chỉ áp dụng cho khoản 3, khoản 4 Đ.353 và Đ.354 (nên áp dụng với ông Y, không áp dụng với Đ.359 của ông X); (2) Thửa đất mua từ tiền tham ô là tài sản có nguồn gốc từ tham nhũng nên phải thu hồi, xử lý; (3) Hành vi tham nhũng mức độ nhẹ chưa đến mức truy cứu hình sự của bà Z được xử lý kỷ luật hoặc hành chính."
+    "answer": 0,
+    "explanation": "[Vận dụng] Công khai minh bạch, định mức tiêu chuẩn và chuyển đổi vị trí công tác đều là những biện pháp tiêu biểu của nhóm giải pháp phòng ngừa tham nhũng."
   },
   {
     "id": 52,
-    "topic": "Chủ đề 4: Đấu tranh phòng, chống tham nhũng",
-    "question": "Ba trụ cột cốt lõi của công tác đấu tranh phòng, chống tham nhũng hiện nay bao gồm những nội dung nào?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Kiểm toán nhà nước kiểm toán dự án đầu tư công tại địa phương Y và phát hiện dấu hiệu lập khống khối lượng rút tiền ngân sách. Hoạt động này thuộc trụ cột nào?",
     "options": [
-      "Tuyên truyền, kiểm toán và khởi tố hình sự.",
-      "Cải cách thủ tục, khen thưởng và bảo vệ nhân chứng.",
-      "Phòng ngừa, phát hiện và xử lý tham nhũng.",
-      "Kê khai tài sản, thanh tra và bồi thường dân sự."
+      "Nhóm giải pháp phát hiện tham nhũng.",
+      "Nhóm giải pháp xử lý tham nhũng.",
+      "Nhóm biện pháp cải cách hành chính.",
+      "Nhóm giải pháp phòng ngừa tham nhũng."
     ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Mục IV Bài giảng Luật PCTN, công tác đấu tranh phòng, chống tham nhũng gồm 3 trụ cột cơ bản: (1) Phòng ngừa; (2) Phát hiện; (3) Xử lý."
+    "answer": 0,
+    "explanation": "[Vận dụng] Thanh tra, kiểm toán, giám sát và tự kiểm tra nội bộ là các kênh quan trọng thuộc nhóm giải pháp phát hiện tham nhũng."
   },
   {
     "id": 53,
-    "topic": "Chủ đề 4: Đấu tranh phòng, chống tham nhũng",
-    "question": "Nhóm biện pháp nào sau đây thuộc trụ cột \"Phòng ngừa\" trong công tác phòng, chống tham nhũng?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Anh L gửi đơn tố cáo có căn cứ về hành vi nhận tiền lót tay của lãnh đạo đơn vị; sau đó người này cố tình điều chuyển anh L sang công việc bất lợi để trù dập. Nhận định nào đúng?",
     "options": [
-      "Xử lý kỷ luật người vi phạm, cách chức người đứng đầu và cưỡng chế thu hồi tài sản công.",
-      "Công khai minh bạch, định mức, quy tắc ứng xử, chuyển đổi vị trí, kiểm soát tài sản.",
-      "Khởi tố vụ án hình sự, truy tố bị can và xét xử công khai những vụ án tham nhũng lớn.",
-      "Thanh tra đột xuất, kiểm toán ngân sách nhà nước và tiếp nhận, giải quyết đơn tố cáo."
+      "Lãnh đạo đơn vị có quyền điều chuyển công tác tùy ý mà không liên quan đơn tố cáo.",
+      "Anh L chỉ được pháp luật bảo vệ khi vụ án đã có bản án hình sự có hiệu lực.",
+      "Anh L có quyền tố cáo và được bảo vệ; hành vi trả thù, trù dập bị nghiêm cấm.",
+      "Anh L vi phạm kỷ luật nội bộ vì cấp dưới không có quyền tố cáo lãnh đạo đơn vị."
     ],
-    "answer": 1,
-    "explanation": "[Nhận biết] Theo Mục IV Bài giảng Luật PCTN, trụ cột Phòng ngừa bao gồm các biện pháp: công khai minh bạch; định mức, tiêu chuẩn; quy tắc ứng xử; chuyển đổi vị trí công tác; cải cách hành chính; kiểm soát tài sản, thu nhập."
+    "answer": 2,
+    "explanation": "[Vận dụng] Công dân có quyền tố cáo hành vi tham nhũng và được bảo vệ, khen thưởng; hành vi trả thù, trù dập người tố cáo bị pháp luật nghiêm cấm."
   },
   {
     "id": 54,
-    "topic": "Chủ đề 4: Đấu tranh phòng, chống tham nhũng",
-    "question": "Nhóm hoạt động nào sau đây thuộc trụ cột \"Phát hiện\" tham nhũng theo Mục IV Bài giảng Luật Phòng, chống tham nhũng?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Do mâu thuẫn cá nhân, ông G cố tình bịa đặt tài liệu giả để tố cáo đồng nghiệp tham ô tài sản nhằm hạ uy tín trước kỳ bổ nhiệm. Hành vi của ông G vi phạm quy định nào?",
     "options": [
-      "Kiểm tra, giám sát, thanh tra, kiểm toán, điều tra và tố cáo tham nhũng.",
-      "Quy định định mức, tiêu chuẩn sử dụng tài sản công và chuyển đổi vị trí.",
-      "Xử lý trách nhiệm người đứng đầu và tổ chức thu hồi tài sản bị thất thoát.",
-      "Xây dựng quy tắc ứng xử nghề nghiệp và cải cách thủ tục hành chính."
+      "Thuộc nhóm biện pháp phát hiện tham nhũng thông qua giám sát nội bộ.",
+      "Chỉ là tranh chấp dân sự cá nhân không liên quan pháp luật phòng, chống tham nhũng.",
+      "Vi phạm điều cấm vu khống trong pháp luật về phòng, chống tham nhũng.",
+      "Thực hiện đúng quyền tự do phản ánh, báo tin của công dân theo quy định."
     ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Mục IV Bài giảng Luật PCTN, trụ cột Phát hiện gồm các hoạt động: kiểm tra, giám sát, thanh tra, kiểm toán, điều tra và tố cáo."
+    "answer": 2,
+    "explanation": "[Vận dụng] Pháp luật phòng, chống tham nhũng nghiêm cấm hành vi lợi dụng quyền tố cáo để vu khống người khác."
   },
   {
     "id": 55,
-    "topic": "Chủ đề 4: Đấu tranh phòng, chống tham nhũng",
-    "question": "Trụ cột \"Xử lý\" trong công tác đấu tranh phòng, chống tham nhũng tập trung vào ba nội dung trọng tâm nào?",
+    "topic": "Phần 3: Giải pháp, Cơ quan & Trách nhiệm phòng, chống tham nhũng",
+    "question": "Khi phát hiện cấp dưới tham ô tài sản công, lãnh đạo cơ quan Z chỉ yêu cầu nộp lại tiền và rút kinh nghiệm nội bộ để giữ thành tích thi đua. Cách xử lý này vi phạm những yêu cầu nào?",
     "options": [
-      "Xử lý nghiêm người vi phạm, xử lý trách nhiệm người đứng đầu và thu hồi tài sản.",
-      "Giáo dục đạo đức công vụ, luân chuyển nhân sự và khen thưởng tập thể liêm chính.",
-      "Công khai ngân sách, kiểm soát thu nhập và cải cách thủ tục hành chính.",
-      "Kiểm tra nội bộ, giám sát cộng đồng và tiếp nhận phản ánh của báo chí."
-    ],
-    "answer": 0,
-    "explanation": "[Nhận biết] Theo Mục IV Bài giảng Luật PCTN, trụ cột Xử lý gồm 3 nội dung trọng tâm: xử lý nghiêm người vi phạm, xử lý trách nhiệm người đứng đầu và thu hồi tài sản."
-  },
-  {
-    "id": 56,
-    "topic": "Chủ đề 4: Đấu tranh phòng, chống tham nhũng",
-    "question": "Theo Điều 8 Luật Phòng, chống tham nhũng năm 2018, nhóm hành vi nào sau đây nằm trong bốn nhóm hành vi bị nghiêm cấm?",
-    "options": [
-      "Chuyển đổi vị trí công tác định kỳ; kê khai bổ sung tài sản tăng thêm; giám sát chi ngân sách.",
-      "Từ chối nhận quà tặng từ đối tác; phản ánh tiêu cực qua đường dây nóng; công khai thu chi.",
-      "Thực hiện hành vi tham nhũng; đe dọa trả thù người tố cáo; vu khống; bao che, cản trở xử lý.",
-      "Đề xuất cải cách thủ tục hành chính; hợp tác cung cấp hồ sơ cho thanh tra; khen thưởng tố cáo."
-    ],
-    "answer": 2,
-    "explanation": "[Nhận biết] Theo Mục IV (Điều 8 Luật PCTN 2018), 4 nhóm hành vi bị nghiêm cấm là: (1) Thực hiện các hành vi tham nhũng; (2) Đe dọa, trả thù, trù dập, tiết lộ thông tin về người tố cáo, báo tin; (3) Lợi dụng tố cáo, báo tin để vu khống người khác; (4) Bao che hành vi tham nhũng, cản trở, can thiệp trái pháp luật vào việc phát hiện, xử lý tham nhũng."
-  },
-  {
-    "id": 57,
-    "topic": "Chủ đề 4: Đấu tranh phòng, chống tham nhũng",
-    "question": "Theo Luật Phòng, chống tham nhũng 2018, trách nhiệm thực hiện phòng ngừa, phát hiện, phối hợp xử lý và bảo vệ người tố cáo thuộc về chủ thể nào?",
-    "options": [
-      "Chỉ áp dụng đối với cơ quan hành chính nhà nước và đơn vị sự nghiệp công lập.",
-      "Chỉ đặt ra đối với các tập đoàn kinh tế có vốn góp của Nhà nước trên năm mươi phần trăm.",
-      "Chỉ thuộc về cơ quan công an, viện kiểm sát và tòa án nhân dân các cấp.",
-      "Thuộc về cả cơ quan, tổ chức nhà nước lẫn doanh nghiệp khu vực ngoài nhà nước."
+      "Hoàn toàn hợp lý vì thu hồi được tài sản tham nhũng là mục tiêu duy nhất của pháp luật.",
+      "Chỉ vi phạm nhóm giải pháp phòng ngừa vì lãnh đạo đã thu hồi được phần tiền bị chiếm đoạt.",
+      "Chỉ sai ở khâu công khai minh bạch tài chính chứ không vi phạm quy định cấm bao che.",
+      "Vi phạm xử lý nghiêm người tham nhũng, trách nhiệm người đứng đầu và cấm bao che."
     ],
     "answer": 3,
-    "explanation": "[Thông hiểu] Theo Mục IV Bài giảng Luật PCTN, cả cơ quan, tổ chức nhà nước và doanh nghiệp ngoài nhà nước đều có trách nhiệm thực hiện phòng ngừa, phát hiện, phối hợp xử lý và bảo vệ người tố cáo."
-  },
-  {
-    "id": 58,
-    "topic": "Chủ đề 4: Đấu tranh phòng, chống tham nhũng",
-    "question": "Phân định nào sau đây phản ánh đúng giữa \"quyền\" và \"nghĩa vụ\" của công dân trong công tác phòng, chống tham nhũng?",
-    "options": [
-      "Quyền là trực tiếp thanh tra tài chính cơ quan; nghĩa vụ là tự mình thu giữ tài sản tham nhũng.",
-      "Quyền là từ chối cung cấp thông tin vụ án; nghĩa vụ là giữ bí mật mọi dấu hiệu tiêu cực đã thấy.",
-      "Quyền là tham gia biểu quyết kỷ luật cán bộ; nghĩa vụ là đóng góp kinh phí cho hoạt động kiểm toán.",
-      "Quyền là phát hiện, phản ánh, tố cáo, được bảo vệ, khen thưởng; nghĩa vụ là hợp tác cơ quan chức năng."
-    ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo Mục IV Bài giảng Luật PCTN, công dân có quyền phát hiện, phản ánh, tố cáo, báo tin tham nhũng (được bảo vệ, khen thưởng) và có nghĩa vụ hợp tác, giúp đỡ cơ quan chức năng."
-  },
-  {
-    "id": 59,
-    "topic": "Chủ đề 4: Đấu tranh phòng, chống tham nhũng",
-    "question": "Trong trụ cột \"Phòng ngừa\", hai biện pháp công khai minh bạch và chuyển đổi vị trí công tác có tác dụng cốt lõi nào trong hạn chế tham nhũng?",
-    "options": [
-      "Thay thế hoàn toàn vai trò của kiểm toán nhà nước và điều tra hình sự đối với tội phạm chức vụ.",
-      "Giúp người vi phạm tự thỏa thuận khắc phục hậu quả mà không cần cơ quan thanh tra vào cuộc.",
-      "Thu hẹp vùng tối lợi dụng quyền hạn và ngăn chặn hình thành nhóm lợi ích móc ngoặc lâu dài.",
-      "Giảm bớt quyền giám sát của công dân nhằm bảo vệ uy tín nội bộ của cơ quan quản lý."
-    ],
-    "answer": 2,
-    "explanation": "[Thông hiểu] Theo Mục IV Bài giảng Luật PCTN, công khai minh bạch và chuyển đổi vị trí công tác là các biện pháp cốt lõi thuộc trụ cột Phòng ngừa nhằm loại bỏ điều kiện nảy sinh nhũng nhiễu, ngăn chặn tình trạng nắm giữ vị trí nhạy cảm quá lâu dễ phát sinh móc ngoặc, tiêu cực."
-  },
-  {
-    "id": 60,
-    "topic": "Chủ đề 4: Đấu tranh phòng, chống tham nhũng",
-    "question": "Điều 8 Luật Phòng, chống tham nhũng 2018 vừa nghiêm cấm đe dọa, trả thù, tiết lộ thông tin người tố cáo, vừa nghiêm cấm lợi dụng tố cáo để vu khống nhằm bảo đảm mục tiêu kép nào?",
-    "options": [
-      "Vừa loại bỏ cơ chế khen thưởng người báo tin, vừa mở rộng thẩm quyền xử phạt của doanh nghiệp tư.",
-      "Vừa bảo vệ an toàn người tố cáo trung thực, vừa giữ danh dự, uy tín của tổ chức, cá nhân trước tin giả.",
-      "Vừa khuyến khích tố cáo ẩn danh không căn cứ, vừa hạn chế quyền khiếu nại hành chính của cán bộ.",
-      "Vừa cho phép công khai danh tính người báo tin, vừa giảm nhẹ trách nhiệm hình sự cho người bị tố cáo."
-    ],
-    "answer": 1,
-    "explanation": "[Thông hiểu] Theo Mục IV (Điều 8 Luật PCTN 2018), nhóm cấm số (2) bảo vệ người dũng cảm tố cáo đúng sự thật khỏi bị trả thù, trù dập; nhóm cấm số (3) ngăn chặn việc lợi dụng quyền tố cáo để bôi nhọ, vu khống, xâm hại uy tín của người vô tội."
-  },
-  {
-    "id": 61,
-    "topic": "Chủ đề 4: Đấu tranh phòng, chống tham nhũng",
-    "question": "Trong trụ cột \"Xử lý\", vì sao ngoài việc xử lý người trực tiếp vi phạm, pháp luật còn nhấn mạnh xử lý trách nhiệm người đứng đầu và thu hồi tài sản?",
-    "options": [
-      "Để giản lược quy trình điều tra, xét xử và rút ngắn thời hiệu truy cứu đối với các vụ án phức tạp.",
-      "Để dùng tài sản hợp pháp của người đứng đầu bù đắp toàn bộ số tiền do cấp dưới chiếm đoạt trái phép.",
-      "Để cho phép người trực tiếp phạm tội được miễn trách nhiệm hình sự khi người đứng đầu nhận lỗi thay.",
-      "Để nâng cao trách nhiệm quản lý, phòng ngừa từ trên xuống và khắc phục thực chất thiệt hại kinh tế."
-    ],
-    "answer": 3,
-    "explanation": "[Thông hiểu] Theo Mục IV Bài giảng Luật PCTN, trụ cột Xử lý gắn chặt ba nội dung: xử lý nghiêm người vi phạm (răn đe trực tiếp), xử lý trách nhiệm người đứng đầu (buộc lãnh đạo phải làm tốt quản trị, phòng ngừa tại đơn vị) và thu hồi tài sản (khắc phục hậu quả vật chất cho Nhà nước, tổ chức, cá nhân)."
-  },
-  {
-    "id": 62,
-    "topic": "Chủ đề 4: Đấu tranh phòng, chống tham nhũng",
-    "question": "Tại một trường đại học sư phạm, Nhà trường thực hiện hai hoạt động: (1) Công khai toàn bộ định mức thu học phí, quỹ học bổng trên cổng thông tin và luân chuyển định kỳ nhân sự phụ trách mua sắm; (2) Thành lập đoàn kiểm tra đột xuất chứng từ sửa chữa giảng đường sau khi nhận đơn phản ánh. Hai hoạt động này lần lượt thuộc trụ cột nào?",
-    "options": [
-      "(1) Trụ cột Phòng ngừa; (2) Trụ cột Phát hiện.",
-      "(1) Trụ cột Xử lý vi phạm; (2) Trụ cột Phòng ngừa.",
-      "(1) Trụ cột Phòng ngừa; (2) Trụ cột Xử lý vi phạm.",
-      "(1) Trụ cột Phát hiện; (2) Trụ cột Xử lý vi phạm."
-    ],
-    "answer": 0,
-    "explanation": "[Vận dụng] Theo Mục IV Bài giảng Luật PCTN, công khai minh bạch định mức và chuyển đổi vị trí công tác thuộc trụ cột Phòng ngừa; kiểm tra và tiếp nhận phản ánh/tố cáo thuộc trụ cột Phát hiện."
-  },
-  {
-    "id": 63,
-    "topic": "Chủ đề 4: Đấu tranh phòng, chống tham nhũng",
-    "question": "Cô Lan (giáo viên Toán một trường THPT công lập) gửi đơn tố cáo đúng sự thật về việc lập khống hóa đơn mua thiết bị dạy học. Sau khi tiếp nhận thông tin, ông H đã tiết lộ họ tên cô Lan cho người bị tố cáo và điều chuyển cô sang làm văn thư trái chuyên môn để gây sức ép. Ông H đã vi phạm nhóm hành vi bị nghiêm cấm nào tại Điều 8 Luật PCTN 2018?",
-    "options": [
-      "Nhóm (3): Lợi dụng việc tố cáo, báo tin về tham nhũng để vu khống người khác.",
-      "Nhóm (1): Trực tiếp thực hiện hành vi chiếm đoạt tài sản công của nhà trường.",
-      "Nhóm (2): Đe dọa, trả thù, trù dập, tiết lộ thông tin về người tố cáo, báo tin.",
-      "Không vi phạm Điều 8 vì ông H chỉ thực hiện quyền điều động nội bộ của đơn vị."
-    ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Theo Mục IV (Điều 8 Luật PCTN 2018), việc ông H tiết lộ danh tính cô Lan cho người bị tố cáo và điều chuyển công việc trái chuyên môn nhằm gây sức ép đã vi phạm trực tiếp nhóm hành vi bị nghiêm cấm số (2): đe dọa, trả thù, trù dập, tiết lộ thông tin về người tố cáo, báo tin; đồng thời xâm phạm quyền được bảo vệ của công dân tố cáo."
-  },
-  {
-    "id": 64,
-    "topic": "Chủ đề 4: Đấu tranh phòng, chống tham nhũng",
-    "question": "Do mâu thuẫn cá nhân trong đợt bình xét danh hiệu thi đua cuối năm, ông M cố tình bịa đặt biên lai giả và gửi đơn tố cáo sai sự thật rằng đồng nghiệp mình đã nhận hối lộ của phụ huynh học sinh. Theo Điều 8 Luật Phòng, chống tham nhũng 2018, hành vi của ông M bị đánh giá như thế nào?",
-    "options": [
-      "Được pháp luật bảo vệ và khen thưởng vì mọi đơn tố cáo đều giúp phòng ngừa tiêu cực.",
-      "Vi phạm nhóm hành vi bị nghiêm cấm thứ tư về cản trở hoạt động giám sát, thanh tra, kiểm toán.",
-      "Vi phạm nhóm hành vi bị nghiêm cấm thứ ba: lợi dụng tố cáo, báo tin để vu khống người khác.",
-      "Chỉ bị nhắc nhở rút kinh nghiệm nội bộ vì công dân được tự do gửi đơn phản ánh mọi nghi ngờ."
-    ],
-    "answer": 2,
-    "explanation": "[Vận dụng] Theo Mục IV (Điều 8 Luật PCTN 2018), pháp luật nghiêm cấm hành vi lợi dụng việc tố cáo, báo tin về tham nhũng để vu khống người khác (nhóm hành vi bị nghiêm cấm số 3). Ông M cố ý bịa đặt chứng cứ làm hại danh dự đồng nghiệp nên vi phạm quy định này."
-  },
-  {
-    "id": 65,
-    "topic": "Chủ đề 4: Đấu tranh phòng, chống tham nhũng",
-    "question": "Khi cơ quan thanh tra xác minh đơn tố cáo kế toán trưởng một đơn vị sự nghiệp tham ô quỹ, Giám đốc đơn vị (ông S) đã giấu hồ sơ chứng từ để bao che, tiết lộ danh tính người báo tin và không phối hợp đoàn thanh tra; đồng thời một nhân viên biết rõ chứng từ thật (anh T) lại từ chối cung cấp tài liệu hợp tác với đoàn thanh tra. Đánh giá pháp lý nào sau đây là đầy đủ và chính xác?",
-    "options": [
-      "Ông S chỉ vi phạm trách nhiệm người đứng đầu; còn anh T có quyền từ chối hợp tác để bảo vệ đồng nghiệp.",
-      "Chỉ kế toán trưởng vi phạm Luật PCTN; ông S và anh T chỉ vi phạm nội quy làm việc nội bộ của đơn vị.",
-      "Ông S vi phạm nhóm (3) Điều 8 về vu khống; anh T vi phạm quy định về quyền được khen thưởng của công dân.",
-      "Ông S vi phạm nhóm (2) và nhóm (4) Điều 8 cùng trách nhiệm người đứng đầu; anh T vi phạm nghĩa vụ hợp tác."
-    ],
-    "answer": 3,
-    "explanation": "[Vận dụng cao] Theo Mục IV Bài giảng Luật PCTN (Điều 8 Luật PCTN 2018): (1) Ông S tiết lộ thông tin người báo tin (vi phạm nhóm 2 Điều 8), giấu hồ sơ bao che và cản trở thanh tra (vi phạm nhóm 4 Điều 8), đồng thời không thực hiện trách nhiệm của người đứng đầu và cơ quan, tổ chức trong phối hợp xử lý, bảo vệ người tố cáo; (2) Anh T vi phạm nghĩa vụ hợp tác, giúp đỡ cơ quan chức năng của công dân trong công tác phòng, chống tham nhũng."
+    "explanation": "[Vận dụng cao] Xử lý tham nhũng đòi hỏi xử lý nghiêm theo đúng tính chất vi phạm (kỷ luật/hành chính/hình sự), xử lý trách nhiệm người đứng đầu và thu hồi tài sản; việc giấu giếm giữ thành tích là hành vi bao che bị nghiêm cấm."
   }
 ]
