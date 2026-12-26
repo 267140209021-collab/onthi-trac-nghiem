@@ -2,781 +2,781 @@
   {
     "id": 1,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Theo triết học Mác - Lênin, con người là một thực thể mang bản chất như thế nào?",
+    "question": "Theo quan điểm của triết học Mác - Lênin, con người là một thực thể thống nhất giữa hai phương diện cơ bản nào?",
     "options": [
-      "Thực thể sinh học thuần túy, chỉ chịu sự chi phối của quy luật tự nhiên.",
-      "Thực thể tinh thần thuần túy, tách rời khỏi thể xác vật chất.",
-      "Thực thể sinh học — xã hội, thống nhất hữu cơ giữa mặt tự nhiên và mặt xã hội.",
-      "Thực thể siêu nhiên do Thượng đế sáng tạo ra."
+      "Sinh học và xã hội",
+      "Thể xác và tinh thần",
+      "Tự nhiên và siêu nhiên",
+      "Sinh học và tâm lý"
     ],
-    "answer": 2,
-    "explanation": "Triết học Mác - Lênin khẳng định con người là một thực thể sinh học - xã hội, trong đó mặt tự nhiên (sinh học) và mặt xã hội thống nhất biện chứng, không tách rời."
+    "answer": 0,
+    "explanation": "Triết học Mác - Lênin khẳng định con người là một thực thể sinh học - xã hội, trong đó mặt sinh học (tự nhiên) và mặt xã hội thống nhất biện chứng không tách rời."
   },
   {
     "id": 2,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Trong hai phương diện sinh học và xã hội của con người, phương diện nào giữ vai trò quyết định bản chất con người?",
+    "question": "Trong hai phương diện cấu thành con người, phương diện nào đóng vai trò là tiền đề tự nhiên cần thiết cho sự tồn tại của con người?",
     "options": [
-      "Phương diện sinh học.",
-      "Phương diện xã hội.",
-      "Cả hai phương diện có vai trò ngang nhau.",
-      "Yếu tố di truyền bẩm sinh."
+      "Phương diện chính trị",
+      "Phương diện tư tưởng",
+      "Phương diện sinh học",
+      "Phương diện pháp lý"
     ],
-    "answer": 1,
-    "explanation": "Mặt sinh học là cơ sở tự nhiên cần thiết, nhưng chính phương diện xã hội mới là yếu tố quyết định bản chất đích thực, phân biệt con người với các loài động vật khác."
+    "answer": 2,
+    "explanation": "Phương diện sinh học (cơ thể vật chất và các quy luật sinh học như trao đổi chất, di truyền, sinh trưởng) là tiền đề, điều kiện tự nhiên cần thiết cho sự tồn tại của con người."
   },
   {
     "id": 3,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Theo C. Mác và Ph. Ăngghen, con người bắt đầu phân biệt với con vật ngay từ khi nào?",
+    "question": "Trong hai phương diện cấu thành con người, vai trò của phương diện xã hội là gì?",
     "options": [
-      "Khi con người bắt đầu sáng tạo ra ngôn ngữ viết.",
-      "Khi con người biết sống tập trung thành bầy đàn.",
-      "Khi con người biết thờ cúng các lực lượng thần linh.",
-      "Khi con người bắt đầu sản xuất ra những tư liệu sinh hoạt của mình."
+      "Là tiền đề vật chất ban đầu tạo ra thể xác con người",
+      "Là mặt tạm thời chỉ xuất hiện trong xã hội hiện đại",
+      "Là yếu tố phụ thuộc hoàn toàn vào bản năng sinh học",
+      "Là đặc trưng bản chất phân biệt con người với loài vật"
     ],
     "answer": 3,
-    "explanation": "Trong Hệ tư tưởng Đức, C. Mác và Ph. Ăngghen khẳng định con người bắt đầu tự phân biệt với súc vật ngay từ khi con người bắt đầu sản xuất ra những tư liệu sinh hoạt của mình."
+    "explanation": "Phương diện xã hội (hình thành thông qua lao động, ngôn ngữ và các quan hệ xã hội) là đặc trưng bản chất nhất, quyết định sự khác biệt về chất giữa con người với loài vật."
   },
   {
     "id": 4,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Luận điểm \"Trong tính hiện thực của nó, bản chất con người là tổng hòa những quan hệ xã hội\" được C. Mác nêu trong tác phẩm nào?",
+    "question": "Theo C. Mác và Ph. Ăngghen trong \"Hệ tư tưởng Đức\", con người bắt đầu tự phân biệt với súc vật ngay từ khi nào?",
     "options": [
-      "Luận cương về Phoiơbắc.",
-      "Tuyên ngôn của Đảng Cộng sản.",
-      "Bộ Tư bản.",
-      "Hệ tư tưởng Đức."
+      "Khi con người hình thành ngôn ngữ giao tiếp cộng đồng",
+      "Khi con người bắt đầu sản xuất tư liệu sinh hoạt",
+      "Khi con người biết sử dụng lửa để nấu chín thức ăn",
+      "Khi con người biết sống thành bầy đàn và săn bắt"
     ],
-    "answer": 0,
-    "explanation": "Đây là luận điểm nổi tiếng tại Luận cương số 6 trong tác phẩm Luận cương về Phoiơbắc (1845) của C. Mác."
+    "answer": 1,
+    "explanation": "C. Mác và Ph. Ăngghen chỉ rõ: có thể phân biệt con người với súc vật bằng ý thức, tôn giáo..., nhưng bản thân con người bắt đầu tự phân biệt với súc vật ngay khi bắt đầu sản xuất ra những tư liệu sinh hoạt của mình."
   },
   {
     "id": 5,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Luận điểm \"bản chất con người là tổng hòa những quan hệ xã hội\" khẳng định điều gì?",
+    "question": "Điền cụm từ thích hợp để hoàn thiện luận điểm của Ph. Ăngghen: \"Người là giống vật duy nhất có thể bằng ........ mà thoát khỏi trạng thái thuần túy là loài vật.\"",
     "options": [
-      "Bản chất con người là cái trừu tượng, bất biến cố hữu của cá nhân riêng biệt.",
-      "Con người không còn chịu bất kỳ sự chi phối nào của các quy luật sinh học.",
-      "Bản chất con người mang tính lịch sử - cụ thể, hình thành và bộc lộ qua các quan hệ xã hội.",
-      "Bản chất con người chỉ là phép cộng đơn giản của các mối quan hệ gia đình."
+      "ngôn ngữ",
+      "tư duy",
+      "tiến hóa",
+      "lao động"
     ],
-    "answer": 2,
-    "explanation": "Bản chất con người không phải cái trừu tượng bất biến cố hữu trong cá nhân riêng lẻ mà mang tính lịch sử - cụ thể, được hình thành, biến đổi và thể hiện thông qua tổng hòa các quan hệ xã hội."
+    "answer": 3,
+    "explanation": "Nguyên văn luận điểm kinh điển của Ph. Ăngghen trong \"Biện chứng của tự nhiên\": chính bằng lao động mà con người tách khỏi giới động vật, tự hoàn thiện cơ thể và hình thành đời sống xã hội."
   },
   {
     "id": 6,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Trong các quan hệ xã hội hợp thành bản chất con người, loại quan hệ nào giữ vai trò nền tảng, quyết định nhất?",
+    "question": "Điền cụm từ thích hợp vào chỗ trống trong câu nói kinh điển của C. Mác: \"Trong tính hiện thực của nó, bản chất con người là tổng hòa ........\"",
     "options": [
-      "Quan hệ tôn giáo.",
-      "Quan hệ sản xuất (quan hệ kinh tế).",
-      "Quan hệ nghệ thuật.",
-      "Quan hệ huyết thống thuần túy."
+      "những quan hệ xã hội",
+      "những quan hệ giao tiếp",
+      "những quan hệ giai cấp",
+      "những quan hệ sản xuất"
     ],
-    "answer": 1,
-    "explanation": "Trong tổng hòa các quan hệ xã hội (kinh tế, chính trị, đạo đức, gia đình...), quan hệ sản xuất (quan hệ kinh tế) là quan hệ cơ bản, nền tảng và giữ vai trò quyết định nhất."
+    "answer": 0,
+    "explanation": "Tại Luận cương số 6 trong \"Luận cương về Phoiơbắc\" (1845), C. Mác viết nguyên văn: \"Trong tính hiện thực của nó, bản chất con người là tổng hòa những quan hệ xã hội\"."
   },
   {
     "id": 7,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Hạn chế căn bản của triết học L. Feuerbach khi xem xét về con người mà C. Mác đã phê phán là gì?",
+    "question": "Luận điểm \"Trong tính hiện thực của nó, bản chất con người là tổng hòa những quan hệ xã hội\" được C. Mác nêu trong tác phẩm nào?",
     "options": [
-      "Phủ nhận hoàn toàn sự tồn tại thể xác của con người.",
-      "Quá nhấn mạnh vai trò của đấu tranh giai cấp trong bản chất con người.",
-      "Coi con người chỉ là sản phẩm của tinh thần tuyệt đối.",
-      "Chỉ xem xét con người dưới góc độ tự nhiên - sinh học, phi lịch sử, trừu tượng."
+      "Luận cương về Phoiơbắc",
+      "Phê phán cương lĩnh Gôta",
+      "Bản thảo kinh tế - triết học",
+      "Tuyên ngôn của Đảng Cộng sản"
     ],
-    "answer": 3,
-    "explanation": "Feuerbach có công khôi phục tính vật chất của con người nhưng vẫn mắc hạn chế duy vật siêu hình: chỉ nhìn con người như sinh vật tự nhiên trừu tượng, tách rời thực tiễn và lịch sử xã hội."
+    "answer": 0,
+    "explanation": "Đây là nội dung cốt lõi của Luận cương thứ 6 trong tác phẩm \"Luận cương về Phoiơbắc\" do C. Mác viết năm 1845."
   },
   {
     "id": 8,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Phương diện sinh học (tự nhiên) của con người thể hiện trực tiếp ở điểm nào sau đây?",
+    "question": "Trong tổng hòa các quan hệ xã hội tạo nên bản chất con người, loại quan hệ nào giữ vai trò nền tảng và quyết định nhất?",
     "options": [
-      "Con người là kết quả tiến hóa của giới tự nhiên, có cơ thể vật chất và chịu quy luật sinh học.",
-      "Con người có ngôn ngữ, tư duy trừu tượng và ý thức đạo đức.",
-      "Con người tham gia vào các tổ chức chính trị và pháp luật.",
-      "Con người sáng tạo ra các tác phẩm văn học, nghệ thuật."
+      "Quan hệ đạo đức - phong tục",
+      "Quan hệ sản xuất - kinh tế",
+      "Quan hệ huyết thống - gia đình",
+      "Quan hệ tín ngưỡng - tôn giáo"
     ],
-    "answer": 0,
-    "explanation": "Về phương diện tự nhiên - sinh học, con người là sản phẩm tiến hóa lâu dài của giới tự nhiên, có cơ thể sống và chịu sự chi phối của các quy luật sinh học (trao đổi chất, di truyền, sinh lão bệnh tử...)."
+    "answer": 1,
+    "explanation": "Bản chất con người được hình thành qua tổng hòa nhiều quan hệ xã hội (kinh tế, chính trị, đạo đức, gia đình...), trong đó quan hệ sản xuất (quan hệ kinh tế) giữ vai trò cơ bản và quyết định nhất."
   },
   {
     "id": 9,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Hoạt động nào được coi là hoạt động bản chất nhất, vừa cải tạo tự nhiên vừa hoàn thiện chính bản thân con người?",
+    "question": "Cụm từ \"tổng hòa\" trong định nghĩa về bản chất con người của C. Mác mang ý nghĩa phương pháp luận nào sau đây?",
     "options": [
-      "Hoạt động nghỉ ngơi, giải trí.",
-      "Hoạt động tín ngưỡng tôn giáo.",
-      "Hoạt động lao động sản xuất vật chất.",
-      "Hoạt động tiêu dùng bản năng."
+      "Bản chất con người là phép cộng cơ học của từng quan hệ riêng lẻ",
+      "Các quan hệ xã hội đan xen, tác động qua lại làm bộc lộ bản chất người",
+      "Chỉ các quan hệ gia đình mới quy định trực tiếp bản chất cá nhân",
+      "Các quan hệ xã hội tồn tại tách biệt và không ảnh hưởng lẫn nhau"
     ],
-    "answer": 2,
-    "explanation": "Lao động sản xuất vật chất là hoạt động bản chất nhất của con người: qua lao động, con người cải biến giới tự nhiên đồng thời rèn luyện, phát triển hoàn thiện chính bản thân mình."
+    "answer": 1,
+    "explanation": "\"Tổng hòa\" không phải phép cộng số học đơn thuần mà là sự liên kết hữu cơ, đan xen, thâm nhập và tác động qua lại lẫn nhau giữa tất cả các quan hệ xã hội (quá khứ - hiện tại, vật chất - tinh thần)."
   },
   {
     "id": 10,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Luận điểm \"Con người vừa là chủ thể của lịch sử, vừa là sản phẩm của lịch sử\" được hiểu đúng là gì?",
+    "question": "C. Mác khẳng định con người bẩm sinh đã là sinh vật mang thuộc tính cơ bản nào?",
     "options": [
-      "Con người tự do sáng tạo lịch sử theo ý muốn chủ quan, không phụ thuộc điều kiện khách quan.",
-      "Con người sáng tạo lịch sử trên cơ sở điều kiện khách quan, đồng thời chịu sự quy định của lịch sử.",
-      "Con người hoàn toàn thụ động trước hoàn cảnh lịch sử do thế hệ trước để lại.",
-      "Chỉ có các vĩ nhân mới là chủ thể của lịch sử, còn nhân dân chỉ là sản phẩm."
+      "Tính dân tộc",
+      "Tính tôn giáo",
+      "Tính xã hội",
+      "Tính giai cấp"
     ],
-    "answer": 1,
-    "explanation": "Con người chủ động làm ra lịch sử của chính mình thông qua hoạt động thực tiễn, nhưng không tùy tiện mà dựa trên những điều kiện lịch sử khách quan do thế hệ trước để lại và chịu sự quy định của chúng."
+    "answer": 2,
+    "explanation": "C. Mác khẳng định con người bẩm sinh đã là sinh vật có tính xã hội: ngay cả các nhu cầu sinh học của con người (ăn, ở, sinh sản) cũng được \"xã hội hóa\" và thỏa mãn bằng phương thức xã hội."
   },
   {
     "id": 11,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Vì sao nói bản chất con người mang tính lịch sử - cụ thể?",
+    "question": "Hạn chế căn bản của triết học duy vật trước C. Mác (tiêu biểu là Phoiơbắc) khi nghiên cứu về con người là gì?",
     "options": [
-      "Vì bản chất con người là bất biến từ thời nguyên thủy đến hiện đại.",
-      "Vì con người chỉ tồn tại trong một giai đoạn lịch sử ngắn ngủi.",
-      "Vì mọi cá nhân trong cùng một thời đại đều có tính cách giống hệt nhau.",
-      "Vì trong mỗi thời đại khác nhau, các quan hệ xã hội thay đổi làm bản chất con người biến đổi theo."
+      "Coi con người chỉ là hiện thân của ý niệm tuyệt đối bên ngoài",
+      "Chỉ thấy mặt sinh học trừu tượng, tách rời thực tiễn và lịch sử",
+      "Tuyệt đối hóa vai trò của đấu tranh giai cấp trong bản chất người",
+      "Phủ nhận sự tồn tại thể xác vật chất của con người hiện thực"
     ],
-    "answer": 3,
-    "explanation": "Vì bản chất con người là tổng hòa các quan hệ xã hội, nên khi điều kiện lịch sử và các quan hệ xã hội biến đổi qua từng thời đại thì bản chất con người cũng vận động và biến đổi tương ứng."
+    "answer": 1,
+    "explanation": "Phoiơbắc khôi phục tính vật chất của con người nhưng mắc hạn chế duy vật siêu hình: chỉ nhìn con người như sinh vật tự nhiên trừu tượng, không xuất phát từ hoạt động thực tiễn và các quan hệ xã hội lịch sử."
   },
   {
     "id": 12,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Trong xã hội có giai cấp đối kháng, bản chất con người tất yếu mang tính chất nào?",
+    "question": "Khi nghiên cứu về con người và lịch sử xã hội, các nhà sáng lập chủ nghĩa Mác đã xuất phát từ cơ sở hiện thực nào?",
     "options": [
-      "Tính giai cấp sâu sắc.",
-      "Tính phi giai cấp tuyệt đối.",
-      "Tính thuần túy sinh học.",
-      "Tính siêu nhiên thần bí."
+      "Từ ý niệm tuyệt đối và quá trình tự nhận thức của tinh thần thế giới",
+      "Từ các bản năng sinh học di truyền bất biến của loài người cổ đại",
+      "Từ hệ thống tín ngưỡng và giáo lý tôn giáo phổ biến trong lịch sử",
+      "Từ con người hiện thực đang sống và hoạt động thực tiễn"
     ],
-    "answer": 0,
-    "explanation": "Trong xã hội có phân chia giai cấp, mỗi con người thuộc về một giai cấp, tầng lớp nhất định nên bản chất xã hội của con người mang dấu ấn giai cấp sâu sắc."
+    "answer": 3,
+    "explanation": "Khác với duy tâm (xuất phát từ ý niệm) và duy vật siêu hình (con người trừu tượng), C. Mác và Ph. Ăngghen xuất phát từ những con người hiện thực bằng xương bằng thịt đang sống và hoạt động thực tiễn."
   },
   {
     "id": 13,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Từ \"tổng hòa\" trong định nghĩa của C. Mác về bản chất con người khác với từ \"tổng số\" ở điểm nào?",
+    "question": "Luận điểm \"Con người vừa là sản phẩm của lịch sử, vừa là chủ thể của lịch sử\" thể hiện trực tiếp nội dung nào?",
     "options": [
-      "\"Tổng hòa\" chỉ tính đến các quan hệ tốt đẹp, bỏ qua các quan hệ tiêu cực.",
-      "\"Tổng hòa\" và \"tổng số\" có nghĩa hoàn toàn giống nhau.",
-      "\"Tổng hòa\" chỉ sự kết hợp hữu cơ, tác động qua lại giữa các quan hệ xã hội chứ không phải phép cộng cơ học.",
-      "\"Tổng hòa\" chỉ giới hạn trong phạm vi quan hệ kinh tế."
+      "Con người tự do tạo ra lịch sử hoàn toàn theo ý muốn chủ quan riêng",
+      "Con người sáng tạo lịch sử dựa trên điều kiện khách quan của lịch sử",
+      "Con người thụ động chịu sự chi phối tuyệt đối của hoàn cảnh lịch sử",
+      "Lịch sử chỉ là kết quả của quy luật tự nhiên không có vai trò con người"
     ],
-    "answer": 2,
-    "explanation": "\"Tổng hòa\" không phải phép cộng cơ học giản đơn mà là sự tổng hợp hữu cơ, đan xen, thâm nhập và tác động qua lại lẫn nhau giữa tất cả các quan hệ xã hội tạo nên bản chất con người."
+    "answer": 1,
+    "explanation": "Con người làm ra lịch sử bằng hoạt động thực tiễn (chủ thể), nhưng không tùy tiện mà luôn dựa trên các điều kiện vật chất, xã hội khách quan do thế hệ trước để lại (sản phẩm của lịch sử)."
   },
   {
     "id": 14,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Quan điểm triết học nào giải thích bản chất con người dựa trên ý niệm tuyệt đối hoặc linh hồn bất tử?",
+    "question": "Theo Ph. Ăngghen, điểm khác biệt căn bản nhất giữa xã hội loài người với đàn loài vật thể hiện ở chỗ nào?",
     "options": [
-      "Chủ nghĩa duy vật biện chứng.",
-      "Chủ nghĩa duy tâm và tôn giáo.",
-      "Chủ nghĩa duy vật lịch sử.",
-      "Khoa học tự nhiên hiện đại."
+      "Loài vật không có cảm giác còn con người có đầy đủ giác quan",
+      "Loài vật chỉ hái lượm có sẵn còn con người biết sản xuất vật chất",
+      "Loài vật chỉ sống theo bản năng còn con người không có bản năng",
+      "Loài vật không có tổ chức đàn còn con người sống tập trung"
     ],
     "answer": 1,
-    "explanation": "Chủ nghĩa duy tâm và tôn giáo tách rời con người khỏi hiện thực vật chất - xã hội, quy bản chất con người về linh hồn bất tử, tinh thần thuần túy hay ý chí Thượng đế."
+    "explanation": "Ph. Ăngghen chỉ rõ: loài vật giỏi lắm chỉ hái lượm những gì tự nhiên có sẵn, còn con người biết sản xuất ra của cải vật chất và nhờ đó cải biến giới tự nhiên phục vụ mục đích của mình."
   },
   {
     "id": 15,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Sự thống nhất giữa mặt sinh học và mặt xã hội ở con người có nghĩa là gì?",
+    "question": "Theo chủ nghĩa duy vật lịch sử, sự xuất hiện và phát triển của ngôn ngữ ở con người trực tiếp bắt nguồn từ yếu tố nào?",
     "options": [
-      "Mặt sinh học và mặt xã hội tồn tại tách rời, không ảnh hưởng nhau.",
-      "Mặt sinh học quyết định hoàn toàn hành vi đạo đức và chính trị của con người.",
-      "Khi xã hội phát triển cao, con người sẽ không còn mặt sinh học nữa.",
-      "Mặt sinh học là cơ sở tự nhiên; mặt xã hội quyết định và cải biến mặt sinh học theo hướng nhân văn."
+      "Hoạt động lao động và nhu cầu giao tiếp xã hội",
+      "Sự phát triển độc lập của tư duy trừu tượng",
+      "Sự biến đổi ngẫu nhiên của khí hậu tự nhiên",
+      "Bản năng phát ra âm thanh di truyền của loài vật"
     ],
-    "answer": 3,
-    "explanation": "Ở con người, mặt sinh học là tiền đề vật chất tự nhiên còn mặt xã hội giữ vai trò quyết định, đồng thời thâm nhập và xã hội hóa (nhân văn hóa) các nhu cầu sinh học."
+    "answer": 0,
+    "explanation": "Trong quá trình lao động tập thể, con người nảy sinh nhu cầu tất yếu phải trao đổi thông tin với nhau; chính lao động và giao tiếp xã hội trực tiếp sản sinh và phát triển ngôn ngữ."
   },
   {
     "id": 16,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Điều kiện căn bản để cải biến bản chất con người theo hướng tích cực, nhân văn là gì?",
+    "question": "Nhận định nào sau đây KHÔNG đúng với quan điểm của triết học Mác - Lênin về bản chất con người?",
     "options": [
-      "Cải tạo các quan hệ xã hội hiện tồn, xây dựng môi trường kinh tế - xã hội lành mạnh, tiến bộ.",
-      "Chỉ cần giáo dục đạo đức suông tách rời hoạt động thực tiễn.",
-      "Can thiệp thuần túy vào yếu tố di truyền sinh học.",
-      "Đưa con người trở về sống tách biệt hoàn toàn với xã hội."
+      "Trong xã hội có giai cấp, bản chất con người mang tính giai cấp",
+      "Bản chất con người hình thành và bộc lộ qua hoạt động thực tiễn",
+      "Bản chất con người là cái trừu tượng, bất biến cố hữu của cá nhân",
+      "Bản chất con người luôn vận động, biến đổi theo lịch sử xã hội"
     ],
-    "answer": 0,
-    "explanation": "Vì bản chất con người do tổng hòa các quan hệ xã hội quy định, nên muốn giải phóng và phát triển con người tích cực phải cải tạo các quan hệ xã hội lạc hậu, xây dựng môi trường kinh tế - xã hội tiến bộ."
+    "answer": 2,
+    "explanation": "Triết học Mác - Lênin bác bỏ quan niệm siêu hình coi bản chất con người là cái trừu tượng, bất biến cố hữu trong cá nhân cô lập; bản chất con người luôn mang tính lịch sử - cụ thể và biến đổi cùng các quan hệ xã hội."
   },
   {
     "id": 17,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Khái niệm \"con người hiện thực\" trong triết học Mác dùng để chỉ đối tượng nào?",
+    "question": "Theo chủ nghĩa duy vật lịch sử, trong xã hội có giai cấp đối kháng, bản chất con người tất yếu mang tính chất nào?",
     "options": [
-      "Hình mẫu con người lý tưởng chỉ tồn tại trong tưởng tượng.",
-      "Con người thuần túy về mặt giải phẫu sinh học.",
-      "Con người đang sống, đang hoạt động thực tiễn trong những điều kiện lịch sử - xã hội cụ thể.",
-      "Khái niệm trừu tượng chung chung không gắn với thời đại nào."
+      "Tính phi lịch sử",
+      "Tính siêu nhiên",
+      "Tính bất biến",
+      "Tính giai cấp"
     ],
-    "answer": 2,
-    "explanation": "Triết học Mác xuất phát từ con người hiện thực — những con người bằng xương bằng thịt đang sống, lao động và hoạt động thực tiễn trong các điều kiện lịch sử - xã hội xác định."
+    "answer": 3,
+    "explanation": "Trong xã hội có phân chia giai cấp, mỗi con người đều thuộc một giai cấp, tầng lớp nhất định nên bản chất xã hội của họ không trừu tượng chung chung mà mang tính giai cấp sâu sắc."
   },
   {
     "id": 18,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Ngôn ngữ và tư duy của con người được hình thành và phát triển trực tiếp trên cơ sở nào?",
+    "question": "Trong triết học Mác - Lênin, sự khác biệt giữa quy luật sinh học ở con người so với loài vật thể hiện rõ nhất ở điểm nào?",
     "options": [
-      "Quá trình tiến hóa sinh học thuần túy không cần lao động.",
-      "Hoạt động lao động sản xuất và giao tiếp xã hội.",
-      "Sự ban phát của các lực lượng siêu nhiên.",
-      "Bản năng tự nhiên sẵn có từ khi mới sinh."
+      "Nhu cầu sinh học của con người được thỏa mãn qua phương thức xã hội",
+      "Quy luật sinh học quyết định toàn bộ đời sống tinh thần con người",
+      "Cơ thể sinh học của con người không chịu tác động của môi trường",
+      "Con người hoàn toàn thoát khỏi sự chi phối của quy luật sinh học"
     ],
-    "answer": 1,
-    "explanation": "Chính nhu cầu phối hợp trong lao động sản xuất và giao tiếp xã hội đã trực tiếp thúc đẩy sự ra đời và hoàn thiện ngôn ngữ cùng năng lực tư duy trừu tượng của con người."
+    "answer": 0,
+    "explanation": "Con người vẫn chịu sự chi phối của quy luật sinh học, nhưng những quy luật đó không tồn tại thuần túy bản năng mà được \"nhân tính hóa\", \"xã hội hóa\" bởi văn hóa, lao động và quan hệ xã hội."
   },
   {
     "id": 19,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Ý nghĩa phương pháp luận của việc nhận thức con người là thực thể sinh học - xã hội là gì?",
+    "question": "Theo C. Mác, đâu là tiền đề đầu tiên của mọi sự tồn tại con người và do đó là tiền đề của mọi lịch sử?",
     "options": [
-      "Chỉ cần thỏa mãn nhu cầu sinh học tối thiểu là đủ.",
-      "Tuyệt đối hóa nhu cầu tinh thần, coi thường nhu cầu vật chất.",
-      "Đánh giá con người chỉ dựa trên ngoại hình và thể chất.",
-      "Quan tâm chăm lo cả nhu cầu vật chất - sinh học lẫn tinh thần - xã hội để con người phát triển toàn diện."
+      "Con người phải xây dựng xong thể chế pháp luật trước khi lao động",
+      "Con người phải có khả năng sống đã rồi mới có thể làm ra lịch sử",
+      "Con người phải sáng tạo ra hệ thống chữ viết trước khi sản xuất",
+      "Con người phải hình thành các trường phái triết học trước tiên"
     ],
-    "answer": 3,
-    "explanation": "Nhận thức đúng bản chất sinh học - xã hội đòi hỏi trong thực tiễn phải chăm lo hài hòa cả nhu cầu vật chất - sinh học (sức khỏe, đời sống) lẫn nhu cầu tinh thần - xã hội (giáo dục, văn hóa, tự do)."
+    "answer": 1,
+    "explanation": "C. Mác nhấn mạnh tiền đề đầu tiên của mọi tồn tại người là phải có khả năng sống (thỏa mãn nhu cầu ăn, uống, ở, mặc...) rồi mới có thể làm chính trị, khoa học, nghệ thuật — tức là làm ra lịch sử."
   },
   {
     "id": 20,
     "topic": "Chuyên đề 1: Con người và bản chất con người",
-    "question": "Nhận định nào sau đây KHÔNG đúng về bản chất con người theo triết học Mác - Lênin?",
+    "question": "Ý nghĩa phương pháp luận trực tiếp rút ra từ luận điểm \"bản chất con người là tổng hòa những quan hệ xã hội\" là gì?",
     "options": [
-      "Bản chất con người là cái vốn có, bất biến, hoàn toàn do gen di truyền quy định từ khi sinh ra.",
-      "Con người là một thực thể thống nhất giữa mặt sinh học và mặt xã hội.",
-      "Bản chất con người mang tính lịch sử - cụ thể, vận động theo các quan hệ xã hội.",
-      "Con người là chủ thể tích cực, sáng tạo của lịch sử."
+      "Chỉ cần giáo dục đạo đức cá nhân tách rời hoàn toàn điều kiện kinh tế - xã hội",
+      "Chỉ cần cải biến yếu tố di truyền sinh học để hoàn thiện nhân cách cá nhân",
+      "Muốn phát triển con người toàn diện phải cải tạo các quan hệ xã hội",
+      "Coi nhẹ hoàn cảnh lịch sử xã hội vì ý chí cá nhân tự quyết định tất cả"
     ],
-    "answer": 0,
-    "explanation": "Triết học Mác - Lênin bác bỏ thuyết sinh học hóa và quan điểm bất biến: bản chất con người không do gen quy định hoàn toàn mà hình thành và biến đổi qua thực tiễn và các quan hệ xã hội."
+    "answer": 2,
+    "explanation": "Vì bản chất con người do tổng hòa các quan hệ xã hội quy định, nên muốn xây dựng con người mới, phát triển toàn diện con người thì phải cải tạo, xây dựng những quan hệ xã hội tiến bộ, nhân văn."
   },
   {
     "id": 21,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
     "question": "Theo C. Mác, thực chất của hiện tượng tha hóa con người là gì?",
     "options": [
-      "Là sự suy giảm thể lực do tuổi tác và bệnh tật.",
-      "Là sự tách rời con người khỏi các hoạt động tôn giáo.",
-      "Là sự tha hóa của lao động (lao động của con người bị tha hóa).",
-      "Là sự phát triển quá mức của nghệ thuật hiện đại."
+      "Thể chất của con người bị suy giảm",
+      "Lao động của con người bị tha hóa",
+      "Ngôn ngữ của con người bị biến đổi",
+      "Tư duy của con người bị trì trệ"
     ],
-    "answer": 2,
-    "explanation": "C. Mác chỉ ra thực chất của hiện tượng tha hóa con người là lao động của con người bị tha hóa — hoạt động vốn sáng tạo nên bản chất người lại bị biến thành thứ xa lạ, nô dịch chính con người."
+    "answer": 1,
+    "explanation": "C. Mác phát hiện ra thực chất sâu xa của hiện tượng tha hóa con người chính là tha hóa lao động: lao động vốn là hoạt động tự do sáng tạo lại biến thành gánh nặng cưỡng bức thống trị người lao động."
   },
   {
     "id": 22,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
-    "question": "Nguồn gốc trực tiếp dẫn đến hiện tượng tha hóa lao động trong lịch sử là gì?",
+    "question": "Theo chủ nghĩa duy vật lịch sử, nguyên nhân căn bản làm nảy sinh hiện tượng tha hóa con người là gì?",
     "options": [
-      "Bản tính lười biếng bẩm sinh của người lao động.",
-      "Chế độ tư hữu về tư liệu sản xuất và sự phân công lao động mang tính cưỡng bức.",
-      "Sự phát triển mạnh mẽ của khoa học tự nhiên.",
-      "Sự gia tăng nhanh chóng của dân số thành thị."
+      "Chế độ công hữu về tư liệu sản xuất",
+      "Sự gia tăng quy mô dân số đô thị",
+      "Sự phát triển của khoa học kỹ thuật",
+      "Chế độ tư hữu về tư liệu sản xuất"
     ],
-    "answer": 1,
-    "explanation": "Tha hóa lao động bắt nguồn trực tiếp từ chế độ tư hữu về tư liệu sản xuất và sự phân công lao động tự phát, cưỡng bức trong xã hội có giai cấp bóc lột."
+    "answer": 3,
+    "explanation": "Chế độ tư hữu về tư liệu sản xuất (đặc biệt là chế độ tư hữu tư bản chủ nghĩa) cùng sự phân công lao động xã hội bất bình đẳng là nguyên nhân căn bản làm phát sinh hiện tượng tha hóa lao động và tha hóa con người."
   },
   {
     "id": 23,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
-    "question": "Biểu hiện cơ bản nhất của \"lao động bị tha hóa\" dưới chủ nghĩa tư bản là gì?",
+    "question": "Hiện tượng tha hóa lao động được C. Mác phân tích sâu sắc và tập trung nhất trong tác phẩm nào thời kỳ đầu?",
     "options": [
-      "Người lao động được tự do sáng tạo và làm chủ hoàn toàn sản phẩm của mình.",
-      "Người lao động có quá nhiều thời gian nhàn rỗi không cần làm việc.",
-      "Người lao động tự nguyện từ bỏ quyền sở hữu máy móc.",
-      "Người lao động tách rời TLSX và sản phẩm; lao động bị cưỡng bức; sản phẩm quay lại nô dịch người lao động."
+      "Chủ nghĩa duy vật và kinh nghiệm phê phán",
+      "Bản thảo kinh tế - triết học năm 1844",
+      "Biện chứng của tự nhiên",
+      "Nguồn gốc gia đình, tư hữu và nhà nước"
     ],
-    "answer": 3,
-    "explanation": "Dưới CNTB, người công nhân không có TLSX, phải bán sức lao động bị cưỡng bức, còn sản phẩm do họ làm ra lại thuộc về nhà tư bản và trở thành lực lượng đối lập thống trị lại họ."
+    "answer": 1,
+    "explanation": "Trong \"Bản thảo kinh tế - triết học năm 1844\", C. Mác đã phân tích hệ thống về 4 phương diện của tha hóa lao động dưới chế độ tư bản chủ nghĩa."
   },
   {
     "id": 24,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
-    "question": "Trong \"Bản thảo kinh tế - triết học năm 1844\", C. Mác chỉ ra từ sự tha hóa lao động sẽ dẫn đến hệ quả tất yếu nào?",
+    "question": "Hiện tượng tha hóa con người đạt đến mức độ sâu sắc và điển hình nhất trong hình thái kinh tế - xã hội nào?",
     "options": [
-      "Con người tha hóa với tự nhiên, tha hóa với chính mình và tha hóa giữa người với người.",
-      "Con người đạt được sự tự do tuyệt đối về mặt tinh thần.",
-      "Xóa bỏ hoàn toàn mâu thuẫn giữa giai cấp tư sản và giai cấp vô sản.",
-      "Nâng cao toàn diện nhân cách của người công nhân làm thuê."
+      "Hình thái kinh tế - xã hội tư bản chủ nghĩa",
+      "Hình thái kinh tế - xã hội chiếm hữu nô lệ",
+      "Hình thái kinh tế - xã hội cộng sản nguyên thủy",
+      "Hình thái kinh tế - xã hội phong kiến"
     ],
     "answer": 0,
-    "explanation": "Từ tha hóa lao động, C. Mác phân tích chuỗi hệ quả tất yếu: con người bị tha hóa với sản phẩm, với hoạt động sống của chính mình, với tự nhiên, với bản chất loài và giữa người với người."
+    "explanation": "Tha hóa lao động xuất hiện từ khi có chế độ tư hữu nhưng đạt tới mức độ gay gắt, phổ biến và điển hình nhất trong xã hội tư bản chủ nghĩa khi sức lao động trở thành hàng hóa."
   },
   {
     "id": 25,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
-    "question": "Trong trạng thái lao động bị tha hóa dưới chủ nghĩa tư bản, người công nhân chỉ cảm thấy tự do khi thực hiện chức năng nào?",
+    "question": "Biểu hiện nào sau đây phản ánh trực tiếp tình trạng \"lao động bị tha hóa\" dưới chế độ tư hữu tư bản chủ nghĩa?",
     "options": [
-      "Chức năng quản lý và điều hành nhà máy.",
-      "Chức năng sáng tạo khoa học và nghệ thuật.",
-      "Các chức năng sinh học giống động vật (ăn, uống, sinh đẻ...), còn trong lao động lại thấy bị cưỡng bức.",
-      "Chức năng tham gia hoạch định chính sách quốc gia."
+      "Lao động trở thành nhu cầu tự nguyện sáng tạo hàng đầu của cá nhân",
+      "Người lao động hoàn toàn làm chủ tư liệu sản xuất và sản phẩm",
+      "Năng suất lao động tăng cao làm giảm ngay cường độ làm việc",
+      "Sản phẩm và quá trình lao động quay lại thống trị người lao động"
     ],
-    "answer": 2,
-    "explanation": "C. Mác chỉ ra nghịch lý đau xót của lao động bị tha hóa: người công nhân chỉ thấy tự do trong các chức năng động vật (ăn, uống, sinh đẻ...), còn trong chức năng người (lao động) lại thấy như súc vật bị cưỡng bức."
+    "answer": 3,
+    "explanation": "Khi lao động bị tha hóa, người công nhân càng tạo ra nhiều của cải thì sản phẩm đó càng thuộc về nhà tư bản và quay lại trở thành lực lượng xa lạ, thống trị chính người tạo ra nó."
   },
   {
     "id": 26,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
-    "question": "Hiện tượng tha hóa con người mang tính chất nào theo quan điểm của chủ nghĩa Mác - Lênin?",
+    "question": "Theo C. Mác, một hệ quả đảo ngược nghiêm trọng của tha hóa lao động đối với bản chất người là gì?",
     "options": [
-      "Là bản chất vĩnh viễn không bao giờ khắc phục được của loài người.",
-      "Là hiện tượng lịch sử đặc thù, gắn liền với chế độ tư hữu và xã hội có áp bức, bóc lột.",
-      "Là hiện tượng thuần túy tâm lý chỉ xảy ra ở một số cá nhân biệt lập.",
-      "Là hiện tượng chỉ tồn tại trong xã hội cộng sản nguyên thủy."
+      "Chức năng tinh thần lấn át hoàn toàn mọi nhu cầu ăn mặc cơ bản của con người",
+      "Người lao động không còn chịu bất kỳ áp lực kinh tế nào trong đời sống hằng ngày",
+      "Chức năng động vật trở thành chức năng người, còn lao động chỉ để sinh tồn",
+      "Mọi quan hệ trao đổi hàng hóa và tiền tệ tự động biến mất khỏi đời sống xã hội"
     ],
-    "answer": 1,
-    "explanation": "Tha hóa không phải định mệnh vĩnh viễn mà là một hiện tượng lịch sử đặc thù nảy sinh từ chế độ tư hữu và bóc lột, nên hoàn toàn có thể bị khắc phục trong lịch sử."
+    "answer": 2,
+    "explanation": "C. Mác chỉ ra sự đảo lộn phi nhân tính: người lao động chỉ cảm thấy tự do ở các chức năng sinh học (ăn, uống, sinh đẻ), còn hoạt động đặc trưng của con người (lao động sáng tạo) lại bị biến thành phương tiện duy trì sự tồn tại thể xác."
   },
   {
     "id": 27,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
-    "question": "Để khắc phục triệt để hiện tượng tha hóa con người, điều kiện căn bản và quyết định nhất là gì?",
+    "question": "Khi xem xét hiện tượng tha hóa, điểm khác biệt căn bản giữa C. Mác với Hêghen và Phoiơbắc là gì?",
     "options": [
-      "Kêu gọi giới chủ tư bản tăng lương và làm từ thiện.",
-      "Phá hủy toàn bộ máy móc và quay lại nền sản xuất thủ công.",
-      "Khuyến khích người lao động tìm sự an ủi trong tôn giáo.",
-      "Xóa bỏ chế độ tư hữu tư bản chủ nghĩa về TLSX và xóa bỏ áp bức bóc lột bằng cách mạng vô sản."
+      "C. Mác chỉ ra nguồn gốc kinh tế hiện thực là tha hóa lao động",
+      "C. Mác xem tha hóa chỉ là sản phẩm của tôn giáo tín ngưỡng",
+      "C. Mác cho rằng tha hóa là thuộc tính vĩnh viễn không thể xóa bỏ",
+      "C. Mác xem tha hóa là quá trình tha hóa của ý niệm tuyệt đối"
     ],
-    "answer": 3,
-    "explanation": "Muốn khắc phục tận gốc tha hóa con người phải xóa bỏ nguồn gốc kinh tế sinh ra nó: thủ tiêu chế độ tư hữu TBCN về TLSX và xóa bỏ chế độ áp bức, bóc lột thông qua cách mạng vô sản."
+    "answer": 0,
+    "explanation": "Hêghen giải thích tha hóa một cách duy tâm (ý niệm tuyệt đối tự tha hóa thành tự nhiên), Phoiơbắc dừng ở tha hóa tôn giáo; chỉ đến C. Mác mới phát hiện nguồn gốc hiện thực của tha hóa nằm trong lao động và chế độ tư hữu."
   },
   {
     "id": 28,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
-    "question": "Tư tưởng cốt lõi, căn bản của chủ nghĩa nhân đạo cộng sản trong triết học Mác - Lênin là gì?",
+    "question": "Hiện tượng tha hóa con người dẫn đến sự biến dạng nào trong quan hệ giữa người với người dưới chủ nghĩa tư bản?",
     "options": [
-      "Vĩnh viễn giải phóng toàn thể xã hội khỏi ách bóc lột, áp bức và sự tha hóa.",
-      "Đề cao quyền tư hữu tuyệt đối của cá nhân trên lợi ích cộng đồng.",
-      "Chấp nhận bất bình đẳng xã hội như một quy luật tự nhiên tất yếu.",
-      "Chỉ giải phóng một bộ phận nhỏ tầng lớp trí thức tinh hoa."
+      "Quan hệ giữa người với người trở nên bình đẳng tuyệt đối về lợi ích",
+      "Quan hệ giữa người với người tách rời hẳn quá trình sản xuất vật chất",
+      "Quan hệ giữa người với người hoàn toàn dựa trên tình cảm huyết thống",
+      "Quan hệ giữa người với người bị vật hóa thành quan hệ giữa vật với vật"
     ],
-    "answer": 0,
-    "explanation": "Chủ nghĩa nhân đạo cộng sản có mục tiêu tối cao là vĩnh viễn giải phóng toàn thể xã hội và từng con người khỏi mọi hình thức áp bức, bóc lột, nô dịch và tha hóa."
+    "answer": 3,
+    "explanation": "Trong xã hội tư hữu hàng hóa, mối liên hệ giữa con người với con người bị che phủ và thay thế bằng quan hệ mua bán, tiền tệ, hàng hóa — tức là bị \"vật hóa\" (sùng bái hàng hóa)."
   },
   {
     "id": 29,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
-    "question": "Trong Tuyên ngôn của Đảng Cộng sản, C. Mác và Ph. Ăngghen khẳng định đặc trưng cao đẹp nhất của xã hội tương lai là gì?",
+    "question": "Theo các nhà kinh điển chủ nghĩa Mác - Lênin, một trong những tư tưởng căn bản, cốt lõi nhất về con người là gì?",
     "options": [
-      "\"Mỗi cá nhân phải hy sinh hoàn toàn cá tính để đồng nhất với tập thể\".",
-      "\"Cạnh tranh sinh tồn khốc liệt là động lực duy nhất của xã hội\".",
-      "\"Sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người\".",
-      "\"Phân phối bình quân tuyệt đối không cần quan tâm đến nhu cầu cá nhân\"."
+      "Vĩnh viễn giải phóng toàn thể xã hội khỏi ách áp bức, bóc lột",
+      "Duy trì chế độ tư hữu tư nhân nhưng cải thiện một phần điều kiện làm việc",
+      "Chỉ giải phóng tầng lớp trí thức khỏi sự ràng buộc của giáo điều tôn giáo",
+      "Giải phóng giai cấp tư sản khỏi sự kiểm soát của nhà nước phong kiến cũ"
     ],
-    "answer": 2,
-    "explanation": "Tuyên ngôn của Đảng Cộng sản khẳng định xã hội cộng sản tương lai là một liên hợp trong đó \"sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người\"."
+    "answer": 0,
+    "explanation": "Tư tưởng nhân văn cốt lõi, xuyên suốt của chủ nghĩa Mác - Lênin là vĩnh viễn giải phóng toàn thể xã hội khỏi ách áp bức, bóc lột, bất công, đưa con người tới sự phát triển tự do và toàn diện."
   },
   {
     "id": 30,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
-    "question": "Lực lượng xã hội nào giữ sứ mệnh lịch sử lãnh đạo sự nghiệp giải phóng giai cấp, giải phóng xã hội và giải phóng con người?",
+    "question": "Điền cụm từ thích hợp để hoàn thiện luận điểm của Ph. Ăngghen: \"Xã hội không thể nào giải phóng cho mình được, nếu không giải phóng cho ........\"",
     "options": [
-      "Giai cấp tư sản.",
-      "Giai cấp công nhân (giai cấp vô sản).",
-      "Tầng lớp tiểu tư sản.",
-      "Giai cấp địa chủ phong kiến."
+      "tầng lớp trí thức",
+      "giai cấp công nhân",
+      "toàn thể dân tộc",
+      "mỗi cá nhân riêng biệt"
     ],
-    "answer": 1,
-    "explanation": "Giai cấp công nhân (vô sản) là lực lượng xã hội duy nhất có đủ địa vị kinh tế - xã hội và bản chất cách mạng để lãnh đạo sự nghiệp giải phóng giai cấp, giải phóng xã hội và giải phóng con người."
+    "answer": 3,
+    "explanation": "Trong \"Chống Đuyrinh\", Ph. Ăngghen khẳng định nguyên văn: \"Xã hội không thể nào giải phóng cho mình được, nếu không giải phóng cho mỗi cá nhân riêng biệt\" — nhấn mạnh sự thống nhất giữa giải phóng xã hội và giải phóng từng cá nhân."
   },
   {
     "id": 31,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
-    "question": "Vì sao giai cấp vô sản không thể tự giải phóng mình nếu không đồng thời giải phóng toàn thể xã hội?",
+    "question": "Điền cụm từ thích hợp để hoàn thiện luận điểm trong \"Tuyên ngôn của Đảng Cộng sản\": \"Sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của ........\"",
     "options": [
-      "Vì giai cấp vô sản không có lợi ích kinh tế riêng biệt.",
-      "Vì giai cấp vô sản muốn trở thành giai cấp bóc lột mới.",
-      "Vì giai cấp vô sản chỉ chiếm tỷ lệ rất nhỏ trong xã hội hiện đại.",
-      "Vì địa vị của giai cấp vô sản gắn với việc xóa bỏ chế độ tư hữu và mọi hình thức bóc lột nói chung."
+      "các tầng lớp lao động",
+      "giai cấp vô sản",
+      "một cộng đồng dân tộc",
+      "tất cả mọi người"
     ],
     "answer": 3,
-    "explanation": "Giai cấp vô sản không sở hữu TLSX riêng để trở thành giai cấp bóc lột mới; giải phóng mình tất yếu phải xóa bỏ chế độ tư hữu và mọi hình thức bóc lột, qua đó giải phóng toàn thể xã hội."
+    "explanation": "Trong \"Tuyên ngôn của Đảng Cộng sản\", C. Mác và Ph. Ăngghen phác họa xã hội tương lai là một liên hợp trong đó \"sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người\"."
   },
   {
     "id": 32,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
-    "question": "Giải phóng con người theo chủ nghĩa Mác - Lênin phải bắt đầu từ giải phóng lĩnh vực nào làm nền tảng?",
+    "question": "Để khắc phục triệt để hiện tượng tha hóa con người, giải pháp mang tính căn bản và quyết định nhất là gì?",
     "options": [
-      "Giải phóng về kinh tế (giải phóng lao động khỏi áp bức, bóc lột) gắn với giải phóng chính trị, tinh thần.",
-      "Chỉ cần giải phóng về mặt tâm lý, tư tưởng trong đầu óc.",
-      "Chỉ cần giải phóng về mặt tín ngưỡng, tôn giáo.",
-      "Chỉ cần thay đổi phong tục tập quán sinh hoạt hằng ngày."
+      "Hạn chế ứng dụng khoa học công nghệ vào sản xuất công nghiệp",
+      "Xóa bỏ chế độ tư hữu tư bản chủ nghĩa về tư liệu sản xuất",
+      "Tăng cường tuyên truyền đạo đức nhân ái cho giới chủ tư bản",
+      "Quay trở lại nền sản xuất tự cấp tự túc thời kỳ cổ đại"
     ],
-    "answer": 0,
-    "explanation": "Khác với quan niệm duy tâm chỉ giải phóng tư tưởng, chủ nghĩa Mác - Lênin khẳng định giải phóng con người trước hết phải bắt đầu từ giải phóng kinh tế (giải phóng lao động) gắn với giải phóng chính trị, xã hội và tinh thần."
+    "answer": 1,
+    "explanation": "Vì tha hóa lao động bắt nguồn từ chế độ tư hữu về tư liệu sản xuất, nên chỉ bằng cách xóa bỏ chế độ tư hữu tư bản chủ nghĩa, xác lập chế độ công hữu mới có thể giải phóng lao động và khắc phục tận gốc tha hóa."
   },
   {
     "id": 33,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
-    "question": "Mục tiêu phát triển con người toàn diện trong xã hội cộng sản chủ nghĩa bao gồm sự phát triển hài hòa của những mặt nào?",
+    "question": "Lực lượng xã hội nào giữ vai trò chủ lực thực hiện sứ mệnh lịch sử xóa bỏ chế độ tư hữu và giải phóng con người?",
     "options": [
-      "Chỉ tập trung phát triển kỹ năng thao tác máy móc đơn điệu.",
-      "Chỉ chú trọng phát triển thể lực để lao động chân tay.",
-      "Thể lực, trí lực, đạo đức, thẩm mỹ và năng lực hoạt động thực tiễn tự do, sáng tạo.",
-      "Chỉ phát triển đời sống tiêu dùng vật chất thuần túy."
+      "Giai cấp tư sản",
+      "Tầng lớp tiểu tư sản",
+      "Giai cấp vô sản",
+      "Giai cấp địa chủ"
     ],
     "answer": 2,
-    "explanation": "Phát triển con người toàn diện là phát triển hài hòa mọi năng lực bản chất người: thể lực, trí lực, đạo đức, thẩm mỹ và năng lực hoạt động thực tiễn tự do, sáng tạo."
+    "explanation": "Giai cấp vô sản (giai cấp công nhân hiện đại) là lực lượng bị bóc lột trực tiếp, đại diện cho lực lượng sản xuất tiên tiến, không có tư liệu sản xuất nên chỉ có thể tự giải phóng mình bằng cách giải phóng toàn nhân loại."
   },
   {
     "id": 34,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
-    "question": "\"Vương quốc của tự do\" mà C. Mác đề cập trong bộ Tư bản chỉ có thể nở hoa trên cơ sở nào?",
+    "question": "Theo chủ nghĩa Mác - Lênin, mối quan hệ giữa giải phóng giai cấp, giải phóng xã hội và giải phóng con người được thể hiện như thế nào?",
     "options": [
-      "Trên cơ sở xóa bỏ hoàn toàn mọi hoạt động sản xuất vật chất.",
-      "Trên cơ sở \"vương quốc của tất yếu\" — nền sản xuất phát triển cao, rút ngắn ngày lao động.",
-      "Trên cơ sở quay lại lối sống tự cung tự cấp nguyên thủy.",
-      "Trên cơ sở sự ban phát tự do từ giai cấp tư sản."
+      "Giải phóng con người phải hoàn thành xong trước khi giải phóng giai cấp",
+      "Giải phóng xã hội tự động loại bỏ nhu cầu phát triển riêng của mỗi cá nhân",
+      "Giải phóng cá nhân hoàn toàn tách rời với giải phóng giai cấp và dân tộc",
+      "Giải phóng giai cấp là tiền đề trực tiếp để giải phóng xã hội và con người"
     ],
-    "answer": 1,
-    "explanation": "C. Mác khẳng định \"vương quốc của tự do\" chỉ có thể nở hoa trên nền tảng \"vương quốc của tất yếu\" — khi lực lượng sản xuất phát triển cao giúp rút ngắn thời gian lao động tất yếu và mở rộng thời gian tự do sáng tạo."
+    "answer": 3,
+    "explanation": "Giải phóng giai cấp vô sản khỏi áp bức bóc lột là điều kiện trực tiếp để giải phóng toàn xã hội khỏi chế độ người bóc lột người, qua đó tạo tiền đề hiện thực cho sự giải phóng triệt để từng con người."
   },
   {
     "id": 35,
     "topic": "Chuyên đề 2: Hiện tượng tha hóa con người và vấn đề giải phóng con người",
-    "question": "Điểm khác biệt căn bản giữa chủ nghĩa nhân đạo cộng sản với chủ nghĩa nhân đạo tư sản và không tưởng là gì?",
+    "question": "Quan điểm nào sau đây TRÁI với học thuyết Mác - Lênin về con đường giải phóng con người?",
     "options": [
-      "Chỉ dừng lại ở lời kêu gọi lòng thương hại và đạo đức trừu tượng.",
-      "Phủ nhận hoàn toàn quyền tự do và giá trị của cá nhân.",
-      "Bảo vệ quyền tư hữu tư bản chủ nghĩa về tư liệu sản xuất.",
-      "Mang tính hiện thực, khoa học: chỉ ra đúng nguyên nhân áp bức và con đường, lực lượng giải phóng con người."
+      "Giải phóng con người hướng tới phát triển tự do, toàn diện mọi cá nhân",
+      "Giải phóng con người chỉ cần thay đổi nhận thức, không cần cách mạng",
+      "Giải phóng con người là quá trình lịch sử lâu dài gắn chặt với thực tiễn",
+      "Giải phóng con người phải đi đôi với phát triển mạnh mẽ lực lượng sản xuất"
     ],
-    "answer": 3,
-    "explanation": "Chủ nghĩa nhân đạo cộng sản không dừng ở lời kêu gọi đạo đức trừu tượng mà mang tính khoa học và hiện thực cách mạng: vạch rõ nguồn gốc áp bức và chỉ ra lực lượng, con đường giải phóng thực sự."
+    "answer": 1,
+    "explanation": "C. Mác nhấn mạnh giải phóng con người là một sự nghiệp lịch sử hiện thực (không phải hành động tư tưởng thuần túy), đòi hỏi những điều kiện vật chất và cuộc cách mạng xã hội cải biến tận gốc các quan hệ xã hội cũ."
   },
   {
     "id": 36,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "Khái niệm \"cá nhân\" trong triết học Mác - Lênin dùng để chỉ đối tượng nào?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Trong mối quan hệ biện chứng giữa cá nhân và xã hội, yếu tố nào đóng vai trò là nền tảng gắn kết trực tiếp giữa cá nhân với cộng đồng?",
     "options": [
-      "Một con người cụ thể sống trong xã hội, là chỉnh thể đơn nhất vừa mang tính cá biệt vừa mang tính xã hội.",
-      "Một sinh vật hoàn toàn tách biệt khỏi mọi cộng đồng.",
-      "Một tập hợp đông đảo các giai cấp và tầng lớp xã hội.",
-      "Chỉ những người giữ chức vụ lãnh đạo trong nhà nước."
+      "Lợi ích",
+      "Thói quen",
+      "Tôn giáo",
+      "Tình cảm"
     ],
     "answer": 0,
-    "explanation": "Cá nhân là một con người cụ thể sống trong một xã hội nhất định, tồn tại như một chỉnh thể đơn nhất có đặc điểm sinh học - tâm lý riêng biệt đồng thời mang bản chất xã hội."
+    "explanation": "Lợi ích (trước hết là lợi ích kinh tế, bên cạnh lợi ích chính trị, tinh thần) là sợi dây liên kết trực tiếp, cơ bản nhất giữa cá nhân với tập thể và xã hội."
   },
   {
     "id": 37,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "Mối quan hệ biện chứng giữa cá nhân và xã hội được thể hiện đúng nhất ở nhận định nào?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Nhận định nào sau đây phản ánh đúng mối quan hệ biện chứng giữa cá nhân và xã hội theo triết học Mác - Lênin?",
     "options": [
-      "Lợi ích cá nhân và lợi ích xã hội luôn luôn đối lập tuyệt đối.",
-      "Cá nhân có thể tồn tại và phát triển hoàn chỉnh mà không cần xã hội.",
-      "Xã hội là môi trường để cá nhân phát triển; sự phát triển của mỗi cá nhân là động lực của xã hội.",
-      "Xã hội chỉ là phép cộng cơ học của các cá nhân biệt lập."
+      "Xã hội phát triển tách rời và luôn đối lập tuyệt đối với lợi ích của từng cá nhân",
+      "Xã hội là môi trường phát triển cá nhân, đồng thời cá nhân tác động trở lại xã hội",
+      "Cá nhân chỉ là phần tử thụ động, không có khả năng cải biến các quan hệ xã hội",
+      "Cá nhân hoàn toàn quyết định xã hội mà không chịu sự quy định của cộng đồng"
     ],
-    "answer": 2,
-    "explanation": "Cá nhân và xã hội gắn bó hữu cơ: xã hội tạo điều kiện, môi trường cho cá nhân tồn tại và hoàn thiện nhân cách; ngược lại, sự phát triển năng lực mỗi cá nhân là nguồn lực thúc đẩy xã hội tiến bộ."
+    "answer": 1,
+    "explanation": "Cá nhân và xã hội thống nhất biện chứng: xã hội tạo điều kiện, môi trường hình thành và phát triển cá nhân; ngược lại, mỗi cá nhân bằng hoạt động thực tiễn sáng tạo góp phần thúc đẩy xã hội phát triển."
   },
   {
     "id": 38,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "Trong việc giải quyết mối quan hệ giữa lợi ích cá nhân và lợi ích xã hội, quan điểm đúng đắn đòi hỏi điều gì?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Trong kết cấu của quần chúng nhân dân, bộ phận nào giữ vai trò là hạt nhân cơ bản và chủ chốt nhất?",
     "options": [
-      "Đề cao tuyệt đối lợi ích cá nhân trên lợi ích cộng đồng.",
-      "Kết hợp hài hòa lợi ích cá nhân và xã hội, chống chủ nghĩa cá nhân cực đoan lẫn tập thể máy móc.",
-      "Xóa bỏ hoàn toàn mọi lợi ích cá nhân chính đáng.",
-      "Để các cá nhân tự do cạnh tranh không cần bất kỳ chuẩn mực nào."
+      "Những nhà quản lý bộ máy hành chính",
+      "Các tầng lớp trung gian trong xã hội",
+      "Người lao động sản xuất vật chất và tinh thần",
+      "Các cá nhân có học vị cao trong xã hội"
     ],
-    "answer": 1,
-    "explanation": "Cần giải quyết hài hòa mối quan hệ giữa lợi ích cá nhân chính đáng và lợi ích chung của xã hội, vừa chống chủ nghĩa cá nhân vị kỷ vừa chống chủ nghĩa tập thể bình quân, máy móc."
+    "answer": 2,
+    "explanation": "Quần chúng nhân dân gồm nhiều giai cấp, tầng lớp thúc đẩy tiến bộ xã hội, trong đó hạt nhân cơ bản, chủ chốt nhất là những người lao động trực tiếp sản xuất ra của cải vật chất và các giá trị tinh thần."
   },
   {
     "id": 39,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "Theo chủ nghĩa duy vật lịch sử, \"quần chúng nhân dân\" là khái niệm dùng để chỉ bộ phận nào?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Vì sao nói khái niệm \"quần chúng nhân dân\" là một phạm trù mang tính lịch sử - cụ thể?",
     "options": [
-      "Chỉ bao gồm giai cấp công nhân và giai cấp nông dân.",
-      "Toàn bộ dân cư của một quốc gia không phân biệt tiến bộ hay phản động.",
-      "Chỉ bao gồm những người không có trình độ học vấn cao.",
-      "Bộ phận có cùng lợi ích căn bản, gồm các giai cấp, tầng lớp liên kết giải quyết nhiệm vụ lịch sử của thời đại."
+      "Vì quần chúng nhân dân không bao giờ bao gồm tầng lớp trí thức",
+      "Vì quần chúng nhân dân chỉ tồn tại trong xã hội tư bản hiện đại",
+      "Vì thành phần giai cấp, tầng lớp thuộc quần chúng thay đổi theo thời đại",
+      "Vì quần chúng nhân dân luôn chỉ bao gồm duy nhất giai cấp nông dân"
     ],
-    "answer": 3,
-    "explanation": "Quần chúng nhân dân là một phạm trù lịch sử chỉ bộ phận đông đảo có cùng lợi ích căn bản, tập hợp các giai cấp, tầng lớp tiến bộ liên kết nhau để giải quyết những nhiệm vụ lịch sử của thời đại."
+    "answer": 2,
+    "explanation": "Quần chúng nhân dân không phải một tập hợp bất biến; ở mỗi thời đại lịch sử và nhiệm vụ cách mạng khác nhau, thành phần các giai cấp, tầng lớp tạo nên quần chúng nhân dân lại thay đổi cụ thể."
   },
   {
     "id": 40,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "Lực lượng nào giữ vai trò là hạt nhân cơ bản, ổn định nhất trong khái niệm \"quần chúng nhân dân\" qua mọi thời đại?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Theo chủ nghĩa duy vật lịch sử, chủ thể sáng tạo chân chính và lực lượng quyết định sự phát triển của lịch sử là ai?",
     "options": [
-      "Những người lao động trực tiếp sản xuất ra của cải vật chất và các giá trị tinh thần.",
-      "Giai cấp thống trị bóc lột đương thời.",
-      "Các nhà tư bản tài chính độc quyền.",
-      "Các nhóm lợi ích đặc quyền trong bộ máy quan liêu."
+      "Quần chúng nhân dân",
+      "Các vĩ nhân và lãnh tụ kiệt xuất",
+      "Giai cấp thống trị nắm quyền lực",
+      "Các nhà khoa học và phát minh lớn"
     ],
     "answer": 0,
-    "explanation": "Dù thành phần quần chúng nhân dân biến đổi theo từng thời đại, hạt nhân cơ bản và bền vững nhất luôn là những người lao động sản xuất ra của cải vật chất và các giá trị tinh thần."
+    "explanation": "Chủ nghĩa duy vật lịch sử khẳng định quần chúng nhân dân là chủ thể sáng tạo chân chính, là lực lượng quyết định sự vận động và phát triển của lịch sử xã hội loài người."
   },
   {
     "id": 41,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "Chủ thể sáng tạo chân chính và là lực lượng quyết định sự phát triển của lịch sử xã hội là ai?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Vai trò sáng tạo lịch sử của quần chúng nhân dân được thể hiện qua ba nội dung cơ bản, trong đó nội dung nào giữ vai trò quyết định nhất?",
     "options": [
-      "Các vị vua chúa và hoàng đế.",
-      "Các nhà triết học duy tâm.",
-      "Quần chúng nhân dân.",
-      "Các lực lượng siêu nhiên."
+      "Là lực lượng tham gia phê bình các tác phẩm văn học nghệ thuật",
+      "Là lực lượng trực tiếp soạn thảo mọi bộ luật của nhà nước",
+      "Là lực lượng xây dựng các hệ thống tín ngưỡng và tôn giáo",
+      "Là lực lượng sản xuất cơ bản sáng tạo ra của cải vật chất"
     ],
-    "answer": 2,
-    "explanation": "Một nguyên lý cơ bản của chủ nghĩa duy vật lịch sử là: quần chúng nhân dân mới là chủ thể sáng tạo chân chính và là lực lượng quyết định sự phát triển của lịch sử."
+    "answer": 3,
+    "explanation": "Ba biểu hiện vai trò sáng tạo lịch sử của quần chúng nhân dân: (1) Lực lượng sản xuất cơ bản tạo ra của cải vật chất (vai trò nền tảng, quyết định nhất); (2) Động lực cơ bản của mọi cuộc cách mạng xã hội; (3) Người sáng tạo ra các giá trị văn hóa tinh thần."
   },
   {
     "id": 42,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "Vai trò quyết định lịch sử của quần chúng nhân dân được thể hiện tập trung trên ba phương diện cơ bản nào?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Trong lĩnh vực đời sống tinh thần của xã hội, vai trò của quần chúng nhân dân thể hiện ở nội dung nào sau đây?",
     "options": [
-      "Ban hành pháp luật, nắm giữ quân đội và thu thuế.",
-      "Lực lượng sản xuất cơ bản; động lực cơ bản của cách mạng xã hội; người sáng tạo giá trị văn hóa tinh thần.",
-      "Sáng lập tôn giáo, viết sử và cai trị bộ máy nhà nước.",
-      "Chỉ thể hiện ở vai trò sản xuất nông nghiệp thủ công."
+      "Chỉ tiếp nhận thụ động các giá trị văn hóa do tầng lớp tinh hoa tạo ra",
+      "Loại bỏ vai trò chuyên môn của đội ngũ văn nghệ sĩ và trí thức",
+      "Vừa trực tiếp sáng tạo, vừa là nguồn cảm hứng và thước đo kiểm nghiệm",
+      "Không tham gia sáng tạo nghệ thuật mà chỉ sản xuất vật chất thuần túy"
     ],
-    "answer": 1,
-    "explanation": "Quần chúng nhân dân quyết định lịch sử trên 3 phương diện: là lực lượng sản xuất cơ bản tạo ra của cải vật chất; là động lực cơ bản của mọi cuộc cách mạng xã hội; và là người sáng tạo các giá trị văn hóa tinh thần."
+    "answer": 2,
+    "explanation": "Quần chúng nhân dân trực tiếp sáng tạo văn hóa dân gian, đồng thời hoạt động thực tiễn phong phú của họ là nguồn chất liệu, cảm hứng bất tận cho trí thức sáng tạo và là thước đo sàng lọc giá trị tinh thần chân chính."
   },
   {
     "id": 43,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "Trong ba phương diện thể hiện vai trò sáng tạo lịch sử của quần chúng nhân dân, phương diện nào là cơ bản và quyết định nhất?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Theo chủ nghĩa duy vật lịch sử, \"lãnh tụ\" (cá nhân kiệt xuất) được hình thành trực tiếp từ nguồn gốc nào?",
     "options": [
-      "Quần chúng nhân dân sáng tác ca dao, tục ngữ.",
-      "Quần chúng nhân dân tham gia các lễ hội văn hóa truyền thống.",
-      "Quần chúng nhân dân bầu cử đại biểu quốc hội.",
-      "Quần chúng nhân dân là lực lượng sản xuất cơ bản, trực tiếp tạo ra của cải vật chất."
+      "Từ phong trào đấu tranh thực tiễn của quần chúng nhân dân",
+      "Từ thiên mệnh siêu nhiên định sẵn trước khi ra đời",
+      "Từ đặc quyền dòng dõi quý tộc được kế thừa tuyệt đối",
+      "Từ sự tự phong của cá nhân tách rời đời sống xã hội"
     ],
-    "answer": 3,
-    "explanation": "Vì sản xuất vật chất là cơ sở của mọi đời sống xã hội nên vai trò là lực lượng sản xuất cơ bản trực tiếp tạo ra của cải vật chất là phương diện cơ bản và quyết định nhất."
+    "answer": 0,
+    "explanation": "Lãnh tụ không xuất hiện ngẫu nhiên hay do thần linh ban tặng mà nảy sinh tất yếu từ chính phong trào thực tiễn của quần chúng nhân dân khi lịch sử đặt ra những nhiệm vụ đòi hỏi phải giải quyết."
   },
   {
     "id": 44,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "\"Lãnh tụ\" (vĩ nhân, cá nhân kiệt xuất) xuất hiện trong lịch sử trên cơ sở nào?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Phẩm chất nào sau đây KHÔNG thuộc những yêu cầu cơ bản để một cá nhân trở thành lãnh tụ của phong trào quần chúng?",
     "options": [
-      "Xuất hiện từ phong trào thực tiễn của quần chúng, đáp ứng yêu cầu khách quan của thời đại.",
-      "Xuất hiện hoàn toàn ngẫu nhiên, không liên quan đến phong trào quần chúng.",
-      "Do Thượng đế phái xuống để cai trị nhân loại.",
-      "Do cha truyền con nối theo huyết thống quý tộc."
+      "Đứng trên quy luật khách quan và tự quyết định thay cho lịch sử",
+      "Có tri thức uyên bác, nắm bắt đúng xu thế vận động của thời đại",
+      "Gắn bó mật thiết với nhân dân, hết lòng hy sinh vì lợi ích cộng đồng",
+      "Có năng lực tập hợp, thống nhất ý chí và hành động của quần chúng"
     ],
     "answer": 0,
-    "explanation": "Lãnh tụ xuất hiện một cách tất yếu từ chính phong trào thực tiễn của quần chúng nhân dân, nhằm đáp ứng những đòi hỏi khách quan của nhiệm vụ lịch sử trong thời đại đó."
+    "explanation": "Lãnh tụ có vai trò to lớn nhưng không thể đứng trên hay thay đổi quy luật khách quan của lịch sử; sức mạnh của lãnh tụ bắt nguồn từ việc nhận thức đúng quy luật và gắn bó chặt chẽ với quần chúng."
   },
   {
     "id": 45,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "Phẩm chất cơ bản nào tạo nên vai trò kiệt xuất của người lãnh tụ?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Vai trò chủ yếu của lãnh tụ đối với phong trào quần chúng nhân dân và tiến trình lịch sử là gì?",
     "options": [
-      "Chỉ cần có sức khỏe thể chất vượt trội.",
-      "Có tài sản cá nhân giàu có nhất xã hội.",
-      "Có tri thức uyên bác, tầm nhìn xa, năng lực tổ chức quần chúng và gắn bó mật thiết với nhân dân.",
-      "Đứng tách biệt trên quần chúng và cai trị bằng sự sợ hãi."
+      "Quyết định tuyệt đối mọi kết quả mà không cần sự ủng hộ của nhân dân",
+      "Tự ý sáng tạo ra các quy luật kinh tế - xã hội mới theo ý muốn",
+      "Định hướng, tổ chức, thúc đẩy hoặc kìm hãm tiến trình lịch sử",
+      "Thay thế hoàn toàn vai trò của quần chúng trong mọi cuộc cách mạng"
     ],
     "answer": 2,
-    "explanation": "Người lãnh tụ chân chính có tri thức khoa học sâu rộng, nắm bắt xu thế thời đại, có năng lực tổ chức tập hợp quần chúng và gắn bó máu thịt, hy sinh vì lợi ích nhân dân."
+    "explanation": "Lãnh tụ có vai trò rất quan trọng: nắm bắt xu thế thời đại, đề ra đường lối đúng đắn, tổ chức và dẫn dắt quần chúng hành động, qua đó thúc đẩy nhanh (hoặc kìm hãm nếu sai lầm) tiến trình lịch sử."
   },
   {
     "id": 46,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "Vai trò của lãnh tụ đối với tiến trình phát triển của lịch sử là gì?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Giữa lãnh tụ và quần chúng nhân dân tồn tại mối quan hệ như thế nào theo quan điểm của chủ nghĩa duy vật lịch sử?",
     "options": [
-      "Có thể tùy ý thay đổi các quy luật khách quan của lịch sử.",
-      "Định hướng chiến lược, tập hợp, tổ chức quần chúng hành động, thúc đẩy nhanh tiến trình lịch sử.",
-      "Hoàn toàn không có vai trò gì vì mọi việc đều do quần chúng tự làm.",
-      "Là người duy nhất sáng tạo ra lịch sử nhân loại."
+      "Quan hệ tách rời độc lập nhau",
+      "Quan hệ đối lập loại trừ nhau",
+      "Quan hệ phụ thuộc một chiều",
+      "Quan hệ thống nhất biện chứng"
     ],
-    "answer": 1,
-    "explanation": "Lãnh tụ không thể làm thay đổi quy luật khách quan của lịch sử, nhưng có vai trò to lớn trong việc vạch đường lối chiến lược, tổ chức, dẫn dắt quần chúng và đẩy nhanh tiến trình lịch sử."
+    "answer": 3,
+    "explanation": "Lãnh tụ và quần chúng nhân dân có quan hệ thống nhất biện chứng: không có phong trào quần chúng thì không có lãnh tụ; ngược lại, không có lãnh tụ thì phong trào quần chúng dễ tự phát, thiếu tổ chức và khó đi tới thắng lợi."
   },
   {
     "id": 47,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "Quan điểm sai lầm nào tuyệt đối hóa vai trò của cá nhân lãnh tụ, thần thánh hóa lãnh tụ và phủ nhận vai trò của quần chúng?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Câu thành ngữ \"Thời thế tạo anh hùng\" phản ánh khía cạnh nào trong quan hệ giữa quần chúng nhân dân và vĩ nhân?",
     "options": [
-      "Chủ nghĩa duy vật lịch sử.",
-      "Nguyên tắc tập trung dân chủ.",
-      "Quan điểm \"lấy dân làm gốc\".",
-      "Tệ sùng bái cá nhân (chủ nghĩa duy tâm về lịch sử)."
+      "Sự xuất hiện của vĩ nhân hoàn toàn là hiện tượng ngẫu nhiên vô căn cứ",
+      "Vĩ nhân tự tạo ra hoàn cảnh lịch sử từ ý chí cá nhân thuần túy",
+      "Hoàn cảnh lịch sử loại bỏ hoàn toàn vai trò của cá nhân kiệt xuất",
+      "Yêu cầu khách quan của thời đại và phong trào quần chúng sản sinh vĩ nhân"
     ],
     "answer": 3,
-    "explanation": "Tuyệt đối hóa cá nhân lãnh tụ, thần thánh hóa vĩ nhân và xem nhẹ quần chúng là biểu hiện của tệ sùng bái cá nhân và chủ nghĩa duy tâm về lịch sử."
+    "explanation": "\"Thời thế tạo anh hùng\" phản ánh tính tất yếu lịch sử: chính nhu cầu phát triển của thời đại và phong trào đấu tranh của quần chúng nhân dân là mảnh đất sản sinh và rèn luyện nên các vĩ nhân, lãnh tụ."
   },
   {
     "id": 48,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "Nếu xem nhẹ hoặc phủ nhận vai trò của cá nhân kiệt xuất, lãnh tụ thì sẽ dẫn đến hậu quả gì cho phong trào cách mạng?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Nếu tuyệt đối hóa, thần thánh hóa vai trò của cá nhân lãnh tụ mà xem nhẹ, hạ thấp vai trò của quần chúng nhân dân sẽ dẫn đến sai lầm nào?",
     "options": [
-      "Phong trào quần chúng dễ rơi vào tự phát, thiếu định hướng, phân tán lực lượng và khó thắng lợi.",
-      "Phong trào quần chúng sẽ tự động phát triển mạnh mẽ và thắng lợi nhanh hơn.",
-      "Xã hội sẽ lập tức bước vào chủ nghĩa cộng sản.",
-      "Không gây ra bất kỳ ảnh hưởng nào đến thực tiễn."
+      "Chủ nghĩa kinh nghiệm hẹp hòi",
+      "Chủ nghĩa vô chính phủ",
+      "Tệ sùng bái cá nhân",
+      "Chủ nghĩa thực dụng kinh tế"
     ],
-    "answer": 0,
-    "explanation": "Xem nhẹ vai trò lãnh tụ và tổ chức lãnh đạo sẽ làm phong trào quần chúng rơi vào tình trạng tự phát, vô chính phủ, thiếu đường lối thống nhất và dễ thất bại."
+    "answer": 2,
+    "explanation": "Tuyệt đối hóa vai trò lãnh tụ, hạ thấp quần chúng dẫn tới tệ sùng bái cá nhân, độc đoán, chuyên quyền; ngược lại, phủ nhận vai trò lãnh tụ sẽ rơi vào chủ nghĩa vô chính phủ, tự phát."
   },
   {
     "id": 49,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "Mối quan hệ giữa quần chúng nhân dân và lãnh tụ là mối quan hệ như thế nào?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Trong mối quan hệ giữa quần chúng nhân dân và cá nhân kiệt xuất, sai lầm nào nảy sinh khi phủ nhận vai trò tổ chức, dẫn dắt của lãnh tụ?",
     "options": [
-      "Quan hệ đối lập tuyệt đối giữa người thống trị và kẻ bị trị.",
-      "Quan hệ một chiều, quần chúng chỉ thụ động làm theo lệnh lãnh tụ.",
-      "Thống nhất biện chứng: quần chúng là nền tảng sinh ra lãnh tụ; lãnh tụ dẫn dắt, phát huy sức mạnh quần chúng.",
-      "Hai thực thể hoàn toàn độc lập, không phụ thuộc lẫn nhau."
+      "Chủ nghĩa giáo điều lý luận thuần túy",
+      "Tư tưởng duy vật siêu hình máy móc",
+      "Tệ sùng bái cá nhân, độc đoán",
+      "Khuynh hướng tự phát, vô chính phủ"
     ],
-    "answer": 2,
-    "explanation": "Quần chúng nhân dân và lãnh tụ thống nhất biện chứng: phong trào quần chúng là mảnh đất sinh ra lãnh tụ và là nguồn sức mạnh quyết định, còn lãnh tụ định hướng, tổ chức và nhân lên sức mạnh ấy."
+    "answer": 3,
+    "explanation": "Coi nhẹ hoặc phủ nhận vai trò của lãnh tụ khiến phong trào quần chúng mất phương hướng, rơi vào tình trạng tự phát, phân tán và khuynh hướng vô chính phủ."
   },
   {
     "id": 50,
-    "topic": "Chuyên đề 3: Quan hệ cá nhân — xã hội; Quần chúng nhân dân và lãnh tụ",
-    "question": "Ý nghĩa phương pháp luận quan trọng nhất rút ra từ nguyên lý về vai trò của quần chúng nhân dân và lãnh tụ là gì?",
+    "topic": "Chuyên đề 3: Quan hệ cá nhân - xã hội; Quần chúng nhân dân và lãnh tụ",
+    "question": "Trong hoạt động lãnh đạo và quản lý xã hội, bài học phương pháp luận trực tiếp rút ra từ học thuyết về vai trò của quần chúng nhân dân là gì?",
     "options": [
-      "Tuyệt đối hóa vai trò bộ máy hành chính, xem nhẹ ý kiến nhân dân.",
-      "Quán triệt quan điểm \"lấy dân làm gốc\", phát huy đại đoàn kết; đồng thời bồi dưỡng nhân tài, chống sùng bái cá nhân.",
-      "Phủ nhận vai trò lãnh đạo của tổ chức và người đứng đầu.",
-      "Chỉ dựa vào một nhóm nhỏ tinh hoa để cải tạo xã hội."
+      "Coi lợi ích của từng cá nhân luôn mâu thuẫn với lợi ích cộng đồng",
+      "Quán triệt quan điểm lấy dân làm gốc, phát huy sức mạnh nhân dân",
+      "Chỉ dựa vào quyết định hành chính từ cấp trên ban hành xuống",
+      "Tách rời đường lối của tổ chức lãnh đạo khỏi nguyện vọng nhân dân"
     ],
     "answer": 1,
-    "explanation": "Nguyên lý này đòi hỏi luôn quán triệt tư tưởng \"lấy dân làm gốc\", tin và phát huy sức mạnh nhân dân, đồng thời chú trọng phát hiện, bồi dưỡng nhân tài, cán bộ lãnh đạo và kiên quyết chống sùng bái cá nhân."
+    "explanation": "Nhận thức đúng vai trò quyết định của quần chúng nhân dân đòi hỏi phải quán triệt sâu sắc quan điểm \"lấy dân làm gốc\", tin dân, dựa vào dân, đồng thời phát huy đúng mức vai trò của đội ngũ lãnh đạo."
   },
   {
     "id": 51,
     "topic": "Chuyên đề 4: Vấn đề con người trong sự nghiệp cách mạng ở Việt Nam",
-    "question": "Trong sự nghiệp cách mạng và đổi mới ở Việt Nam hiện nay, Đảng Cộng sản Việt Nam xác định vị trí của con người như thế nào?",
+    "question": "Theo tư tưởng Hồ Chí Minh, con người phát triển toàn diện cần có những phẩm chất cơ bản nào?",
     "options": [
-      "Con người chỉ là phương tiện để đạt mục tiêu tăng trưởng GDP.",
-      "Con người chỉ là đối tượng thụ hưởng thụ động các thành quả kinh tế.",
-      "Chỉ tập trung phát triển hạ tầng vật chất, chưa cần đầu tư cho con người.",
-      "Con người vừa là mục tiêu, vừa là động lực của sự nghiệp cách mạng và phát triển đất nước."
+      "Có cả đức và tài (vừa hồng vừa chuyên)",
+      "Chỉ cần có đạo đức cách mạng trong sáng",
+      "Chỉ cần có năng lực chuyên môn giỏi",
+      "Chỉ cần có thể lực và kỹ năng lao động"
     ],
-    "answer": 3,
-    "explanation": "Quan điểm xuyên suốt của Đảng Cộng sản Việt Nam là đặt con người ở vị trí trung tâm: con người vừa là mục tiêu cao nhất, vừa là động lực quyết định của sự phát triển đất nước."
+    "answer": 0,
+    "explanation": "Chủ tịch Hồ Chí Minh nhấn mạnh con người phát triển toàn diện phải có cả đức và tài (\"vừa hồng vừa chuyên\"), trong đó đức là gốc, tài là yếu tố rất quan trọng để phụng sự Tổ quốc, phục vụ nhân dân."
   },
   {
     "id": 52,
     "topic": "Chuyên đề 4: Vấn đề con người trong sự nghiệp cách mạng ở Việt Nam",
-    "question": "Quan điểm \"con người là mục tiêu của sự nghiệp cách mạng\" ở Việt Nam được hiểu đúng là gì?",
+    "question": "Trong mối quan hệ giữa \"đức\" và \"tài\" của con người theo tư tưởng Hồ Chí Minh, yếu tố nào được Người khẳng định là \"gốc\"?",
     "options": [
-      "Mọi đường lối, chính sách phát triển đều hướng tới phục vụ con người, nâng cao đời sống và hạnh phúc của nhân dân.",
-      "Nhà nước bao cấp hoàn toàn mọi chi tiêu sinh hoạt cho công dân.",
-      "Không cần tăng trưởng kinh tế mà chỉ phân chia của cải sẵn có.",
-      "Chỉ chăm lo cho một số nhóm dân cư ở các đô thị lớn."
+      "Trình độ học vấn",
+      "Năng lực chuyên môn",
+      "Đạo đức cách mạng",
+      "Kinh nghiệm thực tế"
     ],
-    "answer": 0,
-    "explanation": "Con người là mục tiêu nghĩa là mọi chủ trương, chính sách kinh tế - xã hội đều hướng đến phục vụ lợi ích chính đáng, nâng cao đời sống vật chất, tinh thần và hạnh phúc của nhân dân."
+    "answer": 2,
+    "explanation": "Chủ tịch Hồ Chí Minh khẳng định: \"Cũng như sông thì có nguồn mới có nước... Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi mấy cũng không lãnh đạo được nhân dân\" — đức là gốc."
   },
   {
     "id": 53,
     "topic": "Chuyên đề 4: Vấn đề con người trong sự nghiệp cách mạng ở Việt Nam",
-    "question": "Quan điểm \"con người là động lực của sự nghiệp cách mạng\" đòi hỏi phải thực hiện giải pháp trọng tâm nào?",
+    "question": "Câu nói nổi tiếng của Chủ tịch Hồ Chí Minh: \"Vì lợi ích mười năm thì phải trồng cây, vì lợi ích trăm năm thì phải trồng người\" nhấn mạnh chiến lược nào?",
     "options": [
-      "Sử dụng biện pháp hành chính mệnh lệnh để ép buộc người lao động.",
-      "Hạn chế sự tham gia của nhân dân vào quản lý nhà nước và xã hội.",
-      "Phát huy quyền làm chủ, tính tích cực, sáng tạo của nhân dân và phát triển nguồn nhân lực chất lượng cao.",
-      "Chỉ dựa vào nguồn chuyên gia và lao động từ nước ngoài."
+      "Ưu tiên bảo vệ tài nguyên rừng hơn phát triển kinh tế - xã hội",
+      "Chỉ tập trung đào tạo nhân lực trong giai đoạn ngắn hạn trước mắt",
+      "Đặt nhiệm vụ giáo dục, bồi dưỡng con người ở vị trí chiến lược lâu dài",
+      "Xem phát triển nông nghiệp là con đường duy nhất nâng cao dân trí"
     ],
     "answer": 2,
-    "explanation": "Để con người thực sự trở thành động lực phát triển, phải phát huy dân chủ, quyền làm chủ, khơi dậy khát vọng sáng tạo của nhân dân và đầu tư phát triển nguồn nhân lực chất lượng cao."
+    "explanation": "Lời dạy \"trồng người\" của Hồ Chí Minh khẳng định đào tạo, bồi dưỡng, phát triển con người là chiến lược cơ bản, lâu dài và quyết định tương lai của dân tộc."
   },
   {
     "id": 54,
     "topic": "Chuyên đề 4: Vấn đề con người trong sự nghiệp cách mạng ở Việt Nam",
-    "question": "Tư tưởng cốt lõi của Chủ tịch Hồ Chí Minh về con người và sức mạnh nhân dân được khái quát trong câu nói nào?",
+    "question": "Trong sự nghiệp đổi mới và phát triển đất nước ở Việt Nam hiện nay, Đảng Cộng sản Việt Nam xác định vị trí của con người như thế nào?",
     "options": [
-      "\"Lịch sử chỉ là sản phẩm của những cá nhân kiệt xuất\".",
-      "\"Trong bầu trời không gì quý bằng nhân dân. Trong thế giới không gì mạnh bằng lực lượng đoàn kết của nhân dân\".",
-      "\"Tồn tại là được tri giác\".",
-      "\"Tôi tư duy vậy tôi tồn tại\"."
+      "Chỉ là đối tượng thụ hưởng thành quả mà không phải chủ thể sáng tạo",
+      "Chỉ là công cụ, phương tiện thuần túy phục vụ tăng trưởng kinh tế",
+      "Là yếu tố thứ yếu so với nguồn tài nguyên thiên nhiên và vốn đầu tư",
+      "Vừa là mục tiêu, vừa là động lực của sự nghiệp phát triển đất nước"
     ],
-    "answer": 1,
-    "explanation": "Câu nói bất hủ của Chủ tịch Hồ Chí Minh khẳng định giá trị tối cao của con người - nhân dân và sức mạnh vô địch của khối đại đoàn kết toàn dân."
+    "answer": 3,
+    "explanation": "Quan điểm nhất quán của Đảng Cộng sản Việt Nam là đặt con người ở vị trí trung tâm: con người vừa là mục tiêu cao nhất, vừa là động lực nội sinh quan trọng nhất của sự phát triển đất nước."
   },
   {
     "id": 55,
     "topic": "Chuyên đề 4: Vấn đề con người trong sự nghiệp cách mạng ở Việt Nam",
-    "question": "Để xây dựng con người Việt Nam phát triển toàn diện, Đảng ta xác định lĩnh vực nào là \"quốc sách hàng đầu\"?",
+    "question": "Trong các nguồn lực phát triển đất nước hiện nay (vốn, tài nguyên, vị trí địa lý, con người), nguồn lực nào được Đảng ta xác định là quý giá nhất, giữ vai trò quyết định?",
     "options": [
-      "Khai thác tài nguyên khoáng sản thô.",
-      "Xuất khẩu lao động phổ thông.",
-      "Mở rộng diện tích canh tác nông nghiệp truyền thống.",
-      "Giáo dục và đào tạo cùng với khoa học và công nghệ."
+      "Vị trí địa lý tự nhiên",
+      "Nguồn lực con người",
+      "Nguồn vốn đầu tư nước ngoài",
+      "Nguồn tài nguyên khoáng sản"
     ],
-    "answer": 3,
-    "explanation": "Đảng ta khẳng định phát triển giáo dục và đào tạo cùng với khoa học và công nghệ là quốc sách hàng đầu nhằm nâng cao dân trí, đào tạo nhân lực và bồi dưỡng nhân tài."
+    "answer": 1,
+    "explanation": "Các nguồn lực vật chất như tài nguyên, vốn đều hữu hạn và chỉ phát huy tác dụng thông qua con người; vì vậy nguồn lực con người (đặc biệt là nhân lực chất lượng cao) là nguồn lực quý giá nhất, quyết định sự phát triển bền vững."
   },
   {
     "id": 56,
     "topic": "Chuyên đề 4: Vấn đề con người trong sự nghiệp cách mạng ở Việt Nam",
-    "question": "Hệ giá trị con người Việt Nam mà Đảng ta hướng tới xây dựng trong giai đoạn mới bao gồm những phẩm chất cốt lõi nào?",
+    "question": "Để phát huy nhân tố con người trong thời kỳ đẩy mạnh công nghiệp hóa, hiện đại hóa ở Việt Nam, lĩnh vực nào được xác định là \"quốc sách hàng đầu\"?",
     "options": [
-      "Yêu nước, đoàn kết, tự cường, nghĩa tình, trung thực, trách nhiệm, kỷ cương, sáng tạo.",
-      "Thực dụng, ích kỷ, đề cao lợi ích cá nhân tuyệt đối.",
-      "Bảo thủ, khép kín, bài trừ mọi tiến bộ khoa học thế giới.",
-      "Thụ động, ỷ lại vào sự bao cấp của nhà nước."
+      "Phát triển bất động sản và dịch vụ giải trí đô thị",
+      "Giáo dục - đào tạo và khoa học - công nghệ",
+      "Khai thác tài nguyên thiên nhiên và xuất khẩu thô",
+      "Mở rộng quy mô lao động phổ thông giá rẻ"
     ],
-    "answer": 0,
-    "explanation": "Đảng ta chú trọng xây dựng hệ giá trị con người Việt Nam phát triển toàn diện với các phẩm chất cốt lõi: yêu nước, đoàn kết, tự cường, nghĩa tình, trung thực, trách nhiệm, kỷ cương, sáng tạo."
+    "answer": 1,
+    "explanation": "Đảng và Nhà nước ta xác định giáo dục - đào tạo cùng với khoa học - công nghệ là quốc sách hàng đầu, là khâu đột phá chiến lược để nâng cao dân trí, đào tạo nhân lực và bồi dưỡng nhân tài."
   },
   {
     "id": 57,
     "topic": "Chuyên đề 4: Vấn đề con người trong sự nghiệp cách mạng ở Việt Nam",
-    "question": "Phương châm thực hiện dân chủ ở cơ sở nhằm phát huy vai trò làm chủ của nhân dân ở Việt Nam hiện nay là gì?",
+    "question": "Trong giải quyết mối quan hệ giữa lợi ích cá nhân, lợi ích tập thể và lợi ích xã hội ở nước ta hiện nay, nguyên tắc đúng đắn là gì?",
     "options": [
-      "Cơ quan nhà nước tự quyết định hoàn toàn, nhân dân chỉ thực hiện.",
-      "Dân chủ hình thức không cần sự giám sát của cộng đồng.",
-      "Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng.",
-      "Tự do vô chính phủ, không cần tuân thủ pháp luật."
+      "Tách biệt hoàn toàn lợi ích kinh tế của cá nhân với nghĩa vụ xã hội",
+      "Xóa bỏ hoàn toàn lợi ích cá nhân để bảo vệ lợi ích tập thể",
+      "Kết hợp hài hòa các lợi ích, coi trọng lợi ích cá nhân chính đáng",
+      "Đặt lợi ích cá nhân lên trên mọi lợi ích của cộng đồng và quốc gia"
     ],
     "answer": 2,
-    "explanation": "Đại hội XIII của Đảng đã bổ sung, hoàn thiện phương châm thực hành dân chủ rộng rãi là: \"Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng\"."
+    "explanation": "Đảng ta chủ trương kết hợp hài hòa lợi ích cá nhân, tập thể và xã hội: tôn trọng và bảo vệ lợi ích chính đáng của mỗi cá nhân như động lực trực tiếp, đồng thời kiên quyết chống chủ nghĩa cá nhân vị kỷ."
   },
   {
     "id": 58,
     "topic": "Chuyên đề 4: Vấn đề con người trong sự nghiệp cách mạng ở Việt Nam",
-    "question": "Việc gắn tăng trưởng kinh tế với thực hiện tiến bộ và công bằng xã hội ngay trong từng bước và từng chính sách nhằm mục đích gì?",
+    "question": "Quan điểm giải quyết mối quan hệ giữa tăng trưởng kinh tế với phát triển con người ở Việt Nam hiện nay đòi hỏi điều gì?",
     "options": [
-      "Làm chậm tốc độ tăng trưởng kinh tế của đất nước.",
-      "Bảo đảm mọi người dân được hưởng thành quả phát triển, hạn chế phân hóa giàu nghèo cực đoan và tha hóa.",
-      "Xóa bỏ hoàn toàn sự khác biệt về thu nhập theo năng lực lao động.",
-      "Quay trở lại cơ chế quản lý tập trung bao cấp trước đây."
+      "Gắn tăng trưởng kinh tế với tiến bộ và công bằng xã hội trong từng bước",
+      "Tập trung tăng trưởng kinh tế bằng mọi giá rồi mới giải quyết vấn đề xã hội",
+      "Phân phối lại toàn bộ thu nhập bình quân không căn cứ hiệu quả lao động",
+      "Chậm lại tăng trưởng kinh tế để giữ nguyên trạng mức sống bình quân như nhau"
     ],
-    "answer": 1,
-    "explanation": "Gắn tăng trưởng kinh tế với tiến bộ và công bằng xã hội ngay trong từng bước phát triển giúp bảo đảm mọi người dân đều được thụ hưởng thành quả đổi mới, phòng chống phân hóa cực đoan và tha hóa."
+    "answer": 0,
+    "explanation": "Đảng ta khẳng định thực hiện tiến bộ và công bằng xã hội ngay trong từng bước và từng chính sách phát triển; không chờ kinh tế phát triển cao mới giải quyết vấn đề xã hội, cũng không hy sinh công bằng xã hội để chạy theo tăng trưởng đơn thuần."
   },
   {
     "id": 59,
     "topic": "Chuyên đề 4: Vấn đề con người trong sự nghiệp cách mạng ở Việt Nam",
-    "question": "Trước mặt trái của kinh tế thị trường và toàn cầu hóa (lối sống thực dụng, chủ nghĩa cá nhân), giải pháp căn bản để xây dựng con người Việt Nam là gì?",
+    "question": "Phương châm mở rộng, phát huy quyền làm chủ của nhân dân được Đại hội XIII của Đảng bổ sung hoàn thiện là gì?",
     "options": [
-      "Đóng cửa không hội nhập quốc tế và xóa bỏ kinh tế thị trường.",
-      "Chấp nhận sự suy thoái đạo đức như một cái giá tất yếu.",
-      "Chỉ tuyên truyền khẩu hiệu mà không cần hoàn thiện pháp luật.",
-      "Kết hợp phát triển kinh tế với xây dựng môi trường văn hóa lành mạnh, giáo dục đạo đức, pháp luật và tự tu dưỡng."
+      "Dân biết, dân bàn, dân làm, dân kiểm tra",
+      "Dân bàn, dân làm, dân quản lý, dân quyết định, dân giám sát, dân thụ hưởng",
+      "Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng",
+      "Dân biết, dân bàn, dân làm, dân giám sát"
     ],
-    "answer": 3,
-    "explanation": "Giải pháp căn bản là phát triển kinh tế đi đôi với xây dựng môi trường văn hóa - xã hội lành mạnh, tăng cường giáo dục đạo đức, thượng tôn pháp luật và đề cao ý thức tự tu dưỡng của mỗi cá nhân."
+    "answer": 2,
+    "explanation": "Đại hội XIII của Đảng (2021) đã bổ sung hai thành tố \"dân giám sát\" và \"dân thụ hưởng\", hoàn thiện phương châm phát huy dân chủ xã hội chủ nghĩa thành 6 nội dung: \"Dân biết, dân bàn, dân làm, dân kiểm tra, dân giám sát, dân thụ hưởng\"."
   },
   {
     "id": 60,
     "topic": "Chuyên đề 4: Vấn đề con người trong sự nghiệp cách mạng ở Việt Nam",
-    "question": "Kết luận nào phản ánh đúng nhất giá trị của triết học Mác - Lênin về con người đối với sinh viên Việt Nam hiện nay?",
+    "question": "Trong tư tưởng Hồ Chí Minh, sự nghiệp giải phóng con người ở Việt Nam gắn liền mật thiết nhất với nhiệm vụ lịch sử nào?",
     "options": [
-      "Giúp nhận thức đúng bản chất xã hội của con người, xác định lý tưởng sống cao đẹp, gắn lợi ích cá nhân với dân tộc.",
-      "Khuyên con người sống thu mình, tách biệt khỏi các quan hệ cộng đồng.",
-      "Coi thành công của cá nhân hoàn toàn phụ thuộc vào số phận an bài.",
-      "Chỉ có giá trị nghiên cứu lý thuyết thuần túy, không ứng dụng được vào đời sống."
+      "Giải phóng dân tộc, giải phóng giai cấp và xây dựng chủ nghĩa xã hội",
+      "Chỉ dừng lại ở việc cải cách một số phong tục lạc hậu trong gia đình",
+      "Sao chép nguyên mẫu mô hình phát triển của các nước tư bản phương Tây",
+      "Tách biệt hoàn toàn sự giải phóng cá nhân khỏi độc lập của dân tộc"
     ],
     "answer": 0,
-    "explanation": "Triết học Mác - Lênin về con người giúp sinh viên nhận thức khoa học về bản chất xã hội và giá trị bản thân, xây dựng lý tưởng sống tích cực, gắn sự trưởng thành cá nhân với sự phát triển của đất nước."
+    "explanation": "Từ thực tiễn một nước thuộc địa nửa phong kiến, Hồ Chí Minh khẳng định con đường giải phóng con người ở Việt Nam trước hết phải gắn liền với giải phóng dân tộc, giải phóng giai cấp và tiến lên chủ nghĩa xã hội."
   }
 ]

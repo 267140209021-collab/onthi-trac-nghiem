@@ -102,9 +102,9 @@
               "file": "data/triet-hoc/chuong3-phan4-ythucxahoi.json"
             },
             {
-              "id": "triet-chuong3-phan5-connguoi",
+              "id": "triet-chuong3-phan5-connguoi-v2",
               "title": "Phần V: Triết học về con người (60 câu)",
-              "description": "Gồm 4 chuyên đề: Bản chất con người, Tha hóa & giải phóng con người, Cá nhân - xã hội & quần chúng - lãnh tụ, Con người ở Việt Nam.",
+              "description": "Bản biên soạn lại chuẩn form đề thi đại học (0% lộ độ dài, kiểm định Python) gồm 4 chuyên đề: Bản chất con người, Tha hóa & giải phóng, Cá nhân - xã hội & quần chúng - lãnh tụ, Con người ở Việt Nam.",
               "questionCount": 60,
               "file": "data/triet-hoc/chuong3-phan5-connguoi.json"
             }
