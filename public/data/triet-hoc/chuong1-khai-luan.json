@@ -1,0 +1,782 @@
+[
+  {
+    "id": 1,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Triết học ra đời gần như đồng thời ở cả phương Đông và phương Tây vào khoảng thời gian nào?",
+    "options": [
+      "Từ thế kỷ V đến thế kỷ III trước Công nguyên",
+      "Từ thế kỷ VIII đến thế kỷ VI trước Công nguyên",
+      "Từ thế kỷ VI đến thế kỷ III trước Công nguyên",
+      "Từ thế kỷ X đến thế kỷ VII trước Công nguyên"
+    ],
+    "answer": 1,
+    "explanation": "Triết học xuất hiện vào khoảng thế kỷ VIII đến thế kỷ VI trước Công nguyên ở cả phương Đông (Ấn Độ, Trung Quốc) và phương Tây (Hy Lạp cổ đại)."
+  },
+  {
+    "id": 2,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Triết học ra đời dựa trên hai nguồn gốc cơ bản nào sau đây?",
+    "options": [
+      "Nguồn gốc nhận thức và nguồn gốc tôn giáo",
+      "Nguồn gốc tự nhiên và nguồn gốc xã hội",
+      "Nguồn gốc lao động và nguồn gốc ngôn ngữ",
+      "Nguồn gốc nhận thức và nguồn gốc xã hội"
+    ],
+    "answer": 3,
+    "explanation": "Hai nguồn gốc ra đời của triết học là nguồn gốc nhận thức (năng lực tư duy trừu tượng, khái quát hóa phát triển) và nguồn gốc xã hội (sự phân công lao động xã hội, tách rời lao động trí óc với chân tay và phân hóa giai cấp)."
+  },
+  {
+    "id": 3,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Trong tiếng Hy Lạp cổ đại, thuật ngữ \"Philosophia\" (Triết học) mang nghĩa gốc là gì?",
+    "options": [
+      "Truy tìm bản chất của vũ trụ",
+      "Suy ngẫm về đạo làm người",
+      "Yêu mến sự thông thái",
+      "Chiêm ngưỡng chân lý tuyệt đối"
+    ],
+    "answer": 2,
+    "explanation": "Ở Hy Lạp cổ đại, Philosophia ghép từ Philos (yêu mến) và Sophia (sự thông thái), nghĩa là yêu mến sự thông thái; còn ở Ấn Độ là Darshana (chiêm ngưỡng), ở Trung Quốc là Triết (trí tuệ, sự truy tìm bản chất)."
+  },
+  {
+    "id": 4,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Ở Ấn Độ cổ đại, thuật ngữ \"Darshana\" dùng để chỉ triết học mang nghĩa gốc nào?",
+    "options": [
+      "Chiêm ngưỡng, con đường suy ngẫm dẫn tới lẽ phải",
+      "Khoa học về nghệ thuật tranh luận và hùng biện",
+      "Hệ thống tri thức thực nghiệm về thiên văn học",
+      "Yêu mến sự thông thái, khám phá quy luật tự nhiên"
+    ],
+    "answer": 0,
+    "explanation": "Ở Ấn Độ cổ đại, \"Darshana\" có nghĩa là chiêm ngưỡng — hàm ý tri thức dựa trên lý trí, là con đường suy ngẫm để dẫn dắt con người đến với lẽ phải."
+  },
+  {
+    "id": 5,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Điền cụm từ thích hợp để hoàn thiện định nghĩa của chủ nghĩa Mác - Lênin: \"Triết học là hệ thống quan điểm lý luận chung nhất về thế giới và vị trí của con người trong thế giới đó, là khoa học về những quy luật vận động, phát triển chung nhất của ........\"",
+    "options": [
+      "khoa học tự nhiên và xã hội",
+      "tự nhiên, xã hội và tư duy",
+      "thế giới vật chất và ý thức",
+      "xã hội loài người và lịch sử"
+    ],
+    "answer": 1,
+    "explanation": "Theo Giáo trình Triết học Mác - Lênin (2021), triết học là khoa học về những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy."
+  },
+  {
+    "id": 6,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Nền triết học thời kỳ Hy Lạp cổ đại mang đặc trưng đối tượng nghiên cứu nổi bật là gì?",
+    "options": [
+      "Nền triết học siêu hình",
+      "Nền triết học kinh viện",
+      "Nền triết học tự nhiên",
+      "Nền triết học duy tâm"
+    ],
+    "answer": 2,
+    "explanation": "Thời kỳ Hy Lạp cổ đại, các khoa học cụ thể chưa tách ra khỏi triết học nên triết học bao hàm mọi tri thức về tự nhiên — gọi là \"nền triết học tự nhiên\"."
+  },
+  {
+    "id": 7,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Nền triết học Tây Âu thời kỳ trung cổ mang đặc trưng lịch sử nổi bật nào?",
+    "options": [
+      "Nền triết học kinh viện",
+      "Nền triết học duy vật tự phát",
+      "Nền triết học thực nghiệm",
+      "Nền triết học khai sáng"
+    ],
+    "answer": 0,
+    "explanation": "Ở Tây Âu thời trung cổ, quyền lực Giáo hội thống trị tư tưởng khiến triết học trở thành tôi tớ của thần học — gọi là \"nền triết học kinh viện\"."
+  },
+  {
+    "id": 8,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Trong lịch sử triết học, quan niệm coi triết học là \"khoa học của mọi khoa học\" đạt tới đỉnh cao ở giai đoạn nào?",
+    "options": [
+      "Triết học Trung Quốc cổ đại",
+      "Triết học cổ điển Đức",
+      "Triết học Tây Âu trung cổ",
+      "Triết học Ấn Độ cổ đại"
+    ],
+    "answer": 1,
+    "explanation": "Quan niệm coi triết học là \"khoa học của mọi khoa học\" (một hệ thống tri thức vạn năng đứng trên các khoa học cụ thể) đạt đỉnh cao ở triết học Hêghen trong triết học cổ điển Đức và bị triết học Mác chấm dứt."
+  },
+  {
+    "id": 9,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Trong cấu trúc của thế giới quan, bộ phận nào giữ vai trò là \"hạt nhân lý luận\" của thế giới quan?",
+    "options": [
+      "Tôn giáo",
+      "Niềm tin",
+      "Lý tưởng",
+      "Triết học"
+    ],
+    "answer": 3,
+    "explanation": "Triết học là hạt nhân lý luận của thế giới quan vì bản thân triết học chính là thế giới quan ở trình độ lý luận cao nhất, chi phối các loại thế giới quan khác."
+  },
+  {
+    "id": 10,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Những thành phần chủ yếu cấu thành thế giới quan của con người bao gồm yếu tố nào?",
+    "options": [
+      "Nhận thức, lẽ sống, đạo đức và thói quen",
+      "Cảm giác, tri giác, khái niệm và phán đoán",
+      "Thực tiễn, lý luận, phương pháp và mục tiêu",
+      "Tri thức, tình cảm, niềm tin và lý tưởng"
+    ],
+    "answer": 3,
+    "explanation": "Thế giới quan gồm các thành phần chủ yếu: tri thức (cơ sở trực tiếp), niềm tin, tình cảm và lý tưởng; trong đó tri thức là cơ sở nhưng chỉ khi biến thành niềm tin mới định hướng hành động."
+  },
+  {
+    "id": 11,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Theo trình độ phát triển trong lịch sử, ba hình thức cơ bản của thế giới quan gồm những loại nào?",
+    "options": [
+      "Thế giới quan cảm tính, lý tính và thực nghiệm",
+      "Thế giới quan duy vật, duy tâm và nhị nguyên",
+      "Thế giới quan huyền thoại, tôn giáo và triết học",
+      "Thế giới quan cổ đại, trung cổ và hiện đại"
+    ],
+    "answer": 2,
+    "explanation": "Trong lịch sử nhân loại, có 3 hình thức thế giới quan chủ yếu: thế giới quan huyền thoại (thần thoại), thế giới quan tôn giáo và thế giới quan triết học."
+  },
+  {
+    "id": 12,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Đỉnh cao của các loại hình thế giới quan khoa học trong lịch sử nhân loại là gì?",
+    "options": [
+      "Thế giới quan duy vật siêu hình",
+      "Thế giới quan duy vật biện chứng",
+      "Thế giới quan duy tâm khách quan",
+      "Thế giới quan duy vật chất phác"
+    ],
+    "answer": 1,
+    "explanation": "Thế giới quan duy vật biện chứng do C. Mác và Ph. Ăngghen sáng lập, V.I. Lênin phát triển là đỉnh cao của thế giới quan khoa học và cách mạng."
+  },
+  {
+    "id": 13,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Theo Ph. Ăngghen, vấn đề cơ bản của mọi triết học bao gồm hai mặt nào sau đây?",
+    "options": [
+      "Mặt lý luận chung và mặt thực tiễn xã hội",
+      "Mặt duy vật và mặt biện chứng lịch sử",
+      "Mặt thế giới quan và mặt phương pháp luận",
+      "Mặt bản thể luận và mặt nhận thức luận"
+    ],
+    "answer": 3,
+    "explanation": "Vấn đề cơ bản của triết học (quan hệ giữa tư duy và tồn tại) có hai mặt: mặt thứ nhất (bản thể luận: vật chất hay ý thức có trước, quyết định cái nào) và mặt thứ hai (nhận thức luận: con người có nhận thức được thế giới hay không)."
+  },
+  {
+    "id": 14,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Cơ sở để phân chia các trường phái triết học thành chủ nghĩa duy vật và chủ nghĩa duy tâm dựa vào việc giải quyết vấn đề nào?",
+    "options": [
+      "Mặt thứ hai của vấn đề cơ bản triết học",
+      "Mối quan hệ giữa cá nhân với xã hội loài người",
+      "Phương pháp nghiên cứu siêu hình hay biện chứng",
+      "Mặt thứ nhất của vấn đề cơ bản triết học"
+    ],
+    "answer": 3,
+    "explanation": "Giải quyết mặt thứ nhất (bản thể luận) của vấn đề cơ bản triết học là cơ sở phân chia các nhà triết học thành hai trường phái lớn đối lập: chủ nghĩa duy vật và chủ nghĩa duy tâm."
+  },
+  {
+    "id": 15,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Cơ sở để phân chia các học thuyết triết học thành thuyết khả tri và thuyết bất khả tri dựa vào việc giải quyết nội dung nào?",
+    "options": [
+      "Quan hệ giữa tồn tại xã hội và ý thức xã hội",
+      "Mặt thứ hai của vấn đề cơ bản triết học",
+      "Mặt thứ nhất của vấn đề cơ bản triết học",
+      "Quan hệ giữa phương pháp biện chứng và siêu hình"
+    ],
+    "answer": 1,
+    "explanation": "Giải quyết mặt thứ hai (nhận thức luận: con người có khả năng nhận thức được thế giới hay không) chia triết học thành thuyết khả tri (có thể biết), thuyết bất khả tri (không thể biết) và thuyết hoài nghi."
+  },
+  {
+    "id": 16,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Học thuyết triết học chỉ thừa nhận một trong hai thực thể (vật chất hoặc tinh thần) là bản nguyên duy nhất sinh ra thế giới được gọi là gì?",
+    "options": [
+      "Nhất nguyên luận",
+      "Nhị nguyên luận",
+      "Đa nguyên luận",
+      "Bất khả tri luận"
+    ],
+    "answer": 0,
+    "explanation": "Nhất nguyên luận chỉ thừa nhận một bản nguyên duy nhất của thế giới (nhất nguyên duy vật hoặc nhất nguyên duy tâm); còn nhị nguyên luận thừa nhận cả vật chất lẫn tinh thần song song tồn tại độc lập."
+  },
+  {
+    "id": 17,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Quan điểm xem vật chất và tinh thần là hai bản nguyên tồn tại song song, độc lập và cùng quyết định thế giới thuộc khuynh hướng nào?",
+    "options": [
+      "Nhất nguyên luận",
+      "Thực chứng luận",
+      "Nhị nguyên luận",
+      "Hoài nghi luận"
+    ],
+    "answer": 2,
+    "explanation": "Nhị nguyên luận (tiêu biểu như Đềcáctơ) cho rằng vật chất và tinh thần là hai bản nguyên ngang hàng, tồn tại độc lập nhau; xét đến cùng nhị nguyên luận thường trượt về chủ nghĩa duy tâm."
+  },
+  {
+    "id": 18,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Trong lịch sử triết học, chủ nghĩa duy vật đã phát triển qua ba hình thức cơ bản theo đúng trình tự nào?",
+    "options": [
+      "Duy vật tự phát, duy vật thực nghiệm, duy vật lịch sử",
+      "Duy vật chất phác, duy vật siêu hình, duy vật biện chứng",
+      "Duy vật cổ đại, duy vật lịch sử, duy vật biện chứng",
+      "Duy vật chất phác, duy vật cơ học, duy vật nhân bản"
+    ],
+    "answer": 1,
+    "explanation": "Ba hình thức cơ bản của chủ nghĩa duy vật trong lịch sử là: (1) Chủ nghĩa duy vật chất phác thời cổ đại; (2) Chủ nghĩa duy vật siêu hình thế kỷ XVII–XVIII; (3) Chủ nghĩa duy vật biện chứng (hình thức cao nhất)."
+  },
+  {
+    "id": 19,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Hạn chế chủ yếu của chủ nghĩa duy vật chất phác thời cổ đại khi giải thích nguồn gốc của thế giới là gì?",
+    "options": [
+      "Xem thế giới như cỗ máy cơ học gồm các bộ phận tách rời",
+      "Đồng nhất vật chất với một hay vài dạng vật thể cụ thể",
+      "Phủ nhận hoàn toàn khả năng nhận thức của con người",
+      "Thừa nhận ý niệm tuyệt đối có trước và sinh ra tự nhiên"
+    ],
+    "answer": 1,
+    "explanation": "Chủ nghĩa duy vật chất phác cổ đại có ưu điểm lấy giới tự nhiên giải thích tự nhiên, nhưng mang tính trực quan, ngây thơ khi đồng nhất vật chất với nước (Talét), lửa (Hêraclít), không khí, nguyên tử..."
+  },
+  {
+    "id": 20,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Trong lịch sử triết học, hai hình thức cơ bản của chủ nghĩa duy tâm là gì?",
+    "options": [
+      "Duy tâm cổ đại và duy tâm hiện đại",
+      "Duy tâm siêu hình và duy tâm biện chứng",
+      "Duy tâm tôn giáo và duy tâm khoa học",
+      "Duy tâm chủ quan và duy tâm khách quan"
+    ],
+    "answer": 3,
+    "explanation": "Chủ nghĩa duy tâm có hai phái cơ bản: chủ nghĩa duy tâm chủ quan (thừa nhận tính thứ nhất của ý thức con người, sự vật là phức hợp cảm giác) và chủ nghĩa duy tâm khách quan (tinh thần khách quan tồn tại độc lập với con người)."
+  },
+  {
+    "id": 21,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Luận điểm \"Tồn tại tức là được tri giác\" của G. Béccơli thể hiện trực tiếp lập trường triết học nào?",
+    "options": [
+      "Chủ nghĩa duy vật chất phác",
+      "Chủ nghĩa duy tâm chủ quan",
+      "Chủ nghĩa duy tâm khách quan",
+      "Chủ nghĩa duy vật siêu hình"
+    ],
+    "answer": 1,
+    "explanation": "G. Béccơli cho rằng sự vật chỉ tồn tại khi được cảm giác, tri giác của con người nhận biết — đây là luận điểm điển hình của chủ nghĩa duy tâm chủ quan."
+  },
+  {
+    "id": 22,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Quan điểm triết học cho rằng con người chỉ có thể nhận thức được hiện tượng bên ngoài chứ không thể biết được bản chất \"vật tự nó\" thuộc trường phái nào?",
+    "options": [
+      "Thuyết khả tri luận",
+      "Chủ nghĩa duy vật biện chứng",
+      "Thuyết bất khả tri luận",
+      "Chủ nghĩa duy vật siêu hình"
+    ],
+    "answer": 2,
+    "explanation": "Thuyết bất khả tri (tiêu biểu là I. Cantơ với khái niệm \"vật tự nó\" và Đ. Hium) phủ nhận khả năng nhận thức bản chất của sự vật, cho rằng con người chỉ biết được vẻ bề ngoài do cảm giác đem lại."
+  },
+  {
+    "id": 23,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Trong lịch sử khoa học cận đại, phương pháp tư duy siêu hình từng có đóng góp lớn trong lĩnh vực nào sau đây?",
+    "options": [
+      "Giải quyết các vấn đề liên quan đến cơ học cổ điển",
+      "Nghiên cứu các quy luật phát triển của lịch sử xã hội",
+      "Xây dựng học thuyết về cấu trúc tế bào sống cơ bản",
+      "Giải thích nguồn gốc tiến hóa của các loài sinh vật"
+    ],
+    "answer": 0,
+    "explanation": "Dù hạn chế khi xem sự vật cô lập, tĩnh tại, nhưng phương pháp siêu hình thế kỷ XVII–XVIII đã có công lớn trong việc phân tích, mổ xẻ các đối tượng tách rời để giải quyết các bài toán của cơ học cổ điển."
+  },
+  {
+    "id": 24,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Trong lịch sử triết học, phép biện chứng đã trải qua ba hình thức cơ bản theo đúng trình tự nào?",
+    "options": [
+      "Biện chứng cổ đại, biện chứng tôn giáo, biện chứng duy vật",
+      "Biện chứng duy tâm, biện chứng tự phát, biện chứng duy vật",
+      "Biện chứng tự phát, biện chứng duy tâm, biện chứng duy vật",
+      "Biện chứng tự phát, biện chứng siêu hình, biện chứng duy vật"
+    ],
+    "answer": 2,
+    "explanation": "Ba hình thức cơ bản của phép biện chứng trong lịch sử là: (1) Phép biện chứng tự phát thời cổ đại; (2) Phép biện chứng duy tâm trong triết học cổ điển Đức; (3) Phép biện chứng duy vật do C. Mác và Ph. Ăngghen sáng lập."
+  },
+  {
+    "id": 25,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Trong triết học cổ điển Đức, G.W.F. Hêghen là đại biểu tiêu biểu nhất cho khuynh hướng triết học nào?",
+    "options": [
+      "Chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử",
+      "Chủ nghĩa duy vật nhân bản và phương pháp tư duy siêu hình",
+      "Chủ nghĩa duy tâm chủ quan và phương pháp tư duy siêu hình",
+      "Chủ nghĩa duy tâm khách quan và phép biện chứng duy tâm"
+    ],
+    "answer": 3,
+    "explanation": "Hêghen là nhà triết học duy tâm khách quan lớn nhất của triết học cổ điển Đức, người đầu tiên trình bày có hệ thống các quy luật, phạm trù của phép biện chứng nhưng trên lập trường duy tâm (ý niệm tuyệt đối)."
+  },
+  {
+    "id": 26,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Trong triết học cổ điển Đức, L. Phoiơbắc là nhà triết học tiêu biểu thuộc trường phái nào?",
+    "options": [
+      "Chủ nghĩa duy vật siêu hình",
+      "Chủ nghĩa duy vật biện chứng",
+      "Chủ nghĩa duy tâm khách quan",
+      "Chủ nghĩa duy tâm chủ quan"
+    ],
+    "answer": 0,
+    "explanation": "L. Phoiơbắc là nhà triết học duy vật nhân bản (thuộc chủ nghĩa duy vật siêu hình), có công phê phán duy tâm tôn giáo của Hêghen nhưng lại vứt bỏ cả phép biện chứng và duy tâm khi giải thích lịch sử xã hội."
+  },
+  {
+    "id": 27,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Điểm giống nhau cơ bản giữa chủ nghĩa duy vật và chủ nghĩa duy tâm khi giải quyết mặt thứ nhất vấn đề cơ bản của triết học là gì?",
+    "options": [
+      "Đều thừa nhận vật chất có trước và sinh ra ý thức",
+      "Đều phủ nhận khả năng nhận thức thế giới của con người",
+      "Đều thuộc nhất nguyên luận, thừa nhận một bản nguyên",
+      "Đều thừa nhận tinh thần có trước và sinh ra tự nhiên"
+    ],
+    "answer": 2,
+    "explanation": "Cả chủ nghĩa duy vật và chủ nghĩa duy tâm đều là các học thuyết nhất nguyên luận vì mỗi trường phái chỉ thừa nhận một bản nguyên duy nhất (hoặc vật chất, hoặc tinh thần) quyết định thế giới."
+  },
+  {
+    "id": 28,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Nhận định nào sau đây phản ánh đúng đặc trưng của phương pháp tư duy siêu hình?",
+    "options": [
+      "Xem xét sự vật cô lập, tĩnh tại, các mặt đối lập có ranh giới tuyệt đối",
+      "Coi nguồn gốc của sự phát triển là đấu tranh giữa các mặt đối lập",
+      "Xem xét sự vật trong mối liên hệ phổ biến và chuyển hóa lẫn nhau",
+      "Thừa nhận sự thay đổi về lượng tích lũy sẽ dẫn tới bước nhảy chất"
+    ],
+    "answer": 0,
+    "explanation": "Phương pháp siêu hình nhận thức đối tượng trong trạng thái cô lập, tách rời, không vận động phát triển (hoặc chỉ biến đổi thuần túy về lượng do nguyên nhân bên ngoài) và tuyệt đối hóa ranh giới giữa các mặt đối lập."
+  },
+  {
+    "id": 29,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Phép biện chứng tự phát thời cổ đại (ở Hy Lạp, Ấn Độ, Trung Quốc) có ưu điểm nổi bật nào?",
+    "options": [
+      "Đã chứng minh đầy đủ bằng các thành tựu khoa học thực nghiệm",
+      "Bước đầu thấy được sự vận động, biến đổi và liên hệ của vũ trụ",
+      "Đã giải thích triệt để nguồn gốc kinh tế của mọi hiện tượng xã hội",
+      "Đã xây dựng hoàn chỉnh hệ thống quy luật của xã hội loài người"
+    ],
+    "answer": 1,
+    "explanation": "Các nhà triết học cổ đại (như Hêraclít với câu \"không ai tắm hai lần trên một dòng sông\", hay học thuyết Âm - Dương, Ngũ hành) đã thấy sự vận động và liên hệ phổ biến, nhưng mới dừng ở trực kiến thiên tài chưa có chứng minh khoa học hiện đại."
+  },
+  {
+    "id": 30,
+    "topic": "Chuyên đề 1: Triết học và vấn đề cơ bản của triết học",
+    "question": "Đặc điểm cơ bản nào giúp phân biệt tri thức triết học với tri thức của các ngành khoa học cụ thể?",
+    "options": [
+      "Triết học khái quát những quy luật chung nhất của tự nhiên, xã hội và tư duy",
+      "Triết học không chịu sự tác động từ thành tựu của các khoa học chuyên ngành",
+      "Triết học chỉ nghiên cứu thế giới tinh thần mà không bàn đến tự nhiên",
+      "Triết học sử dụng hoàn toàn thí nghiệm phòng lab thay vì tư duy lý luận"
+    ],
+    "answer": 0,
+    "explanation": "Các khoa học cụ thể nghiên cứu những lĩnh vực, quy luật bộ phận riêng lẻ; còn triết học mang tính khái quát hóa, trừu tượng hóa cao để tìm ra những quy luật vận động, phát triển chung nhất của cả tự nhiên, xã hội và tư duy."
+  },
+  {
+    "id": 31,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Triết học Mác ra đời vào khoảng thời gian lịch sử nào?",
+    "options": [
+      "Những năm 40 của thế kỷ XIX",
+      "Những năm 60 của thế kỷ XIX",
+      "Những năm 20 của thế kỷ XIX",
+      "Những năm 30 của thế kỷ XIX"
+    ],
+    "answer": 0,
+    "explanation": "Triết học Mác ra đời vào những năm 40 của thế kỷ XIX ở Tây Âu, khi phương thức sản xuất tư bản chủ nghĩa phát triển mạnh và phong trào công nhân bước lên vũ đài chính trị độc lập."
+  },
+  {
+    "id": 32,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Những điều kiện lịch sử khách quan và chủ quan dẫn đến sự ra đời của triết học Mác bao gồm những nhóm yếu tố nào?",
+    "options": [
+      "Tiền đề khoa học tự nhiên và hệ thống luật pháp phong kiến",
+      "Điều kiện KT-XH, nguồn gốc lý luận, tiền đề KHTN và nhân tố chủ quan",
+      "Nguồn gốc lý luận cổ đại và sự phát triển của cơ học Newton",
+      "Điều kiện kinh tế - xã hội và truyền thống tôn giáo phương Tây"
+    ],
+    "answer": 1,
+    "explanation": "Sự ra đời của triết học Mác là tất yếu lịch sử dựa trên: điều kiện kinh tế - xã hội, nguồn gốc lý luận trực tiếp, tiền đề khoa học tự nhiên nửa đầu thế kỷ XIX và nhân tố chủ quan thiên tài của C. Mác, Ph. Ăngghen."
+  },
+  {
+    "id": 33,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Trong các điều kiện kinh tế - xã hội làm nảy sinh triết học Mác, đâu là cơ sở thực tiễn chủ yếu nhất?",
+    "options": [
+      "Sự ra đời của máy hơi nước trong công nghiệp",
+      "Phong trào cải cách tôn giáo ở Tây Âu",
+      "Thực tiễn cách mạng của giai cấp vô sản",
+      "Sự mở rộng giao thương hàng hải quốc tế"
+    ],
+    "answer": 2,
+    "explanation": "Thực tiễn cách mạng của giai cấp vô sản (như các cuộc khởi nghĩa công nhân ở Lyon - Pháp, Xilêdi - Đức, phong trào Hiến chương ở Anh) đặt ra nhu cầu bức thiết phải có một lý luận khoa học dẫn đường — đây là cơ sở chủ yếu nhất cho sự ra đời triết học Mác."
+  },
+  {
+    "id": 34,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Nguồn gốc lý luận trực tiếp nhất cho sự ra đời của triết học Mác là bộ phận nào sau đây?",
+    "options": [
+      "Chủ nghĩa xã hội không tưởng Pháp",
+      "Triết học khai sáng Pháp",
+      "Kinh tế chính trị học cổ điển Anh",
+      "Triết học cổ điển Đức"
+    ],
+    "answer": 3,
+    "explanation": "Chủ nghĩa Mác kế thừa 3 nguồn gốc lý luận (Triết học cổ điển Đức, KTCT cổ điển Anh, CNXH không tưởng Pháp), trong đó nguồn gốc lý luận trực tiếp của triết học Mác là Triết học cổ điển Đức (đặc biệt là Hêghen và Phoiơbắc)."
+  },
+  {
+    "id": 35,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Khi sáng lập triết học Mác, C. Mác và Ph. Ăngghen đã kế thừa \"hạt nhân hợp lý\" nào từ triết học của Hêghen và Phoiơbắc?",
+    "options": [
+      "Phép biện chứng của Hêghen và chủ nghĩa duy vật của Phoiơbắc",
+      "Quan điểm tôn giáo của Phoiơbắc và hệ thống tuyệt đối của Hêghen",
+      "Thuyết bất khả tri của Cantơ và thuyết nguyên tử của Đêmôcrít",
+      "Chủ nghĩa duy tâm của Hêghen và phương pháp siêu hình của Phoiơbắc"
+    ],
+    "answer": 0,
+    "explanation": "C. Mác và Ph. Ăngghen đã gạt bỏ vỏ bọc duy tâm thần bí để kế thừa phép biện chứng của Hêghen, đồng thời gạt bỏ tính siêu hình để kế thừa chủ nghĩa duy vật của Phoiơbắc, cải tạo thành chủ nghĩa duy vật biện chứng."
+  },
+  {
+    "id": 36,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Ba phát minh lớn của khoa học tự nhiên nửa đầu thế kỷ XIX tạo tiền đề khoa học cho sự ra đời triết học Mác là gì?",
+    "options": [
+      "Định luật bảo toàn năng lượng, thuyết tế bào và thuyết tiến hóa Darwin",
+      "Thuyết tương đối hẹp, cơ học lượng tử và định luật vạn vật hấp dẫn Newton",
+      "Định luật vạn vật hấp dẫn, thuyết nguyên tử hóa học và định luật nhiệt động",
+      "Định luật bảo toàn khối lượng, thuyết tiến hóa sinh học và di truyền học Mendel"
+    ],
+    "answer": 0,
+    "explanation": "Ba phát minh khoa học tự nhiên vạch thời đại nửa đầu thế kỷ XIX là: Định luật bảo toàn và chuyển hóa năng lượng, Học thuyết tế bào và Học thuyết tiến hóa của Charles Darwin."
+  },
+  {
+    "id": 37,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Ý nghĩa triết học trực tiếp của ba phát minh lớn trong khoa học tự nhiên nửa đầu thế kỷ XIX là cung cấp cơ sở khoa học để phát triển điều gì?",
+    "options": [
+      "Thuyết bất khả tri luận",
+      "Tư duy siêu hình cơ giới",
+      "Tư duy biện chứng duy vật",
+      "Tư duy duy tâm khách quan"
+    ],
+    "answer": 2,
+    "explanation": "Ba phát minh đó đã chứng minh tính thống nhất vật chất, mối liên hệ phổ biến và sự phát triển biện chứng của giới tự nhiên, giáng đòn mạnh vào tư duy siêu hình và đặt cơ sở khoa học cho tư duy biện chứng duy vật."
+  },
+  {
+    "id": 38,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Theo Giáo trình Triết học Mác - Lênin, quá trình hình thành và phát triển triết học Mác do C. Mác và Ph. Ăngghen thực hiện gồm mấy thời kỳ chủ yếu?",
+    "options": [
+      "Hai thời kỳ",
+      "Ba thời kỳ",
+      "Bốn thời kỳ",
+      "Năm thời kỳ"
+    ],
+    "answer": 1,
+    "explanation": "Sự hình thành và phát triển triết học Mác gồm 3 thời kỳ chủ yếu: (1) 1841–1844 (chuyển từ duy tâm sang duy vật & cộng sản); (2) 1844–1848 (đề xuất các nguyên lý CNDVBC & CNDVLS); (3) 1848–1895 (bổ sung, phát triển toàn diện)."
+  },
+  {
+    "id": 39,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Thời kỳ đánh dấu bước chuyển biến tư tưởng của C. Mác và Ph. Ăngghen từ chủ nghĩa duy tâm và dân chủ cách mạng sang chủ nghĩa duy vật và chủ nghĩa cộng sản là giai đoạn nào?",
+    "options": [
+      "Thời kỳ 1871 - 1895",
+      "Thời kỳ 1848 - 1871",
+      "Thời kỳ 1844 - 1848",
+      "Thời kỳ 1841 - 1844"
+    ],
+    "answer": 3,
+    "explanation": "Thời kỳ 1841–1844 là giai đoạn hình thành tư tưởng triết học Mác với bước quá độ từ lập trường duy tâm, dân chủ cách mạng sang chủ nghĩa duy vật và chủ nghĩa cộng sản."
+  },
+  {
+    "id": 40,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Thời kỳ C. Mác và Ph. Ăngghen đề xuất những nguyên lý cơ bản của triết học duy vật biện chứng và duy vật lịch sử là giai đoạn nào?",
+    "options": [
+      "Thời kỳ 1893 - 1907",
+      "Thời kỳ 1848 - 1895",
+      "Thời kỳ 1841 - 1844",
+      "Thời kỳ 1844 - 1848"
+    ],
+    "answer": 3,
+    "explanation": "Trong thời kỳ 1844–1848, qua các tác phẩm mốc như \"Bản thảo kinh tế - triết học 1844\", \"Luận cương về Phoiơbắc\", \"Hệ tư tưởng Đức\", \"Tuyên ngôn của Đảng Cộng sản\", C. Mác và Ph. Ăngghen đã đề xuất trọn vẹn các nguyên lý nền tảng của triết học Mác."
+  },
+  {
+    "id": 41,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Tác phẩm nào của C. Mác và Ph. Ăngghen được đánh giá là văn kiện có tính chất cương lĩnh đầu tiên của chủ nghĩa Mác?",
+    "options": [
+      "Bản thảo kinh tế - triết học (1844)",
+      "Tuyên ngôn của Đảng Cộng sản (1848)",
+      "Hệ tư tưởng Đức (1845 - 1846)",
+      "Bộ Tư bản (tập I, 1867)"
+    ],
+    "answer": 1,
+    "explanation": "\"Tuyên ngôn của Đảng Cộng sản\" (2/1848) là văn kiện có tính chất cương lĩnh đầu tiên của chủ nghĩa Mác, đánh dấu sự ra đời chính thức của chủ nghĩa Mác với tư cách một học thuyết hoàn chỉnh."
+  },
+  {
+    "id": 42,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Luận điểm kinh điển: \"Các nhà triết học đã chỉ giải thích thế giới bằng nhiều cách khác nhau, song vấn đề là cải tạo thế giới\" là của ai và viết trong tác phẩm nào?",
+    "options": [
+      "Ph. Ăngghen — Chống Đuyrinh",
+      "C. Mác — Tuyên ngôn Đảng Cộng sản",
+      "C. Mác — Luận cương về Phoiơbắc",
+      "V.I. Lênin — Bút ký triết học"
+    ],
+    "answer": 2,
+    "explanation": "Đây là Luận cương số 11 (luận cương cuối cùng) trong tác phẩm \"Luận cương về Phoiơbắc\" (1845) của C. Mác, khẳng định tính thực tiễn cách mạng của triết học Mác."
+  },
+  {
+    "id": 43,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Sự ra đời của triết học Mác đã chấm dứt tham vọng kéo dài hàng thế kỷ của nhiều nhà triết học trước đó muốn biến triết học thành gì?",
+    "options": [
+      "Công cụ riêng của toán học cổ điển",
+      "Một bộ môn của thần học kinh viện",
+      "\"Khoa học của mọi khoa học\"",
+      "Hệ thống kinh nghiệm đời thường"
+    ],
+    "answer": 2,
+    "explanation": "Triết học Mác xác định rõ đối tượng riêng của triết học, chấm dứt tham vọng sai lầm coi triết học là \"khoa học của mọi khoa học\" đứng trên và thay thế các khoa học cụ thể."
+  },
+  {
+    "id": 44,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Theo nghĩa rộng, triết học Mác - Lênin được định nghĩa là gì?",
+    "options": [
+      "Triết học duy vật chất phác",
+      "Triết học duy vật siêu hình",
+      "Triết học duy tâm biện chứng",
+      "Triết học duy vật biện chứng"
+    ],
+    "answer": 3,
+    "explanation": "Theo nghĩa rộng, triết học Mác - Lênin là triết học duy vật biện chứng (thống nhất hữu cơ giữa chủ nghĩa duy vật biện chứng và chủ nghĩa duy vật lịch sử)."
+  },
+  {
+    "id": 45,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Nhận định nào sau đây phản ánh đúng bản chất khoa học, cách mạng của triết học Mác - Lênin?",
+    "options": [
+      "Là tập hợp công thức có sẵn thay thế mọi khoa học chuyên ngành",
+      "Là học thuyết chỉ có giá trị trong phạm vi châu Âu thế kỷ XIX",
+      "Là hệ thống mở luôn được bổ sung bởi khoa học và thực tiễn",
+      "Là hệ thống lý luận khép kín, hoàn chỉnh vĩnh viễn bất biến"
+    ],
+    "answer": 2,
+    "explanation": "Triết học Mác - Lênin không phải giáo điều bất biến mà là một hệ thống lý luận mở, không ngừng được bổ sung, phát triển trên cơ sở tổng kết thực tiễn và thành tựu khoa học hiện đại."
+  },
+  {
+    "id": 46,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "V.I. Lênin đã bảo vệ và phát triển sáng tạo triết học Mác trong bối cảnh thời đại lịch sử mới nào?",
+    "options": [
+      "Thời đại đế quốc chủ nghĩa và quá độ lên CNXH",
+      "Thời đại thống trị của chế độ phong kiến phân quyền phương Đông",
+      "Thời đại tích lũy nguyên thủy của chủ nghĩa tư bản Tây Âu",
+      "Thời đại bùng nổ các cuộc cách mạng tư sản đầu tiên ở châu Âu"
+    ],
+    "answer": 0,
+    "explanation": "Cuối thế kỷ XIX – đầu thế kỷ XX, chủ nghĩa tư bản chuyển sang giai đoạn đế quốc chủ nghĩa và mở ra thời đại quá độ lên chủ nghĩa xã hội; V.I. Lênin đã kịp thời bảo vệ và phát triển triết học Mác trong điều kiện mới đó."
+  },
+  {
+    "id": 47,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Giai đoạn V.I. Lênin bảo vệ và phát triển triết học Mác được chia thành mấy thời kỳ cơ bản?",
+    "options": [
+      "Bốn thời kỳ",
+      "Năm thời kỳ",
+      "Hai thời kỳ",
+      "Ba thời kỳ"
+    ],
+    "answer": 3,
+    "explanation": "Giai đoạn V.I. Lênin gồm 3 thời kỳ: (1) 1893–1907 (thành lập đảng mácxít ở Nga, chuẩn bị CM dân chủ tư sản lần 1); (2) 1907–1917 (phát triển toàn diện triết học Mác, chuẩn bị CM XHCN); (3) 1917–1924 (tổng kết thực tiễn xây dựng CNXH)."
+  },
+  {
+    "id": 48,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Trong giai đoạn 1893 - 1907, hoạt động bảo vệ và phát triển triết học Mác của V.I. Lênin gắn liền trực tiếp với nhiệm vụ nào?",
+    "options": [
+      "Tổng kết kinh nghiệm xây dựng chủ nghĩa xã hội sau Cách mạng Tháng Mười",
+      "Lãnh đạo cuộc chiến tranh vệ quốc chống chủ nghĩa phát xít",
+      "Thành lập đảng mácxít ở Nga và chuẩn bị CM dân chủ tư sản lần thứ nhất",
+      "Soạn thảo Cương lĩnh xây dựng nền kinh tế thị trường hiện đại"
+    ],
+    "answer": 2,
+    "explanation": "Thời kỳ 1893–1907, V.I. Lênin đấu tranh chống phái Dân túy và chủ nghĩa kinh tế, bảo vệ chủ nghĩa duy vật lịch sử nhằm thành lập đảng mácxít ở Nga và chuẩn bị cho cuộc cách mạng dân chủ tư sản lần thứ nhất (1905–1907)."
+  },
+  {
+    "id": 49,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Trong thời kỳ 1917 - 1924, trọng tâm phát triển triết học Mác của V.I. Lênin hướng vào nhiệm vụ chủ yếu nào?",
+    "options": [
+      "Tổng kết thực tiễn cách mạng, nghiên cứu vấn đề xây dựng CNXH",
+      "Phê phán chủ nghĩa duy tâm cổ điển Đức của Hêghen và Cantơ",
+      "Thành lập Quốc tế Cộng sản lần thứ nhất tại Tây Âu",
+      "Hoàn thiện lý luận về cuộc cách mạng dân chủ tư sản ở Nga"
+    ],
+    "answer": 0,
+    "explanation": "Sau thắng lợi của Cách mạng Tháng Mười Nga (1917–1924), V.I. Lênin tổng kết kinh nghiệm thực tiễn cách mạng, bổ sung và hoàn thiện triết học Mác gắn liền với các vấn đề xây dựng chủ nghĩa xã hội."
+  },
+  {
+    "id": 50,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Trong cuộc khủng hoảng vật lý học cuối thế kỷ XIX - đầu thế kỷ XX, V.I. Lênin đã viết tác phẩm triết học kinh điển nào để bảo vệ chủ nghĩa duy vật biện chứng?",
+    "options": [
+      "Bệnh ấu trĩ \"tả khuynh\" trong phong trào cộng sản",
+      "Chủ nghĩa đế quốc, giai đoạn tột cùng của chủ nghĩa tư bản",
+      "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán",
+      "Những người \"bạn dân\" là thế nào và họ đấu tranh ra sao"
+    ],
+    "answer": 2,
+    "explanation": "Năm 1909, V.I. Lênin xuất bản tác phẩm \"Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán\", tổng kết thành tựu vật lý học mới, phê phán chủ nghĩa Makhơ và đưa ra định nghĩa kinh điển về vật chất."
+  },
+  {
+    "id": 51,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Đối tượng nghiên cứu của triết học Mác - Lênin được xác định chính xác là gì?",
+    "options": [
+      "Nghiên cứu toàn bộ các quy luật cụ thể của khoa học tự nhiên, kỹ thuật và xã hội",
+      "Thay thế mọi ngành khoa học cụ thể để giải đáp mọi hiện tượng thực nghiệm trong vũ trụ",
+      "Chỉ nghiên cứu các quy luật tâm lý và tư duy logic hình thức của mỗi cá nhân cụ thể",
+      "Quan hệ vật chất - ý thức và quy luật chung nhất của tự nhiên, xã hội, tư duy"
+    ],
+    "answer": 3,
+    "explanation": "Triết học Mác - Lênin giải quyết mối quan hệ giữa vật chất và ý thức trên lập trường duy vật biện chứng, đồng thời nghiên cứu những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy."
+  },
+  {
+    "id": 52,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Hai chức năng cơ bản nhất của triết học Mác - Lênin là gì?",
+    "options": [
+      "Chức năng thế giới quan và chức năng phương pháp luận",
+      "Chức năng khoa học cụ thể và chức năng thực nghiệm",
+      "Chức năng tôn giáo và chức năng đạo đức xã hội",
+      "Chức năng kinh tế và chức năng quản lý hành chính"
+    ],
+    "answer": 0,
+    "explanation": "Giống như mọi triết học nhưng ở trình độ khoa học và cách mạng cao nhất, triết học Mác - Lênin thực hiện hai chức năng cơ bản: chức năng thế giới quan và chức năng phương pháp luận."
+  },
+  {
+    "id": 53,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Triết học Mác - Lênin là thế giới quan và phương pháp luận khoa học của giai cấp công nhân cùng nhân dân lao động nhằm mục đích gì?",
+    "options": [
+      "Thay thế hoàn toàn khoa học cụ thể",
+      "Giải thích và bảo vệ trật tự cũ",
+      "Chiêm ngưỡng và suy ngẫm thuần túy",
+      "Nhận thức và cải tạo thế giới"
+    ],
+    "answer": 3,
+    "explanation": "Triết học Mác - Lênin không chỉ dừng ở việc nhận thức, giải thích thế giới mà còn là vũ khí tinh thần định hướng cho giai cấp công nhân và nhân dân lao động cải tạo thế giới hiện thực."
+  },
+  {
+    "id": 54,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Trong thực chất cuộc cách mạng triết học do C. Mác và Ph. Ăngghen thực hiện, việc khắc phục sự tách rời giữa chủ nghĩa duy vật và phép biện chứng mang ý nghĩa nào?",
+    "options": [
+      "Làm mất đi tính khoa học của chủ nghĩa duy vật cổ điển trước đó",
+      "Đưa phép biện chứng quay trở về lập trường duy tâm của Hêghen",
+      "Thu hẹp phạm vi triết học chỉ còn lại lĩnh vực nghiên cứu tự nhiên",
+      "Tạo nên chủ nghĩa duy vật biện chứng và phép biện chứng duy vật thống nhất"
+    ],
+    "answer": 3,
+    "explanation": "Trước Mác, chủ nghĩa duy vật mang tính siêu hình còn phép biện chứng lại mang tính duy tâm. C. Mác và Ph. Ăngghen đã thống nhất hữu cơ hai yếu tố đó thành chủ nghĩa duy vật biện chứng triệt để."
+  },
+  {
+    "id": 55,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Đặc điểm nào tạo nên sự thống nhất hữu cơ giữa tính khoa học và tính cách mạng trong triết học Mác - Lênin?",
+    "options": [
+      "Triết học Mác - Lênin chỉ phản ánh lợi ích của tầng lớp trí thức",
+      "Lợi ích giai cấp công nhân phù hợp quy luật phát triển khách quan",
+      "Triết học Mác - Lênin đứng trung lập ngoài lợi ích của mọi giai cấp",
+      "Triết học Mác - Lênin tách biệt hoàn toàn lý luận khỏi thực tiễn"
+    ],
+    "answer": 1,
+    "explanation": "Trong triết học Mác - Lênin, tính đảng (đứng trên lập trường giai cấp công nhân) và tính khoa học thống nhất làm một vì lợi ích căn bản của giai cấp công nhân hoàn toàn phù hợp với quy luật khách quan và lợi ích nhân loại tiến bộ."
+  },
+  {
+    "id": 56,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Về mối quan hệ giữa triết học Mác - Lênin với các ngành khoa học cụ thể, nhận định nào sau đây là đúng?",
+    "options": [
+      "Có quan hệ gắn bó biện chứng, bổ sung và làm giàu cho nhau",
+      "Các khoa học cụ thể không cần đến định hướng thế giới quan triết học",
+      "Triết học Mác - Lênin phát triển độc lập không cần tri thức khoa học",
+      "Triết học Mác - Lênin thay thế phương pháp của các khoa học cụ thể"
+    ],
+    "answer": 0,
+    "explanation": "Triết học Mác - Lênin cung cấp thế giới quan và phương pháp luận chung nhất định hướng cho khoa học cụ thể; ngược lại, mỗi phát minh mới của khoa học cụ thể lại cung cấp tư liệu để triết học khái quát và phát triển."
+  },
+  {
+    "id": 57,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Trong cuộc đấu tranh bảo vệ thành quả chủ nghĩa xã hội và vượt qua thách thức thời đại hiện nay, các đảng cộng sản càng phải nắm vững yếu tố nào?",
+    "options": [
+      "Thế giới quan và phương pháp luận khoa học Mác - Lênin",
+      "Hệ thống triết học kinh viện truyền thống lâu đời của các nước phương Tây",
+      "Quan điểm thực dụng ngắn hạn tách rời mục tiêu phát triển xã hội chủ nghĩa",
+      "Các mô hình kinh tế kế hoạch hóa tập trung bao cấp trước đây ở châu Âu"
+    ],
+    "answer": 0,
+    "explanation": "Trước những biến động phức tạp của thời đại, các đảng cộng sản càng phải kiên định và vận dụng sáng tạo lý luận chủ nghĩa Mác - Lênin, trước hết là thế giới quan và phương pháp luận khoa học của nó."
+  },
+  {
+    "id": 58,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Vai trò nổi bật của triết học Mác - Lênin đối với sự nghiệp đổi mới toàn diện theo định hướng XHCN ở Việt Nam là gì?",
+    "options": [
+      "Cung cấp sẵn công thức kinh tế chi tiết cho từng doanh nghiệp cụ thể",
+      "Thay thế hoàn toàn vai trò của tư tưởng Hồ Chí Minh trong thực tiễn",
+      "Là cơ sở lý luận khoa học giúp Đảng định ra đường lối đổi mới đúng đắn",
+      "Chỉ phục vụ công tác nghiên cứu lý thuyết trong các viện hàn lâm"
+    ],
+    "answer": 2,
+    "explanation": "Triết học Mác - Lênin (cùng tư tưởng Hồ Chí Minh) là nền tảng tư tưởng, kim chỉ nam hành động, cung cấp cơ sở lý luận và phương pháp luận khoa học giúp Đảng ta hoạch định đường lối đổi mới đúng đắn, khắc phục chủ quan duy ý chí."
+  },
+  {
+    "id": 59,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Trong bối cảnh toàn cầu hóa và cách mạng công nghiệp lần thứ tư, nắm vững phương pháp luận triết học Mác - Lênin giúp sinh viên tránh được hai thái cực sai lầm nào?",
+    "options": [
+      "Thái cực chủ nghĩa dân tộc hẹp hòi và chủ nghĩa vị tha xã hội",
+      "Thái cực bảo thủ giáo điều và thái cực chủ quan duy ý chí",
+      "Thái cực duy cảm thuần túy và thái cực thực nghiệm khoa học",
+      "Thái cực lao động trí óc và thái cực lao động sản xuất vật chất"
+    ],
+    "answer": 1,
+    "explanation": "Phương pháp luận duy vật biện chứng giúp người học và người làm thực tiễn vừa tôn trọng quy luật khách quan (chống chủ quan duy ý chí), vừa phát huy tính năng động, sáng tạo (chống bảo thủ, giáo điều, máy móc)."
+  },
+  {
+    "id": 60,
+    "topic": "Chuyên đề 2: Triết học Mác - Lênin và vai trò trong đời sống xã hội",
+    "question": "Nhận định nào sau đây KHÔNG đúng khi nói về vai trò của triết học Mác - Lênin trong đời sống xã hội hiện nay?",
+    "options": [
+      "Là cơ sở khoa học để phân tích xu hướng phát triển xã hội thời đại mới",
+      "Là công cụ vạn năng giải quyết trực tiếp mọi bài toán kỹ thuật chuyên sâu",
+      "Là cơ sở lý luận khoa học cho công cuộc đổi mới theo định hướng XHCN",
+      "Là thế giới quan và phương pháp luận khoa học, cách mạng của con người"
+    ],
+    "answer": 1,
+    "explanation": "Triết học Mác - Lênin chỉ cung cấp phương pháp luận chung nhất định hướng cho nhận thức và thực tiễn chứ không phải chiếc chìa khóa vạn năng thay thế các khoa học chuyên ngành hay giải quyết trực tiếp bài toán kỹ thuật cụ thể."
+  }
+]

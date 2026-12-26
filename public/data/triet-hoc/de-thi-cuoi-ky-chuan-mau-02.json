@@ -1,0 +1,652 @@
+[
+  {
+    "id": 1,
+    "topic": "Chương 1: Khái luận Triết học Mác - Lênin",
+    "question": "Trong cấu trúc của thế giới quan, yếu tố nào giữ vai trò là \"hạt nhân lý luận\" của thế giới quan?",
+    "options": [
+      "Lý tưởng",
+      "Niềm tin",
+      "Triết học",
+      "Tôn giáo"
+    ],
+    "answer": 2,
+    "explanation": "Triết học là hạt nhân lý luận của thế giới quan vì triết học trình bày thế giới quan ở trình độ lý luận chung nhất, chi phối các loại hình thế giới quan khác."
+  },
+  {
+    "id": 2,
+    "topic": "Chương 1: Khái luận Triết học Mác - Lênin",
+    "question": "Trường phái triết học xem vật chất và tinh thần là hai bản nguyên tồn tại song song, độc lập nhau được gọi là gì?",
+    "options": [
+      "Nhất nguyên luận",
+      "Nhị nguyên luận",
+      "Bất khả tri luận",
+      "Hoài nghi luận"
+    ],
+    "answer": 1,
+    "explanation": "Nhị nguyên luận (tiêu biểu là Đềcáctơ) thừa nhận cả vật chất lẫn tinh thần là hai thực thể độc lập ngang hàng nhau; khác với nhất nguyên luận chỉ thừa nhận một bản nguyên."
+  },
+  {
+    "id": 3,
+    "topic": "Chương 1: Khái luận Triết học Mác - Lênin",
+    "question": "Trong các điều kiện kinh tế - xã hội cho sự ra đời của triết học Mác vào những năm 40 thế kỷ XIX, cơ sở chủ yếu nhất là gì?",
+    "options": [
+      "Cuộc cải cách tôn giáo tại các nước Tây Âu",
+      "Sự phát triển của thương mại hàng hải châu Âu",
+      "Thực tiễn cách mạng của giai cấp vô sản",
+      "Sự xuất hiện của các trường đại học hiện đại"
+    ],
+    "answer": 2,
+    "explanation": "Thực tiễn cách mạng của giai cấp vô sản khi giai cấp này bước lên vũ đài chính trị độc lập đòi hỏi cấp bách một lý luận khoa học dẫn đường — đây là cơ sở kinh tế - xã hội chủ yếu nhất cho sự ra đời triết học Mác."
+  },
+  {
+    "id": 4,
+    "topic": "Chương 1: Khái luận Triết học Mác - Lênin",
+    "question": "Trong ba nguồn gốc lý luận của chủ nghĩa Mác, bộ phận nào là nguồn gốc lý luận trực tiếp nhất của triết học Mác?",
+    "options": [
+      "Triết học cổ điển Đức",
+      "Kinh tế chính trị học cổ điển Anh",
+      "Chủ nghĩa xã hội không tưởng Pháp",
+      "Triết học khai sáng thế kỷ XVIII"
+    ],
+    "answer": 0,
+    "explanation": "Triết học cổ điển Đức (trực tiếp là phép biện chứng của Hêghen và chủ nghĩa duy vật của Phoiơbắc) là nguồn gốc lý luận trực tiếp nhất của triết học Mác."
+  },
+  {
+    "id": 5,
+    "topic": "Chương 1: Khái luận Triết học Mác - Lênin",
+    "question": "Tác phẩm nào của C. Mác và Ph. Ăngghen đánh dấu văn kiện có tính chất cương lĩnh đầu tiên của chủ nghĩa Mác?",
+    "options": [
+      "Gia đình thần thánh năm 1845",
+      "Tuyên ngôn của Đảng Cộng sản",
+      "Bản thảo kinh tế - triết học 1844",
+      "Phê phán cương lĩnh Gôta 1875"
+    ],
+    "answer": 1,
+    "explanation": "Tác phẩm \"Tuyên ngôn của Đảng Cộng sản\" (2/1848) là văn kiện có tính chất cương lĩnh đầu tiên trình bày công khai, có hệ thống thế giới quan mới của chủ nghĩa Mác."
+  },
+  {
+    "id": 6,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Quan niệm về vật chất của hai nhà triết học cổ đại Lơxíp và Đêmôcrít đồng nhất vật chất với yếu tố nào?",
+    "options": [
+      "Nguyên tử",
+      "Khối lượng",
+      "Lửa và không khí",
+      "Nước và đất"
+    ],
+    "answer": 0,
+    "explanation": "Lơxíp và Đêmôcrít (Hy Lạp cổ đại) đã đưa ra thuyết nguyên tử, đồng nhất vật chất với nguyên tử — những phần tử nhỏ nhất không thể phân chia."
+  },
+  {
+    "id": 7,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Điền cụm từ thích hợp để hoàn thiện luận điểm của Ph. Ăngghen: \"Vận động, hiểu theo nghĩa ........, tức được hiểu là một phương thức tồn tại của vật chất, là một thuộc tính cố hữu của vật chất, thì bao gồm ........ và mọi quá trình diễn ra trong vũ trụ, kể từ sự thay đổi vị trí đơn giản cho đến tư duy.\"",
+    "options": [
+      "chung nhất - tất cả mọi sự thay đổi",
+      "khái quát - tất cả mọi sự biến đổi",
+      "rộng nhất - tất cả mọi sự chuyển hóa",
+      "đơn giản - tất cả mọi sự thay đổi"
+    ],
+    "answer": 0,
+    "explanation": "Theo nguyên văn định nghĩa kinh điển của Ph. Ăngghen trong \"Biện chứng của tự nhiên\": vận động hiểu theo nghĩa \"chung nhất\" bao gồm \"tất cả mọi sự thay đổi\" và mọi quá trình diễn ra trong vũ trụ."
+  },
+  {
+    "id": 8,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Điền cụm từ thích hợp để hoàn thiện định nghĩa: \"Thời gian là ........ của vật chất vận động xét về mặt ........, sự kế tiếp của các quá trình.\"",
+    "options": [
+      "phương thức tồn tại - độ dài diễn biến",
+      "độ dài diễn biến - hình thức tồn tại",
+      "cách thức tồn tại - quy mô quảng tính",
+      "hình thức tồn tại - độ dài diễn biến"
+    ],
+    "answer": 3,
+    "explanation": "Không gian và thời gian là những hình thức tồn tại của vật chất (khác với vận động là phương thức tồn tại); trong đó thời gian phản ánh độ dài diễn biến và sự kế tiếp của các quá trình vật chất."
+  },
+  {
+    "id": 9,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, nhận định nào sau đây KHÔNG đúng về ý thức?",
+    "options": [
+      "Ý thức là hình ảnh chủ quan, phản ánh năng động sáng tạo thế giới khách quan",
+      "Ý thức là hình thức phản ánh đặc trưng có ở người và động vật bậc cao",
+      "Ý thức là thuộc tính của dạng vật chất sống có tổ chức cao nhất là óc người",
+      "Ý thức chỉ có thể tác động trở lại vật chất thông qua hoạt động thực tiễn"
+    ],
+    "answer": 1,
+    "explanation": "Theo chủ nghĩa duy vật biện chứng, ý thức là hình thức phản ánh cao nhất và đặc trưng CHỈ có ở con người (động vật bậc cao chỉ đạt trình độ tâm lý động vật, chưa có ý thức)."
+  },
+  {
+    "id": 10,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Theo phép biện chứng duy vật, cơ sở lý luận trực tiếp của \"nguyên tắc toàn diện\" trong nhận thức và thực tiễn là gì?",
+    "options": [
+      "Nguyên lý về mối liên hệ phổ biến",
+      "Nguyên lý về sự phát triển",
+      "Quy luật chuyển hóa lượng - chất",
+      "Mối quan hệ giữa vật chất và ý thức"
+    ],
+    "answer": 0,
+    "explanation": "Nguyên lý về mối liên hệ phổ biến là cơ sở lý luận trực tiếp của nguyên tắc toàn diện; còn nguyên lý về sự phát triển là cơ sở lý luận của nguyên tắc phát triển."
+  },
+  {
+    "id": 11,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Theo quan điểm của chủ nghĩa duy vật biện chứng, mối quan hệ giữa \"cái riêng\", \"cái chung\" và \"cái đơn nhất\" được biểu hiện đúng ở luận điểm nào?",
+    "options": [
+      "Cái chung là cái toàn bộ, còn cái riêng là một bộ phận của cái chung",
+      "Cái chung và cái đơn nhất không bao giờ có thể chuyển hóa cho nhau",
+      "Cái riêng là cái toàn bộ, còn cái chung và cái đơn nhất là các bộ phận",
+      "Cả cái riêng lẫn cái chung đều là cái toàn bộ tách biệt hoàn toàn nhau"
+    ],
+    "answer": 2,
+    "explanation": "Cái riêng là cái toàn bộ, phong phú hơn cái chung; còn cái chung và cái đơn nhất đều là các mặt, các bộ phận tồn tại trong cái riêng và trong điều kiện xác định có thể chuyển hóa lẫn nhau."
+  },
+  {
+    "id": 12,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Câu tục ngữ \"Tốt gỗ hơn tốt nước sơn; xấu người đẹp nết còn hơn đẹp người\" thể hiện tư tưởng triết học nào?",
+    "options": [
+      "Mối quan hệ giữa tất nhiên và ngẫu nhiên",
+      "Mối quan hệ giữa khả năng và hiện thực",
+      "Mối quan hệ giữa nguyên nhân và kết quả",
+      "Vai trò quyết định của nội dung đối với hình thức"
+    ],
+    "answer": 3,
+    "explanation": "\"Gỗ\" và \"nết\" tượng trưng cho nội dung bên trong, còn \"nước sơn\" và \"vẻ đẹp bên ngoài\" là hình thức; câu tục ngữ nhấn mạnh vai trò quyết định của nội dung trong mối quan hệ biện chứng với hình thức."
+  },
+  {
+    "id": 13,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Câu tục ngữ \"Không có lửa thì làm sao có khói\" phản ánh trực tiếp cặp phạm trù nào của phép biện chứng duy vật?",
+    "options": [
+      "Tất nhiên và ngẫu nhiên",
+      "Nguyên nhân và kết quả",
+      "Khả năng và hiện thực",
+      "Nội dung và hình thức"
+    ],
+    "answer": 1,
+    "explanation": "Mọi kết quả (\"khói\") đều do những nguyên nhân xác định (\"lửa\") sinh ra, không có kết quả nào xuất hiện vô cớ — thể hiện tính khách quan và phổ biến của mối liên hệ nhân quả."
+  },
+  {
+    "id": 14,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Căn cứ vào mức độ phổ biến, toàn bộ các quy luật trong thế giới được chia thành những nhóm nào sau đây?",
+    "options": [
+      "Quy luật cơ học, quy luật sinh học, quy luật lịch sử",
+      "Quy luật tự nhiên, quy luật xã hội, quy luật tư duy",
+      "Quy luật chủ quan, quy luật khách quan, quy luật tất yếu",
+      "Quy luật riêng, quy luật chung, quy luật phổ biến"
+    ],
+    "answer": 3,
+    "explanation": "Căn cứ vào mức độ phổ biến, quy luật chia thành: quy luật riêng, quy luật chung và quy luật phổ biến. (Còn căn cứ vào lĩnh vực tác động mới chia thành quy luật tự nhiên, quy luật xã hội và quy luật tư duy)."
+  },
+  {
+    "id": 15,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Trong quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất, nhận định nào sau đây đúng về đặc tính của \"chất\" và \"lượng\"?",
+    "options": [
+      "Sự thay đổi về chất chỉ diễn ra một chiều mà không tác động lại lượng",
+      "Lượng là mặt tương đối ổn định, còn chất là mặt dễ biến đổi hơn",
+      "Chất là mặt tương đối ổn định, còn lượng là mặt thường xuyên biến đổi",
+      "Cả chất lẫn lượng đều hoàn toàn bất biến trong suốt quá trình tồn tại"
+    ],
+    "answer": 2,
+    "explanation": "Trong sự thống nhất giữa chất và lượng, chất là mặt tương đối ổn định (trong giới hạn độ), còn lượng là mặt động, thường xuyên biến đổi trước."
+  },
+  {
+    "id": 16,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Trong phép biện chứng duy vật, điểm giới hạn mà tại đó sự tích lũy về lượng phá vỡ độ cũ, làm bắt đầu xảy ra bước nhảy về chất được gọi là gì?",
+    "options": [
+      "Độ của sự vật",
+      "Bước nhảy cục bộ",
+      "Bước nhảy toàn bộ",
+      "Điểm nút"
+    ],
+    "answer": 3,
+    "explanation": "Điểm nút là điểm giới hạn mà tại đó sự thay đổi về lượng đã đủ để phá vỡ độ cũ, làm chất cũ chuyển hóa thành chất mới thông qua bước nhảy."
+  },
+  {
+    "id": 17,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Trong quy luật thống nhất và đấu tranh của các mặt đối lập, tính chất của \"sự thống nhất\" và \"sự đấu tranh\" giữa các mặt đối lập lần lượt là gì?",
+    "options": [
+      "Cả thống nhất và đấu tranh đều mang tính tương đối",
+      "Thống nhất là tương đối; đấu tranh là tuyệt đối",
+      "Thống nhất là tuyệt đối; đấu tranh là tương đối",
+      "Cả thống nhất và đấu tranh đều mang tính tuyệt đối"
+    ],
+    "answer": 1,
+    "explanation": "Trong mâu thuẫn biện chứng, sự thống nhất của các mặt đối lập có tính tạm thời, tương đối (gắn với đứng im tương đối), còn sự đấu tranh giữa các mặt đối lập là tuyệt đối (gắn với vận động tuyệt đối)."
+  },
+  {
+    "id": 18,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Trong ba quy luật cơ bản của phép biện chứng duy vật, quy luật phủ định của phủ định vạch rõ phương diện nào của sự vận động, phát triển?",
+    "options": [
+      "Nguồn gốc, động lực của sự vận động và phát triển",
+      "Tiêu chuẩn kiểm nghiệm của quá trình nhận thức",
+      "Cách thức chung nhất của sự vận động và phát triển",
+      "Khuynh hướng chung của sự vận động và phát triển"
+    ],
+    "answer": 3,
+    "explanation": "Ba quy luật cơ bản trả lời 3 câu hỏi khác nhau: Lượng - Chất chỉ ra cách thức; Mâu thuẫn chỉ ra nguồn gốc, động lực; Phủ định của phủ định chỉ ra khuynh hướng (tiến lên theo đường xoáy ốc)."
+  },
+  {
+    "id": 19,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Câu tục ngữ \"Đi một ngày đàng, học một sàng khôn\" thể hiện trực tiếp luận điểm nào của lý luận nhận thức duy vật biện chứng?",
+    "options": [
+      "Tồn tại xã hội quyết định ý thức xã hội",
+      "Thực tiễn là cơ sở, động lực của nhận thức",
+      "Bản chất bộc lộ qua hiện tượng bên ngoài",
+      "Mâu thuẫn bên trong quyết định sự phát triển"
+    ],
+    "answer": 1,
+    "explanation": "Việc đi nhiều, trải nghiệm thực tế (\"đi một ngày đàng\") giúp con người thu nhận tri thức mới và mở mang hiểu biết (\"học một sàng khôn\") — khẳng định thực tiễn là cơ sở, nguồn gốc và động lực của nhận thức."
+  },
+  {
+    "id": 20,
+    "topic": "Chương 2: Chủ nghĩa duy vật biện chứng",
+    "question": "Theo lý luận nhận thức duy vật biện chứng, câu tục ngữ \"Lên non mới biết non cao; lội sông mới biết sông nào cạn sâu\" thể hiện rõ nhất vai trò nào của thực tiễn?",
+    "options": [
+      "Thực tiễn là tiêu chuẩn kiểm tra chân lý",
+      "Thực tiễn là giai đoạn nhận thức lý tính",
+      "Thực tiễn thay thế hoàn toàn lý luận",
+      "Thực tiễn là mục đích của nhận thức"
+    ],
+    "answer": 0,
+    "explanation": "Chỉ khi trực tiếp trải nghiệm trong thực tiễn (\"lên non\", \"lội sông\") con người mới xác minh được chính xác độ cao, độ nông sâu — minh họa sinh động cho vai trò thực tiễn là tiêu chuẩn của chân lý."
+  },
+  {
+    "id": 21,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Theo chủ nghĩa duy vật lịch sử, khái niệm \"sự sản xuất xã hội\" bao gồm ba phương diện cơ bản nào?",
+    "options": [
+      "Sản xuất vật chất, sản xuất tinh thần và sản xuất ra bản thân con người",
+      "Sản xuất tự nhiên, sản xuất văn hóa nghệ thuật và sản xuất thể chế chính trị",
+      "Sản xuất tư liệu sản xuất, sản xuất hàng hóa và sản xuất giá trị thặng dư",
+      "Sản xuất công nghiệp, sản xuất nông nghiệp và sản xuất dịch vụ xã hội"
+    ],
+    "answer": 0,
+    "explanation": "Sản xuất xã hội gồm 3 phương diện gắn bó chặt chẽ: sản xuất vật chất (giữ vai trò cơ sở), sản xuất tinh thần và sản xuất ra bản thân con người."
+  },
+  {
+    "id": 22,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Theo C. Mác, tiêu chuẩn căn bản để phân biệt các \"thời đại kinh tế\" khác nhau trong lịch sử là gì?",
+    "options": [
+      "Số lượng dân cư và diện tích lãnh thổ của quốc gia đó",
+      "Sản xuất được tiến hành bằng cách nào, với công cụ lao động gì",
+      "Xã hội đó sản xuất ra loại sản phẩm gì để tiêu dùng",
+      "Mức độ phát triển của các thiết chế tôn giáo và văn hóa"
+    ],
+    "answer": 1,
+    "explanation": "C. Mác khẳng định: \"Những thời đại kinh tế khác nhau không phải ở chỗ chúng sản xuất ra cái gì, mà là ở chỗ chúng sản xuất bằng cách nào, với những tư liệu lao động nào\" (trình độ công cụ lao động / LLSX)."
+  },
+  {
+    "id": 23,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Xét về mặt cấu trúc, lực lượng sản xuất được xem xét trên hai mặt cơ bản nào?",
+    "options": [
+      "Mặt đời sống vật chất và mặt đời sống tinh thần",
+      "Mặt cơ sở hạ tầng kinh tế và kiến trúc thượng tầng",
+      "Mặt tự nhiên khách quan và mặt tư tưởng chủ quan",
+      "Mặt kinh tế - kỹ thuật và mặt kinh tế - xã hội"
+    ],
+    "answer": 3,
+    "explanation": "Về cấu trúc, lực lượng sản xuất gồm mặt kinh tế - kỹ thuật (tư liệu sản xuất) và mặt kinh tế - xã hội (người lao động với tri thức, kỹ năng, kinh nghiệm)."
+  },
+  {
+    "id": 24,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Trong thời đại hiện nay, yếu tố nào ngày càng trở thành \"lực lượng sản xuất trực tiếp\" tạo bước nhảy vọt về năng suất lao động?",
+    "options": [
+      "Quy mô lao động thủ công giản đơn",
+      "Hệ thống tín ngưỡng truyền thống",
+      "Tài nguyên khoáng sản thô có sẵn",
+      "Khoa học và công nghệ hiện đại"
+    ],
+    "answer": 3,
+    "explanation": "C. Mác đã dự báo và thực tiễn ngày nay chứng minh khoa học - công nghệ hiện đại thẩm thấu vào mọi yếu tố của LLSX (công cụ, đối tượng, trình độ người lao động) và trở thành lực lượng sản xuất trực tiếp."
+  },
+  {
+    "id": 25,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Theo chủ nghĩa duy vật lịch sử, yếu tố nào giữ vai trò quyết định nhất đối với sự biến đổi của quan hệ sản xuất?",
+    "options": [
+      "Truyền thống đạo đức của cộng đồng dân cư",
+      "Trình độ phát triển của lực lượng sản xuất",
+      "Sự phong phú của tài nguyên thiên nhiên",
+      "Ý muốn chủ quan của giai cấp thống trị"
+    ],
+    "answer": 1,
+    "explanation": "Theo quy luật QHSX phù hợp với trình độ phát triển của LLSX, lực lượng sản xuất là yếu tố năng động, phát triển trước và giữ vai trò quyết định sự hình thành, biến đổi của quan hệ sản xuất."
+  },
+  {
+    "id": 26,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Khái niệm \"kiến trúc thượng tầng\" trong chủ nghĩa duy vật lịch sử dùng để chỉ toàn bộ yếu tố nào sau đây?",
+    "options": [
+      "Toàn bộ các quan hệ sản xuất hợp thành cơ cấu kinh tế xã hội",
+      "Toàn bộ công cụ lao động, nhà xưởng và phương tiện sản xuất",
+      "Toàn bộ quan điểm tư tưởng và các thiết chế xã hội tương ứng",
+      "Toàn bộ điều kiện địa lý tự nhiên và mật độ dân số của xã hội"
+    ],
+    "answer": 2,
+    "explanation": "Kiến trúc thượng tầng là toàn bộ những quan điểm, tư tưởng xã hội (chính trị, pháp quyền, đạo đức, tôn giáo, nghệ thuật, triết học...) cùng với những thiết chế xã hội tương ứng (nhà nước, đảng phái, giáo hội, đoàn thể...) hình thành trên một cơ sở hạ tầng nhất định."
+  },
+  {
+    "id": 27,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Theo cấu trúc của hình thái kinh tế - xã hội, đường lối, chủ trương của Đảng Cộng sản Việt Nam là một bộ phận thuộc phạm trù nào?",
+    "options": [
+      "Cơ sở hạ tầng kinh tế xã hội",
+      "Lực lượng sản xuất vật chất",
+      "Phương thức sản xuất xã hội",
+      "Kiến trúc thượng tầng"
+    ],
+    "answer": 3,
+    "explanation": "Đường lối, quan điểm chính trị của Đảng Cộng sản Việt Nam là yếu tố thuộc hệ thống quan điểm tư tưởng chính trị và thiết chế chính trị — tức là thuộc kiến trúc thượng tầng."
+  },
+  {
+    "id": 28,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Trong xã hội có đối kháng giai cấp, sự biến đổi từ cơ sở hạ tầng dẫn tới biến đổi căn bản trong kiến trúc thượng tầng tất yếu phải thông qua con đường nào?",
+    "options": [
+      "Thông qua sự tự nguyện nhượng bộ của giai cấp thống trị",
+      "Thông qua đấu tranh giai cấp và cách mạng xã hội",
+      "Thông qua quá trình giao lưu văn hóa giữa các dân tộc",
+      "Thông qua tuyên truyền giáo dục đạo đức thuần túy"
+    ],
+    "answer": 1,
+    "explanation": "Trong xã hội có giai cấp đối kháng, giai cấp thống trị luôn dùng bộ máy nhà nước bảo vệ cơ sở hạ tầng cũ nên sự thay đổi căn bản kiến trúc thượng tầng tất yếu diễn ra thông qua đấu tranh giai cấp, đỉnh cao là cách mạng xã hội."
+  },
+  {
+    "id": 29,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Cấu trúc cơ bản của một hình thái kinh tế - xã hội bao gồm ba yếu tố nền tảng nào?",
+    "options": [
+      "Lực lượng sản xuất, mật độ dân số và hệ thống pháp luật nhà nước",
+      "Cơ sở hạ tầng, kiến trúc thượng tầng và điều kiện địa lý tự nhiên",
+      "Lực lượng sản xuất, quan hệ sản xuất và kiến trúc thượng tầng",
+      "Tồn tại xã hội, ý thức xã hội và các hình thức cộng đồng người"
+    ],
+    "answer": 2,
+    "explanation": "Cấu trúc một hình thái kinh tế - xã hội gồm 3 yếu tố cơ bản: Lực lượng sản xuất (nền tảng vật chất - kỹ thuật), Quan hệ sản xuất (cơ sở hạ tầng — tiêu chuẩn khách quan phân biệt chế độ xã hội) và Kiến trúc thượng tầng."
+  },
+  {
+    "id": 30,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Theo chủ nghĩa duy vật lịch sử, sự phát triển \"bỏ qua\" một hay vài hình thái kinh tế - xã hội ở một số quốc gia phụ thuộc vào điều kiện nào?",
+    "options": [
+      "Điều kiện khách quan của thời đại và nhân tố chủ quan mỗi quốc gia",
+      "Chỉ phụ thuộc vào vị trí địa lý thuận lợi và tài nguyên dồi dào",
+      "Sự bắt buộc áp đặt từ bên ngoài của các cường quốc kinh tế",
+      "Hoàn toàn phụ thuộc vào ý muốn chủ quan của nhà cầm quyền"
+    ],
+    "answer": 0,
+    "explanation": "Phát triển rút ngắn, bỏ qua một hoặc vài hình thái KT-XH không phải tùy tiện mà đòi hỏi hội tụ đủ điều kiện khách quan của thời đại (sự phát triển chung của nhân loại) và nhân tố chủ quan của quốc gia, dân tộc đó."
+  },
+  {
+    "id": 31,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Học thuyết nào được xem là \"hạt nhân\" lý luận của chủ nghĩa duy vật lịch sử, đem lại cơ sở khoa học cho con đường quá độ lên CNXH ở Việt Nam?",
+    "options": [
+      "Học thuyết hình thái kinh tế - xã hội",
+      "Học thuyết về tâm lý học tập thể xã hội",
+      "Học thuyết về nguồn gốc tự nhiên của ý thức",
+      "Học thuyết về các giai đoạn nhận thức chân lý"
+    ],
+    "answer": 0,
+    "explanation": "Học thuyết hình thái kinh tế - xã hội là hạt nhân của chủ nghĩa duy vật lịch sử, cung cấp cơ sở khoa học vững chắc để Đảng ta xác định con đường quá độ lên CNXH bỏ qua chế độ TBCN."
+  },
+  {
+    "id": 32,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Theo chủ nghĩa duy vật lịch sử, sự phân chia một xã hội thành các giai cấp trước hết bắt nguồn từ nguyên nhân nào?",
+    "options": [
+      "Nguyên nhân tôn giáo",
+      "Nguyên nhân tâm lý",
+      "Nguyên nhân tư tưởng",
+      "Nguyên nhân kinh tế"
+    ],
+    "answer": 3,
+    "explanation": "Sự phân hóa giai cấp trong xã hội không do màu da, tài năng hay ý muốn chính trị mà trước hết bắt nguồn từ nguyên nhân kinh tế (phát triển LLSX làm xuất hiện của dư và chế độ tư hữu về tư liệu sản xuất)."
+  },
+  {
+    "id": 33,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Cơ sở khách quan trực tiếp để xác định và phân biệt các giai cấp khác nhau trong xã hội theo triết học Mác - Lênin là gì?",
+    "options": [
+      "Địa bàn cư trú",
+      "Quan hệ sản xuất",
+      "Trình độ học vấn",
+      "Tín ngưỡng tôn giáo"
+    ],
+    "answer": 1,
+    "explanation": "Trong định nghĩa của V.I. Lênin, các giai cấp được phân biệt căn cứ vào địa vị của họ trong một hệ thống sản xuất xã hội (quan hệ sở hữu TLSX, vai trò tổ chức quản lý và phương thức phân phối) — tức là căn cứ vào quan hệ sản xuất."
+  },
+  {
+    "id": 34,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Vấn đề trung tâm, cơ bản nhất của cuộc đấu tranh giai cấp trong xã hội có đối kháng giai cấp là gì?",
+    "options": [
+      "Chiếm giữ và sử dụng quyền lực nhà nước",
+      "Đòi tăng lương và giảm giờ làm hàng ngày",
+      "Phổ biến các tác phẩm văn học nghệ thuật mới",
+      "Thay đổi phong tục tập quán trong đời sống"
+    ],
+    "answer": 0,
+    "explanation": "Mọi cuộc đấu tranh giai cấp đều mang tính chính trị và có vấn đề trung tâm, cơ bản là vấn đề chính quyền nhà nước (chiếm giữ quyền lực nhà nước để bảo vệ lợi ích kinh tế căn bản của giai cấp mình)."
+  },
+  {
+    "id": 35,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Trong các hình thức cộng đồng người trước khi hình thành dân tộc, hình thức nào xuất hiện gắn liền với sự hình thành của xã hội có giai cấp và nhà nước đầu tiên?",
+    "options": [
+      "Thị tộc",
+      "Bộ tộc",
+      "Bộ lạc",
+      "Bầy người nguyên thủy"
+    ],
+    "answer": 1,
+    "explanation": "Thị tộc và bộ lạc là các hình thức cộng đồng thời công xã nguyên thủy (chưa có giai cấp, nhà nước); còn bộ tộc hình thành khi xã hội bước vào thời kỳ có phân hóa giai cấp và nhà nước (chiếm hữu nô lệ, phong kiến)."
+  },
+  {
+    "id": 36,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Theo Giáo trình Triết học Mác - Lênin (2021), cộng đồng dân tộc được đặc trưng bởi mấy dấu hiệu cơ bản?",
+    "options": [
+      "Năm đặc trưng",
+      "Sáu đặc trưng",
+      "Bốn đặc trưng",
+      "Ba đặc trưng"
+    ],
+    "answer": 0,
+    "explanation": "Dân tộc có 5 đặc trưng cơ bản: cộng đồng ổn định trên một lãnh thổ thống nhất; thống nhất về ngôn ngữ; thống nhất về kinh tế; bền vững về văn hóa và tâm lý, tính cách; và có một nhà nước, pháp luật thống nhất."
+  },
+  {
+    "id": 37,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Điền cụm từ thích hợp để hoàn thiện luận điểm về quan hệ lợi ích: \"Trong xã hội có giai cấp, lợi ích nhân loại ........ với lợi ích giai cấp, lợi ích dân tộc và ........ bởi lợi ích giai cấp và dân tộc.\"",
+    "options": [
+      "không tách rời - hoàn toàn độc lập",
+      "tách rời hoàn toàn - bị chi phối",
+      "không ràng buộc - không chi phối",
+      "không tách rời - bị chi phối"
+    ],
+    "answer": 3,
+    "explanation": "Trong xã hội có giai cấp, lợi ích nhân loại không tồn tại trừu tượng tách rời mà gắn bó chặt chẽ (không tách rời) với lợi ích giai cấp, lợi ích dân tộc và bị chi phối bởi chúng."
+  },
+  {
+    "id": 38,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Kiểu nhà nước đầu tiên xuất hiện trong lịch sử xã hội loài người là kiểu nhà nước nào?",
+    "options": [
+      "Nhà nước tư sản",
+      "Nhà nước phong kiến",
+      "Nhà nước chủ nô",
+      "Nhà nước vô sản"
+    ],
+    "answer": 2,
+    "explanation": "Khi chế độ công xã nguyên thủy tan rã và xã hội phân chia thành hai giai cấp đối kháng đầu tiên (chủ nô và nô lệ), kiểu nhà nước đầu tiên ra đời trong lịch sử là nhà nước chủ nô."
+  },
+  {
+    "id": 39,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Theo chủ nghĩa Mác - Lênin, bản chất của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam được xác định như thế nào?",
+    "options": [
+      "Nhà nước của riêng tầng lớp doanh nhân và trí thức",
+      "Nhà nước phi giai cấp đứng ngoài sự lãnh đạo của Đảng",
+      "Nhà nước của nhân dân, do nhân dân và vì nhân dân",
+      "Nhà nước phân lập quyền lực tuyệt đối giữa các đảng phái"
+    ],
+    "answer": 2,
+    "explanation": "Nhà nước pháp quyền XHCN Việt Nam mang bản chất giai cấp công nhân, tính nhân dân rộng rãi và tính dân tộc sâu sắc — là Nhà nước của nhân dân, do nhân dân và vì nhân dân dưới sự lãnh đạo của Đảng Cộng sản Việt Nam."
+  },
+  {
+    "id": 40,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Nguyên nhân sâu xa nhất làm bùng nổ mọi cuộc cách mạng xã hội trong lịch sử là gì?",
+    "options": [
+      "Nguyên nhân tâm lý xã hội bất mãn",
+      "Nguyên nhân kinh tế (mâu thuẫn LLSX - QHSX)",
+      "Nguyên nhân mâu thuẫn tôn giáo sắc tộc",
+      "Nguyên nhân tác động từ bên ngoài"
+    ],
+    "answer": 1,
+    "explanation": "Nguyên nhân sâu xa nhất của cách mạng xã hội là nguyên nhân kinh tế: mâu thuẫn gay gắt giữa lực lượng sản xuất tiến bộ với quan hệ sản xuất đã lỗi thời, kìm hãm nó."
+  },
+  {
+    "id": 41,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Trong các cuộc cách mạng xã hội của lịch sử nhân loại, vì sao cách mạng vô sản được coi là cuộc cách mạng sâu sắc và triệt để nhất?",
+    "options": [
+      "Chỉ thay đổi nhân sự lãnh đạo nhà nước nhưng giữ nguyên sở hữu cũ",
+      "Xóa bỏ triệt để chế độ tư hữu sinh ra đối kháng và áp bức giai cấp",
+      "Chỉ thay thế hình thức bóc lột phong kiến bằng bóc lột tư bản mới",
+      "Diễn ra trong thời gian ngắn nhất và không cần tổ chức chính đảng"
+    ],
+    "answer": 1,
+    "explanation": "Khác với các cuộc cách mạng trước đó chỉ thay chế độ bóc lột này bằng chế độ bóc lột khác, cách mạng vô sản xóa bỏ tận gốc chế độ tư hữu tư bản chủ nghĩa, hướng tới xóa bỏ hoàn toàn áp bức, bóc lột giai cấp."
+  },
+  {
+    "id": 42,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Mục tiêu xuyên suốt của cách mạng Việt Nam dưới sự lãnh đạo của Đảng Cộng sản Việt Nam là gì?",
+    "options": [
+      "Phát triển kinh tế tư bản chủ nghĩa thuần túy",
+      "Khôi phục lại các thiết chế phong kiến cổ truyền",
+      "Độc lập dân tộc gắn liền với chủ nghĩa xã hội",
+      "Chỉ dừng ở giải phóng dân tộc khỏi ách thuộc địa"
+    ],
+    "answer": 2,
+    "explanation": "Độc lập dân tộc gắn liền với chủ nghĩa xã hội là sợi chỉ đỏ xuyên suốt, là mục tiêu kiên định của cách mạng Việt Nam từ khi Đảng ra đời đến nay."
+  },
+  {
+    "id": 43,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Khái niệm \"tồn tại xã hội\" trong chủ nghĩa duy vật lịch sử dùng để chỉ yếu tố nào sau đây?",
+    "options": [
+      "Toàn bộ đời sống tinh thần và văn hóa của xã hội",
+      "Toàn bộ các học thuyết triết học và khoa học tự nhiên",
+      "Toàn bộ sinh hoạt vật chất và điều kiện sinh hoạt vật chất",
+      "Toàn bộ hệ thống pháp luật và thiết chế nhà nước"
+    ],
+    "answer": 2,
+    "explanation": "Tồn tại xã hội là toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội (gồm phương thức sản xuất, điều kiện tự nhiên - địa lý và dân số - mật độ dân số)."
+  },
+  {
+    "id": 44,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Trong xã hội có giai cấp, vì sao ý thức xã hội tất yếu mang tính giai cấp sâu sắc?",
+    "options": [
+      "Do điều kiện khí hậu tự nhiên và địa hình phân bố không đồng đều giữa các vùng",
+      "Do sở thích thẩm mỹ cá nhân hoàn toàn ngẫu nhiên khác nhau giữa mọi người",
+      "Do sự khác nhau về thể chất di truyền sinh học giữa các nhóm người",
+      "Do điều kiện sinh hoạt vật chất, địa vị và lợi ích giai cấp khác nhau"
+    ],
+    "answer": 3,
+    "explanation": "Vì các giai cấp có điều kiện sinh hoạt vật chất, địa vị kinh tế - xã hội và lợi ích khác nhau (thậm chí đối lập nhau) nên cách phản ánh hiện thực — tức ý thức xã hội của họ — tất yếu mang tính giai cấp."
+  },
+  {
+    "id": 45,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Trong bảy hình thái ý thức xã hội cơ bản, hình thái ý thức chính trị chỉ xuất hiện trong loại hình xã hội nào?",
+    "options": [
+      "Trong xã hội có giai cấp và có nhà nước",
+      "Chỉ trong xã hội tư bản công nghiệp hiện đại",
+      "Trong xã hội công xã nguyên thủy sơ khai",
+      "Trong mọi cộng đồng thị tộc và bộ lạc cổ đại"
+    ],
+    "answer": 0,
+    "explanation": "Ý thức chính trị gắn liền trực tiếp với quan hệ giữa các giai cấp và vấn đề quyền lực nhà nước, nên chỉ xuất hiện khi xã hội đã phân chia giai cấp và ra đời nhà nước."
+  },
+  {
+    "id": 46,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Trong lịch sử tư tưởng, triết học Mác đã tiếp thu có chọn lọc phép biện chứng của Hêghen và chủ nghĩa duy vật của Phoiơbắc. Điều này thể hiện đặc điểm nào trong tính độc lập tương đối của ý thức xã hội?",
+    "options": [
+      "Ý thức xã hội thường lạc hậu hơn tồn tại xã hội",
+      "Các hình thái ý thức xã hội không tác động lẫn nhau",
+      "Ý thức xã hội hoàn toàn tách rời tồn tại xã hội",
+      "Ý thức xã hội có tính kế thừa trong sự phát triển"
+    ],
+    "answer": 3,
+    "explanation": "Tiến trình phát triển của ý thức xã hội luôn có tính kế thừa: tư tưởng của thời đại sau kế thừa có chọn lọc những giá trị hợp lý từ di sản tư tưởng của các thời đại đi trước."
+  },
+  {
+    "id": 47,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Điền cụm từ thích hợp để hoàn thiện câu nói kinh điển của Ph. Ăngghen: \"Người là giống vật duy nhất có thể bằng ........ mà thoát khỏi trạng thái thuần túy là loài vật.\"",
+    "options": [
+      "lao động",
+      "tín ngưỡng",
+      "tiến hóa",
+      "ngôn ngữ"
+    ],
+    "answer": 0,
+    "explanation": "Trong \"Biện chứng của tự nhiên\", Ph. Ăngghen nhấn mạnh chính lao động là yếu tố quyết định giúp con người vượt khỏi trạng thái thuần túy là loài vật."
+  },
+  {
+    "id": 48,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Điền cụm từ thích hợp để hoàn thiện luận điểm của Ph. Ăngghen: \"Xã hội không thể nào giải phóng cho mình được, nếu không giải phóng cho ........\"",
+    "options": [
+      "bộ máy nhà nước",
+      "tầng lớp trí thức",
+      "mỗi cá nhân riêng biệt",
+      "giai cấp lãnh đạo"
+    ],
+    "answer": 2,
+    "explanation": "Ph. Ăngghen khẳng định trong \"Chống Đuyrinh\": \"Xã hội không thể nào giải phóng cho mình được, nếu không giải phóng cho mỗi cá nhân riêng biệt\" — thể hiện mục tiêu nhân văn giải phóng từng con người cụ thể."
+  },
+  {
+    "id": 49,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Theo chủ nghĩa duy vật lịch sử, mối quan hệ giữa quần chúng nhân dân và lãnh tụ là mối quan hệ như thế nào?",
+    "options": [
+      "Quan hệ thống nhất biện chứng",
+      "Quan hệ tách rời độc lập nhau",
+      "Quan hệ loại trừ đối kháng nhau",
+      "Quan hệ lệ thuộc một chiều tuyệt đối"
+    ],
+    "answer": 0,
+    "explanation": "Quần chúng nhân dân và lãnh tụ thống nhất biện chứng: phong trào quần chúng sản sinh ra lãnh tụ và quyết định thắng lợi cuối cùng, còn lãnh tụ định hướng, tổ chức và thúc đẩy phong trào phát triển."
+  },
+  {
+    "id": 50,
+    "topic": "Chương 3: Chủ nghĩa duy vật lịch sử",
+    "question": "Theo tư tưởng Hồ Chí Minh, tiêu chuẩn của con người phát triển toàn diện là gì?",
+    "options": [
+      "Chỉ cần giỏi chuyên môn kỹ thuật",
+      "Chỉ cần am hiểu kiến thức sách vở",
+      "Có cả đức và tài (vừa hồng vừa chuyên)",
+      "Chỉ cần có sức khỏe thể chất tốt"
+    ],
+    "answer": 2,
+    "explanation": "Chủ tịch Hồ Chí Minh khẳng định con người toàn diện phải có cả đức và tài (\"vừa hồng vừa chuyên\"), trong đó đạo đức cách mạng là cái gốc."
+  }
+]
