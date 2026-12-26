@@ -4,6 +4,7 @@ import {
   ArrowRight,
   ArrowUpDown,
   CheckCircle2,
+  Clock,
   Filter,
   Flame,
   Grid2x2,
@@ -35,6 +36,7 @@ interface QuizViewProps {
   initialFilter?: FilterType;
   onUpdateProgress: (next: QuizProgress) => void;
   onUpdateSettings: (patch: Partial<AppSettings>) => void;
+  onSwitchToExam?: () => void;
   onBack: () => void;
 }
 
@@ -93,6 +95,7 @@ export function QuizView({
   initialFilter = 'all',
   onUpdateProgress,
   onUpdateSettings,
+  onSwitchToExam,
   onBack,
 }: QuizViewProps) {
   const [filter, setFilter] = useState<FilterType>(initialFilter);
@@ -620,6 +623,17 @@ export function QuizView({
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
+            {onSwitchToExam && (
+              <button
+                onClick={onSwitchToExam}
+                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold bg-violet-600 hover:bg-violet-700 text-white shadow-sm transition-colors cursor-pointer"
+                title="Chuyển sang chế độ Thi thử tính giờ, ẩn đáp án, cắm cờ"
+              >
+                <Clock className="w-3.5 h-3.5" />
+                Thi thử
+              </button>
+            )}
+
             <button
               onClick={handleToggleShuffle}
               className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold transition-colors cursor-pointer ${

@@ -1,5 +1,5 @@
-import { ArrowLeft, CheckCircle2, FileText, Flame, Network, Play, RotateCcw, Star, XCircle } from 'lucide-react';
-import type { FilterType, GuideTab, QuizProgress, Section, Subject } from '../types';
+import { ArrowLeft, CheckCircle2, Clock, FileText, Flame, Network, Play, RotateCcw, Star, XCircle } from 'lucide-react';
+import type { FilterType, GuideTab, QuizMode, QuizProgress, Section, Subject } from '../types';
 import { summarizeProgress } from '../utils/storage';
 
 interface SectionViewProps {
@@ -7,7 +7,10 @@ interface SectionViewProps {
   section: Section;
   allProgress: Record<string, QuizProgress>;
   onBack: () => void;
-  onStartQuiz: (quizId: string, options?: { reset?: boolean; initialFilter?: FilterType }) => void;
+  onStartQuiz: (
+    quizId: string,
+    options?: { reset?: boolean; initialFilter?: FilterType; mode?: QuizMode }
+  ) => void;
   onOpenGuide?: (guideId: string, tab?: GuideTab) => void;
 }
 
@@ -151,11 +154,20 @@ export function SectionView({
                     )}
 
                     <button
-                      onClick={() => onStartQuiz(quiz.id)}
+                      onClick={() => onStartQuiz(quiz.id, { mode: 'exam' })}
+                      className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl font-semibold text-sm bg-violet-600 hover:bg-violet-700 text-white shadow-sm shadow-violet-500/20 transition-colors cursor-pointer"
+                      title="Thi thử tính giờ đếm ngược, ẩn đáp án và cắm cờ câu khó"
+                    >
+                      <Clock className="w-4 h-4" />
+                      Thi thử
+                    </button>
+
+                    <button
+                      onClick={() => onStartQuiz(quiz.id, { mode: 'practice' })}
                       className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm shadow-indigo-500/20 transition-colors cursor-pointer"
                     >
                       <Play className="w-4 h-4 fill-current" />
-                      {hasStarted ? 'Làm tiếp' : 'Bắt đầu làm'}
+                      {hasStarted ? 'Làm tiếp' : 'Ôn tập'}
                     </button>
 
                     {hasStarted && (

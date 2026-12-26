@@ -13,28 +13,23 @@
         {
           "id": "triet-de-thi-thu-cuoi-ky",
           "name": "Bộ đề thi thử cuối kỳ (50 câu • 10% C1 • 30% C2 • 60% C3)",
-          "description": "3 đề thi thử độc lập chuẩn ma trận thi cuối kỳ (5 câu Chương 1, 15 câu Chương 2, 30 câu Chương 3), chuẩn kiểm định Python, 0 câu trùng lặp giữa các đề.",
+          "description": "Đề thi chuẩn ma trận cuối kỳ (5 câu Chương 1, 15 câu Chương 2, 30 câu Chương 3), hỗ trợ chế độ Thi thử tính giờ đếm ngược, ẩn đáp án và cắm cờ câu khó.",
           "quizzes": [
+            {
+              "id": "triet-de-thi-cuoi-ky-chuan-mau",
+              "title": "Đề thi cuối kỳ chuẩn mẫu đề trường (50 câu)",
+              "description": "Biên soạn & chọn lọc theo phong cách ngân hàng đề thi đại học (mã 003923): ngắn gọn, bẫy khái niệm sắc nét, đủ 3 mức Dễ–TB–Khó, chuẩn ma trận 5 C1 • 15 C2 • 30 C3.",
+              "questionCount": 50,
+              "defaultExamMinutes": 45,
+              "file": "data/triet-hoc/de-thi-cuoi-ky-chuan-mau.json"
+            },
             {
               "id": "triet-de-thi-thu-01",
               "title": "Đề thi thử cuối kỳ số 01 (50 câu)",
-              "description": "Chuẩn ma trận 5 câu Chương 1 • 15 câu Chương 2 • 30 câu Chương 3. Trọng tâm nền tảng kinh điển, phân biệt bẫy khái niệm và quy luật cơ bản.",
+              "description": "Đề thi thử số 01 (giữ nguyên tiến trình đã làm): chuẩn ma trận 5 câu Chương 1 • 15 câu Chương 2 • 30 câu Chương 3.",
               "questionCount": 50,
+              "defaultExamMinutes": 45,
               "file": "data/triet-hoc/de-thi-thu-01.json"
-            },
-            {
-              "id": "triet-de-thi-thu-02",
-              "title": "Đề thi thử cuối kỳ số 02 (50 câu)",
-              "description": "Chuẩn ma trận 5 câu Chương 1 • 15 câu Chương 2 • 30 câu Chương 3. Trọng tâm cặp phạm trù, quy luật phủ định, tính độc lập tương đối YTXH và con người.",
-              "questionCount": 50,
-              "file": "data/triet-hoc/de-thi-thu-02.json"
-            },
-            {
-              "id": "triet-de-thi-thu-03",
-              "title": "Đề thi thử cuối kỳ số 03 (50 câu)",
-              "description": "Chuẩn ma trận 5 câu Chương 1 • 15 câu Chương 2 • 30 câu Chương 3. Tăng cường câu vận dụng thực tiễn, liên hệ đổi mới Việt Nam và bẫy thi kinh điển.",
-              "questionCount": 50,
-              "file": "data/triet-hoc/de-thi-thu-03.json"
             }
           ]
         },

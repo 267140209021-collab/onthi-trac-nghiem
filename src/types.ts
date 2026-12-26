@@ -5,7 +5,10 @@ export interface QuizMeta {
   questionCount: number;
   file: string;
   guideId?: string;
+  defaultExamMinutes?: number;
 }
+
+export type QuizMode = 'practice' | 'exam';
 
 export interface Section {
   id: string;

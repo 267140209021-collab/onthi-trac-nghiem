@@ -8,6 +8,7 @@ import type {
   GuideTab,
   LastQuizRef,
   Question,
+  QuizMode,
   QuizProgress,
   SyncStatus,
 } from './types';
@@ -33,6 +34,7 @@ import { HomeView } from './components/HomeView';
 import { SubjectView } from './components/SubjectView';
 import { SectionView } from './components/SectionView';
 import { QuizView } from './components/QuizView';
+import { ExamView } from './components/ExamView';
 import { GuideView } from './components/GuideView';
 
 type ViewState =
@@ -45,6 +47,7 @@ type ViewState =
       subjectId: string;
       sectionId: string;
       quizId: string;
+      mode?: QuizMode;
       initialFilter?: FilterType;
     };
 
@@ -365,7 +368,7 @@ export function App() {
       subjectId: string,
       sectionId: string,
       quizId: string,
-      options?: { reset?: boolean; initialFilter?: FilterType }
+      options?: { reset?: boolean; initialFilter?: FilterType; mode?: QuizMode }
     ) => {
       if (options?.reset) {
         const existing = loadQuizProgress(quizId);
@@ -383,6 +386,7 @@ export function App() {
         subjectId,
         sectionId,
         quizId,
+        mode: options?.mode ?? 'practice',
         initialFilter: options?.initialFilter ?? 'all',
       });
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -442,7 +446,8 @@ export function App() {
       });
     }
     if (currentQuiz) {
-      items.push({ label: currentQuiz.title });
+      const modeTag = route.view === 'quiz' && route.mode === 'exam' ? 'Thi thử: ' : '';
+      items.push({ label: `${modeTag}${currentQuiz.title}` });
     }
     return items;
   }, [currentQuiz, currentSection, currentSubject, flushPendingSync, route]);
@@ -550,6 +555,33 @@ export function App() {
               <AlertTriangle className="w-5 h-5 shrink-0" />
               <span className="text-sm font-medium">{quizError}</span>
             </div>
+          ) : route.mode === 'exam' ? (
+            <ExamView
+              key={`exam-${currentQuiz.id}`}
+              quiz={currentQuiz}
+              questions={quizQuestions}
+              progress={allProgress[currentQuiz.id] ?? createEmptyProgress()}
+              settings={settings}
+              onUpdateProgress={(next) => handleUpdateQuizProgress(currentQuiz.id, next)}
+              onSwitchToPractice={() =>
+                setRoute({
+                  view: 'quiz',
+                  subjectId: currentSubject.id,
+                  sectionId: currentSection.id,
+                  quizId: currentQuiz.id,
+                  mode: 'practice',
+                  initialFilter: 'all',
+                })
+              }
+              onBack={() => {
+                flushPendingSync();
+                setRoute({
+                  view: 'section',
+                  subjectId: currentSubject.id,
+                  sectionId: currentSection.id,
+                });
+              }}
+            />
           ) : (
             <QuizView
               key={`${currentQuiz.id}-${route.initialFilter ?? 'all'}`}
@@ -560,6 +592,15 @@ export function App() {
               initialFilter={route.initialFilter}
               onUpdateProgress={(next) => handleUpdateQuizProgress(currentQuiz.id, next)}
               onUpdateSettings={updateSettings}
+              onSwitchToExam={() =>
+                setRoute({
+                  view: 'quiz',
+                  subjectId: currentSubject.id,
+                  sectionId: currentSection.id,
+                  quizId: currentQuiz.id,
+                  mode: 'exam',
+                })
+              }
               onBack={() => {
                 flushPendingSync();
                 setRoute({
