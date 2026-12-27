@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, BookMarked, BookOpenText, Flame, Network, Star } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookMarked, BookOpenCheck, BookOpenText, Flame, Network, Star, XCircle } from 'lucide-react';
 import type { GuideTab, QuizProgress, Subject } from '../types';
 import { summarizeProgress } from '../utils/storage';
 import { IconBadge } from './IconBadge';
@@ -9,6 +9,7 @@ interface SubjectViewProps {
   onBack: () => void;
   onSelectSection: (sectionId: string) => void;
   onSelectGuide: (guideId: string, tab?: GuideTab) => void;
+  onOpenReview: () => void;
 }
 
 export function SubjectView({
@@ -17,12 +18,45 @@ export function SubjectView({
   onBack,
   onSelectSection,
   onSelectGuide,
+  onOpenReview,
 }: SubjectViewProps) {
   const accent = subject.color ?? '#4f46e5';
   const totalMindmaps = (subject.guides ?? []).reduce(
     (sum, g) => sum + (g.mindmaps?.length ?? 0),
     0
   );
+
+  // Aggregate unique review items (wrong / hard / starred) across all sections of this subject
+  const reviewStats = (() => {
+    let wrong = 0;
+    let hard = 0;
+    let starred = 0;
+    let uniqueTotal = 0;
+    for (const sec of subject.sections) {
+      for (const q of sec.quizzes) {
+        const prog = allProgress[q.id];
+        if (!prog) continue;
+        const uniqueIds = new Set<number>();
+        for (const idStr of Object.keys(prog.answers)) {
+          const id = Number(idStr);
+          if (prog.correctMap[id] === false) {
+            wrong++;
+            uniqueIds.add(id);
+          }
+        }
+        for (const id of prog.hard) {
+          hard++;
+          uniqueIds.add(id);
+        }
+        for (const id of prog.starred) {
+          starred++;
+          uniqueIds.add(id);
+        }
+        uniqueTotal += uniqueIds.size;
+      }
+    }
+    return { wrong, hard, starred, uniqueTotal };
+  })();
 
   return (
     <div className="space-y-6">
@@ -48,6 +82,41 @@ export function SubjectView({
           Đổi môn
         </button>
       </div>
+
+      {/* Pre-exam Review Hub Banner */}
+      <section className="rounded-2xl bg-gradient-to-r from-rose-50 via-orange-50 to-amber-50 dark:from-rose-950/40 dark:via-orange-950/30 dark:to-amber-950/30 border border-orange-200/80 dark:border-orange-800/50 p-5 shadow-sm">
+        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div className="space-y-2">
+            <div className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-rose-600 dark:text-rose-400">
+              <BookOpenCheck className="w-4 h-4" />
+              Sổ tay Tổng ôn trước giờ thi (Tự động gom toàn môn)
+            </div>
+            <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              Đọc lướt siêu nhanh đáp án đúng + giải thích, che đáp án tự nhẩm, luyện lại toàn bộ câu hay sai hoặc xuất PDF.
+            </p>
+            <div className="flex flex-wrap items-center gap-2 pt-0.5 text-xs font-bold">
+              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/80 dark:bg-slate-900/70 text-rose-700 dark:text-rose-300 border border-rose-200/70 dark:border-rose-800/60">
+                <XCircle className="w-3.5 h-3.5" /> {reviewStats.wrong} từng sai
+              </span>
+              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/80 dark:bg-slate-900/70 text-orange-700 dark:text-orange-300 border border-orange-200/70 dark:border-orange-800/60">
+                <Flame className="w-3.5 h-3.5 fill-orange-500 text-orange-500" /> {reviewStats.hard} câu khó
+              </span>
+              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/80 dark:bg-slate-900/70 text-amber-700 dark:text-amber-300 border border-amber-200/70 dark:border-amber-800/60">
+                <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-500" /> {reviewStats.starred} câu hay
+              </span>
+            </div>
+          </div>
+
+          <button
+            type="button"
+            onClick={onOpenReview}
+            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-bold text-sm bg-gradient-to-r from-rose-600 to-orange-600 hover:from-rose-700 hover:to-orange-700 text-white shadow-md shadow-rose-500/20 transition-all cursor-pointer shrink-0 self-start md:self-center"
+          >
+            <BookOpenCheck className="w-4 h-4" />
+            Mở Sổ tay đọc lại ({reviewStats.uniqueTotal} câu)
+          </button>
+        </div>
+      </section>
 
       {subject.guides && subject.guides.length > 0 && (
         <div className="space-y-3">

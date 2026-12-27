@@ -36,10 +36,12 @@ import { SectionView } from './components/SectionView';
 import { QuizView } from './components/QuizView';
 import { ExamView } from './components/ExamView';
 import { GuideView } from './components/GuideView';
+import { ReviewHubView } from './components/ReviewHubView';
 
 type ViewState =
   | { view: 'home' }
   | { view: 'subject'; subjectId: string }
+  | { view: 'review'; subjectId: string }
   | { view: 'guide'; subjectId: string; guideId: string; tab?: GuideTab }
   | { view: 'section'; subjectId: string; sectionId: string }
   | {
@@ -427,6 +429,9 @@ export function App() {
         },
       });
     }
+    if (currentSubject && route.view === 'review') {
+      items.push({ label: 'Sổ tay Tổng ôn trước giờ thi' });
+    }
     if (currentSubject && route.view === 'guide') {
       const g = currentSubject.guides?.find((item) => item.id === route.guideId);
       const prefix = route.tab === 'mindmap' ? 'Mindmap' : 'Lý thuyết';
@@ -500,6 +505,10 @@ export function App() {
               setRoute({ view: 'subject', subjectId });
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
+            onOpenReview={(subjectId) => {
+              setRoute({ view: 'review', subjectId });
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
             onResumeQuiz={handleResumeQuiz}
           />
         ) : route.view === 'subject' && currentSubject ? (
@@ -514,6 +523,20 @@ export function App() {
             onSelectGuide={(guideId, tab) => {
               setRoute({ view: 'guide', subjectId: currentSubject.id, guideId, tab });
               window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            onOpenReview={() => {
+              setRoute({ view: 'review', subjectId: currentSubject.id });
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+          />
+        ) : route.view === 'review' && currentSubject ? (
+          <ReviewHubView
+            subject={currentSubject}
+            allProgress={allProgress}
+            onUpdateQuizProgress={handleUpdateQuizProgress}
+            onBack={() => {
+              flushPendingSync();
+              setRoute({ view: 'subject', subjectId: currentSubject.id });
             }}
           />
         ) : route.view === 'guide' && currentSubject && currentSubject.guides ? (
@@ -617,12 +640,13 @@ export function App() {
             allProgress={allProgress}
             lastQuiz={settings.lastQuiz}
             onSelectSubject={(subjectId) => setRoute({ view: 'subject', subjectId })}
+            onOpenReview={(subjectId) => setRoute({ view: 'review', subjectId })}
             onResumeQuiz={handleResumeQuiz}
           />
         )}
       </main>
 
-      <footer className="border-t border-slate-200/70 dark:border-slate-800/70 py-5 text-center text-xs text-slate-400 dark:text-slate-500">
+      <footer className="border-t border-slate-200/70 dark:border-slate-800/70 py-5 text-center text-xs text-slate-400 dark:text-slate-500 print:hidden">
         Web App Ôn Thi Trắc Nghiệm Cá Nhân Hóa • Dữ liệu lưu trực tiếp trên trình duyệt của bạn
       </footer>
     </div>

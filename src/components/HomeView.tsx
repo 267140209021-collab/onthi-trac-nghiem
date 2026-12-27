@@ -1,4 +1,4 @@
-import { ArrowRight, CheckCircle2, Flame, Layers, Play, Star, Target } from 'lucide-react';
+import { ArrowRight, BookOpenCheck, CheckCircle2, Flame, Layers, Play, Star, Target } from 'lucide-react';
 import type { Catalog, LastQuizRef, QuizProgress, Subject } from '../types';
 import { summarizeProgress } from '../utils/storage';
 import { IconBadge } from './IconBadge';
@@ -8,6 +8,7 @@ interface HomeViewProps {
   allProgress: Record<string, QuizProgress>;
   lastQuiz?: LastQuizRef;
   onSelectSubject: (subjectId: string) => void;
+  onOpenReview: (subjectId: string) => void;
   onResumeQuiz: (ref: LastQuizRef) => void;
 }
 
@@ -16,6 +17,7 @@ export function HomeView({
   allProgress,
   lastQuiz,
   onSelectSubject,
+  onOpenReview,
   onResumeQuiz,
 }: HomeViewProps) {
   let grandTotal = 0;
@@ -30,17 +32,27 @@ export function HomeView({
     let correct = 0;
     let starred = 0;
     let hard = 0;
+    let reviewCount = 0;
     let quizCount = 0;
 
     for (const section of subject.sections) {
       for (const quiz of section.quizzes) {
         quizCount++;
-        const s = summarizeProgress(allProgress[quiz.id], quiz.questionCount);
+        const prog = allProgress[quiz.id];
+        const s = summarizeProgress(prog, quiz.questionCount);
         total += s.total;
         answered += s.answered;
         correct += s.correct;
         starred += s.starredCount;
         hard += s.hardCount;
+        if (prog) {
+          const uniq = new Set<number>([...prog.starred, ...prog.hard]);
+          for (const idStr of Object.keys(prog.answers)) {
+            const id = Number(idStr);
+            if (prog.correctMap[id] === false) uniq.add(id);
+          }
+          reviewCount += uniq.size;
+        }
       }
     }
 
@@ -53,7 +65,7 @@ export function HomeView({
     const accuracy = answered > 0 ? Math.round((correct / answered) * 100) : 0;
     const percent = total > 0 ? Math.min(100, Math.round((answered / total) * 100)) : 0;
 
-    return { subject, total, answered, correct, accuracy, percent, starred, hard, quizCount };
+    return { subject, total, answered, correct, accuracy, percent, starred, hard, reviewCount, quizCount };
   });
 
   const grandAccuracy = grandAnswered > 0 ? Math.round((grandCorrect / grandAnswered) * 100) : 0;
@@ -158,12 +170,20 @@ export function HomeView({
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {subjectCards.map(
-            ({ subject, total, answered, accuracy, percent, starred, hard, quizCount }) => {
+            ({ subject, total, answered, accuracy, percent, starred, hard, reviewCount, quizCount }) => {
               const accent = subject.color ?? '#4f46e5';
               return (
-                <button
+                <div
                   key={subject.id}
                   onClick={() => onSelectSubject(subject.id)}
+                  role="button"
+                  tabIndex={0}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                      e.preventDefault();
+                      onSelectSubject(subject.id);
+                    }
+                  }}
                   className="group text-left rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 p-6 shadow-sm hover:shadow-lg hover:-translate-y-0.5 hover:border-indigo-300 dark:hover:border-indigo-700 transition-all duration-200 flex flex-col justify-between gap-5 cursor-pointer"
                 >
                   <div className="space-y-4">
@@ -215,12 +235,28 @@ export function HomeView({
                           <Flame className="w-3.5 h-3.5 text-orange-500" /> {hard}
                         </span>
                       </div>
-                      <span className="inline-flex items-center gap-1 font-semibold text-indigo-600 dark:text-indigo-400 group-hover:translate-x-0.5 transition-transform">
-                        Vào học <ArrowRight className="w-3.5 h-3.5" />
-                      </span>
+                      <div className="flex items-center gap-2">
+                        {reviewCount > 0 && (
+                          <button
+                            type="button"
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              onOpenReview(subject.id);
+                            }}
+                            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg font-bold text-xs bg-rose-50 hover:bg-rose-600 hover:text-white dark:bg-rose-950/60 dark:hover:bg-rose-600 text-rose-700 dark:text-rose-300 border border-rose-200/80 dark:border-rose-800/60 transition-colors cursor-pointer"
+                            title="Mở Sổ tay tổng ôn toàn bộ câu sai, câu khó & câu hay"
+                          >
+                            <BookOpenCheck className="w-3.5 h-3.5" />
+                            Tổng ôn ({reviewCount})
+                          </button>
+                        )}
+                        <span className="inline-flex items-center gap-1 font-semibold text-indigo-600 dark:text-indigo-400 group-hover:translate-x-0.5 transition-transform">
+                          Vào học <ArrowRight className="w-3.5 h-3.5" />
+                        </span>
+                      </div>
                     </div>
                   </div>
-                </button>
+                </div>
               );
             }
           )}
