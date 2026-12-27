@@ -32,6 +32,30 @@
               "file": "data/triet-hoc/de-thi-cuoi-ky-chuan-mau-02.json"
             },
             {
+              "id": "triet-de-thi-cuoi-ky-chuan-mau-03",
+              "title": "Đề thi cuối kỳ chuẩn mẫu đề trường số 03 (50 câu)",
+              "description": "Trọng tâm trường phái triết học, 5 hình thức vận động, không gian – thời gian, 6 cặp phạm trù chuyên sâu, LLSX–QHSX, CSHT–KTTT và đấu tranh giai cấp (5 C1 • 15 C2 • 30 C3).",
+              "questionCount": 50,
+              "defaultExamMinutes": 45,
+              "file": "data/triet-hoc/de-thi-cuoi-ky-chuan-mau-03.json"
+            },
+            {
+              "id": "triet-de-thi-cuoi-ky-chuan-mau-04",
+              "title": "Đề thi cuối kỳ chuẩn mẫu đề trường số 04 (50 câu)",
+              "description": "Đậm chất đề trường với chùm câu điền khuyết kinh điển, chùm tục ngữ triết học (Có thực mới vực được đạo, Nước chảy chỗ trũng, Tích tiểu thành đại...), 3 quy luật & CMXH (5 C1 • 15 C2 • 30 C3).",
+              "questionCount": 50,
+              "defaultExamMinutes": 45,
+              "file": "data/triet-hoc/de-thi-cuoi-ky-chuan-mau-04.json"
+            },
+            {
+              "id": "triet-de-thi-cuoi-ky-chuan-mau-05",
+              "title": "Đề thi cuối kỳ chuẩn mẫu đề trường số 05 — Nâng cao & Bẫy thi (50 câu)",
+              "description": "Tổng ôn phân hóa cao chuyên trị bẫy thi kinh điển: khủng hoảng vật lý học, chiết trung vs ngụy biện, nguyên cớ vs điều kiện, nhiều chất, QHSX vượt trước, 7 hình thái YTXH & đổi mới VN (5 C1 • 15 C2 • 30 C3).",
+              "questionCount": 50,
+              "defaultExamMinutes": 45,
+              "file": "data/triet-hoc/de-thi-cuoi-ky-chuan-mau-05.json"
+            },
+            {
               "id": "triet-de-thi-thu-01",
               "title": "Đề thi thử cuối kỳ số 01 (bản cũ • giữ tiến trình)",
               "description": "Đề thi thử số 01 (giữ nguyên tiến trình đã làm): chuẩn ma trận 5 câu Chương 1 • 15 câu Chương 2 • 30 câu Chương 3.",
