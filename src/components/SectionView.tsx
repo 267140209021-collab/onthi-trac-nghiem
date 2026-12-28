@@ -1,4 +1,15 @@
-import { ArrowLeft, CheckCircle2, Clock, FileText, Flame, Network, Play, RotateCcw, Star, XCircle } from 'lucide-react';
+import {
+  ArrowLeft,
+  CheckCircle2,
+  Clock,
+  FileText,
+  Flame,
+  Network,
+  Play,
+  RotateCcw,
+  Star,
+  XCircle,
+} from 'lucide-react';
 import type { FilterType, GuideTab, QuizMode, QuizProgress, Section, Subject } from '../types';
 import { summarizeProgress } from '../utils/storage';
 
@@ -25,22 +36,24 @@ export function SectionView({
   const accent = subject.color ?? '#4f46e5';
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm">
-        <div>
-          <div className="text-xs font-semibold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
+    <div className="space-y-6 animate-fade-up">
+      <div className="surface-card rounded-3xl p-6 sm:p-7 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="space-y-1.5">
+          <div className="text-xs font-extrabold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">
             {subject.name}
           </div>
-          <h1 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white mt-1">
+          <h1 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
             {section.name}
           </h1>
           {section.description && (
-            <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">{section.description}</p>
+            <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed max-w-3xl">
+              {section.description}
+            </p>
           )}
         </div>
         <button
           onClick={onBack}
-          className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer self-start sm:self-center shrink-0"
+          className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer self-start sm:self-center shrink-0"
         >
           <ArrowLeft className="w-4 h-4" />
           Quay lại môn
@@ -48,8 +61,10 @@ export function SectionView({
       </div>
 
       <div className="space-y-4">
-        <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
-          <FileText className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />
+        <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-2.5">
+          <span className="w-8 h-8 rounded-xl bg-indigo-100 dark:bg-indigo-950/70 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+            <FileText className="w-4 h-4" />
+          </span>
           Danh sách Bộ đề ({section.quizzes.length})
         </h2>
 
@@ -57,6 +72,7 @@ export function SectionView({
           {section.quizzes.map((quiz) => {
             const stats = summarizeProgress(allProgress[quiz.id], quiz.questionCount);
             const hasStarted = stats.answered > 0;
+            const isCompleted = stats.answered >= stats.total && stats.total > 0;
             const linkedGuide = quiz.guideId
               ? subject.guides?.find((g) => g.id === quiz.guideId)
               : undefined;
@@ -65,32 +81,40 @@ export function SectionView({
             return (
               <div
                 key={quiz.id}
-                className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm hover:border-indigo-300 dark:hover:border-indigo-700 transition-all"
+                className={`surface-card rounded-3xl p-5 sm:p-6 hover:shadow-lg hover:border-indigo-300/90 dark:hover:border-indigo-500/50 transition-all ${
+                  isCompleted ? 'border-emerald-300/60 dark:border-emerald-500/30' : ''
+                }`}
               >
                 <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-5">
                   <div className="space-y-3 flex-1">
                     <div className="flex flex-wrap items-center gap-2">
-                      <span className="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300">
+                      <span className="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-bold bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-500/25">
                         {quiz.questionCount} câu hỏi
                       </span>
+                      {quiz.defaultExamMinutes && (
+                        <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-bold bg-violet-50 dark:bg-violet-500/15 text-violet-700 dark:text-violet-300 border border-violet-200/60 dark:border-violet-500/25">
+                          <Clock className="w-3 h-3" />
+                          {quiz.defaultExamMinutes} phút
+                        </span>
+                      )}
                       {hasStarted ? (
-                        <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300">
+                        <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-xs font-bold bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-200/60 dark:border-emerald-500/25">
                           <CheckCircle2 className="w-3.5 h-3.5" />
                           Đã làm {stats.answered}/{stats.total} • Đúng {stats.accuracy}%
                         </span>
                       ) : (
-                        <span className="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">
+                        <span className="inline-flex items-center px-2.5 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">
                           Chưa làm
                         </span>
                       )}
                     </div>
 
                     <div>
-                      <h3 className="font-bold text-lg text-slate-900 dark:text-white">
+                      <h3 className="font-extrabold text-lg text-slate-900 dark:text-white leading-snug">
                         {quiz.title}
                       </h3>
                       {quiz.description && (
-                        <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                        <p className="text-sm text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">
                           {quiz.description}
                         </p>
                       )}
@@ -101,18 +125,23 @@ export function SectionView({
                       <div className="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
                         <div
                           className="h-full rounded-full transition-all duration-500"
-                          style={{ width: `${stats.percent}%`, backgroundColor: accent }}
+                          style={{
+                            width: `${stats.percent}%`,
+                            background: isCompleted
+                              ? 'linear-gradient(90deg, #10b981, #14b8a6)'
+                              : `linear-gradient(90deg, ${accent}, ${accent}cc)`,
+                          }}
                         />
                       </div>
                     </div>
 
                     {/* Quick review chips */}
                     {(stats.starredCount > 0 || stats.hardCount > 0 || stats.wrong > 0) && (
-                      <div className="flex flex-wrap items-center gap-2 pt-1">
+                      <div className="flex flex-wrap items-center gap-2 pt-0.5">
                         {stats.starredCount > 0 && (
                           <button
                             onClick={() => onStartQuiz(quiz.id, { initialFilter: 'starred' })}
-                            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/40 dark:hover:bg-amber-950/70 text-amber-700 dark:text-amber-300 border border-amber-200/70 dark:border-amber-800/50 transition-colors cursor-pointer"
+                            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-xs font-semibold bg-amber-50 hover:bg-amber-100 dark:bg-amber-500/15 dark:hover:bg-amber-500/25 text-amber-700 dark:text-amber-300 border border-amber-200/70 dark:border-amber-500/25 transition-colors cursor-pointer"
                           >
                             <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-500" />
                             Ôn {stats.starredCount} câu hay
@@ -121,7 +150,7 @@ export function SectionView({
                         {stats.hardCount > 0 && (
                           <button
                             onClick={() => onStartQuiz(quiz.id, { initialFilter: 'hard' })}
-                            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium bg-orange-50 hover:bg-orange-100 dark:bg-orange-950/40 dark:hover:bg-orange-950/70 text-orange-700 dark:text-orange-300 border border-orange-200/70 dark:border-orange-800/50 transition-colors cursor-pointer"
+                            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-xs font-semibold bg-orange-50 hover:bg-orange-100 dark:bg-orange-500/15 dark:hover:bg-orange-500/25 text-orange-700 dark:text-orange-300 border border-orange-200/70 dark:border-orange-500/25 transition-colors cursor-pointer"
                           >
                             <Flame className="w-3.5 h-3.5 fill-orange-500 text-orange-500" />
                             Cày {stats.hardCount} câu khó
@@ -130,7 +159,7 @@ export function SectionView({
                         {stats.wrong > 0 && (
                           <button
                             onClick={() => onStartQuiz(quiz.id, { initialFilter: 'wrong' })}
-                            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-medium bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/40 dark:hover:bg-rose-950/70 text-rose-700 dark:text-rose-300 border border-rose-200/70 dark:border-rose-800/50 transition-colors cursor-pointer"
+                            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-xs font-semibold bg-rose-50 hover:bg-rose-100 dark:bg-rose-500/15 dark:hover:bg-rose-500/25 text-rose-700 dark:text-rose-300 border border-rose-200/70 dark:border-rose-500/25 transition-colors cursor-pointer"
                           >
                             <XCircle className="w-3.5 h-3.5" />
                             Sửa {stats.wrong} câu sai
@@ -146,7 +175,7 @@ export function SectionView({
                       <button
                         type="button"
                         onClick={() => onOpenGuide(linkedGuide.id, 'mindmap')}
-                        className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl font-semibold text-sm bg-teal-50 hover:bg-teal-100 dark:bg-teal-950/50 dark:hover:bg-teal-950/80 text-teal-700 dark:text-teal-300 border border-teal-200/80 dark:border-teal-800/60 transition-colors cursor-pointer"
+                        className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-2xl font-bold text-sm bg-teal-50 hover:bg-teal-100 dark:bg-teal-500/15 dark:hover:bg-teal-500/25 text-teal-700 dark:text-teal-300 border border-teal-200/80 dark:border-teal-500/30 transition-colors cursor-pointer"
                       >
                         <Network className="w-4 h-4" />
                         Mindmap ({linkedMindmapCount})
@@ -155,7 +184,7 @@ export function SectionView({
 
                     <button
                       onClick={() => onStartQuiz(quiz.id, { mode: 'exam' })}
-                      className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl font-semibold text-sm bg-violet-600 hover:bg-violet-700 text-white shadow-sm shadow-violet-500/20 transition-colors cursor-pointer"
+                      className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-2xl font-bold text-sm bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:from-violet-700 hover:to-fuchsia-700 text-white shadow-md shadow-violet-500/20 transition-all cursor-pointer active:scale-[0.98]"
                       title="Thi thử tính giờ đếm ngược, ẩn đáp án và cắm cờ câu khó"
                     >
                       <Clock className="w-4 h-4" />
@@ -164,7 +193,7 @@ export function SectionView({
 
                     <button
                       onClick={() => onStartQuiz(quiz.id, { mode: 'practice' })}
-                      className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm shadow-indigo-500/20 transition-colors cursor-pointer"
+                      className="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl font-bold text-sm bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-700 hover:to-blue-700 text-white shadow-md shadow-indigo-500/20 transition-all cursor-pointer active:scale-[0.98]"
                     >
                       <Play className="w-4 h-4 fill-current" />
                       {hasStarted ? 'Làm tiếp' : 'Ôn tập'}
@@ -181,10 +210,11 @@ export function SectionView({
                             onStartQuiz(quiz.id, { reset: true });
                           }
                         }}
-                        className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
+                        className="inline-flex items-center justify-center gap-1.5 px-3.5 py-3 rounded-2xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
+                        title="Làm lại từ đầu"
                       >
                         <RotateCcw className="w-4 h-4" />
-                        Làm lại
+                        <span className="sm:hidden lg:inline">Làm lại</span>
                       </button>
                     )}
                   </div>

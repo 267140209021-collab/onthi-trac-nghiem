@@ -400,8 +400,8 @@ export function ExamView({
   // ==================== SETUP PHASE ====================
   if (phase === 'setup') {
     return (
-      <div className="max-w-3xl mx-auto space-y-5">
-        <div className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm space-y-6">
+      <div className="max-w-3xl mx-auto space-y-5 animate-fade-up">
+        <div className="surface-card rounded-3xl p-6 sm:p-8 space-y-6">
           <div className="flex items-start justify-between gap-4">
             <div className="space-y-1.5">
               <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-violet-100 dark:bg-violet-950/70 text-violet-700 dark:text-violet-300">
@@ -1029,9 +1029,9 @@ export function ExamView({
   );
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-5 animate-fade-up">
       {/* Sticky Exam Top Bar */}
-      <div className="sticky top-16 z-30 rounded-2xl bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border border-slate-200 dark:border-slate-800 p-3.5 sm:p-4 shadow-sm">
+      <div className="sticky top-18 z-20 surface-card rounded-2xl p-3.5 sm:p-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="min-w-0 flex items-center gap-3">
             {/* Live Countdown Clock */}
@@ -1096,7 +1096,19 @@ export function ExamView({
         {/* Question Area */}
         <div className="lg:col-span-8 space-y-4">
           {currentQuestion && (
-            <div className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-7 shadow-sm space-y-6">
+            <div className="surface-card relative overflow-hidden rounded-3xl p-5 sm:p-7 space-y-6">
+              {/* Sleek top exam progress strip */}
+              <div className="absolute inset-x-0 top-0 h-1 bg-slate-100 dark:bg-slate-800/80">
+                <div
+                  className="h-full bg-gradient-to-r from-violet-500 via-fuchsia-500 to-indigo-500 transition-all duration-300"
+                  style={{
+                    width: `${Math.min(
+                      100,
+                      Math.round((answeredCount / Math.max(1, examQuestions.length)) * 100)
+                    )}%`,
+                  }}
+                />
+              </div>
               {/* Header + Flag Button */}
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div className="flex items-center gap-2">
@@ -1245,7 +1257,7 @@ export function ExamView({
         </div>
 
         {/* Desktop Sticky Answer Sheet */}
-        <aside className="hidden lg:block lg:col-span-4 sticky top-36 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+        <aside className="hidden lg:block lg:col-span-4 sticky top-36 surface-card rounded-3xl p-5">
           {renderExamMap()}
         </aside>
       </div>

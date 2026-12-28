@@ -452,9 +452,9 @@ export function GuideView({
   );
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-5 animate-fade-up">
       {/* Top Bar */}
-      <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-4">
+      <div className="surface-card rounded-3xl p-4 sm:p-5 space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
             <div
@@ -654,7 +654,7 @@ export function GuideView({
       ) : (
         <div className="space-y-4">
           {tocHeadings.length >= 2 && (
-            <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3.5 sm:p-4 shadow-sm">
+            <div className="surface-card rounded-2xl p-3.5 sm:p-4">
               <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
                 <List className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
                 Mục lục nhảy nhanh
@@ -677,7 +677,7 @@ export function GuideView({
             </div>
           )}
 
-          <article className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-8 shadow-sm">
+          <article className="surface-card rounded-3xl p-5 sm:p-8">
             {renderedBlocks}
           </article>
         </div>

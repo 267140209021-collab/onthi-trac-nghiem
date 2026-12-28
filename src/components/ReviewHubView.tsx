@@ -724,9 +724,10 @@ export function ReviewHubView({
     counts.all > 0 ? Math.min(100, Math.round((counts.mastered / counts.all) * 100)) : 0;
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 animate-fade-up">
       {/* Hero Banner */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-rose-600 via-orange-600 to-amber-600 text-white p-6 sm:p-7 shadow-xl shadow-orange-500/15 print:bg-none print:text-slate-900 print:shadow-none print:border print:border-slate-300 print:p-4">
+      <section className="relative overflow-hidden rounded-[28px] bg-gradient-to-br from-rose-600 via-orange-600 to-amber-600 text-white p-6 sm:p-7 shadow-2xl shadow-orange-600/20 ring-1 ring-white/20 print:bg-none print:text-slate-900 print:shadow-none print:border print:border-slate-300 print:p-4">
+        <div className="absolute inset-0 hero-dot-grid opacity-25 pointer-events-none print:hidden" />
         <div className="absolute -right-10 -top-10 w-52 h-52 rounded-full bg-white/10 blur-2xl pointer-events-none print:hidden" />
 
         <div className="relative flex flex-col lg:flex-row lg:items-center justify-between gap-5">
@@ -807,7 +808,7 @@ export function ReviewHubView({
       </section>
 
       {/* Controls Bar */}
-      <section className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-4 print:hidden">
+      <section className="surface-card rounded-3xl p-4 sm:p-5 space-y-4 print:hidden">
         {/* Category Filter Pills */}
         <div className="flex flex-wrap items-center gap-1.5">
           {(

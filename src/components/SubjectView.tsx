@@ -1,4 +1,14 @@
-import { ArrowLeft, ArrowRight, BookMarked, BookOpenCheck, BookOpenText, Flame, Network, Star, XCircle } from 'lucide-react';
+import {
+  ArrowLeft,
+  ArrowRight,
+  BookMarked,
+  BookOpenCheck,
+  BookOpenText,
+  Flame,
+  Network,
+  Star,
+  XCircle,
+} from 'lucide-react';
 import type { GuideTab, QuizProgress, Subject } from '../types';
 import { summarizeProgress } from '../utils/storage';
 import { IconBadge } from './IconBadge';
@@ -26,15 +36,26 @@ export function SubjectView({
     0
   );
 
-  // Aggregate unique review items (wrong / hard / starred) across all sections of this subject
-  const reviewStats = (() => {
+  // Aggregate subject overview + unique review items (wrong / hard / starred)
+  const overview = (() => {
+    let totalQuestions = 0;
+    let totalAnswered = 0;
+    let totalCorrect = 0;
+    let quizCount = 0;
     let wrong = 0;
     let hard = 0;
     let starred = 0;
     let uniqueTotal = 0;
+
     for (const sec of subject.sections) {
       for (const q of sec.quizzes) {
+        quizCount++;
         const prog = allProgress[q.id];
+        const s = summarizeProgress(prog, q.questionCount);
+        totalQuestions += s.total;
+        totalAnswered += s.answered;
+        totalCorrect += s.correct;
+
         if (!prog) continue;
         const uniqueIds = new Set<number>();
         for (const idStr of Object.keys(prog.answers)) {
@@ -55,54 +76,89 @@ export function SubjectView({
         uniqueTotal += uniqueIds.size;
       }
     }
-    return { wrong, hard, starred, uniqueTotal };
+    const percent =
+      totalQuestions > 0 ? Math.min(100, Math.round((totalAnswered / totalQuestions) * 100)) : 0;
+    const accuracy = totalAnswered > 0 ? Math.round((totalCorrect / totalAnswered) * 100) : 0;
+    return {
+      totalQuestions,
+      totalAnswered,
+      quizCount,
+      percent,
+      accuracy,
+      wrong,
+      hard,
+      starred,
+      uniqueTotal,
+    };
   })();
 
   return (
-    <div className="space-y-6">
-      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl p-6 shadow-sm">
-        <div className="flex items-start gap-4">
-          <IconBadge icon={subject.icon} color={accent} size="lg" />
-          <div>
-            <h1 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
-              {subject.name}
-            </h1>
-            {subject.description && (
-              <p className="text-sm text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">
-                {subject.description}
-              </p>
-            )}
+    <div className="space-y-7 animate-fade-up">
+      {/* Elevated Subject Header */}
+      <div className="surface-card relative overflow-hidden rounded-3xl p-6 sm:p-7">
+        <div
+          className="absolute -top-20 -right-16 w-64 h-64 rounded-full blur-3xl opacity-15 pointer-events-none"
+          style={{ backgroundColor: accent }}
+        />
+        <div className="relative flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+          <div className="flex items-start gap-4">
+            <IconBadge icon={subject.icon} color={accent} size="lg" />
+            <div className="space-y-2">
+              <h1 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
+                {subject.name}
+              </h1>
+              {subject.description && (
+                <p className="text-sm text-slate-500 dark:text-slate-400 leading-relaxed max-w-2xl">
+                  {subject.description}
+                </p>
+              )}
+              <div className="flex flex-wrap items-center gap-2 pt-0.5 text-xs font-semibold">
+                <span className="px-2.5 py-1 rounded-lg bg-slate-100/90 dark:bg-slate-800/90 text-slate-700 dark:text-slate-200">
+                  {subject.sections.length} phần • {overview.quizCount} bộ đề
+                </span>
+                <span className="px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300">
+                  Đã làm {overview.totalAnswered}/{overview.totalQuestions} ({overview.percent}%)
+                </span>
+                {overview.totalAnswered > 0 && (
+                  <span className="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-300">
+                    Đúng {overview.accuracy}%
+                  </span>
+                )}
+              </div>
+            </div>
           </div>
+
+          <button
+            onClick={onBack}
+            className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer self-start sm:self-center shrink-0"
+          >
+            <ArrowLeft className="w-4 h-4" />
+            Đổi môn
+          </button>
         </div>
-        <button
-          onClick={onBack}
-          className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-sm font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer self-start sm:self-center shrink-0"
-        >
-          <ArrowLeft className="w-4 h-4" />
-          Đổi môn
-        </button>
       </div>
 
       {/* Pre-exam Review Hub Banner */}
-      <section className="rounded-2xl bg-gradient-to-r from-rose-50 via-orange-50 to-amber-50 dark:from-rose-950/40 dark:via-orange-950/30 dark:to-amber-950/30 border border-orange-200/80 dark:border-orange-800/50 p-5 shadow-sm">
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-          <div className="space-y-2">
+      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-rose-50 via-orange-50/90 to-amber-50 dark:from-rose-950/45 dark:via-orange-950/35 dark:to-amber-950/30 border border-orange-200/80 dark:border-orange-500/25 p-5 sm:p-6 shadow-sm">
+        <div className="absolute -right-10 -bottom-10 w-44 h-44 rounded-full bg-orange-300/20 dark:bg-orange-500/10 blur-2xl pointer-events-none" />
+        <div className="relative flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div className="space-y-2.5">
             <div className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-rose-600 dark:text-rose-400">
               <BookOpenCheck className="w-4 h-4" />
-              Sổ tay Tổng ôn trước giờ thi (Tự động gom toàn môn)
+              Sổ tay Tổng ôn trước giờ thi • Tự động gom toàn môn
             </div>
-            <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-              Đọc lướt siêu nhanh đáp án đúng + giải thích, che đáp án tự nhẩm, luyện lại toàn bộ câu hay sai hoặc xuất PDF.
+            <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
+              Đọc lướt siêu nhanh đáp án đúng + giải thích, che đáp án tự nhẩm, luyện nhanh câu hay sai hoặc xuất PDF.
             </p>
             <div className="flex flex-wrap items-center gap-2 pt-0.5 text-xs font-bold">
-              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/80 dark:bg-slate-900/70 text-rose-700 dark:text-rose-300 border border-rose-200/70 dark:border-rose-800/60">
-                <XCircle className="w-3.5 h-3.5" /> {reviewStats.wrong} từng sai
+              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-white/85 dark:bg-slate-900/75 text-rose-700 dark:text-rose-300 border border-rose-200/70 dark:border-rose-500/30 shadow-xs">
+                <XCircle className="w-3.5 h-3.5" /> {overview.wrong} từng sai
               </span>
-              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/80 dark:bg-slate-900/70 text-orange-700 dark:text-orange-300 border border-orange-200/70 dark:border-orange-800/60">
-                <Flame className="w-3.5 h-3.5 fill-orange-500 text-orange-500" /> {reviewStats.hard} câu khó
+              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-white/85 dark:bg-slate-900/75 text-orange-700 dark:text-orange-300 border border-orange-200/70 dark:border-orange-500/30 shadow-xs">
+                <Flame className="w-3.5 h-3.5 fill-orange-500 text-orange-500" /> {overview.hard} câu khó
               </span>
-              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/80 dark:bg-slate-900/70 text-amber-700 dark:text-amber-300 border border-amber-200/70 dark:border-amber-800/60">
-                <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-500" /> {reviewStats.starred} câu hay
+              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-white/85 dark:bg-slate-900/75 text-amber-700 dark:text-amber-300 border border-amber-200/70 dark:border-amber-500/30 shadow-xs">
+                <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-500" /> {overview.starred} câu hay
               </span>
             </div>
           </div>
@@ -110,23 +166,26 @@ export function SubjectView({
           <button
             type="button"
             onClick={onOpenReview}
-            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-bold text-sm bg-gradient-to-r from-rose-600 to-orange-600 hover:from-rose-700 hover:to-orange-700 text-white shadow-md shadow-rose-500/20 transition-all cursor-pointer shrink-0 self-start md:self-center"
+            className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl font-bold text-sm bg-gradient-to-r from-rose-600 via-orange-600 to-amber-600 hover:from-rose-700 hover:to-amber-700 text-white shadow-lg shadow-rose-500/25 transition-all cursor-pointer active:scale-[0.98] shrink-0 self-start md:self-center"
           >
             <BookOpenCheck className="w-4 h-4" />
-            Mở Sổ tay đọc lại ({reviewStats.uniqueTotal} câu)
+            Mở Sổ tay đọc lại ({overview.uniqueTotal} câu)
           </button>
         </div>
       </section>
 
+      {/* Study Guides & Mindmaps */}
       {subject.guides && subject.guides.length > 0 && (
-        <div className="space-y-3">
-          <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
-            <BookOpenText className="w-5 h-5 text-amber-600 dark:text-amber-400" />
+        <div className="space-y-3.5">
+          <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-2.5">
+            <span className="w-8 h-8 rounded-xl bg-amber-100 dark:bg-amber-950/70 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+              <BookOpenText className="w-4 h-4" />
+            </span>
             {totalMindmaps > 0
               ? `Tài liệu lý thuyết & Mindmap (${subject.guides.length} mục • ${totalMindmaps} sơ đồ)`
               : `Tài liệu lý thuyết rút gọn (${subject.guides.length} bài)`}
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
             {subject.guides.map((guide) => {
               const mmCount = guide.mindmaps?.length ?? 0;
               const hasTheory = Boolean(guide.file);
@@ -144,15 +203,15 @@ export function SubjectView({
                       onSelectGuide(guide.id, defaultTab);
                     }
                   }}
-                  className={`group text-left rounded-2xl p-4 shadow-sm hover:shadow-md transition-all cursor-pointer flex flex-col justify-between gap-3 border ${
+                  className={`group text-left rounded-2xl p-4 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all cursor-pointer flex flex-col justify-between gap-3.5 border backdrop-blur-sm ${
                     hasTheory
-                      ? 'bg-gradient-to-br from-amber-50/80 to-white dark:from-amber-950/30 dark:to-slate-900 border-amber-200/80 dark:border-amber-800/50 hover:border-amber-400 dark:hover:border-amber-600'
-                      : 'bg-gradient-to-br from-teal-50/80 to-white dark:from-teal-950/30 dark:to-slate-900 border-teal-200/80 dark:border-teal-800/50 hover:border-teal-400 dark:hover:border-teal-600'
+                      ? 'bg-gradient-to-br from-amber-50/85 via-white/95 to-white dark:from-amber-950/30 dark:via-slate-900/90 dark:to-slate-900/90 border-amber-200/80 dark:border-amber-500/25 hover:border-amber-400 dark:hover:border-amber-500/60'
+                      : 'bg-gradient-to-br from-teal-50/85 via-white/95 to-white dark:from-teal-950/30 dark:via-slate-900/90 dark:to-slate-900/90 border-teal-200/80 dark:border-teal-500/25 hover:border-teal-400 dark:hover:border-teal-500/60'
                   }`}
                 >
                   <div>
                     <h3
-                      className={`font-bold text-sm sm:text-base text-slate-900 dark:text-white transition-colors ${
+                      className={`font-bold text-sm sm:text-[15px] text-slate-900 dark:text-white leading-snug transition-colors ${
                         hasTheory
                           ? 'group-hover:text-amber-700 dark:group-hover:text-amber-400'
                           : 'group-hover:text-teal-700 dark:group-hover:text-teal-400'
@@ -161,13 +220,13 @@ export function SubjectView({
                       {guide.title}
                     </h3>
                     {guide.subtitle && (
-                      <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 line-clamp-2">
+                      <p className="text-xs text-slate-500 dark:text-slate-400 mt-1.5 line-clamp-2 leading-relaxed">
                         {guide.subtitle}
                       </p>
                     )}
                   </div>
 
-                  <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-slate-200/60 dark:border-slate-800/80">
+                  <div className="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-slate-200/60 dark:border-slate-800/80">
                     {hasTheory ? (
                       <button
                         type="button"
@@ -175,7 +234,7 @@ export function SubjectView({
                           e.stopPropagation();
                           onSelectGuide(guide.id, 'theory');
                         }}
-                        className="inline-flex items-center gap-1 text-xs font-semibold text-amber-700 dark:text-amber-400 hover:underline cursor-pointer"
+                        className="inline-flex items-center gap-1 text-xs font-bold text-amber-700 dark:text-amber-400 hover:underline cursor-pointer"
                       >
                         Đọc tóm tắt <ArrowRight className="w-3.5 h-3.5" />
                       </button>
@@ -206,9 +265,12 @@ export function SubjectView({
         </div>
       )}
 
-      <div className="space-y-3">
-        <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
-          <BookMarked className="w-5 h-5 text-indigo-600 dark:text-indigo-400" />
+      {/* Sections Grid */}
+      <div className="space-y-3.5">
+        <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-2.5">
+          <span className="w-8 h-8 rounded-xl bg-indigo-100 dark:bg-indigo-950/70 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+            <BookMarked className="w-4 h-4" />
+          </span>
           Các Chương / Phần ({subject.sections.length})
         </h2>
 
@@ -236,43 +298,54 @@ export function SubjectView({
               <button
                 key={section.id}
                 onClick={() => onSelectSection(section.id)}
-                className="group text-left rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 shadow-sm hover:shadow-md hover:border-indigo-300 dark:hover:border-indigo-700 transition-all cursor-pointer flex flex-col justify-between gap-4"
+                className="surface-card group text-left rounded-3xl p-5 sm:p-6 hover:shadow-xl hover:-translate-y-0.5 hover:border-indigo-300/90 dark:hover:border-indigo-500/50 transition-all duration-200 cursor-pointer flex flex-col justify-between gap-4"
               >
-                <div className="space-y-2">
+                <div className="space-y-2.5">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300">
-                      Phần {index + 1} • {section.quizzes.length} bộ đề
+                    <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-500/25">
+                      <span>{String(index + 1).padStart(2, '0')}</span>
+                      <span className="opacity-40">•</span>
+                      <span>{section.quizzes.length} bộ đề</span>
                     </span>
-                    <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">
+                    <span className="text-xs text-slate-500 dark:text-slate-400 font-semibold tabular-nums">
                       {total} câu hỏi
                     </span>
                   </div>
-                  <h3 className="font-bold text-base sm:text-lg text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">
+                  <h3 className="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors leading-snug">
                     {section.name}
                   </h3>
                   {section.description && (
-                    <p className="text-sm text-slate-500 dark:text-slate-400 line-clamp-2">
+                    <p className="text-sm text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">
                       {section.description}
                     </p>
                   )}
                 </div>
 
-                <div className="space-y-2.5 pt-3 border-t border-slate-100 dark:border-slate-800">
+                <div className="space-y-2.5 pt-3.5 border-t border-slate-200/60 dark:border-slate-800/80">
                   <div className="flex items-center justify-between text-xs font-medium">
                     <span className="text-slate-600 dark:text-slate-300">
-                      Đã làm <strong>{answered}/{total}</strong>
+                      Đã làm <strong className="tabular-nums">{answered}/{total}</strong>
                     </span>
-                    <span className="text-emerald-600 dark:text-emerald-400">
+                    <span
+                      className={`font-bold ${
+                        answered > 0
+                          ? 'text-emerald-600 dark:text-emerald-400'
+                          : 'text-slate-400 dark:text-slate-500'
+                      }`}
+                    >
                       {answered > 0 ? `Đúng ${accuracy}%` : 'Chưa làm'}
                     </span>
                   </div>
                   <div className="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
                     <div
                       className="h-full rounded-full transition-all duration-500"
-                      style={{ width: `${percent}%`, backgroundColor: accent }}
+                      style={{
+                        width: `${percent}%`,
+                        background: `linear-gradient(90deg, ${accent}, ${accent}cc)`,
+                      }}
                     />
                   </div>
-                  <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+                  <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 pt-0.5">
                     <div className="flex items-center gap-3">
                       <span className="inline-flex items-center gap-1">
                         <Star className="w-3.5 h-3.5 text-amber-500" /> {starred}
@@ -281,7 +354,7 @@ export function SubjectView({
                         <Flame className="w-3.5 h-3.5 text-orange-500" /> {hard}
                       </span>
                     </div>
-                    <span className="inline-flex items-center gap-1 font-semibold text-indigo-600 dark:text-indigo-400 group-hover:translate-x-0.5 transition-transform">
+                    <span className="inline-flex items-center gap-1 font-bold text-indigo-600 dark:text-indigo-400 group-hover:translate-x-0.5 transition-transform">
                       Xem đề <ArrowRight className="w-3.5 h-3.5" />
                     </span>
                   </div>

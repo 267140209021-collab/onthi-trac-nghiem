@@ -458,7 +458,14 @@ export function App() {
   }, [currentQuiz, currentSection, currentSubject, flushPendingSync, route]);
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 transition-colors">
+    <div className="relative min-h-screen flex flex-col bg-[#f6f8fc] dark:bg-[#070b14] text-slate-900 dark:text-slate-100 transition-colors overflow-x-clip">
+      {/* Subtle Ambient Background Mesh */}
+      <div className="fixed inset-0 -z-10 overflow-hidden pointer-events-none print:hidden" aria-hidden="true">
+        <div className="absolute -top-40 -left-32 w-[520px] h-[520px] rounded-full bg-indigo-400/15 dark:bg-indigo-600/12 blur-[110px]" />
+        <div className="absolute top-1/4 -right-40 w-[480px] h-[480px] rounded-full bg-violet-400/12 dark:bg-violet-600/10 blur-[120px]" />
+        <div className="absolute -bottom-32 left-1/3 w-[420px] h-[420px] rounded-full bg-amber-300/12 dark:bg-teal-500/8 blur-[120px]" />
+      </div>
+
       <Header
         appTitle={catalog?.appTitle ?? 'Ôn Thi Trắc Nghiệm'}
         breadcrumbs={breadcrumbs}
@@ -485,7 +492,7 @@ export function App() {
         onDisconnect={handleDisconnectCloud}
       />
 
-      <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+      <main className="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8 animate-fade-up">
         {catalogError ? (
           <div className="rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 p-6 flex items-center gap-3 text-rose-700 dark:text-rose-300">
             <AlertTriangle className="w-5 h-5 shrink-0" />
@@ -646,8 +653,8 @@ export function App() {
         )}
       </main>
 
-      <footer className="border-t border-slate-200/70 dark:border-slate-800/70 py-5 text-center text-xs text-slate-400 dark:text-slate-500 print:hidden">
-        Web App Ôn Thi Trắc Nghiệm Cá Nhân Hóa • Dữ liệu lưu trực tiếp trên trình duyệt của bạn
+      <footer className="border-t border-slate-200/60 dark:border-slate-800/60 bg-white/40 dark:bg-slate-950/40 backdrop-blur-sm py-5 text-center text-xs text-slate-400 dark:text-slate-500 print:hidden">
+        Ôn Thi Trắc Nghiệm Cá Nhân Hóa • Tự động lưu trình duyệt & đồng bộ GitHub Gist
       </footer>
     </div>
   );

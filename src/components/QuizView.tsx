@@ -608,9 +608,9 @@ export function QuizView({
   );
 
   return (
-    <div className="space-y-5">
+    <div className="space-y-5 animate-fade-up">
       {/* Top Quiz Bar */}
-      <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 sm:p-5 shadow-sm space-y-4">
+      <div className="surface-card rounded-3xl p-4 sm:p-5 space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="min-w-0">
             <h1 className="font-bold text-base sm:text-lg text-slate-900 dark:text-white truncate">
@@ -813,7 +813,19 @@ export function QuizView({
               </button>
             </div>
           ) : (
-            <div className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-7 shadow-sm space-y-6">
+            <div className="surface-card relative overflow-hidden rounded-3xl p-5 sm:p-7 space-y-6">
+              {/* Sleek top progress strip */}
+              <div className="absolute inset-x-0 top-0 h-1 bg-slate-100 dark:bg-slate-800/80">
+                <div
+                  className="h-full bg-gradient-to-r from-indigo-500 via-violet-500 to-fuchsia-500 transition-all duration-300"
+                  style={{
+                    width: `${Math.min(
+                      100,
+                      Math.round(((currentIndex + 1) / Math.max(1, filteredQuestions.length)) * 100)
+                    )}%`,
+                  }}
+                />
+              </div>
               {/* Question Header & Bookmark Buttons */}
               <div className="flex flex-wrap items-center justify-between gap-3">
                 <div className="flex flex-wrap items-center gap-2">
@@ -971,7 +983,7 @@ export function QuizView({
 
               {/* Explanation Box */}
               {isAnswered && currentQuestion.explanation && (
-                <div className="rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700/80 p-4 sm:p-5 space-y-1.5">
+                <div className="rounded-2xl bg-gradient-to-br from-indigo-50/70 via-slate-50/90 to-white dark:from-indigo-950/35 dark:via-slate-800/70 dark:to-slate-900/70 border border-indigo-200/70 dark:border-indigo-500/25 border-l-4 border-l-indigo-500 p-4 sm:p-5 space-y-1.5 animate-fade-up">
                   <div className="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400 flex items-center gap-1.5">
                     <Sparkles className="w-3.5 h-3.5" />
                     Giải thích chi tiết
@@ -1058,7 +1070,7 @@ export function QuizView({
         </div>
 
         {/* Desktop Sticky Question Map */}
-        <aside className="hidden lg:block lg:col-span-4 sticky top-28 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 shadow-sm">
+        <aside className="hidden lg:block lg:col-span-4 sticky top-28 surface-card rounded-3xl p-5">
           {renderQuestionMap()}
         </aside>
       </div>

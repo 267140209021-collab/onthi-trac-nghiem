@@ -46,14 +46,15 @@ export function IconBadge({ icon = 'book-open', color = '#4f46e5', size = 'md' }
 
   return (
     <div
-      className={`${boxClass} flex items-center justify-center shrink-0 shadow-sm`}
+      className={`${boxClass} relative flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:scale-105`}
       style={{
-        backgroundColor: `${color}18`,
+        background: `linear-gradient(135deg, ${color}24 0%, ${color}12 100%)`,
         color,
-        border: `1px solid ${color}33`,
+        border: `1px solid ${color}38`,
+        boxShadow: `0 6px 16px -6px ${color}45, inset 0 1px 0 rgba(255,255,255,0.4)`,
       }}
     >
-      <Icon className={iconClass} />
+      <Icon className={iconClass} strokeWidth={2.1} />
     </div>
   );
 }

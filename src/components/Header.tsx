@@ -92,34 +92,37 @@ export function Header({
 
   return (
     <>
-      <header className="sticky top-0 z-30 border-b border-slate-200/80 dark:border-slate-800/80 bg-white/85 dark:bg-slate-950/85 backdrop-blur-md print:hidden">
+      <header className="sticky top-0 z-30 border-b border-slate-200/70 dark:border-slate-800/70 bg-white/75 dark:bg-[#0b1120]/80 backdrop-blur-xl shadow-[0_1px_12px_rgba(15,23,42,0.04)] dark:shadow-[0_1px_16px_rgba(0,0,0,0.35)] print:hidden">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
-          <div className="h-15 flex items-center justify-between gap-3">
+          <div className="h-16 flex items-center justify-between gap-3">
             <button
               onClick={onGoHome}
-              className="flex items-center gap-2.5 group text-left cursor-pointer min-w-0"
+              className="flex items-center gap-3 group text-left cursor-pointer min-w-0"
             >
-              <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center shadow-md shadow-indigo-500/20 group-hover:scale-105 transition-transform shrink-0">
+              <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-indigo-600 via-violet-600 to-fuchsia-600 text-white flex items-center justify-center shadow-lg shadow-indigo-500/25 ring-1 ring-white/25 group-hover:scale-105 group-hover:shadow-indigo-500/40 transition-all shrink-0">
                 <GraduationCap className="w-5 h-5" />
               </div>
               <div className="truncate">
-                <span className="font-bold text-base sm:text-lg tracking-tight text-slate-900 dark:text-white">
+                <span className="font-display font-extrabold text-base sm:text-lg tracking-tight bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-800 dark:from-white dark:via-indigo-100 dark:to-slate-200 bg-clip-text text-transparent">
                   {appTitle}
                 </span>
+                <div className="hidden sm:block text-[11px] font-medium text-slate-400 dark:text-slate-500 -mt-0.5">
+                  Luyện đề thông minh • Đồng bộ Cloud
+                </div>
               </div>
             </button>
 
             <div className="flex items-center gap-2 shrink-0">
               <button
                 onClick={onOpenCloudSync}
-                className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-medium transition-colors cursor-pointer ${
+                className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer active:scale-[0.98] ${
                   syncStatus === 'synced' || syncStatus === 'idle'
-                    ? 'bg-emerald-50 hover:bg-emerald-100 dark:bg-emerald-950/60 dark:hover:bg-emerald-900/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200/70 dark:border-emerald-800/60'
+                    ? 'bg-emerald-50/90 hover:bg-emerald-100 dark:bg-emerald-500/10 dark:hover:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-200/80 dark:border-emerald-500/25'
                     : syncStatus === 'syncing'
-                    ? 'bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 border border-indigo-200/70 dark:border-indigo-800/60'
+                    ? 'bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-200/80 dark:border-indigo-500/30'
                     : syncStatus === 'error'
-                    ? 'bg-rose-50 hover:bg-rose-100 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 border border-rose-200/70 dark:border-rose-800/60'
-                    : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/90 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200'
+                    ? 'bg-rose-50 hover:bg-rose-100 dark:bg-rose-500/15 dark:hover:bg-rose-500/25 text-rose-700 dark:text-rose-300 border border-rose-200/80 dark:border-rose-500/30'
+                    : 'bg-slate-100/90 hover:bg-slate-200/80 dark:bg-slate-800/80 dark:hover:bg-slate-700/80 text-slate-700 dark:text-slate-200 border border-slate-200/70 dark:border-slate-700/60'
                 }`}
                 title="Đồng bộ tự động giữa máy tính và điện thoại qua GitHub Gist"
               >
@@ -128,7 +131,12 @@ export function Header({
                 ) : syncStatus === 'error' ? (
                   <CloudOff className="w-4 h-4" />
                 ) : (
-                  <Cloud className="w-4 h-4" />
+                  <span className="relative inline-flex items-center">
+                    <Cloud className="w-4 h-4" />
+                    {(syncStatus === 'synced' || syncStatus === 'idle') && (
+                      <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-slate-900" />
+                    )}
+                  </span>
                 )}
                 <span className="hidden sm:inline">
                   {syncStatus === 'syncing'
@@ -217,7 +225,7 @@ export function Header({
           onClick={() => setModalOpen(false)}
         >
           <div
-            className="w-full max-w-md rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-2xl p-6"
+            className="w-full max-w-md rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-2xl p-6 animate-scale-in"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between mb-4">
