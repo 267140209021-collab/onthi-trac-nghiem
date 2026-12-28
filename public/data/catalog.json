@@ -253,15 +253,15 @@
           "mindmaps": [
             {
               "id": "mm-ld-1",
-              "title": "Luật Lao động: Hợp đồng lao động",
-              "subtitle": "Khái niệm, tuổi lao động & 3 điều cấm (Đ.17), 2 loại HĐLĐ (Đ.20) & thử việc, Chuyển việc – tạm hoãn, Đơn phương chấm dứt (Đ.35–36), Trợ cấp & HĐ vô hiệu (Đ.46–49).",
-              "image": "data/phap-luat-dai-cuong/mindmaps/lao-dong-01-hop-dong-lao-dong.webp"
+              "title": "Luật Lao động (Phần 1): Khái quát & Hợp đồng lao động",
+              "subtitle": "Bám sát vở học: ĐTĐC – PPĐC – quyền/NV chủ thể & tranh chấp, 2 loại HĐLĐ & tái ký (Đ.20), Thử việc (≤180/60/30/6N, ≥85%), Đơn phương chấm dứt (45/30/3N), Tạm hoãn & 4 hình thức kỷ luật.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/lao-dong-01-khai-quat-hop-dong.webp"
             },
             {
               "id": "mm-ld-2",
-              "title": "Luật Lao động: Giờ làm, Nghỉ & Lương",
-              "subtitle": "Giờ làm tiêu chuẩn (Đ.105), Giới hạn làm thêm (Đ.107), Nghỉ phép năm & lễ tết (Đ.113), Tiền lương & hệ số làm thêm (Đ.90–98), Khấu trừ & ngừng việc (Đ.99, Đ.102).",
-              "image": "data/phap-luat-dai-cuong/mindmaps/lao-dong-02-gio-lam-nghi-luong.webp"
+              "title": "Luật Lao động (Phần 2): Giờ làm việc, Làm thêm & Nghỉ ngơi",
+              "subtitle": "Bám sát vở học: Giờ làm chuẩn (≤8h/48h, đêm 22h–6h), Giới hạn làm thêm (≤50%/ngày, 40h/tháng, 200/300h/năm), Lương làm thêm (150/200/300%, đêm +30%), Nghỉ tuần – 11 ngày lễ Tết – Phép năm 12/14/16N & việc riêng.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/lao-dong-02-gio-lam-nghi-ngoi.webp"
             }
           ]
         },
