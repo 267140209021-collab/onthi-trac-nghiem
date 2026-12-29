@@ -253,15 +253,27 @@
           "mindmaps": [
             {
               "id": "mm-ld-1",
-              "title": "Luật Lao động (Phần 1): Khái quát & Hợp đồng lao động",
-              "subtitle": "Bám sát vở học: ĐTĐC – PPĐC – quyền/NV chủ thể & tranh chấp, 2 loại HĐLĐ & tái ký (Đ.20), Thử việc (≤180/60/30/6N, ≥85%), Đơn phương chấm dứt (45/30/3N), Tạm hoãn & 4 hình thức kỷ luật.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/lao-dong-01-khai-quat-hop-dong.webp"
+              "title": "Luật Lao động (Tấm 1): Khái quát & Chủ thể",
+              "subtitle": "Đối tượng & phương pháp điều chỉnh, quyền và nghĩa vụ cơ bản của NLĐ & NSDLĐ, nguyên tắc & cơ quan giải quyết tranh chấp lao động.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/lao-dong-v2-01-khai-quat-chu-the.webp"
             },
             {
               "id": "mm-ld-2",
-              "title": "Luật Lao động (Phần 2): Giờ làm việc, Làm thêm & Nghỉ ngơi",
-              "subtitle": "Bám sát vở học: Giờ làm chuẩn (≤8h/48h, đêm 22h–6h), Giới hạn làm thêm (≤50%/ngày, 40h/tháng, 200/300h/năm), Lương làm thêm (150/200/300%, đêm +30%), Nghỉ tuần – 11 ngày lễ Tết – Phép năm 12/14/16N & việc riêng.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/lao-dong-02-gio-lam-nghi-ngoi.webp"
+              "title": "Luật Lao động (Tấm 2): Hợp đồng & Thử việc",
+              "subtitle": "2 loại HĐLĐ (Đ.20) & nội dung chủ yếu, hình thức & quy tắc tái ký chuyển loại (30 ngày, tối đa 2 lần XĐTH), nguyên tắc thử việc (1 lần, ≥ 85%) & 4 mốc thời gian (180/60/30/6 ngày).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/lao-dong-v2-02-hop-dong-thu-viec.webp"
+            },
+            {
+              "id": "mm-ld-3",
+              "title": "Luật Lao động (Tấm 3): Chấm dứt & Kỷ luật",
+              "subtitle": "Thời hạn báo trước (45/30/03 ngày), nguyên tắc đơn phương của NLĐ & NSDLĐ (cấm với mang thai/nuôi con < 12T), tạm hoãn (15 ngày) & chấm dứt HĐLĐ, 4 hình thức kỷ luật & hành vi cấm.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/lao-dong-v2-03-tam-hoan-cham-dut-ky-luat.webp"
+            },
+            {
+              "id": "mm-ld-4",
+              "title": "Luật Lao động (Tấm 4): Giờ làm & Nghỉ ngơi",
+              "subtitle": "Giờ làm chuẩn (≤ 8h/48h, đêm 22h–6h, nghỉ giữa giờ 30p/45p, chuyển ca 12h), làm thêm (≤ 50%/40h/200–300h) & lương (150/200/300%, +30%), nghỉ tuần – 11 ngày lễ Tết – phép năm (12/14/16 ngày, 5 năm +1) & việc riêng.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/lao-dong-v2-04-gio-lam-them-nghi-ngoi.webp"
             }
           ]
         },
