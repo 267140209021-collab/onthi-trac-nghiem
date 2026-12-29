@@ -181,27 +181,27 @@
           "mindmaps": [
             {
               "id": "mm-ds-1",
-              "title": "Luật Dân sự: Nền tảng & Chủ thể",
-              "subtitle": "Khái quát & 5 nguyên tắc (Đ.3), Thứ tự áp dụng (Đ.5–6), Chủ thể & NLPLDS, 4 mốc tuổi NLHVDS & 3 tình trạng Tòa tuyên (Đ.22–24).",
-              "image": "data/phap-luat-dai-cuong/mindmaps/dan-su-01-nen-tang-chu-the.webp"
+              "title": "Luật Dân sự (Tấm 1): Khái quát & Chủ thể",
+              "subtitle": "Quan hệ tài sản (4 loại) & nhân thân, phương pháp bình đẳng – thỏa thuận, 5 nguyên tắc (Đ.3), NLPLDS & 4 mốc tuổi NLHVDS.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/dan-su-v2-01-khai-quat-chu-the.webp"
             },
             {
               "id": "mm-ds-2",
-              "title": "Luật Dân sự: Tài sản & Sở hữu",
-              "subtitle": "4 loại tài sản (Đ.105), BĐS/ĐS (Đ.107), 3 quyền năng sở hữu (Đ.158), Xác lập & thời hiệu (Đ.236), 3 hình thức sở hữu & 3 công cụ bảo vệ.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/dan-su-02-tai-san-so-huu.webp"
+              "title": "Luật Dân sự (Tấm 2): Giao dịch & Sở hữu",
+              "subtitle": "2 hình thức giao dịch (Đ.116), 4 điều kiện hiệu lực (Đ.117), giao dịch vô hiệu & hệ quả (Đ.131), 3 quyền năng sở hữu (Đ.158), xác lập – chấm dứt – bảo vệ.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/dan-su-v2-02-giao-dich-so-huu.webp"
             },
             {
               "id": "mm-ds-3",
-              "title": "Luật Dân sự: Giao dịch & Hợp đồng",
-              "subtitle": "Giao dịch & hiệu lực (Đ.116–117), Giao kết hợp đồng, 6 loại hợp đồng (Đ.402), Vô hiệu & thời hiệu (Đ.123–132), Hủy bỏ & đơn phương.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/dan-su-03-giao-dich-hop-dong.webp"
+              "title": "Luật Dân sự (Tấm 3): Thừa kế chung & Di chúc",
+              "subtitle": "Di sản, thời điểm/địa điểm mở thừa kế, người không được hưởng & ngoại lệ (Đ.621), điều kiện & hình thức di chúc (văn bản/miệng 05N–03T), quyền lập & hưởng 2/3 suất (Đ.644).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/dan-su-v2-03-thua-ke-chung-di-chuc.webp"
             },
             {
               "id": "mm-ds-4",
-              "title": "Luật Dân sự: Thừa kế",
-              "subtitle": "Mở thừa kế & thời hiệu (Đ.623), Không được hưởng (Đ.621), Di chúc, Hưởng 2/3 suất (Đ.644), 3 hàng thừa kế theo pháp luật & Thế vị (Đ.652).",
-              "image": "data/phap-luat-dai-cuong/mindmaps/dan-su-04-thua-ke.webp"
+              "title": "Luật Dân sự (Tấm 4): Thừa kế theo pháp luật",
+              "subtitle": "Các trường hợp áp dụng (Đ.650), 3 hàng thừa kế (Đ.651), nguyên tắc chia & 3 bước tính nhanh, thừa kế thế vị (Đ.652).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/dan-su-v2-04-thua-ke-phap-luat.webp"
             }
           ]
         },
@@ -213,14 +213,26 @@
           "mindmaps": [
             {
               "id": "mm-hc-1",
-              "title": "Luật Hành chính: Nền tảng & VPHC",
-              "subtitle": "Khái quát & phương pháp mệnh lệnh – phục tùng, QHPL hành chính, Cơ quan hành chính 2 cấp (01/7/2025), Vi phạm hành chính (Đ.2) & độ tuổi.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/hanh-chinh-01-nen-tang-vphc.webp"
+              "title": "Luật Hành chính (Tấm 1): Khái quát & Cơ quan HCNN",
+              "subtitle": "Khái niệm, đối tượng & QPPL hành chính, phương pháp mệnh lệnh – phục tùng vs Dân sự, hệ thống cơ quan HCNN Trung ương – Địa phương, thẩm quyền & 5 cơ quan không phải CQ HCNN.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hanh-chinh-v2-01-khai-quat-co-quan.webp"
             },
             {
               "id": "mm-hc-2",
-              "title": "Luật Hành chính: Xử phạt & Thời hiệu",
-              "subtitle": "Nguyên tắc & thủ tục (Đ.3), 5 hình thức xử phạt (Đ.21), Biện pháp KPHQ (Đ.28), 4 biện pháp XLHC & 3 biện pháp thay thế, Thời hiệu & 6 trường hợp không phạt (Đ.11).",
+              "title": "Luật Hành chính (Tấm 2): Vi phạm & Độ tuổi TNHC",
+              "subtitle": "Khái niệm VPHC & đặc điểm TNHC, 4 yếu tố cấu thành, 4 mốc độ tuổi cá nhân (<14, 14–<16, 16–<18, ≥18), tổ chức phạt x2 & nguyên tắc xử phạt.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hanh-chinh-v2-02-vi-pham-do-tuoi.webp"
+            },
+            {
+              "id": "mm-hc-3",
+              "title": "Luật Hành chính (Tấm 3): Hình thức phạt & Biện pháp",
+              "subtitle": "5 hình thức xử phạt (Đ.21), biện pháp khắc phục hậu quả & thẩm quyền xử phạt, 4 biện pháp XLHC (chỉ công dân VN) & 3 biện pháp thay thế (<18T).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hanh-chinh-v2-03-hinh-thuc-bien-phap.webp"
+            },
+            {
+              "id": "mm-hc-4",
+              "title": "Luật Hành chính (Bổ sung tạm): Thời hiệu & Không xử phạt",
+              "subtitle": "Bản cũ tạm giữ cho phần Thời hiệu (1–2 năm), thời hạn (7N/10N/1N) & các trường hợp không xử phạt (Đ.11) — sẽ thay bằng Tấm 4 vẽ mới ngay khi reset quota ảnh.",
               "image": "data/phap-luat-dai-cuong/mindmaps/hanh-chinh-02-xu-phat-thoi-hieu.webp"
             }
           ]
