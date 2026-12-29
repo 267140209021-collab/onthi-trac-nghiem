@@ -40,21 +40,21 @@ export function IconBadge({ icon = 'book-open', color = '#4f46e5', size = 'md' }
     size === 'sm'
       ? 'w-9 h-9 rounded-xl'
       : size === 'lg'
-        ? 'w-14 h-14 rounded-2xl'
+        ? 'w-14 h-14 rounded-[18px]'
         : 'w-12 h-12 rounded-2xl';
   const iconClass = size === 'sm' ? 'w-4 h-4' : size === 'lg' ? 'w-7 h-7' : 'w-6 h-6';
 
   return (
     <div
-      className={`${boxClass} relative flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:scale-105`}
+      className={`${boxClass} relative flex items-center justify-center shrink-0 transition-all duration-300 group-hover:scale-105 group-hover:-rotate-2`}
       style={{
-        background: `linear-gradient(135deg, ${color}24 0%, ${color}12 100%)`,
+        background: `linear-gradient(145deg, ${color}28 0%, ${color}12 100%)`,
         color,
-        border: `1px solid ${color}38`,
-        boxShadow: `0 6px 16px -6px ${color}45, inset 0 1px 0 rgba(255,255,255,0.4)`,
+        border: `1px solid ${color}40`,
+        boxShadow: `0 10px 22px -8px ${color}55, inset 0 1px 1px rgba(255,255,255,0.55)`,
       }}
     >
-      <Icon className={iconClass} strokeWidth={2.1} />
+      <Icon className={iconClass} strokeWidth={2.15} />
     </div>
   );
 }

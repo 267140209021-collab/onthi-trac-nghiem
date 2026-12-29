@@ -111,18 +111,19 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
 
   return (
     <div className="space-y-4">
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
         {mindmaps.map((item, idx) => {
           const url = resolveAssetUrl(item.image);
           return (
             <div
               key={item.id}
-              className="group rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm hover:shadow-md hover:border-teal-400 dark:hover:border-teal-600 transition-all flex flex-col"
+              className="surface-card surface-card-interactive group rounded-[26px] overflow-hidden hover:border-teal-400/90 dark:hover:border-teal-500/60 flex flex-col"
             >
+              {/* Pure-white gallery matte frame */}
               <button
                 type="button"
                 onClick={() => openLightbox(idx)}
-                className="relative block w-full aspect-[16/9] bg-slate-100 dark:bg-slate-950 overflow-hidden cursor-zoom-in text-left"
+                className="relative block w-full aspect-[16/9] bg-white overflow-hidden cursor-zoom-in text-left p-2"
                 title="Bấm để phóng to sơ đồ"
               >
                 <img
@@ -130,33 +131,34 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
                   alt={item.title}
                   loading="lazy"
                   decoding="async"
-                  className="w-full h-full object-contain bg-[#fafaf8] group-hover:scale-[1.02] transition-transform duration-300"
+                  className="w-full h-full object-contain bg-white rounded-xl group-hover:scale-[1.025] transition-transform duration-300"
                 />
-                <div className="absolute top-2.5 left-2.5 px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-900/75 text-white backdrop-blur-sm">
-                  Sơ đồ {idx + 1}/{mindmaps.length}
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-900/30 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none" />
+                <div className="absolute top-3.5 left-3.5 px-2.5 py-1 rounded-xl text-[11px] font-extrabold bg-slate-900/80 text-white backdrop-blur-md shadow-sm">
+                  Tấm {idx + 1}/{mindmaps.length}
                 </div>
-                <div className="absolute bottom-2.5 right-2.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-900/75 text-white opacity-90 group-hover:opacity-100 backdrop-blur-sm">
+                <div className="absolute bottom-3.5 right-3.5 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-900/85 text-white shadow-md backdrop-blur-md group-hover:bg-teal-600 transition-colors">
                   <Maximize2 className="w-3.5 h-3.5" />
                   Phóng to
                 </div>
               </button>
 
-              <div className="p-4 flex-1 flex flex-col justify-between gap-2">
+              <div className="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3 border-t border-slate-100 dark:border-slate-800/80">
                 <div>
-                  <h3 className="font-bold text-sm sm:text-base text-slate-900 dark:text-white">
+                  <h3 className="font-display font-extrabold text-sm sm:text-base text-slate-900 dark:text-white leading-snug group-hover:text-teal-700 dark:group-hover:text-teal-300 transition-colors">
                     {item.title}
                   </h3>
                   {item.subtitle && (
-                    <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">
+                    <p className="text-xs text-slate-500 dark:text-slate-400 mt-1.5 leading-relaxed">
                       {item.subtitle}
                     </p>
                   )}
                 </div>
-                <div className="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800">
+                <div className="flex items-center justify-between pt-3 border-t border-slate-100 dark:border-slate-800/80">
                   <button
                     type="button"
                     onClick={() => openLightbox(idx)}
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-teal-700 dark:text-teal-400 hover:underline cursor-pointer"
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-teal-50 hover:bg-teal-600 hover:text-white dark:bg-teal-500/15 dark:hover:bg-teal-600 text-teal-700 dark:text-teal-300 border border-teal-200/70 dark:border-teal-500/25 transition-all cursor-pointer"
                   >
                     <ZoomIn className="w-3.5 h-3.5" />
                     Xem toàn màn hình
@@ -165,7 +167,7 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
                     href={url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-1 text-xs font-medium text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200"
+                    className="inline-flex items-center gap-1 text-xs font-semibold text-slate-500 hover:text-slate-800 dark:text-slate-400 dark:hover:text-slate-200 transition-colors"
                   >
                     Mở ảnh gốc
                     <ExternalLink className="w-3 h-3" />
@@ -177,22 +179,24 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
         })}
       </div>
 
-      {/* Full-Screen Interactive Lightbox */}
+      {/* Full-Screen Interactive Studio Lightbox */}
       {activeItem && activeIndex !== null && (
         <div
-          className="fixed inset-0 z-50 bg-slate-950/92 backdrop-blur-sm flex flex-col select-none"
+          className="fixed inset-0 z-50 bg-[#060913]/94 backdrop-blur-md flex flex-col select-none animate-scale-in"
           onClick={closeLightbox}
         >
-          {/* Top toolbar */}
+          {/* Floating Top Header */}
           <div
-            className="flex flex-wrap items-center justify-between gap-2 px-3 sm:px-5 py-3 bg-slate-900/90 border-b border-slate-800 text-white"
+            className="flex flex-wrap items-center justify-between gap-2 px-4 sm:px-6 py-3 bg-slate-900/85 backdrop-blur-xl border-b border-white/10 text-white"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="min-w-0 flex-1">
-              <div className="text-[11px] font-semibold text-teal-400">
+              <div className="text-[11px] font-bold uppercase tracking-wider text-teal-400">
                 Sơ đồ {activeIndex + 1} / {mindmaps.length}
               </div>
-              <div className="text-sm sm:text-base font-bold truncate">{activeItem.title}</div>
+              <div className="font-display text-sm sm:text-base font-extrabold truncate">
+                {activeItem.title}
+              </div>
             </div>
 
             <div className="flex items-center gap-1.5 shrink-0">
@@ -200,7 +204,7 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
                 type="button"
                 onClick={zoomOut}
                 disabled={zoom <= 1}
-                className="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 disabled:opacity-40 text-white transition-colors cursor-pointer"
+                className="p-2 rounded-xl bg-white/10 hover:bg-white/20 disabled:opacity-35 text-white transition-colors cursor-pointer"
                 title="Thu nhỏ (-)"
               >
                 <ZoomOut className="w-4 h-4" />
@@ -208,7 +212,7 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
               <button
                 type="button"
                 onClick={resetView}
-                className="px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-bold tabular-nums text-white transition-colors cursor-pointer min-w-[54px]"
+                className="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-extrabold tabular-nums text-white transition-colors cursor-pointer min-w-[58px]"
                 title="Đặt lại 100% (0)"
               >
                 {Math.round(zoom * 100)}%
@@ -217,7 +221,7 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
                 type="button"
                 onClick={zoomIn}
                 disabled={zoom >= 3.5}
-                className="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 disabled:opacity-40 text-white transition-colors cursor-pointer"
+                className="p-2 rounded-xl bg-white/10 hover:bg-white/20 disabled:opacity-35 text-white transition-colors cursor-pointer"
                 title="Phóng to (+)"
               >
                 <ZoomIn className="w-4 h-4" />
@@ -226,7 +230,7 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
                 <button
                   type="button"
                   onClick={resetView}
-                  className="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-white transition-colors cursor-pointer"
+                  className="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors cursor-pointer"
                   title="Vừa màn hình"
                 >
                   <RotateCcw className="w-4 h-4" />
@@ -236,7 +240,7 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
                 href={resolveAssetUrl(activeItem.image)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-white transition-colors"
+                className="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors"
                 title="Mở ảnh gốc ở tab mới"
               >
                 <ExternalLink className="w-4 h-4" />
@@ -244,7 +248,7 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
               <button
                 type="button"
                 onClick={closeLightbox}
-                className="p-2 rounded-lg bg-rose-600/90 hover:bg-rose-600 text-white transition-colors cursor-pointer ml-1"
+                className="p-2 rounded-xl bg-rose-600/90 hover:bg-rose-500 text-white transition-colors cursor-pointer ml-1"
                 title="Đóng (Esc)"
               >
                 <X className="w-4 h-4" />
@@ -312,7 +316,7 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
               src={resolveAssetUrl(activeItem.image)}
               alt={activeItem.title}
               draggable={false}
-              className="max-w-full max-h-full object-contain rounded-xl shadow-2xl bg-[#fafaf8]"
+              className="max-w-full max-h-full object-contain rounded-2xl shadow-[0_24px_80px_rgba(0,0,0,0.65)] bg-white ring-1 ring-white/15"
               style={{
                 transform: `translate3d(${offset.x}px, ${offset.y}px, 0) scale(${zoom})`,
                 transition: dragging ? 'none' : 'transform 150ms ease-out',
@@ -327,7 +331,7 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
                     e.stopPropagation();
                     goPrev();
                   }}
-                  className="absolute left-2 sm:left-4 top-1/2 -translate-y-1/2 p-2.5 sm:p-3 rounded-full bg-slate-900/80 hover:bg-slate-800 text-white border border-slate-700 shadow-lg cursor-pointer"
+                  className="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 p-3 rounded-2xl bg-slate-900/80 hover:bg-teal-600 text-white border border-white/15 shadow-xl backdrop-blur-md transition-all cursor-pointer"
                   aria-label="Sơ đồ trước"
                 >
                   <ChevronLeft className="w-5 h-5" />
@@ -338,7 +342,7 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
                     e.stopPropagation();
                     goNext();
                   }}
-                  className="absolute right-2 sm:right-4 top-1/2 -translate-y-1/2 p-2.5 sm:p-3 rounded-full bg-slate-900/80 hover:bg-slate-800 text-white border border-slate-700 shadow-lg cursor-pointer"
+                  className="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 p-3 rounded-2xl bg-slate-900/80 hover:bg-teal-600 text-white border border-white/15 shadow-xl backdrop-blur-md transition-all cursor-pointer"
                   aria-label="Sơ đồ tiếp theo"
                 >
                   <ChevronRight className="w-5 h-5" />
@@ -347,9 +351,9 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
             )}
           </div>
 
-          {/* Bottom strip */}
+          {/* Bottom floating strip */}
           <div
-            className="px-4 py-2.5 bg-slate-900/90 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-300"
+            className="px-4 sm:px-6 py-3 bg-slate-900/85 backdrop-blur-xl border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-300"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="truncate max-w-full">
@@ -362,13 +366,13 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
                     key={m.id}
                     type="button"
                     onClick={() => openLightbox(i)}
-                    className={`px-2.5 py-1 rounded-lg font-semibold whitespace-nowrap cursor-pointer transition-colors ${
+                    className={`px-3 py-1 rounded-xl font-bold whitespace-nowrap cursor-pointer transition-all ${
                       i === activeIndex
-                        ? 'bg-teal-600 text-white'
-                        : 'bg-slate-800 hover:bg-slate-700 text-slate-300'
+                        ? 'bg-teal-500 text-white shadow-sm'
+                        : 'bg-white/10 hover:bg-white/20 text-slate-300'
                     }`}
                   >
-                    {i + 1}
+                    Tấm {i + 1}
                   </button>
                 ))}
               </div>

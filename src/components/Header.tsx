@@ -92,47 +92,49 @@ export function Header({
 
   return (
     <>
-      <header className="sticky top-0 z-30 border-b border-slate-200/70 dark:border-slate-800/70 bg-white/75 dark:bg-[#0b1120]/80 backdrop-blur-xl shadow-[0_1px_12px_rgba(15,23,42,0.04)] dark:shadow-[0_1px_16px_rgba(0,0,0,0.35)] print:hidden">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6">
-          <div className="h-16 flex items-center justify-between gap-3">
+      <header className="sticky top-2.5 sm:top-3.5 z-30 px-3 sm:px-6 print:hidden">
+        <div className="max-w-6xl mx-auto glass-nav rounded-2xl px-3.5 sm:px-5">
+          <div className="h-14 sm:h-[60px] flex items-center justify-between gap-3">
             <button
               onClick={onGoHome}
-              className="flex items-center gap-3 group text-left cursor-pointer min-w-0"
+              className="flex items-center gap-2.5 sm:gap-3 group text-left cursor-pointer min-w-0"
             >
-              <div className="w-10 h-10 rounded-2xl bg-gradient-to-br from-indigo-600 via-violet-600 to-fuchsia-600 text-white flex items-center justify-center shadow-lg shadow-indigo-500/25 ring-1 ring-white/25 group-hover:scale-105 group-hover:shadow-indigo-500/40 transition-all shrink-0">
+              <div className="relative w-9 h-9 sm:w-10 sm:h-10 rounded-[14px] bg-gradient-to-br from-indigo-600 via-blue-600 to-violet-600 text-white flex items-center justify-center shadow-lg shadow-indigo-500/30 ring-1 ring-white/30 group-hover:scale-105 group-hover:-rotate-3 transition-all shrink-0">
                 <GraduationCap className="w-5 h-5" />
               </div>
               <div className="truncate">
-                <span className="font-display font-extrabold text-base sm:text-lg tracking-tight bg-gradient-to-r from-slate-900 via-indigo-950 to-slate-800 dark:from-white dark:via-indigo-100 dark:to-slate-200 bg-clip-text text-transparent">
+                <span className="font-display font-extrabold text-[15px] sm:text-[17px] tracking-tight text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-300 transition-colors">
                   {appTitle}
                 </span>
-                <div className="hidden sm:block text-[11px] font-medium text-slate-400 dark:text-slate-500 -mt-0.5">
-                  Luyện đề thông minh • Đồng bộ Cloud
+                <div className="hidden sm:flex items-center gap-1.5 text-[11px] font-medium text-slate-400 dark:text-slate-500 -mt-0.5">
+                  <span>Study Studio</span>
+                  <span className="w-1 h-1 rounded-full bg-indigo-400/70" />
+                  <span>Đồng bộ Cloud</span>
                 </div>
               </div>
             </button>
 
-            <div className="flex items-center gap-2 shrink-0">
+            <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
               <button
                 onClick={onOpenCloudSync}
-                className={`inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer active:scale-[0.98] ${
+                className={`inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer active:scale-[0.97] ${
                   syncStatus === 'synced' || syncStatus === 'idle'
-                    ? 'bg-emerald-50/90 hover:bg-emerald-100 dark:bg-emerald-500/10 dark:hover:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-200/80 dark:border-emerald-500/25'
+                    ? 'bg-emerald-50/90 hover:bg-emerald-100 dark:bg-emerald-500/12 dark:hover:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-200/80 dark:border-emerald-500/25'
                     : syncStatus === 'syncing'
                     ? 'bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-200/80 dark:border-indigo-500/30'
                     : syncStatus === 'error'
                     ? 'bg-rose-50 hover:bg-rose-100 dark:bg-rose-500/15 dark:hover:bg-rose-500/25 text-rose-700 dark:text-rose-300 border border-rose-200/80 dark:border-rose-500/30'
-                    : 'bg-slate-100/90 hover:bg-slate-200/80 dark:bg-slate-800/80 dark:hover:bg-slate-700/80 text-slate-700 dark:text-slate-200 border border-slate-200/70 dark:border-slate-700/60'
+                    : 'bg-slate-100/80 hover:bg-slate-200/80 dark:bg-slate-800/80 dark:hover:bg-slate-700/80 text-slate-700 dark:text-slate-200 border border-slate-200/70 dark:border-slate-700/60'
                 }`}
                 title="Đồng bộ tự động giữa máy tính và điện thoại qua GitHub Gist"
               >
                 {syncStatus === 'syncing' ? (
-                  <RefreshCw className="w-4 h-4 animate-spin" />
+                  <RefreshCw className="w-3.5 h-3.5 animate-spin" />
                 ) : syncStatus === 'error' ? (
-                  <CloudOff className="w-4 h-4" />
+                  <CloudOff className="w-3.5 h-3.5" />
                 ) : (
                   <span className="relative inline-flex items-center">
-                    <Cloud className="w-4 h-4" />
+                    <Cloud className="w-3.5 h-3.5" />
                     {(syncStatus === 'synced' || syncStatus === 'idle') && (
                       <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-emerald-500 ring-2 ring-white dark:ring-slate-900" />
                     )}
@@ -145,15 +147,6 @@ export function Header({
                     ? 'Đã đồng bộ'
                     : syncStatus === 'error'
                     ? 'Lỗi đồng bộ'
-                    : 'Đồng bộ Cloud'}
-                </span>
-                <span className="sm:hidden">
-                  {syncStatus === 'syncing'
-                    ? 'Sync...'
-                    : syncStatus === 'synced' || syncStatus === 'idle'
-                    ? 'Cloud'
-                    : syncStatus === 'error'
-                    ? 'Lỗi'
                     : 'Cloud'}
                 </span>
               </button>
@@ -163,17 +156,16 @@ export function Header({
                   setFeedback(null);
                   setModalOpen(true);
                 }}
-                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs sm:text-sm font-medium bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/90 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
+                className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs font-semibold bg-slate-100/80 hover:bg-slate-200/80 dark:bg-slate-800/80 dark:hover:bg-slate-700/80 text-slate-700 dark:text-slate-200 border border-slate-200/70 dark:border-slate-700/60 transition-all cursor-pointer active:scale-[0.97]"
                 title="Sao lưu / Khôi phục file JSON thủ công"
               >
-                <Save className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />
-                <span className="hidden md:inline">Sao lưu JSON</span>
-                <span className="md:hidden">JSON</span>
+                <Save className="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" />
+                <span className="hidden md:inline">Sao lưu</span>
               </button>
 
               <button
                 onClick={onToggleDarkMode}
-                className="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800/90 dark:hover:bg-slate-700 text-slate-700 dark:text-amber-300 transition-colors cursor-pointer"
+                className="p-2 rounded-xl bg-slate-100/80 hover:bg-slate-200/80 dark:bg-slate-800/80 dark:hover:bg-slate-700/80 text-slate-700 dark:text-amber-300 border border-slate-200/70 dark:border-slate-700/60 transition-all cursor-pointer active:scale-[0.95]"
                 title={darkMode ? 'Chuyển sang chế độ Sáng' : 'Chuyển sang chế độ Tối'}
                 aria-label="Chuyển đổi giao diện Sáng/Tối"
               >
@@ -185,11 +177,11 @@ export function Header({
           {breadcrumbs.length > 0 && (
             <nav
               aria-label="Breadcrumb"
-              className="pb-2.5 flex items-center gap-1 text-xs sm:text-sm text-slate-500 dark:text-slate-400 overflow-x-auto whitespace-nowrap no-scrollbar"
+              className="py-2 border-t border-slate-200/60 dark:border-slate-800/70 flex items-center gap-1 text-xs text-slate-500 dark:text-slate-400 overflow-x-auto whitespace-nowrap no-scrollbar"
             >
               <button
                 onClick={onGoHome}
-                className="inline-flex items-center gap-1 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors cursor-pointer shrink-0"
+                className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg hover:bg-indigo-50 dark:hover:bg-indigo-500/15 hover:text-indigo-600 dark:hover:text-indigo-300 transition-colors cursor-pointer shrink-0 font-medium"
               >
                 <Home className="w-3.5 h-3.5" />
                 <span>Trang chủ</span>
@@ -198,15 +190,15 @@ export function Header({
                 const isLast = idx === breadcrumbs.length - 1;
                 return (
                   <div key={idx} className="inline-flex items-center gap-1 min-w-0">
-                    <ChevronRight className="w-3.5 h-3.5 shrink-0 text-slate-400" />
+                    <ChevronRight className="w-3.5 h-3.5 shrink-0 text-slate-300 dark:text-slate-600" />
                     {isLast || !item.onClick ? (
-                      <span className="font-medium text-slate-800 dark:text-slate-200 truncate max-w-[200px] sm:max-w-[320px]">
+                      <span className="px-2 py-0.5 rounded-lg bg-indigo-50/80 dark:bg-indigo-500/15 font-semibold text-indigo-700 dark:text-indigo-300 truncate max-w-[200px] sm:max-w-[340px]">
                         {item.label}
                       </span>
                     ) : (
                       <button
                         onClick={item.onClick}
-                        className="hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors cursor-pointer truncate max-w-[160px] sm:max-w-[240px]"
+                        className="px-2 py-0.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-indigo-600 dark:hover:text-indigo-300 transition-colors cursor-pointer truncate max-w-[160px] sm:max-w-[240px] font-medium"
                       >
                         {item.label}
                       </button>
@@ -221,16 +213,16 @@ export function Header({
 
       {modalOpen && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/60 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/65 backdrop-blur-md"
           onClick={() => setModalOpen(false)}
         >
           <div
-            className="w-full max-w-md rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-2xl p-6 animate-scale-in"
+            className="w-full max-w-md rounded-3xl bg-white dark:bg-[#0f172a] border border-slate-200/80 dark:border-slate-800 shadow-2xl p-6 animate-scale-in"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-center justify-between mb-4">
-              <div className="flex items-center gap-2.5">
-                <div className="w-9 h-9 rounded-xl bg-indigo-100 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-2xl bg-indigo-100 dark:bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
                   <Save className="w-5 h-5" />
                 </div>
                 <div>
@@ -238,26 +230,30 @@ export function Header({
                     Sao lưu & Khôi phục
                   </h2>
                   <p className="text-xs text-slate-500 dark:text-slate-400">
-                    Đồng bộ tiến trình giữa máy tính và điện thoại
+                    Xuất hoặc nhập tiến trình bằng file JSON
                   </p>
                 </div>
               </div>
               <button
                 onClick={() => setModalOpen(false)}
-                className="p-1.5 rounded-lg text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
+                className="p-1.5 rounded-xl text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 cursor-pointer"
               >
                 <X className="w-5 h-5" />
               </button>
             </div>
 
             <p className="text-sm text-slate-600 dark:text-slate-300 mb-5 leading-relaxed">
-              Toàn bộ đáp án đã làm, danh sách <strong>⭐ Câu hay</strong>, <strong>🔥 Câu khó</strong> và cài đặt của tất cả các môn sẽ được lưu vào 1 file <code className="px-1.5 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-xs">.json</code>.
+              Toàn bộ đáp án đã làm, danh sách <strong>⭐ Câu hay</strong>, <strong>🔥 Câu khó</strong> và cài đặt của tất cả các môn sẽ được lưu vào 1 file{' '}
+              <code className="px-1.5 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 text-xs font-mono">
+                .json
+              </code>
+              .
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               <button
                 onClick={handleExport}
-                className="flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-semibold text-sm bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm transition-colors cursor-pointer"
+                className="flex items-center justify-center gap-2 px-4 py-3 rounded-2xl font-semibold text-sm bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-700 hover:to-blue-700 text-white shadow-md shadow-indigo-500/25 transition-all cursor-pointer active:scale-[0.98]"
               >
                 <Download className="w-4 h-4" />
                 Xuất file JSON
@@ -265,7 +261,7 @@ export function Header({
 
               <button
                 onClick={() => fileInputRef.current?.click()}
-                className="flex items-center justify-center gap-2 px-4 py-3 rounded-xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition-colors cursor-pointer"
+                className="flex items-center justify-center gap-2 px-4 py-3 rounded-2xl font-semibold text-sm bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-100 transition-colors cursor-pointer active:scale-[0.98]"
               >
                 <Upload className="w-4 h-4" />
                 Nhập file JSON
@@ -281,7 +277,7 @@ export function Header({
 
             {feedback && (
               <div
-                className={`mt-4 p-3 rounded-xl text-sm flex items-start gap-2 ${
+                className={`mt-4 p-3 rounded-2xl text-sm flex items-start gap-2 ${
                   feedback.type === 'success'
                     ? 'bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/60'
                     : 'bg-rose-50 dark:bg-rose-950/50 text-rose-700 dark:text-rose-300 border border-rose-200 dark:border-rose-800/60'

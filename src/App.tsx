@@ -458,12 +458,13 @@ export function App() {
   }, [currentQuiz, currentSection, currentSubject, flushPendingSync, route]);
 
   return (
-    <div className="relative min-h-screen flex flex-col bg-[#f6f8fc] dark:bg-[#070b14] text-slate-900 dark:text-slate-100 transition-colors overflow-x-clip">
-      {/* Subtle Ambient Background Mesh */}
+    <div className="relative min-h-screen flex flex-col bg-[#f3f6fb] dark:bg-[#060913] text-slate-900 dark:text-slate-100 transition-colors overflow-x-clip">
+      {/* Architectural Dot Grid + Atmospheric Aurora Background */}
       <div className="fixed inset-0 -z-10 overflow-hidden pointer-events-none print:hidden" aria-hidden="true">
-        <div className="absolute -top-40 -left-32 w-[520px] h-[520px] rounded-full bg-indigo-400/15 dark:bg-indigo-600/12 blur-[110px]" />
-        <div className="absolute top-1/4 -right-40 w-[480px] h-[480px] rounded-full bg-violet-400/12 dark:bg-violet-600/10 blur-[120px]" />
-        <div className="absolute -bottom-32 left-1/3 w-[420px] h-[420px] rounded-full bg-amber-300/12 dark:bg-teal-500/8 blur-[120px]" />
+        <div className="absolute inset-0 bg-canvas-grid opacity-75 dark:opacity-80" />
+        <div className="absolute -top-44 -left-36 w-[560px] h-[560px] rounded-full bg-indigo-400/18 dark:bg-indigo-600/14 blur-[120px] animate-float-slow" />
+        <div className="absolute top-1/4 -right-44 w-[500px] h-[500px] rounded-full bg-sky-400/16 dark:bg-violet-600/12 blur-[130px]" />
+        <div className="absolute -bottom-36 left-1/3 w-[480px] h-[480px] rounded-full bg-amber-300/14 dark:bg-teal-500/10 blur-[130px]" />
       </div>
 
       <Header
@@ -516,6 +517,13 @@ export function App() {
               setRoute({ view: 'review', subjectId });
               window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
+            onOpenGuide={(subjectId, guideId, tab) => {
+              setRoute({ view: 'guide', subjectId, guideId, tab });
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            onJumpToQuiz={(subjectId, sectionId, quizId, mode) =>
+              openQuiz(subjectId, sectionId, quizId, { mode })
+            }
             onResumeQuiz={handleResumeQuiz}
           />
         ) : route.view === 'subject' && currentSubject ? (
@@ -648,6 +656,13 @@ export function App() {
             lastQuiz={settings.lastQuiz}
             onSelectSubject={(subjectId) => setRoute({ view: 'subject', subjectId })}
             onOpenReview={(subjectId) => setRoute({ view: 'review', subjectId })}
+            onOpenGuide={(subjectId, guideId, tab) => {
+              setRoute({ view: 'guide', subjectId, guideId, tab });
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            }}
+            onJumpToQuiz={(subjectId, sectionId, quizId, mode) =>
+              openQuiz(subjectId, sectionId, quizId, { mode })
+            }
             onResumeQuiz={handleResumeQuiz}
           />
         )}

@@ -507,37 +507,39 @@ export function GuideView({
           </div>
         </div>
 
-        {/* Theory / Mindmap Tab Switcher */}
+        {/* Theory / Mindmap Segmented Switcher */}
         {(hasTheory || hasMindmaps) && (
-          <div className="flex flex-wrap items-center gap-2 pt-3 border-t border-slate-100 dark:border-slate-800">
-            {hasTheory && (
-              <button
-                type="button"
-                onClick={() => onSelectTab('theory')}
-                className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
-                  effectiveTab === 'theory'
-                    ? 'bg-amber-600 text-white shadow-sm'
-                    : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300'
-                }`}
-              >
-                <BookOpenText className="w-4 h-4" />
-                Lý thuyết rút gọn
-              </button>
-            )}
-            {hasMindmaps && (
-              <button
-                type="button"
-                onClick={() => onSelectTab('mindmap')}
-                className={`inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
-                  effectiveTab === 'mindmap'
-                    ? 'bg-teal-600 text-white shadow-sm'
-                    : 'bg-teal-50 hover:bg-teal-100 dark:bg-teal-950/40 dark:hover:bg-teal-950/70 text-teal-700 dark:text-teal-300 border border-teal-200/80 dark:border-teal-800/60'
-                }`}
-              >
-                <Network className="w-4 h-4" />
-                Mindmap ({mindmaps.length} sơ đồ)
-              </button>
-            )}
+          <div className="flex flex-wrap items-center gap-2 pt-3 border-t border-slate-200/70 dark:border-slate-800">
+            <div className="inline-flex items-center gap-1 p-1 rounded-2xl bg-slate-100/90 dark:bg-slate-800/80 border border-slate-200/70 dark:border-slate-700/60">
+              {hasTheory && (
+                <button
+                  type="button"
+                  onClick={() => onSelectTab('theory')}
+                  className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+                    effectiveTab === 'theory'
+                      ? 'bg-gradient-to-r from-amber-500 to-orange-500 text-white shadow-md shadow-amber-500/20'
+                      : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'
+                  }`}
+                >
+                  <BookOpenText className="w-4 h-4" />
+                  Lý thuyết rút gọn
+                </button>
+              )}
+              {hasMindmaps && (
+                <button
+                  type="button"
+                  onClick={() => onSelectTab('mindmap')}
+                  className={`inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+                    effectiveTab === 'mindmap'
+                      ? 'bg-gradient-to-r from-teal-600 to-emerald-600 text-white shadow-md shadow-teal-500/25'
+                      : 'text-teal-700 dark:text-teal-300 hover:bg-teal-500/10'
+                  }`}
+                >
+                  <Network className="w-4 h-4" />
+                  Sơ đồ Mindmap ({mindmaps.length})
+                </button>
+              )}
+            </div>
           </div>
         )}
 

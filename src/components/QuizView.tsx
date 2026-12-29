@@ -533,79 +533,98 @@ export function QuizView({
     { id: 'unanswered', label: '📝 Chưa làm', count: filterCounts.unanswered, accent: 'slate' },
   ];
 
-  const renderQuestionMap = () => (
-    <div className="space-y-4">
-      <div className="flex items-center justify-between">
-        <h3 className="font-bold text-sm text-slate-900 dark:text-white flex items-center gap-2">
-          <Grid2x2 className="w-4 h-4 text-indigo-600 dark:text-indigo-400" />
-          Sơ đồ câu hỏi ({filteredQuestions.length})
-        </h3>
-        <span className="text-xs font-semibold text-emerald-600 dark:text-emerald-400">
-          Đúng {filterCounts.correct}/{filterCounts.answered} ({accuracy}%)
-        </span>
+  const renderQuestionMap = () => {
+    const totalInPool = Math.max(1, filterCounts.all);
+    const correctPct = (filterCounts.correct / totalInPool) * 100;
+    const wrongPct = (filterCounts.wrong / totalInPool) * 100;
+    return (
+      <div className="space-y-4">
+        <div className="flex items-center justify-between">
+          <h3 className="font-display font-extrabold text-sm text-slate-900 dark:text-white flex items-center gap-2">
+            <span className="w-7 h-7 rounded-xl bg-indigo-50 dark:bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+              <Grid2x2 className="w-3.5 h-3.5" />
+            </span>
+            Sơ đồ câu hỏi ({filteredQuestions.length})
+          </h3>
+          <span className="px-2 py-0.5 rounded-lg text-xs font-bold bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 tabular-nums">
+            {filterCounts.correct}/{filterCounts.answered} ({accuracy}%)
+          </span>
+        </div>
+
+        {/* 3-segment live accuracy bar */}
+        <div className="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden flex">
+          <div
+            className="h-full bg-emerald-500 transition-all duration-300"
+            style={{ width: `${correctPct}%` }}
+          />
+          <div
+            className="h-full bg-rose-500 transition-all duration-300"
+            style={{ width: `${wrongPct}%` }}
+          />
+        </div>
+
+        {/* Legend */}
+        <div className="flex flex-wrap gap-x-3 gap-y-1.5 text-[11px] font-medium text-slate-500 dark:text-slate-400">
+          <span className="inline-flex items-center gap-1">
+            <span className="w-2.5 h-2.5 rounded-sm bg-emerald-500" /> Đúng
+          </span>
+          <span className="inline-flex items-center gap-1">
+            <span className="w-2.5 h-2.5 rounded-sm bg-rose-500" /> Sai
+          </span>
+          <span className="inline-flex items-center gap-1">
+            <span className="w-2.5 h-2.5 rounded-sm bg-slate-200 dark:bg-slate-700" /> Chưa làm
+          </span>
+          <span className="inline-flex items-center gap-1">⭐ Hay</span>
+          <span className="inline-flex items-center gap-1">🔥 Khó</span>
+        </div>
+
+        <div className="grid grid-cols-5 sm:grid-cols-6 lg:grid-cols-5 gap-2 max-h-[420px] overflow-y-auto pr-1">
+          {filteredQuestions.map((q) => {
+            const ans = progress.answers[q.id];
+            const answered = ans !== undefined;
+            const correct = answered && ans === q.answer;
+            const active = currentQuestion?.id === q.id;
+            const starred = progress.starred.includes(q.id);
+            const hard = progress.hard.includes(q.id);
+
+            let cellClass =
+              'bg-slate-100/90 dark:bg-slate-800/90 text-slate-700 dark:text-slate-300 hover:bg-indigo-50 hover:text-indigo-700 dark:hover:bg-slate-700 border border-transparent';
+            if (answered && correct) {
+              cellClass =
+                'bg-emerald-500/14 dark:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-400/50';
+            } else if (answered && !correct) {
+              cellClass =
+                'bg-rose-500/14 dark:bg-rose-500/20 text-rose-700 dark:text-rose-300 border border-rose-400/50';
+            }
+
+            return (
+              <button
+                key={q.id}
+                onClick={() => {
+                  goToQuestion(q.id);
+                  setMapOpenMobile(false);
+                }}
+                className={`relative h-10 rounded-xl text-xs font-bold tabular-nums transition-all cursor-pointer flex items-center justify-center ${cellClass} ${
+                  active
+                    ? 'ring-2 ring-indigo-600 dark:ring-indigo-400 ring-offset-2 ring-offset-white dark:ring-offset-slate-900 scale-105 z-10 shadow-sm'
+                    : ''
+                }`}
+                title={`Câu ${q.id}`}
+              >
+                {q.id}
+                {(starred || hard) && (
+                  <span className="absolute -top-1 -right-1 flex items-center text-[9px] leading-none">
+                    {starred && <span>⭐</span>}
+                    {hard && <span>🔥</span>}
+                  </span>
+                )}
+              </button>
+            );
+          })}
+        </div>
       </div>
-
-      {/* Legend */}
-      <div className="flex flex-wrap gap-x-3 gap-y-1.5 text-[11px] text-slate-500 dark:text-slate-400">
-        <span className="inline-flex items-center gap-1">
-          <span className="w-2.5 h-2.5 rounded-sm bg-emerald-500" /> Đúng
-        </span>
-        <span className="inline-flex items-center gap-1">
-          <span className="w-2.5 h-2.5 rounded-sm bg-rose-500" /> Sai
-        </span>
-        <span className="inline-flex items-center gap-1">
-          <span className="w-2.5 h-2.5 rounded-sm bg-slate-200 dark:bg-slate-700" /> Chưa làm
-        </span>
-        <span className="inline-flex items-center gap-1">⭐ Hay</span>
-        <span className="inline-flex items-center gap-1">🔥 Khó</span>
-      </div>
-
-      <div className="grid grid-cols-5 sm:grid-cols-6 lg:grid-cols-5 gap-2 max-h-[420px] overflow-y-auto pr-1">
-        {filteredQuestions.map((q) => {
-          const ans = progress.answers[q.id];
-          const answered = ans !== undefined;
-          const correct = answered && ans === q.answer;
-          const active = currentQuestion?.id === q.id;
-          const starred = progress.starred.includes(q.id);
-          const hard = progress.hard.includes(q.id);
-
-          let cellClass =
-            'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700';
-          if (answered && correct) {
-            cellClass =
-              'bg-emerald-500/15 dark:bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 border border-emerald-400/50';
-          } else if (answered && !correct) {
-            cellClass =
-              'bg-rose-500/15 dark:bg-rose-500/20 text-rose-700 dark:text-rose-300 border border-rose-400/50';
-          }
-
-          return (
-            <button
-              key={q.id}
-              onClick={() => {
-                goToQuestion(q.id);
-                setMapOpenMobile(false);
-              }}
-              className={`relative h-10 rounded-xl text-xs font-bold transition-all cursor-pointer flex items-center justify-center ${cellClass} ${
-                active
-                  ? 'ring-2 ring-indigo-600 dark:ring-indigo-400 ring-offset-2 ring-offset-white dark:ring-offset-slate-900 scale-105 z-10'
-                  : ''
-              }`}
-              title={`Câu ${q.id}`}
-            >
-              {q.id}
-              {(starred || hard) && (
-                <span className="absolute -top-1 -right-1 flex items-center text-[9px] leading-none">
-                  {starred && <span>⭐</span>}
-                  {hard && <span>🔥</span>}
-                </span>
-              )}
-            </button>
-          );
-        })}
-      </div>
-    </div>
-  );
+    );
+  };
 
   return (
     <div className="space-y-5 animate-fade-up">
@@ -881,11 +900,11 @@ export function QuizView({
               </div>
 
               {/* Question Text */}
-              <h2 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-relaxed">
+              <h2 className="font-display text-[18px] sm:text-[21px] font-bold text-slate-900 dark:text-white leading-[1.58] tracking-[-0.01em]">
                 {currentQuestion.question}
               </h2>
 
-              {/* Options */}
+              {/* Tactile Keycap Options */}
               <div className="space-y-3">
                 {optionOrder.map((origIdx, displayIdx) => {
                   const optText = currentQuestion.options[origIdx];
@@ -893,24 +912,27 @@ export function QuizView({
                   const isSelectedOpt = selectedAnswer === origIdx;
 
                   let containerStyle =
-                    'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:border-indigo-400 dark:hover:border-indigo-500 hover:bg-indigo-50/40 dark:hover:bg-indigo-950/20';
+                    'border-slate-200/90 dark:border-slate-800 bg-white/95 dark:bg-slate-900/80 hover:border-indigo-400 dark:hover:border-indigo-500/80 hover:bg-indigo-50/45 dark:hover:bg-indigo-500/10 hover:-translate-y-[1px] hover:shadow-md hover:shadow-indigo-500/5';
                   let badgeStyle =
-                    'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 group-hover:bg-indigo-600 group-hover:text-white';
+                    'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200/80 dark:border-slate-700 group-hover:bg-indigo-600 group-hover:text-white group-hover:border-indigo-600 shadow-[0_2px_0_rgba(15,23,42,0.06)]';
+                  let animClass = '';
 
                   if (isAnswered) {
                     if (isCorrectOpt) {
                       containerStyle =
-                        'border-emerald-500 bg-emerald-50/90 dark:bg-emerald-950/40 text-emerald-950 dark:text-emerald-100 shadow-sm';
-                      badgeStyle = 'bg-emerald-600 text-white';
+                        'border-emerald-500 bg-emerald-50/90 dark:bg-emerald-500/15 text-emerald-950 dark:text-emerald-100 shadow-md shadow-emerald-500/10';
+                      badgeStyle = 'bg-emerald-600 text-white border border-emerald-500';
+                      animClass = 'animate-pop-in';
                     } else if (isSelectedOpt) {
                       containerStyle =
-                        'border-rose-500 bg-rose-50/90 dark:bg-rose-950/40 text-rose-950 dark:text-rose-100';
-                      badgeStyle = 'bg-rose-600 text-white';
+                        'border-rose-500 bg-rose-50/90 dark:bg-rose-500/15 text-rose-950 dark:text-rose-100 shadow-sm';
+                      badgeStyle = 'bg-rose-600 text-white border border-rose-500';
+                      animClass = 'animate-shake-wrong';
                     } else {
                       containerStyle =
-                        'border-slate-200/70 dark:border-slate-800/70 opacity-60 bg-slate-50/40 dark:bg-slate-900/40';
+                        'border-slate-200/60 dark:border-slate-800/60 opacity-55 bg-slate-50/40 dark:bg-slate-900/40';
                       badgeStyle =
-                        'bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500';
+                        'bg-slate-100 dark:bg-slate-800 text-slate-400 dark:text-slate-500 border border-transparent';
                     }
                   }
 
@@ -920,15 +942,15 @@ export function QuizView({
                       onClick={() => handleSelectOption(origIdx)}
                       disabled={isAnswered}
                       className={`group w-full text-left p-4 rounded-2xl border-2 transition-all duration-150 flex items-start gap-3.5 ${
-                        isAnswered ? 'cursor-default' : 'cursor-pointer active:scale-[0.995]'
-                      } ${containerStyle}`}
+                        isAnswered ? 'cursor-default' : 'cursor-pointer active:scale-[0.992]'
+                      } ${containerStyle} ${animClass}`}
                     >
                       <span
-                        className={`w-8 h-8 rounded-xl font-bold text-sm flex items-center justify-center shrink-0 transition-colors ${badgeStyle}`}
+                        className={`w-8 h-8 rounded-xl font-extrabold text-sm flex items-center justify-center shrink-0 transition-all ${badgeStyle}`}
                       >
                         {OPTION_LABELS[displayIdx] ?? displayIdx + 1}
                       </span>
-                      <span className="flex-1 text-sm sm:text-base leading-relaxed pt-0.5">
+                      <span className="flex-1 text-sm sm:text-[15.5px] leading-relaxed pt-0.5 font-medium">
                         {optText}
                       </span>
                       {isAnswered && isCorrectOpt && (

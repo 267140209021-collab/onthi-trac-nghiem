@@ -92,19 +92,28 @@ export function SubjectView({
     };
   })();
 
+  const ringR = 26;
+  const ringC = 2 * Math.PI * ringR;
+  const ringOff = ringC - (overview.percent / 100) * ringC;
+
   return (
     <div className="space-y-7 animate-fade-up">
-      {/* Elevated Subject Header */}
-      <div className="surface-card relative overflow-hidden rounded-3xl p-6 sm:p-7">
+      {/* Elevated Subject Hero */}
+      <div className="surface-card relative overflow-hidden rounded-[28px] p-6 sm:p-7">
         <div
-          className="absolute -top-20 -right-16 w-64 h-64 rounded-full blur-3xl opacity-15 pointer-events-none"
+          className="absolute -top-24 -right-16 w-72 h-72 rounded-full blur-3xl opacity-20 pointer-events-none"
           style={{ backgroundColor: accent }}
         />
-        <div className="relative flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+        <div
+          className="absolute inset-x-0 top-0 h-[3px]"
+          style={{ background: `linear-gradient(90deg, ${accent}, ${accent}55 70%, transparent)` }}
+        />
+
+        <div className="relative flex flex-col md:flex-row md:items-center justify-between gap-5">
           <div className="flex items-start gap-4">
             <IconBadge icon={subject.icon} color={accent} size="lg" />
             <div className="space-y-2">
-              <h1 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white">
+              <h1 className="text-xl sm:text-2xl font-extrabold text-slate-900 dark:text-white leading-tight">
                 {subject.name}
               </h1>
               {subject.description && (
@@ -112,15 +121,15 @@ export function SubjectView({
                   {subject.description}
                 </p>
               )}
-              <div className="flex flex-wrap items-center gap-2 pt-0.5 text-xs font-semibold">
-                <span className="px-2.5 py-1 rounded-lg bg-slate-100/90 dark:bg-slate-800/90 text-slate-700 dark:text-slate-200">
+              <div className="flex flex-wrap items-center gap-2 pt-1 text-xs font-bold">
+                <span className="px-2.5 py-1 rounded-xl bg-slate-100/90 dark:bg-slate-800/90 text-slate-700 dark:text-slate-200 border border-slate-200/70 dark:border-slate-700/60">
                   {subject.sections.length} phần • {overview.quizCount} bộ đề
                 </span>
-                <span className="px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300">
-                  Đã làm {overview.totalAnswered}/{overview.totalQuestions} ({overview.percent}%)
+                <span className="px-2.5 py-1 rounded-xl bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-500/25 tabular-nums">
+                  {overview.totalAnswered}/{overview.totalQuestions} câu
                 </span>
                 {overview.totalAnswered > 0 && (
-                  <span className="px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-300">
+                  <span className="px-2.5 py-1 rounded-xl bg-emerald-50 dark:bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-200/60 dark:border-emerald-500/25">
                     Đúng {overview.accuracy}%
                   </span>
                 )}
@@ -128,36 +137,67 @@ export function SubjectView({
             </div>
           </div>
 
-          <button
-            onClick={onBack}
-            className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer self-start sm:self-center shrink-0"
-          >
-            <ArrowLeft className="w-4 h-4" />
-            Đổi môn
-          </button>
+          <div className="flex items-center gap-4 self-start md:self-center shrink-0">
+            <div className="relative w-16 h-16 flex items-center justify-center">
+              <svg className="w-16 h-16 -rotate-90" viewBox="0 0 64 64">
+                <circle
+                  cx="32"
+                  cy="32"
+                  r={ringR}
+                  fill="none"
+                  className="stroke-slate-100 dark:stroke-slate-800"
+                  strokeWidth="5"
+                />
+                <circle
+                  cx="32"
+                  cy="32"
+                  r={ringR}
+                  fill="none"
+                  stroke={accent}
+                  strokeWidth="5"
+                  strokeLinecap="round"
+                  strokeDasharray={ringC}
+                  strokeDashoffset={ringOff}
+                />
+              </svg>
+              <span className="absolute text-xs font-extrabold text-slate-900 dark:text-white tabular-nums">
+                {overview.percent}%
+              </span>
+            </div>
+
+            <button
+              onClick={onBack}
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-2xl text-sm font-semibold bg-slate-100/90 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-200/70 dark:border-slate-700/60 transition-colors cursor-pointer"
+            >
+              <ArrowLeft className="w-4 h-4" />
+              Đổi môn
+            </button>
+          </div>
         </div>
       </div>
 
-      {/* Pre-exam Review Hub Banner */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-rose-50 via-orange-50/90 to-amber-50 dark:from-rose-950/45 dark:via-orange-950/35 dark:to-amber-950/30 border border-orange-200/80 dark:border-orange-500/25 p-5 sm:p-6 shadow-sm">
-        <div className="absolute -right-10 -bottom-10 w-44 h-44 rounded-full bg-orange-300/20 dark:bg-orange-500/10 blur-2xl pointer-events-none" />
+      {/* Pre-exam Review Hub Executive Card */}
+      <section className="surface-card relative overflow-hidden rounded-[26px] p-5 sm:p-6 border-rose-200/80 dark:border-rose-500/25">
+        <div className="absolute -right-14 -bottom-14 w-56 h-56 rounded-full bg-gradient-to-br from-rose-400/20 to-amber-400/20 blur-3xl pointer-events-none" />
         <div className="relative flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div className="space-y-2.5">
-            <div className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-rose-600 dark:text-rose-400">
-              <BookOpenCheck className="w-4 h-4" />
+            <div className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-rose-600 dark:text-rose-400">
+              <span className="w-6 h-6 rounded-lg bg-rose-100 dark:bg-rose-500/20 flex items-center justify-center">
+                <BookOpenCheck className="w-3.5 h-3.5" />
+              </span>
               Sổ tay Tổng ôn trước giờ thi • Tự động gom toàn môn
             </div>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl">
               Đọc lướt siêu nhanh đáp án đúng + giải thích, che đáp án tự nhẩm, luyện nhanh câu hay sai hoặc xuất PDF.
             </p>
             <div className="flex flex-wrap items-center gap-2 pt-0.5 text-xs font-bold">
-              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-white/85 dark:bg-slate-900/75 text-rose-700 dark:text-rose-300 border border-rose-200/70 dark:border-rose-500/30 shadow-xs">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-rose-50 dark:bg-rose-500/15 text-rose-700 dark:text-rose-300 border border-rose-200/70 dark:border-rose-500/30">
                 <XCircle className="w-3.5 h-3.5" /> {overview.wrong} từng sai
               </span>
-              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-white/85 dark:bg-slate-900/75 text-orange-700 dark:text-orange-300 border border-orange-200/70 dark:border-orange-500/30 shadow-xs">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-orange-50 dark:bg-orange-500/15 text-orange-700 dark:text-orange-300 border border-orange-200/70 dark:border-orange-500/30">
                 <Flame className="w-3.5 h-3.5 fill-orange-500 text-orange-500" /> {overview.hard} câu khó
               </span>
-              <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-white/85 dark:bg-slate-900/75 text-amber-700 dark:text-amber-300 border border-amber-200/70 dark:border-amber-500/30 shadow-xs">
+              <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-amber-50 dark:bg-amber-500/15 text-amber-700 dark:text-amber-300 border border-amber-200/70 dark:border-amber-500/30">
                 <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-500" /> {overview.starred} câu hay
               </span>
             </div>
@@ -169,24 +209,35 @@ export function SubjectView({
             className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-2xl font-bold text-sm bg-gradient-to-r from-rose-600 via-orange-600 to-amber-600 hover:from-rose-700 hover:to-amber-700 text-white shadow-lg shadow-rose-500/25 transition-all cursor-pointer active:scale-[0.98] shrink-0 self-start md:self-center"
           >
             <BookOpenCheck className="w-4 h-4" />
-            Mở Sổ tay đọc lại ({overview.uniqueTotal} câu)
+            Mở Sổ tay ({overview.uniqueTotal} câu)
           </button>
         </div>
       </section>
 
       {/* Study Guides & Mindmaps */}
       {subject.guides && subject.guides.length > 0 && (
-        <div className="space-y-3.5">
-          <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-2.5">
-            <span className="w-8 h-8 rounded-xl bg-amber-100 dark:bg-amber-950/70 text-amber-600 dark:text-amber-400 flex items-center justify-center">
-              <BookOpenText className="w-4 h-4" />
-            </span>
-            {totalMindmaps > 0
-              ? `Tài liệu lý thuyết & Mindmap (${subject.guides.length} mục • ${totalMindmaps} sơ đồ)`
-              : `Tài liệu lý thuyết rút gọn (${subject.guides.length} bài)`}
-          </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
-            {subject.guides.map((guide) => {
+        <div className="space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-2.5">
+              <span className="w-8 h-8 rounded-xl bg-amber-100 dark:bg-amber-500/15 text-amber-600 dark:text-amber-400 flex items-center justify-center">
+                <BookOpenText className="w-4 h-4" />
+              </span>
+              {totalMindmaps > 0 ? 'Lý thuyết & Sơ đồ tư duy' : 'Tài liệu lý thuyết rút gọn'}
+            </h2>
+            <div className="flex items-center gap-2 text-xs font-bold">
+              <span className="px-2.5 py-1 rounded-lg bg-amber-50 dark:bg-amber-500/12 text-amber-700 dark:text-amber-300 border border-amber-200/70 dark:border-amber-500/25">
+                {subject.guides.length} mục
+              </span>
+              {totalMindmaps > 0 && (
+                <span className="px-2.5 py-1 rounded-lg bg-teal-50 dark:bg-teal-500/12 text-teal-700 dark:text-teal-300 border border-teal-200/70 dark:border-teal-500/25">
+                  {totalMindmaps} sơ đồ
+                </span>
+              )}
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {subject.guides.map((guide, idx) => {
               const mmCount = guide.mindmaps?.length ?? 0;
               const hasTheory = Boolean(guide.file);
               const defaultTab: GuideTab = hasTheory ? 'theory' : 'mindmap';
@@ -203,30 +254,38 @@ export function SubjectView({
                       onSelectGuide(guide.id, defaultTab);
                     }
                   }}
-                  className={`group text-left rounded-2xl p-4 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all cursor-pointer flex flex-col justify-between gap-3.5 border backdrop-blur-sm ${
-                    hasTheory
-                      ? 'bg-gradient-to-br from-amber-50/85 via-white/95 to-white dark:from-amber-950/30 dark:via-slate-900/90 dark:to-slate-900/90 border-amber-200/80 dark:border-amber-500/25 hover:border-amber-400 dark:hover:border-amber-500/60'
-                      : 'bg-gradient-to-br from-teal-50/85 via-white/95 to-white dark:from-teal-950/30 dark:via-slate-900/90 dark:to-slate-900/90 border-teal-200/80 dark:border-teal-500/25 hover:border-teal-400 dark:hover:border-teal-500/60'
-                  }`}
+                  className="surface-card surface-card-interactive group relative overflow-hidden text-left rounded-2xl p-4 sm:p-5 cursor-pointer flex flex-col justify-between gap-4 hover:border-amber-400/80 dark:hover:border-amber-500/50"
                 >
-                  <div>
-                    <h3
-                      className={`font-bold text-sm sm:text-[15px] text-slate-900 dark:text-white leading-snug transition-colors ${
-                        hasTheory
-                          ? 'group-hover:text-amber-700 dark:group-hover:text-amber-400'
-                          : 'group-hover:text-teal-700 dark:group-hover:text-teal-400'
-                      }`}
-                    >
+                  <div
+                    className={`absolute inset-x-0 top-0 h-[2.5px] ${
+                      mmCount > 0
+                        ? 'bg-gradient-to-r from-amber-500 via-teal-500 to-emerald-400'
+                        : 'bg-gradient-to-r from-amber-500 to-orange-400'
+                    }`}
+                  />
+                  <div className="space-y-2.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="inline-flex items-center justify-center px-2 py-0.5 rounded-lg text-[11px] font-extrabold bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 tabular-nums">
+                        #{String(idx + 1).padStart(2, '0')}
+                      </span>
+                      {mmCount > 0 && (
+                        <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-lg text-[11px] font-bold bg-teal-50 dark:bg-teal-500/15 text-teal-700 dark:text-teal-300 border border-teal-200/70 dark:border-teal-500/25">
+                          <Network className="w-3 h-3" />
+                          {mmCount} sơ đồ
+                        </span>
+                      )}
+                    </div>
+                    <h3 className="font-display font-bold text-sm sm:text-[15px] text-slate-900 dark:text-white leading-snug group-hover:text-indigo-600 dark:group-hover:text-indigo-300 transition-colors">
                       {guide.title}
                     </h3>
                     {guide.subtitle && (
-                      <p className="text-xs text-slate-500 dark:text-slate-400 mt-1.5 line-clamp-2 leading-relaxed">
+                      <p className="text-xs text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">
                         {guide.subtitle}
                       </p>
                     )}
                   </div>
 
-                  <div className="flex flex-wrap items-center justify-between gap-2 pt-2.5 border-t border-slate-200/60 dark:border-slate-800/80">
+                  <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-200/60 dark:border-slate-800/80">
                     {hasTheory ? (
                       <button
                         type="button"
@@ -236,10 +295,10 @@ export function SubjectView({
                         }}
                         className="inline-flex items-center gap-1 text-xs font-bold text-amber-700 dark:text-amber-400 hover:underline cursor-pointer"
                       >
-                        Đọc tóm tắt <ArrowRight className="w-3.5 h-3.5" />
+                        Đọc lý thuyết <ArrowRight className="w-3.5 h-3.5" />
                       </button>
                     ) : (
-                      <span className="text-[11px] font-medium text-teal-700/80 dark:text-teal-300/80">
+                      <span className="text-[11px] font-semibold text-teal-700/80 dark:text-teal-300/80">
                         Bộ sơ đồ tư duy
                       </span>
                     )}
@@ -251,10 +310,10 @@ export function SubjectView({
                           e.stopPropagation();
                           onSelectGuide(guide.id, 'mindmap');
                         }}
-                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-xs font-bold bg-teal-600/10 hover:bg-teal-600 hover:text-white dark:bg-teal-500/15 dark:hover:bg-teal-600 text-teal-700 dark:text-teal-300 border border-teal-500/25 transition-colors cursor-pointer"
+                        className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl text-xs font-bold bg-teal-600 hover:bg-teal-700 text-white shadow-xs transition-all cursor-pointer active:scale-[0.97]"
                       >
                         <Network className="w-3.5 h-3.5" />
-                        Mindmap ({mmCount})
+                        Xem Mindmap
                       </button>
                     )}
                   </div>
@@ -266,9 +325,9 @@ export function SubjectView({
       )}
 
       {/* Sections Grid */}
-      <div className="space-y-3.5">
+      <div className="space-y-4">
         <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white flex items-center gap-2.5">
-          <span className="w-8 h-8 rounded-xl bg-indigo-100 dark:bg-indigo-950/70 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
+          <span className="w-8 h-8 rounded-xl bg-indigo-100 dark:bg-indigo-500/15 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
             <BookMarked className="w-4 h-4" />
           </span>
           Các Chương / Phần ({subject.sections.length})
@@ -298,20 +357,20 @@ export function SubjectView({
               <button
                 key={section.id}
                 onClick={() => onSelectSection(section.id)}
-                className="surface-card group text-left rounded-3xl p-5 sm:p-6 hover:shadow-xl hover:-translate-y-0.5 hover:border-indigo-300/90 dark:hover:border-indigo-500/50 transition-all duration-200 cursor-pointer flex flex-col justify-between gap-4"
+                className="surface-card surface-card-interactive group text-left rounded-[26px] p-5 sm:p-6 hover:border-indigo-300/90 dark:hover:border-indigo-500/50 cursor-pointer flex flex-col justify-between gap-4"
               >
                 <div className="space-y-2.5">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-500/25">
+                    <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-xl text-xs font-bold bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-200/60 dark:border-indigo-500/25">
                       <span>{String(index + 1).padStart(2, '0')}</span>
                       <span className="opacity-40">•</span>
                       <span>{section.quizzes.length} bộ đề</span>
                     </span>
-                    <span className="text-xs text-slate-500 dark:text-slate-400 font-semibold tabular-nums">
+                    <span className="text-xs text-slate-500 dark:text-slate-400 font-bold tabular-nums">
                       {total} câu hỏi
                     </span>
                   </div>
-                  <h3 className="font-extrabold text-base sm:text-lg text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors leading-snug">
+                  <h3 className="font-display font-extrabold text-base sm:text-lg text-slate-900 dark:text-white group-hover:text-indigo-600 dark:group-hover:text-indigo-300 transition-colors leading-snug">
                     {section.name}
                   </h3>
                   {section.description && (
@@ -324,7 +383,8 @@ export function SubjectView({
                 <div className="space-y-2.5 pt-3.5 border-t border-slate-200/60 dark:border-slate-800/80">
                   <div className="flex items-center justify-between text-xs font-medium">
                     <span className="text-slate-600 dark:text-slate-300">
-                      Đã làm <strong className="tabular-nums">{answered}/{total}</strong>
+                      Đã làm <strong className="tabular-nums">{answered}/{total}</strong>{' '}
+                      <span className="text-slate-400">({percent}%)</span>
                     </span>
                     <span
                       className={`font-bold ${
@@ -338,24 +398,24 @@ export function SubjectView({
                   </div>
                   <div className="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
                     <div
-                      className="h-full rounded-full transition-all duration-500"
+                      className="h-full rounded-full progress-shimmer transition-all duration-500"
                       style={{
                         width: `${percent}%`,
-                        background: `linear-gradient(90deg, ${accent}, ${accent}cc)`,
+                        background: `linear-gradient(90deg, ${accent}, ${accent}bb)`,
                       }}
                     />
                   </div>
                   <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 pt-0.5">
                     <div className="flex items-center gap-3">
-                      <span className="inline-flex items-center gap-1">
+                      <span className="inline-flex items-center gap-1 font-semibold">
                         <Star className="w-3.5 h-3.5 text-amber-500" /> {starred}
                       </span>
-                      <span className="inline-flex items-center gap-1">
+                      <span className="inline-flex items-center gap-1 font-semibold">
                         <Flame className="w-3.5 h-3.5 text-orange-500" /> {hard}
                       </span>
                     </div>
                     <span className="inline-flex items-center gap-1 font-bold text-indigo-600 dark:text-indigo-400 group-hover:translate-x-0.5 transition-transform">
-                      Xem đề <ArrowRight className="w-3.5 h-3.5" />
+                      Mở bộ đề <ArrowRight className="w-3.5 h-3.5" />
                     </span>
                   </div>
                 </div>
