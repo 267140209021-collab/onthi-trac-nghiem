@@ -65,6 +65,7 @@ export interface QuizProgress {
   correctMap: Record<number, boolean>;
   starred: number[];
   hard: number[];
+  notes?: Record<number, string>;
   currentQuestionId: number | null;
   updatedAt: number;
 }
@@ -77,12 +78,32 @@ export interface LastQuizRef {
   quizId: string;
 }
 
+export interface ExamCountdownItem {
+  id: string;
+  title: string;
+  date: string; // YYYY-MM-DD
+}
+
 export interface AppSettings {
   darkMode: boolean;
   autoAdvance: boolean;
   autoAdvanceDelay: AutoAdvanceDelay;
   shuffleOptions: boolean;
+  soundEffects?: boolean;
+  dailyGoal?: number;
+  examCountdowns?: ExamCountdownItem[];
   lastQuiz?: LastQuizRef;
+}
+
+export interface DailyActivityEntry {
+  questionsAnswered: number;
+  questionsCorrect: number;
+  focusMinutes: number;
+  pomodoroSessions: number;
+}
+
+export interface StudyActivityLog {
+  days: Record<string, DailyActivityEntry>; // key: YYYY-MM-DD
 }
 
 export interface BackupPayload {
@@ -90,6 +111,7 @@ export interface BackupPayload {
   exportedAt: string;
   settings: AppSettings;
   progress: Record<string, QuizProgress>;
+  activity?: StudyActivityLog;
 }
 
 export type FilterType = 'all' | 'starred' | 'hard' | 'wrong' | 'unanswered';

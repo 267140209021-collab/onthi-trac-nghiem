@@ -16,14 +16,28 @@ import {
   Target,
   X,
 } from 'lucide-react';
-import type { Catalog, GuideTab, LastQuizRef, QuizMode, QuizProgress, Subject } from '../types';
+import type {
+  AppSettings,
+  Catalog,
+  GuideTab,
+  LastQuizRef,
+  QuizMode,
+  QuizProgress,
+  StudyActivityLog,
+  Subject,
+} from '../types';
 import { summarizeProgress } from '../utils/storage';
 import { IconBadge } from './IconBadge';
+import { StudyMomentumBar } from './StudyMomentumBar';
 
 interface HomeViewProps {
   catalog: Catalog;
   allProgress: Record<string, QuizProgress>;
+  activity: StudyActivityLog;
+  settings: AppSettings;
   lastQuiz?: LastQuizRef;
+  onUpdateSettings: (patch: Partial<AppSettings>) => void;
+  onOpenPomodoro: () => void;
   onSelectSubject: (subjectId: string) => void;
   onOpenReview: (subjectId: string) => void;
   onOpenGuide: (subjectId: string, guideId: string, tab?: GuideTab) => void;
@@ -69,7 +83,11 @@ function normalizeSearch(s: string): string {
 export function HomeView({
   catalog,
   allProgress,
+  activity,
+  settings,
   lastQuiz,
+  onUpdateSettings,
+  onOpenPomodoro,
   onSelectSubject,
   onOpenReview,
   onOpenGuide,
@@ -434,6 +452,16 @@ export function HomeView({
           )}
         </div>
       </section>
+
+      {/* Study Momentum: Daily Goal + Streak + 7-Day Activity + Exam Countdown */}
+      <StudyMomentumBar
+        activity={activity}
+        dailyGoal={settings.dailyGoal ?? 30}
+        examCountdowns={settings.examCountdowns ?? []}
+        onUpdateDailyGoal={(dailyGoal) => onUpdateSettings({ dailyGoal })}
+        onUpdateExamCountdowns={(examCountdowns) => onUpdateSettings({ examCountdowns })}
+        onOpenPomodoro={onOpenPomodoro}
+      />
 
       {/* 4 Tactile Bento Metric Tiles */}
       <section className="grid grid-cols-2 lg:grid-cols-4 gap-3.5">

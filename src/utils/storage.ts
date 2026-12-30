@@ -1,4 +1,5 @@
 import type { AppSettings, BackupPayload, QuizProgress } from '../types';
+import { loadActivityLog, saveActivityLog } from './studyStats';
 
 const SETTINGS_KEY = 'onthi_v1_settings';
 const PROGRESS_PREFIX = 'onthi_v1_quiz_';
@@ -8,6 +9,9 @@ export const DEFAULT_SETTINGS: AppSettings = {
   autoAdvance: true,
   autoAdvanceDelay: 1800,
   shuffleOptions: true,
+  soundEffects: false,
+  dailyGoal: 30,
+  examCountdowns: [],
 };
 
 export function createEmptyProgress(): QuizProgress {
@@ -16,6 +20,7 @@ export function createEmptyProgress(): QuizProgress {
     correctMap: {},
     starred: [],
     hard: [],
+    notes: {},
     currentQuestionId: null,
     updatedAt: 0,
   };
@@ -45,6 +50,15 @@ export function loadSettings(): AppSettings {
         typeof parsed.shuffleOptions === 'boolean'
           ? parsed.shuffleOptions
           : DEFAULT_SETTINGS.shuffleOptions,
+      soundEffects:
+        typeof parsed.soundEffects === 'boolean'
+          ? parsed.soundEffects
+          : DEFAULT_SETTINGS.soundEffects,
+      dailyGoal:
+        typeof parsed.dailyGoal === 'number' && parsed.dailyGoal >= 5 && parsed.dailyGoal <= 500
+          ? parsed.dailyGoal
+          : DEFAULT_SETTINGS.dailyGoal,
+      examCountdowns: Array.isArray(parsed.examCountdowns) ? parsed.examCountdowns : [],
       lastQuiz: parsed.lastQuiz,
     };
   } catch {
@@ -71,6 +85,7 @@ export function loadQuizProgress(quizId: string): QuizProgress {
         parsed.correctMap && typeof parsed.correctMap === 'object' ? parsed.correctMap : {},
       starred: Array.isArray(parsed.starred) ? parsed.starred : [],
       hard: Array.isArray(parsed.hard) ? parsed.hard : [],
+      notes: parsed.notes && typeof parsed.notes === 'object' ? parsed.notes : {},
       currentQuestionId:
         typeof parsed.currentQuestionId === 'number' ? parsed.currentQuestionId : null,
       updatedAt: typeof parsed.updatedAt === 'number' ? parsed.updatedAt : 0,
@@ -131,6 +146,7 @@ export function createBackupPayload(): BackupPayload {
     exportedAt: new Date().toISOString(),
     settings: loadSettings(),
     progress: loadAllQuizProgress(),
+    activity: loadActivityLog(),
   };
 }
 
@@ -162,6 +178,7 @@ export function restoreFromBackup(rawJson: string): {
             correctMap: prog.correctMap ?? {},
             starred: Array.isArray(prog.starred) ? prog.starred : [],
             hard: Array.isArray(prog.hard) ? prog.hard : [],
+            notes: prog.notes && typeof prog.notes === 'object' ? prog.notes : {},
             currentQuestionId:
               typeof prog.currentQuestionId === 'number' ? prog.currentQuestionId : null,
             updatedAt: typeof prog.updatedAt === 'number' ? prog.updatedAt : Date.now(),
@@ -169,6 +186,10 @@ export function restoreFromBackup(rawJson: string): {
           { preserveTimestamp: true }
         );
       }
+    }
+
+    if (data.activity && typeof data.activity === 'object' && data.activity.days) {
+      saveActivityLog(data.activity);
     }
 
     return { ok: true, quizCount: entries.length };

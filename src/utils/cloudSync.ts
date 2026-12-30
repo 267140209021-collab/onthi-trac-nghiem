@@ -65,6 +65,7 @@ function normalizeQuizProgress(raw: Partial<QuizProgress> | undefined): QuizProg
     correctMap: raw?.correctMap && typeof raw.correctMap === 'object' ? raw.correctMap : {},
     starred: Array.isArray(raw?.starred) ? raw.starred : [],
     hard: Array.isArray(raw?.hard) ? raw.hard : [],
+    notes: raw?.notes && typeof raw.notes === 'object' ? raw.notes : {},
     currentQuestionId:
       typeof raw?.currentQuestionId === 'number' ? raw.currentQuestionId : null,
     updatedAt: typeof raw?.updatedAt === 'number' ? raw.updatedAt : 0,

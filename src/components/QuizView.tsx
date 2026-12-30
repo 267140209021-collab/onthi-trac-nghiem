@@ -9,13 +9,18 @@ import {
   Flame,
   Grid2x2,
   Keyboard,
+  Maximize2,
+  Minimize2,
   Pause,
   Play,
   RotateCcw,
   Shuffle,
   Sparkles,
   Star,
+  StickyNote,
   Timer,
+  Volume2,
+  VolumeX,
   X,
   XCircle,
 } from 'lucide-react';
@@ -27,6 +32,7 @@ import type {
   QuizMeta,
   QuizProgress,
 } from '../types';
+import { studySound } from '../utils/soundEngine';
 
 interface QuizViewProps {
   quiz: QuizMeta;
@@ -36,6 +42,7 @@ interface QuizViewProps {
   initialFilter?: FilterType;
   onUpdateProgress: (next: QuizProgress) => void;
   onUpdateSettings: (patch: Partial<AppSettings>) => void;
+  onQuestionAnswered?: (isCorrect: boolean) => void;
   onSwitchToExam?: () => void;
   onBack: () => void;
 }
@@ -95,6 +102,7 @@ export function QuizView({
   initialFilter = 'all',
   onUpdateProgress,
   onUpdateSettings,
+  onQuestionAnswered,
   onSwitchToExam,
   onBack,
 }: QuizViewProps) {
@@ -102,6 +110,9 @@ export function QuizView({
   const [topicFilter, setTopicFilter] = useState<string>('all');
   const [shuffledOrder, setShuffledOrder] = useState<number[] | null>(null);
   const [mapOpenMobile, setMapOpenMobile] = useState(false);
+  const [zenMode, setZenMode] = useState(false);
+  const [noteOpen, setNoteOpen] = useState(false);
+  const [noteDraft, setNoteDraft] = useState('');
 
   // Pin currently viewed question so answering in "unanswered" or "wrong" filter
   // doesn't immediately hide the question before the user sees the explanation.
@@ -220,6 +231,29 @@ export function QuizView({
       setCurrentId(currentQuestion.id);
     }
   }, [currentQuestion, currentId]);
+
+  // Sync personal note draft when moving between questions
+  const savedNote =
+    currentQuestion !== null ? progress.notes?.[currentQuestion.id] ?? '' : '';
+  useEffect(() => {
+    setNoteDraft(savedNote);
+    setNoteOpen(false);
+  }, [currentQuestion?.id, savedNote]);
+
+  const handleSaveNote = useCallback(
+    (text: string) => {
+      if (!currentQuestion) return;
+      const trimmed = text.trim();
+      const nextNotes = { ...(progress.notes ?? {}) };
+      if (trimmed) {
+        nextNotes[currentQuestion.id] = trimmed;
+      } else {
+        delete nextNotes[currentQuestion.id];
+      }
+      onUpdateProgress({ ...progress, notes: nextNotes });
+    },
+    [currentQuestion, onUpdateProgress, progress]
+  );
 
   const stopCountdown = useCallback(() => {
     if (timerRef.current !== null) {
@@ -351,6 +385,10 @@ export function QuizView({
 
       const isCorrect = optionIndex === currentQuestion.answer;
       setPinnedId(currentQuestion.id);
+      if (settings.soundEffects) {
+        studySound.playAnswerFeedback(isCorrect);
+      }
+      onQuestionAnswered?.(isCorrect);
 
       const nextProgress: QuizProgress = {
         ...progress,
@@ -380,10 +418,12 @@ export function QuizView({
       filter,
       filterCounts.unanswered,
       filteredQuestions.length,
+      onQuestionAnswered,
       onUpdateProgress,
       progress,
       settings.autoAdvance,
       settings.autoAdvanceDelay,
+      settings.soundEffects,
       startCountdown,
     ]
   );
@@ -495,6 +535,12 @@ export function QuizView({
       } else if (key === 'h') {
         e.preventDefault();
         handleToggleHard();
+      } else if (key === 'n') {
+        e.preventDefault();
+        setNoteOpen((v) => !v);
+      } else if (key === 'z') {
+        e.preventDefault();
+        setZenMode((v) => !v);
       } else if (e.key === ' ') {
         if (countdownMs !== null) {
           e.preventDefault();
@@ -628,7 +674,27 @@ export function QuizView({
 
   return (
     <div className="space-y-5 animate-fade-up">
-      {/* Top Quiz Bar */}
+      {/* Top Quiz Bar (compact Zen bar when zenMode is on) */}
+      {zenMode ? (
+        <div className="surface-card rounded-2xl px-4 py-2.5 flex items-center justify-between gap-3">
+          <div className="min-w-0 flex items-center gap-2">
+            <span className="px-2.5 py-0.5 rounded-lg text-[11px] font-extrabold bg-indigo-600 text-white">
+              Chế độ Tập trung (Zen)
+            </span>
+            <span className="text-xs font-semibold text-slate-600 dark:text-slate-300 truncate">
+              {quiz.title} • {filterCounts.answered}/{filterCounts.all} ({accuracy}%)
+            </span>
+          </div>
+          <button
+            onClick={() => setZenMode(false)}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer shrink-0"
+            title="Thoát chế độ Tập trung (Phím tắt: Z)"
+          >
+            <Minimize2 className="w-3.5 h-3.5" />
+            Hiện thanh công cụ
+          </button>
+        </div>
+      ) : (
       <div className="surface-card rounded-3xl p-4 sm:p-5 space-y-4">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="min-w-0">
@@ -652,6 +718,32 @@ export function QuizView({
                 Thi thử
               </button>
             )}
+
+            <button
+              onClick={() => onUpdateSettings({ soundEffects: !settings.soundEffects })}
+              className={`inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl text-xs font-semibold transition-colors cursor-pointer ${
+                settings.soundEffects
+                  ? 'bg-sky-600 text-white'
+                  : 'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200'
+              }`}
+              title="Bật/tắt âm thanh phản hồi khi chọn đáp án"
+            >
+              {settings.soundEffects ? (
+                <Volume2 className="w-3.5 h-3.5" />
+              ) : (
+                <VolumeX className="w-3.5 h-3.5" />
+              )}
+              <span className="hidden sm:inline">Âm báo</span>
+            </button>
+
+            <button
+              onClick={() => setZenMode(true)}
+              className="inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-indigo-100 dark:bg-slate-800 dark:hover:bg-indigo-950/60 text-slate-700 hover:text-indigo-700 dark:text-slate-200 dark:hover:text-indigo-300 transition-colors cursor-pointer"
+              title="Chế độ Tập trung tuyệt đối (Ẩn sidebar & thanh lọc — Phím tắt: Z)"
+            >
+              <Maximize2 className="w-3.5 h-3.5" />
+              <span className="hidden sm:inline">Zen</span>
+            </button>
 
             <button
               onClick={handleToggleShuffle}
@@ -803,11 +895,12 @@ export function QuizView({
           </div>
         </div>
       </div>
+      )}
 
       {/* Main Content + Sticky Question Map */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
         {/* Question Card Column */}
-        <div className="lg:col-span-8 space-y-4">
+        <div className={`${zenMode ? 'lg:col-span-10 lg:col-start-2 xl:col-span-8 xl:col-start-3' : 'lg:col-span-8'} space-y-4`}>
           {!currentQuestion ? (
             <div className="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-10 text-center space-y-4 shadow-sm">
               <div className="w-14 h-14 mx-auto rounded-2xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 flex items-center justify-center">
@@ -896,8 +989,92 @@ export function QuizView({
                     />
                     <span>Câu khó</span>
                   </button>
+
+                  <button
+                    onClick={() => setNoteOpen((v) => !v)}
+                    className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all cursor-pointer ${
+                      savedNote || noteOpen
+                        ? 'bg-sky-50 dark:bg-sky-950/50 border-sky-300 dark:border-sky-700 text-sky-700 dark:text-sky-300'
+                        : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'
+                    }`}
+                    title="Ghi chú mẹo nhớ cá nhân cho câu này (Phím tắt: N)"
+                  >
+                    <StickyNote className="w-3.5 h-3.5" />
+                    <span className="hidden sm:inline">{savedNote ? 'Đã ghi chú' : 'Ghi chú'}</span>
+                  </button>
                 </div>
               </div>
+
+              {/* Personal Sticky Note Display / Editor */}
+              {(noteOpen || savedNote) && (
+                <div className="rounded-2xl bg-amber-50/85 dark:bg-amber-950/30 border border-amber-200/80 dark:border-amber-500/30 p-3.5 space-y-2 animate-fade-up">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="inline-flex items-center gap-1.5 text-[11px] font-extrabold uppercase tracking-wider text-amber-700 dark:text-amber-300">
+                      <StickyNote className="w-3.5 h-3.5" />
+                      Ghi chú cá nhân (tự lưu & đồng bộ Cloud)
+                    </span>
+                    {!noteOpen && (
+                      <button
+                        type="button"
+                        onClick={() => setNoteOpen(true)}
+                        className="text-xs font-bold text-amber-700 dark:text-amber-300 hover:underline cursor-pointer"
+                      >
+                        Sửa
+                      </button>
+                    )}
+                  </div>
+                  {noteOpen ? (
+                    <div className="space-y-2">
+                      <textarea
+                        rows={2}
+                        value={noteDraft}
+                        onChange={(e) => setNoteDraft(e.target.value)}
+                        placeholder="Ghi mẹo nhớ nhanh, bẫy hay nhầm cho câu này..."
+                        className="w-full px-3 py-2 rounded-xl text-sm bg-white dark:bg-slate-900 border border-amber-200 dark:border-amber-700/60 text-slate-900 dark:text-white focus:outline-none focus:border-amber-500 resize-none"
+                      />
+                      <div className="flex items-center justify-end gap-2">
+                        {savedNote && (
+                          <button
+                            type="button"
+                            onClick={() => {
+                              setNoteDraft('');
+                              handleSaveNote('');
+                              setNoteOpen(false);
+                            }}
+                            className="px-3 py-1 rounded-xl text-xs font-semibold text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-950/40 cursor-pointer"
+                          >
+                            Xóa ghi chú
+                          </button>
+                        )}
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setNoteDraft(savedNote);
+                            setNoteOpen(false);
+                          }}
+                          className="px-3 py-1 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 cursor-pointer"
+                        >
+                          Đóng
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            handleSaveNote(noteDraft);
+                            setNoteOpen(false);
+                          }}
+                          className="px-3.5 py-1 rounded-xl text-xs font-bold bg-amber-600 hover:bg-amber-700 text-white cursor-pointer"
+                        >
+                          Lưu ghi chú
+                        </button>
+                      </div>
+                    </div>
+                  ) : (
+                    <p className="text-sm text-amber-950 dark:text-amber-100 whitespace-pre-wrap leading-relaxed">
+                      {savedNote}
+                    </p>
+                  )}
+                </div>
+              )}
 
               {/* Question Text */}
               <h2 className="font-display text-[18px] sm:text-[21px] font-bold text-slate-900 dark:text-white leading-[1.58] tracking-[-0.01em]">
@@ -1084,6 +1261,18 @@ export function QuizView({
             </span>
             <span>
               <kbd className="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono text-[11px]">
+                N
+              </kbd>{' '}
+              📝 Ghi chú
+            </span>
+            <span>
+              <kbd className="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono text-[11px]">
+                Z
+              </kbd>{' '}
+              Zen
+            </span>
+            <span>
+              <kbd className="px-1.5 py-0.5 rounded bg-slate-200/70 dark:bg-slate-800 font-mono text-[11px]">
                 Space
               </kbd>{' '}
               Tạm dừng
@@ -1092,9 +1281,11 @@ export function QuizView({
         </div>
 
         {/* Desktop Sticky Question Map */}
-        <aside className="hidden lg:block lg:col-span-4 sticky top-28 surface-card rounded-3xl p-5">
-          {renderQuestionMap()}
-        </aside>
+        {!zenMode && (
+          <aside className="hidden lg:block lg:col-span-4 sticky top-28 surface-card rounded-3xl p-5">
+            {renderQuestionMap()}
+          </aside>
+        )}
       </div>
 
       {/* Mobile Question Map Drawer */}

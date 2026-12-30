@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { Loader2, AlertTriangle } from 'lucide-react';
+import { Loader2, AlertTriangle, CheckCircle2, X } from 'lucide-react';
 import type {
   AppSettings,
   Catalog,
@@ -10,6 +10,7 @@ import type {
   Question,
   QuizMode,
   QuizProgress,
+  StudyActivityLog,
   SyncStatus,
 } from './types';
 import {
@@ -21,6 +22,12 @@ import {
   saveSettings,
 } from './utils/storage';
 import {
+  getLocalDateKey,
+  loadActivityLog,
+  recordPomodoroActivity,
+  recordQuestionActivity,
+} from './utils/studyStats';
+import {
   clearCloudSyncConfig,
   loadCloudSyncConfig,
   RateLimitError,
@@ -28,8 +35,10 @@ import {
   syncWithGist,
   type SyncResult,
 } from './utils/cloudSync';
+import { usePomodoro } from './hooks/usePomodoro';
 import { Header, type BreadcrumbItem } from './components/Header';
 import { CloudSyncModal } from './components/CloudSyncModal';
+import { PomodoroModal } from './components/PomodoroModal';
 import { HomeView } from './components/HomeView';
 import { SubjectView } from './components/SubjectView';
 import { SectionView } from './components/SectionView';
@@ -64,6 +73,8 @@ export function App() {
   const [allProgress, setAllProgress] = useState<Record<string, QuizProgress>>(() =>
     loadAllQuizProgress()
   );
+  const [activity, setActivity] = useState<StudyActivityLog>(() => loadActivityLog());
+  const [pomodoroOpen, setPomodoroOpen] = useState(false);
   const [route, setRoute] = useState<ViewState>({ view: 'home' });
 
   // Cloud Sync (GitHub Gist) state
@@ -415,8 +426,29 @@ export function App() {
   const handleBackupRestored = useCallback(() => {
     setSettings(loadSettings());
     setAllProgress(loadAllQuizProgress());
+    setActivity(loadActivityLog());
     scheduleAutoSync();
   }, [scheduleAutoSync]);
+
+  const handleQuestionAnswered = useCallback((isCorrect: boolean) => {
+    setActivity(recordQuestionActivity(isCorrect));
+  }, []);
+
+  const handlePomodoroFocusCompleted = useCallback((focusMinutes: number) => {
+    setActivity(recordPomodoroActivity(focusMinutes));
+  }, []);
+
+  const pomodoro = usePomodoro({
+    baseTitle: catalog?.appTitle ?? 'Ôn Thi Trắc Nghiệm Cá Nhân Hóa',
+    onFocusCompleted: handlePomodoroFocusCompleted,
+  });
+
+  const todayActivity = activity.days[getLocalDateKey()] ?? {
+    questionsAnswered: 0,
+    questionsCorrect: 0,
+    focusMinutes: 0,
+    pomodoroSessions: 0,
+  };
 
   const breadcrumbs: BreadcrumbItem[] = useMemo(() => {
     const items: BreadcrumbItem[] = [];
@@ -472,6 +504,8 @@ export function App() {
         breadcrumbs={breadcrumbs}
         darkMode={settings.darkMode}
         syncStatus={syncStatus}
+        pomodoro={pomodoro}
+        onOpenPomodoro={() => setPomodoroOpen(true)}
         onOpenCloudSync={() => setSyncModalOpen(true)}
         onToggleDarkMode={() => updateSettings({ darkMode: !settings.darkMode })}
         onGoHome={() => {
@@ -480,6 +514,32 @@ export function App() {
         }}
         onBackupRestored={handleBackupRestored}
       />
+
+      <PomodoroModal
+        open={pomodoroOpen}
+        onClose={() => setPomodoroOpen(false)}
+        controller={pomodoro}
+        todaySessions={todayActivity.pomodoroSessions}
+        todayFocusMinutes={todayActivity.focusMinutes}
+      />
+
+      {/* Non-intrusive Pomodoro phase completion toast */}
+      {pomodoro.completedBanner && !pomodoroOpen && (
+        <div className="fixed bottom-4 right-4 z-40 max-w-sm rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-900 px-4 py-3 shadow-2xl border border-white/15 dark:border-slate-200 flex items-center gap-3 animate-scale-in print:hidden">
+          <CheckCircle2 className="w-5 h-5 text-emerald-400 dark:text-emerald-600 shrink-0" />
+          <div className="text-xs font-semibold leading-snug flex-1">
+            {pomodoro.completedBanner}
+          </div>
+          <button
+            type="button"
+            onClick={pomodoro.clearBanner}
+            className="p-1 rounded-lg opacity-70 hover:opacity-100 cursor-pointer"
+            aria-label="Đóng thông báo"
+          >
+            <X className="w-4 h-4" />
+          </button>
+        </div>
+      )}
 
       <CloudSyncModal
         open={syncModalOpen}
@@ -508,7 +568,11 @@ export function App() {
           <HomeView
             catalog={catalog}
             allProgress={allProgress}
+            activity={activity}
+            settings={settings}
             lastQuiz={settings.lastQuiz}
+            onUpdateSettings={updateSettings}
+            onOpenPomodoro={() => setPomodoroOpen(true)}
             onSelectSubject={(subjectId) => {
               setRoute({ view: 'subject', subjectId });
               window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -630,6 +694,7 @@ export function App() {
               initialFilter={route.initialFilter}
               onUpdateProgress={(next) => handleUpdateQuizProgress(currentQuiz.id, next)}
               onUpdateSettings={updateSettings}
+              onQuestionAnswered={handleQuestionAnswered}
               onSwitchToExam={() =>
                 setRoute({
                   view: 'quiz',
@@ -653,7 +718,11 @@ export function App() {
           <HomeView
             catalog={catalog}
             allProgress={allProgress}
+            activity={activity}
+            settings={settings}
             lastQuiz={settings.lastQuiz}
+            onUpdateSettings={updateSettings}
+            onOpenPomodoro={() => setPomodoroOpen(true)}
             onSelectSubject={(subjectId) => setRoute({ view: 'subject', subjectId })}
             onOpenReview={(subjectId) => setRoute({ view: 'review', subjectId })}
             onOpenGuide={(subjectId, guideId, tab) => {

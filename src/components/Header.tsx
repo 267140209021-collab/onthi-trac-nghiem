@@ -5,11 +5,13 @@ import {
   CloudOff,
   Download,
   GraduationCap,
+  Headphones,
   Home,
   Moon,
   RefreshCw,
   Save,
   Sun,
+  Timer,
   Upload,
   X,
   CheckCircle2,
@@ -17,6 +19,7 @@ import {
 } from 'lucide-react';
 import type { SyncStatus } from '../types';
 import { createBackupPayload, restoreFromBackup } from '../utils/storage';
+import { formatClock, type PomodoroController } from '../hooks/usePomodoro';
 
 export interface BreadcrumbItem {
   label: string;
@@ -28,6 +31,8 @@ interface HeaderProps {
   breadcrumbs: BreadcrumbItem[];
   darkMode: boolean;
   syncStatus: SyncStatus;
+  pomodoro: PomodoroController;
+  onOpenPomodoro: () => void;
   onOpenCloudSync: () => void;
   onToggleDarkMode: () => void;
   onGoHome: () => void;
@@ -39,6 +44,8 @@ export function Header({
   breadcrumbs,
   darkMode,
   syncStatus,
+  pomodoro,
+  onOpenPomodoro,
   onOpenCloudSync,
   onToggleDarkMode,
   onGoHome,
@@ -115,6 +122,34 @@ export function Header({
             </button>
 
             <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+              {/* Live Pomodoro & Focus Sound Pill */}
+              <button
+                onClick={onOpenPomodoro}
+                className={`inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs font-bold transition-all cursor-pointer active:scale-[0.97] ${
+                  pomodoro.running
+                    ? pomodoro.phase === 'focus'
+                      ? 'bg-rose-500 text-white shadow-md shadow-rose-500/25 border border-rose-400'
+                      : 'bg-emerald-600 text-white shadow-md shadow-emerald-500/25 border border-emerald-500'
+                    : pomodoro.ambient !== 'off'
+                    ? 'bg-indigo-50 dark:bg-indigo-500/15 text-indigo-700 dark:text-indigo-300 border border-indigo-200/80 dark:border-indigo-500/30'
+                    : 'bg-rose-50/85 hover:bg-rose-100 dark:bg-rose-500/10 dark:hover:bg-rose-500/20 text-rose-700 dark:text-rose-300 border border-rose-200/70 dark:border-rose-500/25'
+                }`}
+                title="Mở Pomodoro (25/5, 50/10) & Âm thanh tập trung"
+              >
+                <span className="relative inline-flex items-center">
+                  <Timer className="w-3.5 h-3.5" />
+                  {pomodoro.running && (
+                    <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-white animate-pulse" />
+                  )}
+                </span>
+                <span className="tabular-nums">
+                  {pomodoro.running || pomodoro.secondsLeft < pomodoro.totalPhaseSeconds
+                    ? formatClock(pomodoro.secondsLeft)
+                    : 'Pomodoro'}
+                </span>
+                {pomodoro.ambient !== 'off' && <Headphones className="w-3 h-3 opacity-85" />}
+              </button>
+
               <button
                 onClick={onOpenCloudSync}
                 className={`inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 sm:py-2 rounded-xl text-xs font-semibold transition-all cursor-pointer active:scale-[0.97] ${
