@@ -351,7 +351,15 @@
           "id": "luat-giao-duc-nha-giao",
           "title": "08. Luật Giáo dục & Nhà giáo (Bám sát vở học)",
           "subtitle": "Mục tiêu – nguyên lý GD, Hệ thống GD quốc dân & các cơ sở GD, Quyền/NV người học, Giáo viên vs Giảng viên & 6 điều cấm (Đ.22).",
-          "file": "data/phap-luat-dai-cuong/guides/luat-giao-duc-nha-giao.md"
+          "file": "data/phap-luat-dai-cuong/guides/luat-giao-duc-nha-giao.md",
+          "mindmaps": [
+            {
+              "id": "mm-gd-1",
+              "title": "Luật Giáo dục & Nhà giáo (Tấm 1): Hệ thống Giáo dục",
+              "subtitle": "Mục tiêu (Đ.2) & tính chất (Đ.3), 3 nguyên lý giáo dục, Hệ thống giáo dục quốc dân mở & liên thông (Đ.6 — 6 bộ phận) & 3 loại hình trường (Công lập, Dân lập chỉ mầm non, Tư thục).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/giao-duc-v2-01-he-thong-giao-duc.webp"
+            }
+          ]
         }
       ],
       "sections": [
