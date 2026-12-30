@@ -231,9 +231,9 @@
             },
             {
               "id": "mm-hc-4",
-              "title": "Luật Hành chính (Bổ sung tạm): Thời hiệu & Không xử phạt",
-              "subtitle": "Bản cũ tạm giữ cho phần Thời hiệu (1–2 năm), thời hạn (7N/10N/1N) & các trường hợp không xử phạt (Đ.11) — sẽ thay bằng Tấm 4 vẽ mới ngay khi reset quota ảnh.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/hanh-chinh-02-xu-phat-thoi-hieu.webp"
+              "title": "Luật Hành chính (Tấm 4): Thời hiệu & Không xử phạt",
+              "subtitle": "Thời hiệu xử phạt (01 năm chung / 02 năm đặc biệt) & cách tính, thời hạn ra QĐ (07N/30N) – chấp hành (10N) – thi hành (01 năm), 5 trường hợp không phạt (Đ.11) & bẫy thi.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hanh-chinh-v2-04-thoi-hieu-khong-phat.webp"
             }
           ]
         },
@@ -245,15 +245,21 @@
           "mindmaps": [
             {
               "id": "mm-hngd-1",
-              "title": "Luật Hôn nhân & GĐ: Kết hôn & Trái pháp luật",
-              "subtitle": "Khái quát & 4 đặc điểm, 4 điều kiện kết hôn (Đ.8), 4 nhóm hành vi cấm (Đ.5), Thủ tục đăng ký (01/7/2025) & Hủy kết hôn trái pháp luật.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/hngd-01-ket-hon-trai-pl.webp"
+              "title": "Luật Hôn nhân & GĐ (Tấm 1): Khái quát & Kết hôn",
+              "subtitle": "Đối tượng & nguyên tắc cơ bản, 4 điều kiện kết hôn (Đ.8: nam ≥20, nữ ≥18) & hôn nhân cùng giới, cấm kết hôn & phạm vi 3 đời (Đ.5), đăng ký UBND & hủy KH trái PL.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hngd-v2-01-khai-quat-ket-hon.webp"
             },
             {
               "id": "mm-hngd-2",
-              "title": "Luật Hôn nhân & GĐ: Quan hệ & Ly hôn",
-              "subtitle": "Nhân thân & Tài sản chung/riêng (Đ.33, Đ.43), Cha mẹ – con & Cấp dưỡng, Yêu cầu ly hôn (Đ.51), Thuận tình vs Đơn phương (Đ.55–56), Chia tài sản & Nuôi con (Đ.59–81).",
-              "image": "data/phap-luat-dai-cuong/mindmaps/hngd-02-quan-he-ly-hon.webp"
+              "title": "Luật Hôn nhân & GĐ (Tấm 2): Quyền & Nghĩa vụ Gia đình",
+              "subtitle": "Nhân thân vợ chồng, tài sản chung (Đ.33 — gồm hoa lợi từ TS riêng) & tài sản riêng (Đ.43), nghĩa vụ chăm lo & các hành vi nghiêm cấm của cha mẹ đối với con.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hngd-v2-02-quyen-nghia-vu-gia-dinh.webp"
+            },
+            {
+              "id": "mm-hngd-3",
+              "title": "Luật Hôn nhân & GĐ (Tấm 3): Ly hôn & Hệ quả",
+              "subtitle": "2 hình thức ly hôn (Thuận tình Đ.55, Đơn phương Đ.56), hạn chế quyền chồng (Đ.51: có thai/sinh con/con <12T), chia tài sản (Đ.59) & nuôi con (Đ.81: <36T giao mẹ, ≥07T hỏi nguyện vọng).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hngd-v2-03-ly-hon-he-qua.webp"
             }
           ]
         },
@@ -286,6 +292,12 @@
               "title": "Luật Lao động (Tấm 4): Giờ làm & Nghỉ ngơi",
               "subtitle": "Giờ làm chuẩn (≤ 8h/48h, đêm 22h–6h, nghỉ giữa giờ 30p/45p, chuyển ca 12h), làm thêm (≤ 50%/40h/200–300h) & lương (150/200/300%, +30%), nghỉ tuần – 11 ngày lễ Tết – phép năm (12/14/16 ngày, 5 năm +1) & việc riêng.",
               "image": "data/phap-luat-dai-cuong/mindmaps/lao-dong-v2-04-gio-lam-them-nghi-ngoi.webp"
+            },
+            {
+              "id": "mm-bdg-1",
+              "title": "Luật Bình đẳng giới: Toàn cảnh trọng tâm",
+              "subtitle": "Khái niệm & phân biệt thuật ngữ (Giới tính/Giới, Định kiến/Phân biệt), biện pháp thúc đẩy, 6 nguyên tắc cơ bản, 8 lĩnh vực (4 có thúc đẩy + 4 còn lại), hành vi cấm & trách nhiệm.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/binh-dang-gioi-v2-01-tong-quan.webp"
             }
           ]
         },
@@ -297,21 +309,21 @@
           "mindmaps": [
             {
               "id": "mm-hs-1",
-              "title": "Luật Hình sự: Tội phạm & Đồng phạm",
-              "subtitle": "Khái quát & nguyên tắc (Đ.1–7), 4 loại tội phạm (Đ.9), Độ tuổi chịu TNHS (Đ.12), 4 giai đoạn phạm tội (Đ.14–16) & Đồng phạm – 4 vai trò (Đ.17).",
-              "image": "data/phap-luat-dai-cuong/mindmaps/hinh-su-01-toi-pham-dong-pham.webp"
+              "title": "Luật Hình sự (Tấm 1): Tội phạm & Phân loại",
+              "subtitle": "Khái quát, phương pháp quyền uy & nguồn duy nhất BLHS, 4 dấu hiệu tội phạm (Đ.8), 4 loại tội phạm theo khung hình phạt (Đ.9) & lưu ý pháp nhân thương mại (Đ.76).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hinh-su-v2-01-toi-pham-phan-loai.webp"
             },
             {
               "id": "mm-hs-2",
-              "title": "Luật Hình sự: Hình phạt & Miễn giảm TNHS",
-              "subtitle": "7 hình phạt chính & 7 hình phạt bổ sung (Đ.32), Biện pháp tư pháp (Đ.46–48), Quyết định hình phạt (Đ.50–56), Miễn giảm TNHS, Án treo & Xóa án tích.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/hinh-su-02-hinh-phat-mien-giam.webp"
+              "title": "Luật Hình sự (Tấm 2): 4 Yếu tố cấu thành",
+              "subtitle": "Khách thể & Mặt khách quan, Chủ thể – độ tuổi chịu TNHS (Đ.12: <14, 14–<16, ≥16; say rượu vẫn chịu TNHS), Mặt chủ quan & 4 hình thức lỗi (cố ý trực/gián tiếp, vô ý quá tự tin/cẩu thả).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hinh-su-v2-02-bon-yeu-to-cau-thanh.webp"
             },
             {
               "id": "mm-hs-3",
-              "title": "Luật Hình sự: Tội phạm điển hình & Pháp nhân thương mại",
-              "subtitle": "Nhóm tội xâm phạm tính mạng/sức khỏe, sở hữu, kinh tế & tham nhũng (Đ.353–356), TNHS pháp nhân thương mại (Đ.75–77) & Người dưới 18 tuổi phạm tội (Đ.90).",
-              "image": "data/phap-luat-dai-cuong/mindmaps/hinh-su-03-toi-pham-dien-hinh-pntm.webp"
+              "title": "Luật Hình sự (Tấm 3): Hệ thống Hình phạt",
+              "subtitle": "Đặc điểm, mục đích & nguyên tắc áp dụng (1 tội chỉ 1 HP chính), 7 hình phạt chính + 7 hình phạt bổ sung cá nhân (Đ.32) & 3 chính + 3 bổ sung pháp nhân thương mại (Đ.33).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/hinh-su-v2-03-he-thong-hinh-phat.webp"
             }
           ]
         },
@@ -319,7 +331,21 @@
           "id": "luat-phong-chong-tham-nhung",
           "title": "07. Luật Phòng, chống tham nhũng (Bám sát vở học)",
           "subtitle": "Khái niệm & 3 đặc điểm, Hành vi tham nhũng (12 NN / 3 ngoài NN), 7 tội phạm tham nhũng (Đ.353–359) & 3 giải pháp – cơ quan PCTN.",
-          "file": "data/phap-luat-dai-cuong/guides/luat-phong-chong-tham-nhung.md"
+          "file": "data/phap-luat-dai-cuong/guides/luat-phong-chong-tham-nhung.md",
+          "mindmaps": [
+            {
+              "id": "mm-pctn-1",
+              "title": "Luật PCTN (Tấm 1): Khái niệm & Hành vi tham nhũng",
+              "subtitle": "3 đặc điểm cốt lõi (Đ.3: có chức vụ, lợi dụng chức vụ, vụ lợi), 12 hành vi tham nhũng khu vực nhà nước & 3 hành vi khu vực ngoài nhà nước (Đ.2).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/pctn-v2-01-khai-niem-hanh-vi.webp"
+            },
+            {
+              "id": "mm-pctn-2",
+              "title": "Luật PCTN (Tấm 2): Tội phạm & Giải pháp PCTN",
+              "subtitle": "7 tội phạm tham nhũng (Đ.353–359), lỗi cố ý trực tiếp & không áp dụng thời hiệu (K3–4 Đ.353–354), 3 trụ cột giải pháp (Phòng ngừa – Phát hiện – Xử lý), cơ quan & công dân.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/pctn-v2-02-toi-pham-giai-phap.webp"
+            }
+          ]
         },
         {
           "id": "luat-giao-duc-nha-giao",
