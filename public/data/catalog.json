@@ -171,7 +171,33 @@
           "id": "ly-luan-chung",
           "title": "01. Chương I–IV: Lý luận chung & Luật Hiến pháp (LAW101)",
           "subtitle": "Nhà nước, Pháp luật, QPPL, VBQPPL, QHPL, VPPL, Trách nhiệm pháp lý, Pháp chế XHCN & Hiến pháp 2013.",
-          "file": "data/phap-luat-dai-cuong/guides/ly-luan-chung.md"
+          "file": "data/phap-luat-dai-cuong/guides/ly-luan-chung.md",
+          "mindmaps": [
+            {
+              "id": "mm-ll-1",
+              "title": "Chương I: Nhà nước & Pháp luật",
+              "subtitle": "Nguồn gốc Nhà nước (5 thuyết phi Mác-xít, Mác–Lênin, 3 lần phân công LĐ), bản chất – 5 dấu hiệu – kiểu & hình thức NN, 3 chức năng & 3 thuộc tính pháp luật, Đ.2 Hiến pháp 2013.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v2-01-nha-nuoc-phap-luat.webp"
+            },
+            {
+              "id": "mm-ll-2",
+              "title": "Chương II: QPPL, Văn bản QPPL & Quan hệ PL",
+              "subtitle": "3 bộ phận QPPL (Giả định – Quy định – Chế tài), thứ bậc VBQPPL (Hiến pháp → Tỉnh/Xã 01/7/2025), hiệu lực (45N/10N/07N) – cấm hồi tố – 5 nguyên tắc áp dụng, 3 yếu tố QHPL & sự kiện pháp lý.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v2-02-qppl-vbqppl-qhpl.webp"
+            },
+            {
+              "id": "mm-ll-3",
+              "title": "Chương III: VPPL, Trách nhiệm PL & Pháp chế",
+              "subtitle": "5 dấu hiệu VPPL & bẫy thi, 4 yếu tố cấu thành & 4 hình thức lỗi, 5 loại trách nhiệm pháp lý (Hình sự – Hành chính – Dân sự – Kỷ luật – Công vụ), 6 bảo đảm & 4 biện pháp tăng cường pháp chế XHCN.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v2-03-vppl-tnpl-phap-che.webp"
+            },
+            {
+              "id": "mm-ll-4",
+              "title": "Chương IV: Luật Hiến pháp 2013",
+              "subtitle": "Mốc Hiến pháp 2013 (28/11/2013 – 01/01/2014), 4 nguyên tắc bầu cử, quyền công dân (18/21 tuổi) & KT–XH, bộ máy NN Trung ương (Đại xá QH vs Đặc xá CTN, giải thích UBTVQH), chính quyền 2 cấp & sửa đổi HP (1/3 – 2/3).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v2-04-luat-hien-phap.webp"
+            }
+          ]
         },
         {
           "id": "luat-dan-su",
@@ -358,6 +384,12 @@
               "title": "Luật Giáo dục & Nhà giáo (Tấm 1): Hệ thống Giáo dục",
               "subtitle": "Mục tiêu (Đ.2) & tính chất (Đ.3), 3 nguyên lý giáo dục, Hệ thống giáo dục quốc dân mở & liên thông (Đ.6 — 6 bộ phận) & 3 loại hình trường (Công lập, Dân lập chỉ mầm non, Tư thục).",
               "image": "data/phap-luat-dai-cuong/mindmaps/giao-duc-v2-01-he-thong-giao-duc.webp"
+            },
+            {
+              "id": "mm-gd-2",
+              "title": "Luật Giáo dục & Nhà giáo (Tấm 2): Người học & Nhà giáo",
+              "subtitle": "5 tên gọi người học (Đ.80), 5 nhiệm vụ (Đ.82) & quyền cơ bản (Đ.83), phân biệt Giáo viên vs Giảng viên, quyền/nghĩa vụ nhà giáo & 6 hành vi bị cấm (Đ.22).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/giao-duc-v2-02-nguoi-hoc-nha-giao.webp"
             }
           ]
         }
