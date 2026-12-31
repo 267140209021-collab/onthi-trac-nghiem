@@ -396,6 +396,37 @@
       ],
       "sections": [
         {
+          "id": "pldc-de-thi-cuoi-ky-chuan-form",
+          "name": "Bộ Đề Thi Cuối Kỳ Chuẩn Form (3 đề • 50 câu / 45 phút)",
+          "description": "Ma trận chuẩn thi cuối kỳ ĐHSP/LAW101: 20% nền tảng Chương I–IV (10 câu) + 80% 8 ngành luật mới học sau giữa kỳ (40 câu: Dân sự 8, Hành chính 7, HN&GĐ 6, Lao động 6, Hình sự 5, PCTN 3, Giáo dục 3, BĐG 2). Có bài tập tính thừa kế, làm thêm giờ, tình huống thực tế; 0 câu trùng lặp giữa 3 đề, 0 lộ độ dài đáp án.",
+          "quizzes": [
+            {
+              "id": "pldc-de-cuoi-ky-chuan-form-01",
+              "title": "Đề thi cuối kỳ chuẩn form — Đề số 01 (50 câu • 45 phút)",
+              "description": "20% Chương I–IV + 80% 8 ngành luật chuyên đề. Nổi bật: bài tập chia thừa kế thế vị (Đ.652) & hưởng 2/3 suất (Đ.644), tình huống 15 tuổi VPHC, phạm vi 3 đời, tính lương làm thêm Chủ nhật, phân loại tội phạm Đ.9.",
+              "questionCount": 50,
+              "defaultExamMinutes": 45,
+              "file": "data/phap-luat-dai-cuong/de-thi-cuoi-ky-pldc-01.json"
+            },
+            {
+              "id": "pldc-de-cuoi-ky-chuan-form-02",
+              "title": "Đề thi cuối kỳ chuẩn form — Đề số 02 (50 câu • 45 phút)",
+              "description": "100% câu hỏi mới độc lập với Đề 01. Nổi bật: xung đột VBQPPL & điều ước quốc tế, chia thừa kế có con nuôi & con mất khả năng LĐ (Đ.644), 17 tuổi phạt ≤ 1/2, hoa lợi từ tài sản riêng, thử việc 180/30/6 ngày & phép năm thâm niên.",
+              "questionCount": 50,
+              "defaultExamMinutes": 45,
+              "file": "data/phap-luat-dai-cuong/de-thi-cuoi-ky-pldc-02.json"
+            },
+            {
+              "id": "pldc-de-cuoi-ky-chuan-form-03",
+              "title": "Đề thi cuối kỳ chuẩn form — Đề số 03 (50 câu • 45 phút)",
+              "description": "100% câu hỏi mới độ phân hóa cao. Nổi bật: chia thừa kế kết hợp thế vị nhiều cháu & Đ.644, 15 tuổi VPHC lỗi vô ý, 4 BP XLHC vs Trục xuất người nước ngoài, tái ký HĐ quá 30 ngày & tính lương làm thêm hỗn hợp, phân biệt GV vs Giảng viên.",
+              "questionCount": 50,
+              "defaultExamMinutes": 45,
+              "file": "data/phap-luat-dai-cuong/de-thi-cuoi-ky-pldc-03.json"
+            }
+          ]
+        },
+        {
           "id": "pldc-cac-nganh-luat-chuyen-de",
           "name": "Phần 1: Các ngành luật chuyên đề (8 bộ đề bám sát vở học)",
           "description": "Trọn bộ 8 ngành luật chuyên đề (525 câu chuẩn kiểm định Python, bám sát 100% nội dung vở học, 0 câu dư ngoài phạm vi, 0 lộ độ dài).",

@@ -1,0 +1,652 @@
+[
+  {
+    "id": 1,
+    "topic": "Chương I–IV: Lý luận chung & Hiến pháp",
+    "question": "Khi so sánh kiểu Nhà nước xã hội chủ nghĩa với kiểu Nhà nước tư sản theo lý luận chung về Nhà nước, nhận định nào sau đây phản ánh đúng về hình thức ra đời và nguyên tắc tổ chức bộ máy?",
+    "options": [
+      "Nhà nước XHCN chỉ ra đời qua Công xã Pari (1871) và áp dụng nguyên tắc tam quyền phân lập tuyệt đối.",
+      "Nhà nước XHCN ra đời qua bốn hình thức lịch sử tiêu biểu và tổ chức bộ máy theo chế độ phân quyền cát cứ giữa trung ương với địa phương.",
+      "Nhà nước XHCN ra đời qua ba hình thức lịch sử và tổ chức quyền lực thống nhất thuộc về Nhân dân, có phân công, phối hợp, kiểm soát.",
+      "Nhà nước tư sản tổ chức quyền lực thống nhất không phân chia, còn Nhà nước XHCN tổ chức theo tam quyền phân lập."
+    ],
+    "answer": 2,
+    "explanation": "Theo Chương I Lý luận chung: Nhà nước XHCN có 03 hình thức ra đời (Công xã Pari 1871, Cách mạng Tháng Mười Nga 1917 và Nhà nước dân chủ nhân dân). Về tổ chức bộ máy: Nhà nước tư sản áp dụng phân quyền (tam quyền phân lập), còn Nhà nước XHCN tổ chức quyền lực thống nhất thuộc về Nhân dân, có sự phân công, phối hợp, kiểm soát giữa lập pháp – hành pháp – tư pháp."
+  },
+  {
+    "id": 2,
+    "topic": "Chương I–IV: Lý luận chung & Hiến pháp",
+    "question": "Trong lý luận chung về Pháp luật, pháp luật hình thành bằng hai con đường chủ yếu và thực hiện ba chức năng cơ bản; nhận định nào sau đây là chính xác?",
+    "options": [
+      "Thừa nhận tập quán sẵn có kết hợp sáng tạo pháp luật mới; trong ba chức năng, chức năng điều chỉnh là cơ bản nhất.",
+      "Chỉ thông qua ban hành văn bản quy phạm pháp luật mới; trong ba chức năng, chức năng giáo dục là cơ bản nhất.",
+      "Thừa nhận phong tục sẵn có kết hợp ký kết khế ước xã hội tự do; trong ba chức năng, chức năng bảo vệ giữ vai trò cơ bản nhất.",
+      "Chỉ kế thừa quy tắc đạo đức truyền thống sẵn có; trong ba chức năng, chức năng trừng phạt là cơ bản nhất."
+    ],
+    "answer": 0,
+    "explanation": "Theo Chương I: Pháp luật hình thành qua 2 con đường: (1) Nhà nước thừa nhận/cải cách phong tục, tập quán sẵn có; (2) Sáng tạo pháp luật mới (ban hành VBQPPL, thừa nhận tiền lệ pháp/án lệ). Pháp luật có 3 chức năng là điều chỉnh, bảo vệ và giáo dục, trong đó chức năng điều chỉnh là cơ bản nhất."
+  },
+  {
+    "id": 3,
+    "topic": "Chương I–IV: Lý luận chung & Hiến pháp",
+    "question": "Xét quy phạm pháp luật giả định: \"Người điều khiển xe mô tô đi vào đường cấm thì bị phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng\". Cụm từ \"thì bị phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng\" thuộc bộ phận nào và bộ phận nào đang ẩn trong câu luật này?",
+    "options": [
+      "Thuộc bộ phận quy định bắt buộc; bộ phận đang bị ẩn trong câu luật là bộ phận chế tài xử phạt hành chính.",
+      "Thuộc bộ phận giả định nêu điều kiện áp dụng; bộ phận đang ẩn trong câu luật là bộ phận quy định trao quyền.",
+      "Thuộc bộ phận chế tài xử phạt hành chính; bộ phận đang bị ẩn trong câu luật là bộ phận giả định chủ thể.",
+      "Thuộc bộ phận chế tài; bộ phận đang bị ẩn trong câu luật là bộ phận quy định (cấm đi vào đường cấm)."
+    ],
+    "answer": 3,
+    "explanation": "Theo cơ cấu 3 bộ phận của QPPL (Chương II): \"Người điều khiển xe mô tô đi vào đường cấm\" là Giả định (nêu chủ thể, hoàn cảnh); \"thì bị phạt tiền từ 1.000.000 đồng đến 2.000.000 đồng\" là Chế tài (hậu quả bất lợi dự kiến áp dụng); bộ phận Quy định (cấm đi vào đường cấm) được thể hiện ẩn bên trong giả định."
+  },
+  {
+    "id": 4,
+    "topic": "Chương I–IV: Lý luận chung & Hiến pháp",
+    "question": "Theo hệ thống văn bản quy phạm pháp luật Việt Nam, cặp đối chiếu thẩm quyền ban hành văn bản và thời hạn gửi đăng Công báo nào sau đây là đúng?",
+    "options": [
+      "Quốc hội ban hành Pháp lệnh, Chính phủ ban hành Nghị định, Chủ tịch nước ban hành Lệnh; gửi đăng Công báo trong 07 ngày.",
+      "Ủy ban thường vụ Quốc hội ban hành Pháp lệnh, Chính phủ ban hành Nghị định, Chủ tịch nước ban hành Lệnh; gửi đăng Công báo trong 03 ngày.",
+      "Ủy ban thường vụ Quốc hội ban hành Lệnh, Thủ tướng ban hành Nghị định, Chủ tịch nước ban hành Pháp lệnh; đăng Công báo trong 05 ngày.",
+      "Chính phủ ban hành Pháp lệnh, Bộ trưởng ban hành Nghị định, Ủy ban thường vụ Quốc hội ban hành Lệnh; gửi đăng Công báo trong 10 ngày."
+    ],
+    "answer": 1,
+    "explanation": "Theo Luật Ban hành VBQPPL 2015 (Chương II): Ủy ban thường vụ Quốc hội ban hành Pháp lệnh, nghị quyết; Chủ tịch nước ban hành Lệnh, quyết định; Chính phủ ban hành Nghị định. Thời hạn gửi đăng Công báo là trong 03 ngày."
+  },
+  {
+    "id": 5,
+    "topic": "Chương I–IV: Lý luận chung & Hiến pháp",
+    "question": "Một cơn bão lớn bất ngờ đổ bộ làm đổ sập hoàn toàn ngôi nhà đã mua bảo hiểm của gia đình chị N, từ đó phát sinh nghĩa vụ chi trả bồi thường của công ty bảo hiểm. Trong quan hệ pháp luật bảo hiểm này, sự kiện cơn bão làm sập nhà được xác định là gì?",
+    "options": [
+      "Hành vi pháp lý hợp pháp của bên mua bảo hiểm nhằm làm phát sinh quyền nhận bồi thường.",
+      "Sự biến pháp lý vì xảy ra không phụ thuộc ý chí con người nhưng làm phát sinh quan hệ pháp luật.",
+      "Hành vi pháp lý bất hợp pháp mang tính khách quan làm chấm dứt hợp đồng bảo hiểm giữa hai bên.",
+      "Khách thể của quan hệ pháp luật bảo hiểm vì đó là đối tượng vật chất trực tiếp chịu thiệt hại nặng nề do thiên tai."
+    ],
+    "answer": 1,
+    "explanation": "Theo Chương II về Sự kiện pháp lý: Sự kiện pháp lý gồm sự biến pháp lý và hành vi pháp lý. Cơn bão là hiện tượng thiên nhiên xảy ra không phụ thuộc vào ý chí con người, nhưng làm phát sinh nghĩa vụ bồi thường bảo hiểm nên được xác định là sự biến pháp lý."
+  },
+  {
+    "id": 6,
+    "topic": "Chương I–IV: Lý luận chung & Hiến pháp",
+    "question": "Qua kiểm tra thực tế, phát hiện hai vụ việc: (1) Cơ quan quản lý ban hành quyết định hành chính trái pháp luật gây thiệt hại tài sản cho hộ kinh doanh nên phải bồi thường; (2) Một viên chức thường xuyên vi phạm nội quy cơ quan bị Thủ trưởng đơn vị quyết định khiển trách. Hai vụ việc trên lần lượt thuộc loại trách nhiệm pháp lý nào?",
+    "options": [
+      "(1) Trách nhiệm công vụ; (2) Trách nhiệm kỷ luật.",
+      "(1) Trách nhiệm hành chính; (2) Trách nhiệm dân sự.",
+      "(1) Trách nhiệm dân sự hợp đồng; (2) Trách nhiệm hành chính.",
+      "(1) Trách nhiệm kỷ luật công chức; (2) Trách nhiệm công vụ."
+    ],
+    "answer": 0,
+    "explanation": "Theo phân loại 5 loại trách nhiệm pháp lý (Chương III): (1) Bồi thường thiệt hại do quyết định/hành vi hành chính trái luật gây ra thuộc Trách nhiệm công vụ; (2) Thủ trưởng cơ quan, người đứng đầu đơn vị áp dụng khiển trách, cảnh cáo, cách chức, buộc thôi việc đối với người vi phạm nội quy thuộc Trách nhiệm kỷ luật."
+  },
+  {
+    "id": 7,
+    "topic": "Chương I–IV: Lý luận chung & Hiến pháp",
+    "question": "Anh D mắc bệnh tâm thần đang trong thời kỳ mất hoàn toàn khả năng nhận thức và điều khiển hành vi đã đập vỡ cửa kính trụ sở UBND xã. Xét theo các dấu hiệu và yếu tố cấu thành vi phạm pháp luật, khẳng định nào sau đây là đúng?",
+    "options": [
+      "Anh D vẫn vi phạm pháp luật với lỗi vô ý do cẩu thả vì gây thiệt hại tài sản công.",
+      "Anh D thực hiện vi phạm pháp luật với lỗi cố ý gián tiếp vì hành vi đập phá là trái pháp luật.",
+      "Hành vi của anh D không phải vi phạm pháp luật vì không có lỗi và thiếu năng lực trách nhiệm pháp lý.",
+      "Hành vi của anh D là vi phạm pháp luật với lỗi vô ý vì quá tự tin nhưng được cơ quan nhà nước miễn trừ mọi chế tài."
+    ],
+    "answer": 2,
+    "explanation": "Theo Chương III về Vi phạm pháp luật: Một hành vi chỉ là vi phạm pháp luật khi hội đủ các dấu hiệu bắt buộc, trong đó phải có lỗi (gồm 4 hình thức: cố ý trực tiếp, cố ý gián tiếp, vô ý vì quá tự tin, vô ý do cẩu thả) và chủ thể có năng lực trách nhiệm pháp lý. Người mất khả năng nhận thức không có lỗi nên không phải là vi phạm pháp luật."
+  },
+  {
+    "id": 8,
+    "topic": "Chương I–IV: Lý luận chung & Hiến pháp",
+    "question": "Theo Hiến pháp năm 2013 của nước Cộng hòa xã hội chủ nghĩa Việt Nam, thông tin nào sau đây phản ánh chính xác về mốc thông qua – hiệu lực và vị trí pháp lý của Đảng Cộng sản Việt Nam?",
+    "options": [
+      "Thông qua ngày 01/01/2014, hiệu lực ngày 01/7/2014; Đảng lãnh đạo Nhà nước và đứng trên khuôn khổ pháp luật.",
+      "Thông qua ngày 28/11/2013, hiệu lực ngay ngày 28/11/2013; Đảng trực tiếp ban hành mọi văn bản luật.",
+      "Thông qua ngày 19/11/2013, hiệu lực ngày 01/01/2014; Đảng lãnh đạo xã hội nhưng không chịu sự điều chỉnh của Hiến pháp.",
+      "Thông qua ngày 28/11/2013, hiệu lực ngày 01/01/2014; Đảng lãnh đạo Nhà nước, xã hội và hoạt động trong khuôn khổ Hiến pháp, pháp luật."
+    ],
+    "answer": 3,
+    "explanation": "Theo Chương IV (Hiến pháp 2013): Hiến pháp 2013 được Quốc hội thông qua ngày 28/11/2013 và có hiệu lực từ ngày 01/01/2014. Đảng Cộng sản Việt Nam là lực lượng lãnh đạo Nhà nước và xã hội, hoạt động trong khuôn khổ Hiến pháp và pháp luật."
+  },
+  {
+    "id": 9,
+    "topic": "Chương I–IV: Lý luận chung & Hiến pháp",
+    "question": "Phân biệt chế độ hoạt động và thẩm quyền giữa Quốc hội với Ủy ban thường vụ Quốc hội (UBTVQH) theo Hiến pháp năm 2013, phương án nào sau đây là đúng?",
+    "options": [
+      "Quốc hội nhiệm kỳ 5 năm, họp 2 kỳ/năm, thông qua luật cần quá 1/2 tổng số ĐBQH; UBTVQH quyết định tình trạng khẩn cấp và tổng động viên.",
+      "Quốc hội nhiệm kỳ 5 năm, họp 4 kỳ/năm, thông qua luật cần ít nhất 2/3 tổng số đại biểu; UBTVQH quyết định đại xá và công bố luật.",
+      "Quốc hội nhiệm kỳ 4 năm, họp 2 kỳ/năm, trực tiếp giải thích Hiến pháp; UBTVQH ban hành Bộ luật và quyết định đặc xá.",
+      "Quốc hội nhiệm kỳ 5 năm, họp 1 kỳ/năm, thông qua luật cần quá 1/2 đại biểu có mặt; UBTVQH chỉ tham mưu hành chính."
+    ],
+    "answer": 0,
+    "explanation": "Theo Hiến pháp 2013 (Chương IV): Quốc hội có nhiệm kỳ 5 năm, họp 2 kỳ/năm, thông qua luật khi có quá 1/2 tổng số ĐBQH biểu quyết tán thành (còn làm/sửa và thông qua Hiến pháp mới cần ≥ 2/3). UBTVQH là cơ quan thường trực của Quốc hội, có thẩm quyền ban hành pháp lệnh, giải thích Hiến pháp/luật/pháp lệnh, quyết định tình trạng khẩn cấp và tổng động viên."
+  },
+  {
+    "id": 10,
+    "topic": "Chương I–IV: Lý luận chung & Hiến pháp",
+    "question": "Trong tổ chức chính quyền địa phương ở Việt Nam, vị trí pháp lý và mối quan hệ giữa Hội đồng nhân dân (HĐND) với Ủy ban nhân dân (UBND) được xác định như thế nào?",
+    "options": [
+      "UBND là cơ quan quyền lực nhà nước ở địa phương do Nhân dân bầu, còn HĐND là cơ quan chấp hành của UBND.",
+      "HĐND và UBND đều là cơ quan hành chính ngang cấp, hoạt động độc lập theo mô hình tam quyền phân lập địa phương.",
+      "HĐND là cơ quan quyền lực nhà nước ở địa phương; UBND là cơ quan chấp hành của HĐND và cơ quan hành chính địa phương.",
+      "HĐND là cơ quan chuyên môn do Chủ tịch UBND cấp trên bổ nhiệm, còn UBND là cơ quan đại biểu quyền lực cao nhất của nhân dân địa phương."
+    ],
+    "answer": 2,
+    "explanation": "Theo Hiến pháp 2013 (Chương IV): Chính quyền địa phương gồm HĐND (cơ quan quyền lực nhà nước ở địa phương, đại diện cho ý chí, nguyện vọng của nhân dân địa phương) và UBND (cơ quan chấp hành của HĐND, cơ quan hành chính nhà nước ở địa phương)."
+  },
+  {
+    "id": 11,
+    "topic": "Luật Dân sự",
+    "question": "Chị H bị một tài khoản mạng xã hội tung tin bịa đặt xúc phạm nghiêm trọng danh dự, uy tín cá nhân. Xét về tính chất quan hệ nhân thân và năng lực pháp luật dân sự (NLPLDS) theo Bộ luật Dân sự 2015, nhận định nào sau đây là đúng?",
+    "options": [
+      "Quyền danh dự, uy tín thuộc quan hệ nhân thân nên có thể chuyển giao theo thỏa thuận và phát sinh khi đủ 18 tuổi.",
+      "Quyền danh dự, uy tín gắn liền cá nhân, không chuyển giao được nhưng bị xâm phạm vẫn có thể bồi thường bằng tiền; NLPLDS có từ sinh ra đến chết.",
+      "Quyền nhân thân hoàn toàn tách rời lợi ích vật chất nên khi bị xâm phạm không bao giờ được bồi thường bằng tiền mà chỉ xin lỗi.",
+      "NLPLDS của công dân trưởng thành rộng hơn NLPLDS của trẻ em dưới 6 tuổi và có thể chuyển nhượng qua hợp đồng dân sự."
+    ],
+    "answer": 1,
+    "explanation": "Theo Bộ luật Dân sự 2015: Quan hệ nhân thân gắn với giá trị tinh thần (họ tên, hình ảnh, danh dự, nhân phẩm, uy tín...), gắn liền với cá nhân và không chuyển giao được, nhưng khi bị xâm phạm vẫn có thể được bồi thường bằng tiền. NLPLDS của cá nhân có từ khi sinh ra, chấm dứt khi chết và như nhau ở mọi cá nhân."
+  },
+  {
+    "id": 12,
+    "topic": "Luật Dân sự",
+    "question": "Em V (17 tuổi, học sinh lớp 11) được thừa kế một mảnh đất đứng tên riêng của mình. Không hỏi ý kiến cha mẹ, em V tự ký thỏa thuận bán mảnh đất này cho anh S với giá 900 triệu đồng. Theo Bộ luật Dân sự 2015, giao dịch này có hiệu lực hay không?",
+    "options": [
+      "Có hiệu lực pháp luật vì người từ đủ 15 đến dưới 18 tuổi được tự mình định đoạt mọi tài sản đứng tên riêng.",
+      "Có hiệu lực pháp luật nếu em V đã bàn giao giấy chứng nhận quyền sử dụng đất và nhận đủ 900 triệu đồng một cách hoàn toàn tự nguyện.",
+      "Chỉ vô hiệu khi người bán dưới 15 tuổi; từ đủ 15 tuổi trở lên chỉ cần người mua đủ 18 tuổi là hợp pháp.",
+      "Vô hiệu vì người từ đủ 15 đến dưới 18 tuổi giao dịch bất động sản phải có sự đồng ý của người đại diện theo pháp luật."
+    ],
+    "answer": 3,
+    "explanation": "Theo quy định về NLHVDS (BLDS 2015): Người từ đủ 15 tuổi đến chưa đủ 18 tuổi tự mình xác lập, thực hiện giao dịch dân sự, TRỪ giao dịch dân sự liên quan đến bất động sản, động sản phải đăng ký thì phải được người đại diện theo pháp luật đồng ý. Em V 17 tuổi tự bán mảnh đất (bất động sản) không có sự đồng ý của cha mẹ nên giao dịch vô hiệu."
+  },
+  {
+    "id": 13,
+    "topic": "Luật Dân sự",
+    "question": "Theo Điều 116 và Điều 117 Bộ luật Dân sự 2015, cặp hành vi nào sau đây đều là hành vi pháp lý đơn phương, đồng thời điều kiện về hình thức của giao dịch dân sự được quy định ra sao?",
+    "options": [
+      "Hợp đồng tặng cho tài sản và vay tiền; hình thức lập thành văn bản có công chứng luôn là điều kiện bắt buộc cho mọi giao dịch dân sự.",
+      "Mua bán nhà đất và hứa thưởng; hình thức không bao giờ là điều kiện có hiệu lực của giao dịch dân sự.",
+      "Thuê nhà ở và từ chối nhận di sản; hình thức văn bản chỉ bắt buộc với giao dịch từ 100 triệu đồng trở lên.",
+      "Hứa thưởng và từ chối nhận di sản; hình thức là điều kiện có hiệu lực của giao dịch trong trường hợp luật có quy định."
+    ],
+    "answer": 3,
+    "explanation": "Theo Đ.116 BLDS 2015: Giao dịch dân sự gồm Hợp đồng (2 hay nhiều bên: mua bán, thuê, vay, tặng cho...) và Hành vi pháp lý đơn phương (chỉ cần ý chí 1 bên: di chúc, hứa thưởng, từ chối nhận di sản...). Theo Đ.117 BLDS 2015: Hình thức là điều kiện có hiệu lực của giao dịch dân sự trong trường hợp luật có quy định."
+  },
+  {
+    "id": 14,
+    "topic": "Luật Dân sự",
+    "question": "Chị L sở hữu một chiếc máy ảnh chuyên nghiệp và thực hiện hai việc: (1) Cho bạn thuê máy ảnh với giá 300.000 đồng/ngày để thu lợi tức; (2) Sau đó tặng cho hẳn chiếc máy ảnh đó cho em trai mình. Theo Điều 158 Bộ luật Dân sự 2015, hai việc làm trên lần lượt thể hiện quyền năng nào của quyền sở hữu?",
+    "options": [
+      "(1) Quyền sử dụng (hưởng lợi tức); (2) Quyền định đoạt (chuyển giao sở hữu).",
+      "(1) Quyền chiếm hữu gián tiếp tài sản; (2) Quyền sử dụng tài sản thông qua hành vi tặng cho.",
+      "(1) Quyền định đoạt tạm thời tài sản; (2) Quyền chiếm hữu chuyển giao giữa người thân gia đình.",
+      "(1) Quyền sử dụng có điều kiện hoàn trả; (2) Quyền chiếm hữu trọn đời đối với tài sản động sản."
+    ],
+    "answer": 0,
+    "explanation": "Theo Đ.158 BLDS 2015, quyền sở hữu gồm 3 quyền năng: (1) Quyền chiếm hữu (nắm giữ, chi phối); (2) Quyền sử dụng (khai thác công dụng, hưởng hoa lợi, lợi tức → cho thuê thu tiền thuộc quyền sử dụng); (3) Quyền định đoạt (chuyển giao quyền sở hữu như bán, tặng cho, để thừa kế, hoặc tiêu dùng, tiêu hủy tài sản → tặng cho máy ảnh thuộc quyền định đoạt)."
+  },
+  {
+    "id": 15,
+    "topic": "Luật Dân sự",
+    "question": "Ông K và bà M có khối tài sản chung trị giá 1,6 tỷ đồng; ngoài ra ông K còn có tài sản riêng trị giá 400 triệu đồng. Ông K qua đời không để lại di chúc. Những người thân còn sống của ông K gồm vợ là bà M, mẹ đẻ ông K và người con Y; người con còn lại là X đã chết trước ông K và có 02 người con là P và Q. Hỏi mỗi cháu P và Q được hưởng bao nhiêu tiền thừa kế?",
+    "options": [
+      "Mỗi cháu P và Q được hưởng 200 triệu đồng.",
+      "Mỗi cháu P và Q được hưởng 250 triệu đồng.",
+      "Mỗi cháu P và Q được hưởng 150 triệu đồng.",
+      "Mỗi cháu P và Q được hưởng 240 triệu đồng."
+    ],
+    "answer": 2,
+    "explanation": "Bước 1: Xác định di sản của ông K = 1/2 tài sản chung (1,6 tỷ : 2 = 800 triệu) + tài sản riêng (400 triệu) = 1.200 triệu đồng (1,2 tỷ). Bước 2: Ông K chết không di chúc nên chia toàn bộ theo pháp luật (Đ.650). Bước 3: Hàng thừa kế thứ nhất (Đ.651) gồm 4 suất: vợ (bà M), mẹ đẻ ông K, con Y và suất của con X (do X chết trước ông K nên 2 con của X là P và Q hưởng thừa kế thế vị theo Đ.652). Bước 4: Mỗi suất = 1.200 triệu : 4 = 300 triệu đồng. Hai cháu P và Q chia đều suất của X nên mỗi cháu nhận: 300 triệu : 2 = 150 triệu đồng."
+  },
+  {
+    "id": 16,
+    "topic": "Luật Dân sự",
+    "question": "Bà T có di sản riêng trị giá 1,2 tỷ đồng, lập di chúc hợp pháp để lại toàn bộ 1,2 tỷ đồng cho em gái ruột. Khi bà T qua đời (cha mẹ bà T đều đã mất trước đó), bà T còn chồng và một người con 12 tuổi. Áp dụng Điều 644 Bộ luật Dân sự 2015, việc chia di sản của bà T được thực hiện như thế nào?",
+    "options": [
+      "Chồng hưởng 400 triệu, con 12 tuổi hưởng 400 triệu và em gái còn lại 400 triệu.",
+      "Chồng hưởng 266,7 triệu, con 12 tuổi hưởng 266,7 triệu và em gái còn lại 666,6 triệu.",
+      "Chồng không được hưởng, con 12 tuổi hưởng 400 triệu và em gái còn 800 triệu.",
+      "Chồng hưởng 600 triệu, con 12 tuổi hưởng 600 triệu và em gái không hưởng."
+    ],
+    "answer": 0,
+    "explanation": "Bước 1: Nếu chia di sản 1,2 tỷ theo pháp luật, hàng thừa kế thứ nhất (Đ.651) chỉ có 2 người là chồng bà T và con 12 tuổi (em gái thuộc hàng thứ hai). Do đó, 1 suất thừa kế theo pháp luật = 1.200 triệu : 2 = 600 triệu đồng. Bước 2: Chồng và con chưa thành niên (12 tuổi < 18 tuổi) đều là người thừa kế không phụ thuộc nội dung di chúc (Đ.644), mỗi người được hưởng tối thiểu bằng 2/3 một suất = (2/3) × 600 triệu = 400 triệu đồng. Bước 3: Phần di sản thực nhận còn lại của em gái theo di chúc = 1.200 triệu − (400 + 400) triệu = 400 triệu đồng."
+  },
+  {
+    "id": 17,
+    "topic": "Luật Dân sự",
+    "question": "Ông B sống độc thân, không có vợ con, cha mẹ đẻ và cha mẹ nuôi đều đã mất. Khi ông B qua đời không để lại di chúc, những người thân còn sống gồm: anh trai ruột, ông nội và chú ruột của ông B. Theo Điều 651 Bộ luật Dân sự 2015, di sản của ông B được chia cho ai?",
+    "options": [
+      "Chỉ anh trai ruột hưởng toàn bộ vì anh chị em ruột thuộc hàng thứ nhất, ông nội thuộc hàng thứ hai.",
+      "Anh trai ruột và ông nội cùng chia đều vì thuộc hàng thứ hai; chú ruột thuộc hàng thứ ba nên không hưởng.",
+      "Cả ba người anh trai ruột, ông nội và chú ruột cùng chia đều vì đều thuộc hàng thừa kế thứ hai.",
+      "Chỉ ông nội được hưởng toàn bộ di sản vì thuộc quan hệ trực hệ hàng thứ hai, còn anh trai ruột và chú ruột cùng thuộc hàng thứ ba."
+    ],
+    "answer": 1,
+    "explanation": "Theo Đ.651 BLDS 2015: Hàng thứ nhất gồm vợ/chồng, cha mẹ đẻ/nuôi, con đẻ/nuôi (ở đây không còn ai). Hàng thứ hai gồm ông bà nội, ông bà ngoại, anh/chị/em ruột, cháu ruột (người chết là ông/bà) → anh trai ruột và ông nội cùng thuộc hàng thứ hai nên hưởng phần bằng nhau. Chú ruột thuộc hàng thứ ba nên không được hưởng khi hàng thứ hai còn người thừa kế."
+  },
+  {
+    "id": 18,
+    "topic": "Luật Dân sự",
+    "question": "Bà H lập di chúc bằng văn bản hợp pháp để lại căn nhà trị giá 2 tỷ đồng cho con trai cả là anh Đ, còn sổ tiết kiệm 500 triệu đồng không đề cập trong di chúc. Không may anh Đ mất trước bà H ba tháng; sau đó bà H qua đời mà không lập di chúc mới. Theo Điều 650 Bộ luật Dân sự 2015, di sản của bà H được chia như thế nào?",
+    "options": [
+      "Chỉ sổ tiết kiệm 500 triệu chia theo pháp luật; căn nhà 2 tỷ vẫn chuyển cho vợ anh Đ theo di chúc.",
+      "Toàn bộ 2,5 tỷ đồng sung vào công quỹ Nhà nước vì người thừa kế duy nhất trong di chúc đã chết trước.",
+      "Toàn bộ di sản 2,5 tỷ đồng chia theo pháp luật vì người thừa kế theo di chúc chết trước và có phần không định đoạt.",
+      "Di chúc của bà H bị xác định là vô hiệu ngay từ thời điểm lập nên các đồng thừa kế phải tự thỏa thuận chia ngoài quy định pháp luật."
+    ],
+    "answer": 2,
+    "explanation": "Theo Đ.650 BLDS 2015, thừa kế theo pháp luật được áp dụng đối với phần di sản có người thừa kế theo di chúc chết trước hoặc chết cùng thời điểm với người lập di chúc (căn nhà 2 tỷ) và phần di sản không được định đoạt trong di chúc (sổ tiết kiệm 500 triệu). Do đó toàn bộ 2,5 tỷ đồng của bà H được chia theo pháp luật."
+  },
+  {
+    "id": 19,
+    "topic": "Luật Hành chính",
+    "question": "Khi phân tích đặc điểm của quy phạm pháp luật hành chính và trách nhiệm hành chính theo Luật Hành chính Việt Nam, nhận định nào sau đây là chính xác?",
+    "options": [
+      "Trách nhiệm hành chính chỉ do Tòa án nhân dân áp dụng theo trình tự xét xử tư pháp công khai.",
+      "Quy phạm pháp luật hành chính điều chỉnh quan hệ quản lý hành chính nhà nước; trách nhiệm hành chính áp dụng ngoài trình tự tư pháp.",
+      "Quan hệ pháp luật hành chính có thể phát sinh giữa hai công dân bình thường khi ký hợp đồng mua bán.",
+      "Quy phạm pháp luật hành chính dùng phương pháp bình đẳng – thỏa thuận và chỉ do Quốc hội ban hành."
+    ],
+    "answer": 1,
+    "explanation": "Theo Luật Hành chính: Quy phạm pháp luật hành chính là quy tắc xử sự chung điều chỉnh các quan hệ quản lý hành chính nhà nước (luôn có ít nhất 1 bên mang quyền lực nhà nước, phương pháp mệnh lệnh – phục tùng). Trách nhiệm hành chính có đặc điểm nổi bật là được áp dụng ngoài trình tự tư pháp, chủ yếu do cơ quan hành chính nhà nước/người có thẩm quyền thực hiện."
+  },
+  {
+    "id": 20,
+    "topic": "Luật Hành chính",
+    "question": "Em T (15 tuổi 4 tháng) trong lúc sơ suất đạp xe thiếu chú ý đã vô ý làm hư hỏng nhẹ một biển báo giao thông công cộng (hành vi có cấu thành vi phạm hành chính nhưng do lỗi vô ý). Theo quy định về độ tuổi chịu trách nhiệm hành chính, cơ quan chức năng xử lý như thế nào?",
+    "options": [
+      "Xử phạt cảnh cáo bằng văn bản đối với em T vì người từ đủ 14 đến dưới 16 tuổi chịu mọi vi phạm.",
+      "Phạt tiền em T không quá 1/2 mức phạt người thành niên do em T đã đủ 14 tuổi theo quy định.",
+      "Áp dụng đồng thời cả hình thức cảnh cáo đối với em T và phạt tiền bằng 1/2 mức phạt đối với cha mẹ để tăng tính răn đe.",
+      "Không xử phạt vi phạm hành chính vì người từ đủ 14 đến dưới 16 tuổi chỉ bị xử phạt vi phạm do lỗi cố ý."
+    ],
+    "answer": 3,
+    "explanation": "Theo quy định về độ tuổi chịu xử phạt VPHC: Người từ đủ 14 đến dưới 16 tuổi CHỈ bị xử phạt vi phạm hành chính do lỗi CỐ Ý (và chỉ áp dụng hình thức Cảnh cáo). Em T 15 tuổi 4 tháng thực hiện hành vi do lỗi vô ý nên KHÔNG bị xử phạt vi phạm hành chính."
+  },
+  {
+    "id": 21,
+    "topic": "Luật Hành chính",
+    "question": "Trong một ca tuần tra, lực lượng chức năng phát hiện hai sự việc: (1) Anh G cùng lúc không đội mũ bảo hiểm và vượt đèn đỏ; (2) Ba thanh niên X, Y, Z (đều 20 tuổi) cùng nhau xả rác thải trái quy định tại công viên. Theo nguyên tắc xử phạt vi phạm hành chính, cách xử lý nào là đúng?",
+    "options": [
+      "Anh G bị xử phạt về từng hành vi vi phạm; cả ba thanh niên X, Y, Z bị xử phạt riêng từng người.",
+      "Anh G chỉ bị xử phạt một hành vi có mức phạt tiền cao nhất; nhóm X, Y, Z nộp chung một mức phạt rồi chia nhau.",
+      "Anh G chỉ bị phạt hành vi vượt đèn đỏ và miễn hành vi còn lại; nhóm X, Y, Z chỉ phạt duy nhất người khởi xướng.",
+      "Anh G bị xử phạt từng hành vi với mức nhân đôi do tái phạm; nhóm X, Y, Z bị áp dụng mức phạt tiền dành cho tổ chức."
+    ],
+    "answer": 0,
+    "explanation": "Theo nguyên tắc xử phạt VPHC: Một người thực hiện nhiều hành vi VPHC thì bị xử phạt về từng hành vi vi phạm; nhiều người cùng thực hiện một hành vi VPHC thì mỗi người vi phạm đều bị xử phạt về hành vi vi phạm hành chính đó."
+  },
+  {
+    "id": 22,
+    "topic": "Luật Hành chính",
+    "question": "Một thiếu niên 16 tuổi mang quốc tịch nước ngoài đang tạm trú tại Việt Nam nhiều lần gây rối trật tự công cộng. Có ý kiến đề xuất áp dụng biện pháp xử lý hành chính \"đưa vào trường giáo dưỡng\" đối với người này. Theo Luật Hành chính Việt Nam, nhận định nào sau đây là chính xác?",
+    "options": [
+      "Đề xuất đúng vì đưa vào trường giáo dưỡng áp dụng cho mọi người từ đủ 12 đến dưới 18 tuổi tại Việt Nam.",
+      "Đề xuất đúng nếu được Chủ tịch UBND cấp xã trực tiếp ra quyết định và có văn bản xác nhận của cơ quan đại diện ngoại giao nước ngoài.",
+      "Đề xuất sai vì 4 biện pháp xử lý hành chính chỉ áp dụng cho công dân Việt Nam; người nước ngoài có thể bị trục xuất.",
+      "Đề xuất sai vì đưa vào trường giáo dưỡng chỉ áp dụng cho người từ đủ 18 tuổi trở lên và do Công an quyết định."
+    ],
+    "answer": 2,
+    "explanation": "Theo Luật Hành chính: 04 biện pháp xử lý hành chính (Giáo dục tại xã/phường/thị trấn, Đưa vào trường giáo dưỡng, Đưa vào cơ sở giáo dục bắt buộc, Đưa vào cơ sở cai nghiện bắt buộc) CHỈ áp dụng với cá nhân là công dân Việt Nam (không áp dụng cho tổ chức và người nước ngoài). Đối với người nước ngoài vi phạm, pháp luật có hình thức xử phạt riêng là Trục xuất (Đ.21)."
+  },
+  {
+    "id": 23,
+    "topic": "Luật Hành chính",
+    "question": "Theo Luật Xử lý vi phạm hành chính, bộ ba biện pháp thay thế xử lý vi phạm hành chính áp dụng riêng đối với người chưa thành niên gồm những biện pháp nào?",
+    "options": [
+      "Cảnh cáo bằng văn bản tại chỗ, Quản chế tại địa phương và Đưa vào trường giáo dưỡng ngắn hạn.",
+      "Phê bình công khai trước nhà trường, Bảo lãnh tại gia đình và Giáo dục tại xã, phường, thị trấn.",
+      "Nhắc nhở, Quản lý tại gia đình và Giáo dục dựa vào cộng đồng.",
+      "Nhắc nhở bằng biên bản hành chính, Buộc lao động công ích và Cam kết cải tạo tại cộng đồng."
+    ],
+    "answer": 2,
+    "explanation": "Theo Luật Xử lý vi phạm hành chính: Có 3 biện pháp thay thế xử lý VPHC đối với người chưa thành niên: (1) Nhắc nhở (thay xử phạt); (2) Quản lý tại gia đình (thay giáo dục tại xã, phường, thị trấn); (3) Giáo dục dựa vào cộng đồng (thay đưa vào trường giáo dưỡng)."
+  },
+  {
+    "id": 24,
+    "topic": "Luật Hành chính",
+    "question": "Tháng 3/2024, công ty P hoàn thành việc xây dựng một hạng mục công trình không phép rồi chấm dứt hành vi thi công. Đến tháng 10/2025 (sau 19 tháng), thanh tra xây dựng mới phát hiện vụ việc. Xét về thời hiệu xử phạt vi phạm hành chính, khẳng định nào sau đây là đúng?",
+    "options": [
+      "Hết thời hiệu vì thời hiệu chung cho mọi hành vi là 01 năm tính từ thời điểm hoàn thành tháng 3/2024.",
+      "Hết thời hiệu vì xây dựng không phép có thời hiệu 01 năm tính từ ngày cơ quan chức năng lập biên bản.",
+      "Vẫn còn thời hiệu xử phạt vì đối với mọi hành vi đã kết thúc, thời hiệu luôn bắt đầu tính lại từ thời điểm cơ quan chức năng phát hiện.",
+      "Vẫn còn thời hiệu xử phạt vì lĩnh vực xây dựng có thời hiệu 02 năm, tính từ thời điểm chấm dứt hành vi (tháng 3/2024)."
+    ],
+    "answer": 3,
+    "explanation": "Theo quy định về thời hiệu xử phạt VPHC: Lĩnh vực xây dựng thuộc nhóm lĩnh vực đặc biệt (cùng kế toán, thuế, đất đai, môi trường, hàng giả, SHTT...) nên có thời hiệu là 02 năm (24 tháng). Vì hành vi thi công đã kết thúc vào tháng 3/2024 nên thời hiệu tính từ thời điểm chấm dứt hành vi; đến tháng 10/2025 mới trôi qua 19 tháng (< 24 tháng) nên vẫn còn thời hiệu xử phạt."
+  },
+  {
+    "id": 25,
+    "topic": "Luật Hành chính",
+    "question": "Căn cứ Điều 11 Luật Xử lý vi phạm hành chính về các trường hợp không xử phạt vi phạm hành chính, tình huống nào sau đây VẪN bị xử phạt vi phạm hành chính?",
+    "options": [
+      "Tài xế đánh lái lên vỉa hè để tránh đâm vào một em nhỏ bất ngờ chạy ngang đường trong tình thế cấp thiết.",
+      "Chủ cửa hàng vì muốn dập đám cháy nhỏ ở thùng rác mà tự ý đập phá cả gian hàng kế bên, vượt quá yêu cầu tình thế cấp thiết.",
+      "Người lái xe lưu thông đúng tốc độ nhưng gặp sự kiện bất ngờ không thể lường trước dẫn đến đè vạch liền.",
+      "Trận lốc xoáy bất khả kháng hất đổ hàng hóa ra lòng đường gây cản trở giao thông khi chủ hộ đang trú ẩn."
+    ],
+    "answer": 1,
+    "explanation": "Theo Đ.11 Luật Xử lý VPHC, 5 trường hợp không xử phạt gồm: tình thế cấp thiết, phòng vệ chính đáng, sự kiện bất ngờ, sự kiện bất khả kháng, người không có năng lực TNHC hoặc chưa đủ tuổi (< 14 tuổi). Tuy nhiên, nếu vượt quá giới hạn phòng vệ chính đáng hoặc vượt quá yêu cầu tình thế cấp thiết thì VẪN bị xử phạt (chỉ được xem là tình tiết giảm nhẹ)."
+  },
+  {
+    "id": 26,
+    "topic": "Luật Hôn nhân & Gia đình",
+    "question": "Anh Đ (sinh ngày 10/11/2006) và chị U (sinh ngày 05/7/2008) cùng tự nguyện đến UBND xã nộp hồ sơ đăng ký kết hôn vào ngày 10/9/2026 (lúc này anh Đ 19 tuổi 10 tháng, chị U 18 tuổi 2 tháng). Theo Điều 8 Luật Hôn nhân và gia đình 2014, cơ quan hộ tịch giải quyết như thế nào?",
+    "options": [
+      "Từ chối đăng ký kết hôn vì anh Đ chưa đủ tuổi kết hôn (nam phải từ đủ 20 tuổi trở lên), dù chị U đã đủ tuổi.",
+      "Chấp nhận đăng ký vì tính theo năm sinh anh Đ đã sang tuổi 20 và chị U đã sang tuổi 18.",
+      "Từ chối đăng ký kết hôn vì cả hai đều chưa đạt độ tuổi tối thiểu là nam 21 tuổi và nữ 19 tuổi.",
+      "Chấp nhận đăng ký kết hôn nếu cha mẹ hai bên cùng ký văn bản bảo lãnh vì anh Đ chỉ còn thiếu đúng hai tháng là tròn 20 tuổi."
+    ],
+    "answer": 0,
+    "explanation": "Theo Đ.8 Luật HN&GĐ 2014: Điều kiện về độ tuổi kết hôn là nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên. Tại ngày 10/9/2026, chị U đã 18 tuổi 2 tháng (đủ tuổi), nhưng anh Đ mới 19 tuổi 10 tháng (chưa đủ 20 tuổi) nên UBND xã phải từ chối đăng ký kết hôn."
+  },
+  {
+    "id": 27,
+    "topic": "Luật Hôn nhân & Gia đình",
+    "question": "Anh N và chị Q đều đủ điều kiện kết hôn theo luật định, tổ chức lễ cưới linh đình trước hai họ và sống chung ổn định suốt 4 năm nhưng chưa từng đăng ký kết hôn tại UBND có thẩm quyền. Theo Luật Hôn nhân và gia đình 2014, quan hệ này được xác định ra sao?",
+    "options": [
+      "Đã được pháp luật công nhận là vợ chồng hợp pháp vì tổ chức lễ cưới công khai và sống chung trên 3 năm.",
+      "Không có giá trị pháp lý, không làm phát sinh quyền và nghĩa vụ vợ chồng vì chưa đăng ký tại cơ quan có thẩm quyền.",
+      "Tự động chuyển thành quan hệ hôn nhân hợp pháp kể từ thời điểm hai bên có con chung hoặc tạo lập tài sản chung có giá trị lớn.",
+      "Là kết hôn trái pháp luật nên bắt buộc phải yêu cầu Tòa án nhân dân ra quyết định hủy kết hôn."
+    ],
+    "answer": 1,
+    "explanation": "Theo Luật HN&GĐ 2014: Việc kết hôn phải được đăng ký tại cơ quan nhà nước có thẩm quyền (UBND). Việc kết hôn không được đăng ký theo quy định của luật thì không có giá trị pháp lý, không làm phát sinh quyền và nghĩa vụ giữa vợ và chồng (khác với kết hôn trái pháp luật là đã đăng ký nhưng vi phạm Đ.8)."
+  },
+  {
+    "id": 28,
+    "topic": "Luật Hôn nhân & Gia đình",
+    "question": "Xét ba cặp quan hệ huyết thống sau theo Điều 5 Luật Hôn nhân và gia đình 2014: (1) Con trai của cô ruột với con gái của cậu ruột; (2) Cháu gái với ông nội; (3) Con của cặp anh em họ đời thứ 3 với nhau (đời thứ 4). Những cặp nào bị cấm kết hôn?",
+    "options": [
+      "Chỉ cặp (2) bị cấm vì cùng dòng máu trực hệ; cặp (1) và cặp (3) thuộc bàng hệ nên được kết hôn.",
+      "Cả ba cặp (1), (2) và (3) đều bị pháp luật cấm kết hôn tuyệt đối nhằm bảo vệ giống nòi và thuần phong mỹ tục gia đình Việt Nam.",
+      "Chỉ cặp (1) bị cấm do nằm trong phạm vi ba đời; cặp (2) và cặp (3) đều được phép kết hôn.",
+      "Cặp (1) bị cấm vì có họ trong phạm vi ba đời và cặp (2) bị cấm vô hạn vì cùng dòng máu trực hệ; cặp (3) được phép."
+    ],
+    "answer": 3,
+    "explanation": "Theo Đ.5 Luật HN&GĐ 2014: Cấm kết hôn giữa những người cùng dòng máu về trực hệ (ông bà – cha mẹ – con – cháu, cấm vô hạn → cặp 2 bị cấm) và giữa những người có họ trong phạm vi ba đời (con cô – con cậu là đời thứ 3 → cặp 1 bị cấm). Từ đời thứ 4 trở đi (con của các anh chị em đời 3 → cặp 3) được phép kết hôn."
+  },
+  {
+    "id": 29,
+    "topic": "Luật Hôn nhân & Gia đình",
+    "question": "Trong thời kỳ hôn nhân, chị Y được cha mẹ đẻ lập hợp đồng công chứng tặng cho riêng 500 triệu đồng; cùng thời gian đó gia đình có một khoản tiết kiệm 200 triệu đồng nhưng khi tranh chấp cả vợ và chồng đều không chứng minh được là tài sản riêng của ai. Theo Điều 33 và Điều 43 Luật Hôn nhân và gia đình 2014, hai khoản tiền này được xác định ra sao?",
+    "options": [
+      "500 triệu đồng là tài sản riêng của chị Y; 200 triệu đồng không chứng minh được nên là tài sản chung.",
+      "Cả hai khoản tiền tổng cộng 700 triệu đồng đều là tài sản chung của vợ chồng vì cùng hình thành trong thời kỳ hôn nhân.",
+      "500 triệu đồng là tài sản chung do tặng cho sau ngày kết hôn; 200 triệu đồng thuộc sở hữu riêng của người đứng tên sổ.",
+      "Cả hai khoản tiền đều là tài sản riêng của chị Y vì khoản 200 triệu đồng được coi là khoản tích lũy phụ thuộc vào nguồn 500 triệu."
+    ],
+    "answer": 0,
+    "explanation": "Theo Đ.43 Luật HN&GĐ 2014: Tài sản được tặng cho riêng trong thời kỳ hôn nhân (có hợp đồng công chứng rõ ràng) là tài sản riêng của chị Y (500 triệu). Theo Đ.33 Luật HN&GĐ 2014: Trong trường hợp không có căn cứ để chứng minh tài sản mà vợ, chồng đang có tranh chấp là tài sản riêng của mỗi bên thì tài sản đó được coi là tài sản chung (200 triệu)."
+  },
+  {
+    "id": 30,
+    "topic": "Luật Hôn nhân & Gia đình",
+    "question": "Chị K đang trực tiếp nuôi con chung 8 tháng tuổi nhưng do mâu thuẫn gia đình trầm trọng, chị K nộp đơn yêu cầu ly hôn đơn phương với chồng tại Tòa án nhân dân. Căn cứ Điều 51 và Điều 81 Luật Hôn nhân và gia đình 2014, hướng giải quyết nào sau đây là đúng?",
+    "options": [
+      "Tòa án trả lại đơn vì pháp luật cấm cả vợ lẫn chồng yêu cầu ly hôn khi đang nuôi con dưới 12 tháng tuổi.",
+      "Tòa án chỉ thụ lý khi có văn bản đồng ý của chồng; nếu ly hôn thì phải hỏi nguyện vọng của cháu bé.",
+      "Tòa án vẫn thụ lý vì Điều 51 chỉ hạn chế chồng; khi ly hôn, con 8 tháng tuổi ưu tiên giao cho mẹ trực tiếp nuôi.",
+      "Tòa án vẫn thụ lý bình thường nhưng bắt buộc phải giao con 8 tháng tuổi cho bên có mức thu nhập cao hơn mà không ưu tiên người mẹ."
+    ],
+    "answer": 2,
+    "explanation": "Theo Đ.51 Luật HN&GĐ 2014: Chỉ hạn chế quyền yêu cầu ly hôn của CHỒNG khi vợ đang có thai, sinh con hoặc đang nuôi con dưới 12 tháng tuổi; người vợ vẫn có quyền yêu cầu ly hôn bình thường nên Tòa án vẫn thụ lý. Theo Đ.81: Con dưới 36 tháng tuổi (ở đây 8 tháng) được giao cho mẹ trực tiếp nuôi (trừ trường hợp mẹ không đủ điều kiện hoặc có thỏa thuận khác phù hợp lợi ích của con)."
+  },
+  {
+    "id": 31,
+    "topic": "Luật Hôn nhân & Gia đình",
+    "question": "Khi vợ chồng ly hôn không thỏa thuận được việc chia tài sản chung, Tòa án giải quyết theo nguyên tắc chia đôi nhưng có tính đến các yếu tố tại Điều 59 Luật Hôn nhân và gia đình 2014. Phương án nào nêu đúng các yếu tố xem xét và cách tính công sức nội trợ?",
+    "options": [
+      "Chỉ căn cứ vào tỷ lệ đóng góp bằng tiền lương thực nhận của mỗi bên; lao động nội trợ không được tính là có thu nhập.",
+      "Chia đôi tuyệt đối đúng tỷ lệ 50/50 trong mọi tình huống, không xét đến lỗi hay hoàn cảnh của vợ chồng.",
+      "Căn cứ vào độ tuổi của vợ chồng và số năm chung sống; ưu tiên chia phần lớn hơn cho người đứng tên sổ.",
+      "Xét hoàn cảnh gia đình và vợ chồng, công sức đóng góp (lao động nội trợ coi như lao động có thu nhập), lợi ích nghề nghiệp và lỗi của mỗi bên."
+    ],
+    "answer": 3,
+    "explanation": "Theo Đ.59 Luật HN&GĐ 2014: Tài sản chung của vợ chồng khi không thỏa thuận được thì chia đôi nhưng có tính đến 4 yếu tố: (1) Hoàn cảnh của gia đình và của vợ, chồng; (2) Công sức đóng góp của vợ, chồng (lao động của vợ, chồng trong gia đình được coi như lao động có thu nhập); (3) Bảo vệ lợi ích chính đáng của mỗi bên trong sản xuất, kinh doanh và nghề nghiệp; (4) Lỗi của mỗi bên trong vi phạm quyền, nghĩa vụ của vợ chồng."
+  },
+  {
+    "id": 32,
+    "topic": "Luật Lao động",
+    "question": "Một doanh nghiệp cần tuyển nhân viên làm việc cho một dự án kéo dài 8 tháng. Theo Điều 20 Bộ luật Lao động 2019 về phân loại hợp đồng lao động, doanh nghiệp sẽ giao kết loại hợp đồng nào?",
+    "options": [
+      "Hợp đồng lao động theo mùa vụ hoặc theo một công việc nhất định có thời hạn dưới 12 tháng như một loại hợp đồng độc lập thứ ba.",
+      "Hợp đồng lao động xác định thời hạn, vì BLLĐ 2019 đã gộp nhóm dưới 12 tháng vào loại xác định thời hạn (≤ 36 tháng).",
+      "Hợp đồng lao động không xác định thời hạn, vì luật nghiêm cấm ký hợp đồng xác định thời hạn dưới 12 tháng.",
+      "Hợp đồng lao động bằng lời nói có thời hạn đúng 8 tháng mà không bắt buộc lập thành văn bản."
+    ],
+    "answer": 1,
+    "explanation": "Theo Đ.20 Bộ luật Lao động 2019: Chỉ còn 02 loại hợp đồng lao động là HĐLĐ không xác định thời hạn và HĐLĐ xác định thời hạn (không quá 36 tháng). Loại HĐ mùa vụ/công việc nhất định dưới 12 tháng của BLLĐ 2012 đã được gộp chung vào HĐLĐ xác định thời hạn. Hình thức lời nói chỉ áp dụng cho HĐ dưới 01 tháng."
+  },
+  {
+    "id": 33,
+    "topic": "Luật Lao động",
+    "question": "Anh T (30 tuổi, công dân Việt Nam) ký hợp đồng lao động xác định thời hạn 24 tháng với công ty Z. Sau khi hợp đồng hết hạn, anh T vẫn tiếp tục làm việc thêm 40 ngày mà hai bên chưa ký hợp đồng mới. Theo Bộ luật Lao động 2019, hợp đồng của anh T lúc này ra sao và nhóm đối tượng nào được ngoại lệ ký nhiều lần hợp đồng xác định thời hạn?",
+    "options": [
+      "Tự động thành hợp đồng không xác định thời hạn (quá 30 ngày); ngoại lệ ký nhiều lần gồm người cao tuổi, người nước ngoài.",
+      "Tự động gia hạn thêm hợp đồng xác định thời hạn 24 tháng mới; ngoại lệ ký nhiều lần chỉ dành cho lao động nữ dưới 30 tuổi.",
+      "Hợp đồng chấm dứt ngay tại ngày thứ 31 nên anh T mất lương 10 ngày sau đó; luật không có ngoại lệ ký quá 2 lần.",
+      "Chỉ chuyển sang hợp đồng không xác định thời hạn khi anh T tiếp tục làm việc quá 60 ngày; ngoại lệ ký nhiều lần áp dụng cho mọi nhân viên văn phòng."
+    ],
+    "answer": 0,
+    "explanation": "Theo Bộ luật Lao động 2019: Khi HĐ XĐTH hết hạn mà NLĐ vẫn tiếp tục làm việc thì trong thời hạn 30 ngày hai bên phải ký HĐ mới; quá 30 ngày (ở đây 40 ngày) chưa ký thì HĐ đã giao kết tự động trở thành HĐ không xác định thời hạn. Quy tắc chỉ ký tối đa 2 lần HĐ XĐTH có các ngoại lệ: người lao động cao tuổi, người nước ngoài làm việc tại Việt Nam, giám đốc doanh nghiệp có vốn nhà nước, thành viên ban lãnh đạo tổ chức đại diện NLĐ."
+  },
+  {
+    "id": 34,
+    "topic": "Luật Lao động",
+    "question": "Chị P (tốt nghiệp đại học) vào thử việc vị trí chuyên viên có mức lương chính thức là 12 triệu đồng/tháng. Sau 20 ngày thử việc, chị P thấy công việc không phù hợp nên thông báo hủy bỏ thỏa thuận thử việc ngay trong ngày. Theo Bộ luật Lao động 2019, mức lương thử việc tối thiểu và quyền hủy bỏ của chị P là gì?",
+    "options": [
+      "Lương thử việc tối thiểu 10,2 triệu đồng/tháng (85%); chị P được hủy bỏ không cần báo trước và không phải bồi thường.",
+      "Lương thử việc tối thiểu 9,6 triệu đồng/tháng (80%); chị P phải báo trước 03 ngày làm việc nếu không phải bồi thường.",
+      "Lương thử việc tối thiểu 10,8 triệu đồng/tháng (90%); chị P chỉ được hủy bỏ thử việc khi công ty đồng ý.",
+      "Lương thử việc tối thiểu 8,4 triệu đồng/tháng (70%); chị P phải báo trước ít nhất 30 ngày tương ứng hợp đồng xác định thời hạn."
+    ],
+    "answer": 0,
+    "explanation": "Theo Bộ luật Lao động 2019 về thử việc: Tiền lương thử việc ít nhất bằng 85% mức lương của công việc đó → 12 triệu × 85% = 10,2 triệu đồng/tháng. Trong thời gian thử việc, mỗi bên có quyền hủy bỏ hợp đồng thử việc hoặc hợp đồng lao động đã giao kết mà không cần báo trước và không phải bồi thường."
+  },
+  {
+    "id": 35,
+    "topic": "Luật Lao động",
+    "question": "Chị M đang làm việc theo hợp đồng lao động xác định thời hạn 24 tháng. Khi chị M muốn đơn phương chấm dứt hợp đồng (không thuộc trường hợp đặc biệt) thì phải báo trước ít nhất bao nhiêu ngày, và trường hợp nào chị M được nghỉ ngay không cần báo trước?",
+    "options": [
+      "Báo trước ít nhất 45 ngày; được nghỉ ngay không báo trước khi có lời mời làm việc mới lương cao hơn.",
+      "Báo trước ít nhất 03 ngày làm việc; pháp luật không cho phép người lao động nghỉ ngay không báo trước.",
+      "Báo trước ít nhất 30 ngày; được nghỉ ngay không cần báo trước khi bị ngược đãi, quấy rối tình dục tại nơi làm việc hoặc đủ tuổi nghỉ hưu.",
+      "Báo trước ít nhất 15 ngày; được nghỉ ngay khi người lao động vẫn còn số ngày nghỉ phép năm chưa sử dụng."
+    ],
+    "answer": 2,
+    "explanation": "Theo Bộ luật Lao động 2019: Thời hạn báo trước khi đơn phương chấm dứt HĐLĐ là ≥ 45 ngày (KXĐTH), ≥ 30 ngày (XĐTH từ 12–36 tháng → trường hợp 24 tháng của chị M) và ≥ 03 ngày làm việc (< 12 tháng). NLĐ có quyền đơn phương nghỉ ngay không cần báo trước khi bị nợ lương, không bố trí đúng việc, bị ngược đãi/quấy rối tình dục, mang thai có chỉ định y tế, đủ tuổi nghỉ hưu..."
+  },
+  {
+    "id": 36,
+    "topic": "Luật Lao động",
+    "question": "Anh Q hưởng lương chuẩn 80.000 đồng/giờ (làm việc bình thường 8 giờ/ngày). Trong một tuần cao điểm, được anh Q đồng ý, công ty bố trí anh làm thêm 4 giờ vào một ngày thường và 4 giờ vào ngày nghỉ hằng tuần (đều làm ban ngày). Theo Bộ luật Lao động 2019, tổng tiền lương làm thêm tối thiểu anh Q nhận được và giới hạn làm thêm tối đa mỗi tháng là bao nhiêu?",
+    "options": [
+      "Tổng tiền lương làm thêm là 960.000 đồng; giới hạn làm thêm không quá 30 giờ/tháng.",
+      "Tổng tiền lương làm thêm là 1.280.000 đồng; giới hạn làm thêm không quá 50 giờ/tháng.",
+      "Tổng tiền lương làm thêm là 1.440.000 đồng; giới hạn làm thêm không quá 60 giờ/tháng.",
+      "Tổng tiền lương làm thêm là 1.120.000 đồng; giới hạn làm thêm không quá 40 giờ/tháng."
+    ],
+    "answer": 3,
+    "explanation": "Tính tiền lương làm thêm giờ theo BLLĐ 2019: (1) 4 giờ ngày thường (ít nhất 150%) = 4 × 80.000 × 150% = 480.000 đồng; (2) 4 giờ ngày nghỉ hằng tuần (ít nhất 200%) = 4 × 80.000 × 200% = 640.000 đồng. Tổng tiền lương làm thêm tối thiểu = 480.000 + 640.000 = 1.120.000 đồng. Giới hạn làm thêm giờ là không quá 50% giờ bình thường/ngày (tổng ≤ 12 giờ/ngày), không quá 40 giờ/tháng và không quá 200 giờ/năm (đặc biệt 300 giờ/năm)."
+  },
+  {
+    "id": 37,
+    "topic": "Luật Lao động",
+    "question": "Theo quy định về thời giờ nghỉ ngơi của Bộ luật Lao động 2019, phương án nào sau đây thể hiện đúng về tổng số ngày nghỉ lễ Tết hưởng nguyên lương trong năm, nghỉ hằng tuần và nghỉ việc riêng khi ông bà nội mất?",
+    "options": [
+      "10 ngày lễ Tết (Quốc khánh 01 ngày); nghỉ hằng tuần ít nhất 12 giờ liên tục; ông bà nội mất được nghỉ 03 ngày hưởng nguyên lương.",
+      "11 ngày lễ Tết (Tết Âm lịch 05 ngày, Quốc khánh 02 ngày); nghỉ hằng tuần ≥ 24 giờ; ông bà nội mất nghỉ 01 ngày không lương.",
+      "12 ngày lễ Tết (Tết Âm lịch 06 ngày, Quốc khánh 02 ngày); nghỉ hằng tuần bình quân 02 ngày/tháng; ông bà nội mất nghỉ 02 ngày hưởng lương.",
+      "11 ngày lễ Tết (Tết Âm lịch 04 ngày, Quốc khánh 03 ngày); nghỉ hằng tuần ít nhất 48 giờ liên tục; ông bà nội mất không được phép nghỉ riêng."
+    ],
+    "answer": 1,
+    "explanation": "Theo BLLĐ 2019: Nghỉ lễ, Tết hưởng nguyên lương gồm 11 ngày/năm (Tết Dương lịch 1, Tết Âm lịch 5, Giỗ Tổ Hùng Vương 1, 30/4 & 1/5 là 2, Quốc khánh 2/9 là 2). Nghỉ hằng tuần ít nhất 24 giờ liên tục mỗi tuần (trường hợp đặc biệt bình quân ít nhất 4 ngày/tháng). Khi ông nội, bà nội, ông ngoại, bà ngoại hoặc anh chị em ruột chết, NLĐ được nghỉ không hưởng lương 01 ngày."
+  },
+  {
+    "id": 38,
+    "topic": "Luật Hình sự",
+    "question": "Khi phân biệt tội phạm với vi phạm hành chính căn cứ Điều 8 Bộ luật Hình sự 2015, khẳng định nào sau đây là chính xác?",
+    "options": [
+      "Tội phạm có thể được quy định trong Nghị định của Chính phủ và không cần yếu tố lỗi nếu hậu quả lớn.",
+      "Mọi hành vi có dấu hiệu tội phạm dù nguy hiểm không đáng kể đều bắt buộc phải xử lý hình sự.",
+      "Tội phạm chỉ được quy định trong Bộ luật Hình sự, có tính nguy hiểm đáng kể cho xã hội, trái pháp luật hình sự, có lỗi và chịu hình phạt.",
+      "Tội phạm và vi phạm hành chính chỉ khác nhau ở chủ thể thực hiện, còn nguồn văn bản quy định là hoàn toàn giống nhau."
+    ],
+    "answer": 2,
+    "explanation": "Theo Luật Hình sự (Đ.8 BLHS 2015): Chỉ Bộ luật Hình sự mới được quy định tội phạm và hình phạt. Tội phạm có 4 dấu hiệu cơ bản: tính nguy hiểm cho xã hội (quan trọng nhất; nếu tính chất nguy hiểm không đáng kể thì không phải tội phạm), tính trái pháp luật hình sự, tính có lỗi và tính phải chịu hình phạt."
+  },
+  {
+    "id": 39,
+    "topic": "Luật Hình sự",
+    "question": "Bị cáo H phạm một tội danh mà khung hình phạt áp dụng trong Bộ luật Hình sự 2015 có mức cao nhất là cải tạo không giam giữ đến 03 năm hoặc phạt tù đến 03 năm; tại phiên tòa, Tòa án tuyên phạt bị cáo H 12 tháng tù. Theo Điều 9 Bộ luật Hình sự 2015, tội phạm này thuộc loại nào và căn cứ phân loại là gì?",
+    "options": [
+      "Thuộc tội phạm nghiêm trọng, căn cứ vào việc Tòa án đã tuyên phạt tù thay vì phạt tiền hay cảnh cáo.",
+      "Thuộc tội phạm rất nghiêm trọng nếu bị cáo H không có tình tiết giảm nhẹ, căn cứ vào mức án cụ thể mà Hội đồng xét xử đã tuyên.",
+      "Thuộc tội phạm ít nghiêm trọng, căn cứ vào mức án 12 tháng tù mà Tòa án tuyên trong bản án sơ thẩm.",
+      "Thuộc tội phạm ít nghiêm trọng, căn cứ mức cao nhất của khung hình phạt do Bộ luật Hình sự quy định (đến 03 năm tù)."
+    ],
+    "answer": 3,
+    "explanation": "Theo Đ.9 BLHS 2015: Việc phân loại 4 loại tội phạm căn cứ vào mức cao nhất của KHUNG HÌNH PHẠT do BLHS quy định đối với tội ấy (KHÔNG căn cứ mức án cụ thể Tòa tuyên). Khung hình phạt có mức cao nhất là phạt tiền, cải tạo không giam giữ hoặc phạt tù đến 03 năm thuộc loại Tội phạm ít nghiêm trọng."
+  },
+  {
+    "id": 40,
+    "topic": "Luật Hình sự",
+    "question": "Xét hai tình huống cùng có chủ thể 15 tuổi 6 tháng: (1) Em A thực hiện hành vi thuộc tội phạm ít nghiêm trọng; (2) Em B thực hiện hành vi cướp tài sản thuộc tội phạm đặc biệt nghiêm trọng (trong danh mục luật định). Theo Điều 12 Bộ luật Hình sự 2015, trách nhiệm hình sự được xác định như thế nào?",
+    "options": [
+      "Cả em A và em B đều chưa đủ 16 tuổi nên được miễn hoàn toàn trách nhiệm hình sự đối với mọi tội danh.",
+      "Em A không chịu trách nhiệm hình sự; em B phải chịu trách nhiệm hình sự vì phạm tội đặc biệt nghiêm trọng thuộc danh mục.",
+      "Cả em A và em B đều phải chịu trách nhiệm hình sự vì từ đủ 14 tuổi trở lên chịu trách nhiệm mọi tội.",
+      "Em A phải chịu trách nhiệm hình sự bằng hình phạt cải tạo không giam giữ; còn em B chỉ bị áp dụng biện pháp đưa vào trường giáo dưỡng."
+    ],
+    "answer": 1,
+    "explanation": "Theo Đ.12 BLHS 2015: Người dưới 14 tuổi không chịu TNHS; người từ đủ 14 đến dưới 16 tuổi CHỈ chịu TNHS về tội phạm rất nghiêm trọng và đặc biệt nghiêm trọng thuộc danh mục luật định (gồm giết người, cố ý gây thương tích, hiếp dâm, cướp tài sản, ma túy...); từ đủ 16 tuổi trở lên mới chịu TNHS về mọi tội phạm. Do đó em A không chịu TNHS, còn em B phải chịu TNHS."
+  },
+  {
+    "id": 41,
+    "topic": "Luật Hình sự",
+    "question": "Trong bốn yếu tố cấu thành tội phạm theo Luật Hình sự Việt Nam, cặp dấu hiệu bắt buộc nào sau đây được xác định chính xác?",
+    "options": [
+      "Hành vi nguy hiểm cho xã hội bắt buộc ở mặt khách quan; lỗi bắt buộc ở mặt chủ quan.",
+      "Hậu quả thiệt hại vật chất bắt buộc ở mặt khách quan; động cơ phạm tội bắt buộc ở mặt chủ quan.",
+      "Công cụ, phương tiện phạm tội bắt buộc ở yếu tố khách thể; mục đích vụ lợi bắt buộc ở yếu tố chủ thể.",
+      "Thời gian, địa điểm phạm tội bắt buộc ở mặt chủ quan; năng lực pháp luật dân sự bắt buộc ở mặt khách quan."
+    ],
+    "answer": 0,
+    "explanation": "Trong 4 yếu tố cấu thành tội phạm (Khách thể, Mặt khách quan, Chủ thể, Mặt chủ quan): Mặt khách quan có dấu hiệu bắt buộc là hành vi nguy hiểm cho xã hội (còn hậu quả, công cụ, thời gian, địa điểm không bắt buộc ở mọi tội); Mặt chủ quan có dấu hiệu bắt buộc là lỗi (còn động cơ, mục đích không bắt buộc ở mọi tội)."
+  },
+  {
+    "id": 42,
+    "topic": "Luật Hình sự",
+    "question": "Theo Điều 32 Bộ luật Hình sự 2015 về hệ thống hình phạt đối với cá nhân phạm tội, nhóm nào sau đây chỉ gồm các hình phạt bổ sung (không bao giờ được tuyên độc lập làm hình phạt chính)?",
+    "options": [
+      "Cải tạo không giam giữ, Phạt tiền, Trục xuất và Quản chế.",
+      "Cảnh cáo, Cấm cư trú, Tịch thu tài sản và Trục xuất ra khỏi lãnh thổ.",
+      "Quản chế, Cấm cư trú, Tước một số quyền công dân và Tịch thu tài sản.",
+      "Phạt tiền, Cấm đảm nhiệm chức vụ, Cảnh cáo và Tước một số quyền công dân."
+    ],
+    "answer": 2,
+    "explanation": "Theo Đ.32 BLHS 2015: Cá nhân có 7 hình phạt chính (Cảnh cáo, Phạt tiền, Cải tạo KGG, Trục xuất, Tù có thời hạn, Tù chung thân, Tử hình) và 7 hình phạt bổ sung (Cấm đảm nhiệm chức vụ/hành nghề, Cấm cư trú, Quản chế, Tước một số quyền công dân, Tịch thu tài sản, và Phạt tiền/Trục xuất khi không áp dụng là HP chính). Chỉ phương án C gồm thuần túy các hình phạt bổ sung không bao giờ là HP chính."
+  },
+  {
+    "id": 43,
+    "topic": "Luật Phòng, chống tham nhũng",
+    "question": "Ông S là Giám đốc một công ty cổ phần tư nhân (100% vốn ngoài nhà nước) đã lợi dụng chức vụ quản lý để rút ruột chiếm đoạt 1,5 tỷ đồng quỹ công ty nhằm tiêu xài cá nhân. Theo Luật Phòng, chống tham nhũng 2018, hành vi của ông S được đánh giá như thế nào?",
+    "options": [
+      "Không phải tham nhũng vì Luật Phòng, chống tham nhũng chỉ điều chỉnh cán bộ, công chức nhà nước.",
+      "Là hành vi tham nhũng (tham ô tài sản) vì khu vực ngoài nhà nước vẫn quy định 03 hành vi tham nhũng đối với người có chức vụ quản lý.",
+      "Không phải tham nhũng vì tham ô tài sản chỉ nằm trong danh mục 12 hành vi thuộc khu vực nhà nước.",
+      "Chỉ là tranh chấp kinh doanh nội bộ giữa các cổ đông, không thuộc phạm vi Luật Phòng, chống tham nhũng."
+    ],
+    "answer": 1,
+    "explanation": "Theo Đ.2 và Đ.3 Luật PCTN 2018: Chủ thể tham nhũng bao gồm cả người giữ chức vụ quản lý trong doanh nghiệp, tổ chức ngoài nhà nước. Khu vực ngoài nhà nước có 03 hành vi tham nhũng: (1) Tham ô tài sản; (2) Nhận hối lộ; (3) Đưa hối lộ, môi giới hối lộ để giải quyết công việc của doanh nghiệp, tổ chức mình vì vụ lợi."
+  },
+  {
+    "id": 44,
+    "topic": "Luật Phòng, chống tham nhũng",
+    "question": "Theo Bộ luật Hình sự 2015, các tội phạm tham nhũng đều có lỗi bắt buộc là cố ý trực tiếp kèm mục đích vụ lợi. Hành vi nào sau đây KHÔNG thuộc nhóm 07 tội phạm tham nhũng (Điều 353–359)?",
+    "options": [
+      "Tội lạm dụng chức vụ, quyền hạn chiếm đoạt tài sản (Điều 355 BLHS).",
+      "Tội lợi dụng chức vụ, quyền hạn gây ảnh hưởng đối với người khác để trục lợi (Điều 358 Bộ luật Hình sự).",
+      "Tội giả mạo trong công tác vì mục đích vụ lợi (Điều 359 BLHS).",
+      "Hành vi trộm cắp tài sản tại nhà dân do một công chức thực hiện ngoài giờ làm việc."
+    ],
+    "answer": 3,
+    "explanation": "Theo BLHS 2015, 07 tội phạm tham nhũng (Đ.353–359) gồm: Tham ô tài sản, Nhận hối lộ, Lạm dụng chức vụ quyền hạn chiếm đoạt tài sản, Lợi dụng CVQH trong khi thi hành công vụ, Lạm quyền trong khi thi hành công vụ, Lợi dụng CVQH gây ảnh hưởng để trục lợi, và Giả mạo trong công tác. Công chức vào nhà dân trộm cắp tài sản không lợi dụng chức vụ, quyền hạn nên là tội trộm cắp thường, không phải tội phạm tham nhũng."
+  },
+  {
+    "id": 45,
+    "topic": "Luật Phòng, chống tham nhũng",
+    "question": "Trong ba trụ cột giải pháp phòng, chống tham nhũng là Phòng ngừa – Phát hiện – Xử lý, cặp biện pháp \"chuyển đổi vị trí công tác, kiểm soát tài sản, thu nhập\" và \"xử lý trách nhiệm người đứng đầu khi để xảy ra tham nhũng\" lần lượt thuộc trụ cột nào?",
+    "options": [
+      "Trụ cột Phòng ngừa và trụ cột Xử lý.",
+      "Trụ cột Phát hiện và trụ cột Phòng ngừa tham nhũng.",
+      "Cùng thuộc trụ cột Phát hiện tham nhũng nội bộ cơ quan.",
+      "Trụ cột Xử lý hành chính và trụ cột Phát hiện từ tố cáo."
+    ],
+    "answer": 0,
+    "explanation": "Theo Luật PCTN 2018, 3 nhóm giải pháp gồm: (1) Phòng ngừa (công khai minh bạch, định mức/tiêu chuẩn/quy tắc ứng xử, chuyển đổi vị trí công tác, cải cách hành chính, kiểm soát tài sản, thu nhập); (2) Phát hiện (tự kiểm tra nội bộ, thanh tra, kiểm toán, điều tra, tố cáo, báo chí); (3) Xử lý (xử lý người tham nhũng, xử lý trách nhiệm người đứng đầu, thu hồi tài sản tham nhũng)."
+  },
+  {
+    "id": 46,
+    "topic": "Luật Giáo dục & Nhà giáo",
+    "question": "Thầy Đ đang giảng dạy chính thức tại một trường Cao đẳng Sư phạm, còn cô L đang giảng dạy tại một trường Trung cấp nghề. Theo Luật Giáo dục 2019, chức danh nhà giáo của thầy Đ và cô L được gọi đúng là gì?",
+    "options": [
+      "Cả thầy Đ và cô L đều gọi là Giáo viên vì chưa giảng dạy ở trình độ đại học.",
+      "Cả thầy Đ và cô L đều được gọi là Giảng viên vì cùng đang giảng dạy trong hệ thống các cơ sở giáo dục nghề nghiệp.",
+      "Thầy Đ là Giảng viên (giảng dạy từ cao đẳng trở lên); cô L là Giáo viên (giảng dạy trung cấp).",
+      "Thầy Đ gọi là Giáo viên cao đẳng; cô L gọi là Giảng viên đào tạo nghề trình độ trung cấp."
+    ],
+    "answer": 2,
+    "explanation": "Theo Luật Giáo dục 2019: Nhà giáo giảng dạy ở cơ sở giáo dục mầm non, phổ thông, giáo dục thường xuyên, dự bị đại học và đào tạo trình độ sơ cấp, trung cấp nghề gọi là Giáo viên (cô L). Nhà giáo giảng dạy từ trình độ cao đẳng trở lên (cao đẳng, đại học, sau đại học) hoặc trường đào tạo, bồi dưỡng CBCCVC, LLVT gọi là Giảng viên (thầy Đ)."
+  },
+  {
+    "id": 47,
+    "topic": "Luật Giáo dục & Nhà giáo",
+    "question": "Xét ba người học đang theo học các chương trình khác nhau: (1) Bạn K học hệ Cao đẳng; (2) Chị N học chương trình trình độ Thạc sĩ; (3) Anh V đang làm luận án trình độ Tiến sĩ. Theo Điều 80 Luật Giáo dục 2019, tên gọi pháp lý của ba người học này lần lượt là gì?",
+    "options": [
+      "(1) Học sinh trường nghề; (2) Sinh viên cao học; (3) Nghiên cứu sinh tiến sĩ.",
+      "(1) Học viên cao đẳng; (2) Nghiên cứu sinh thạc sĩ; (3) Chuyên gia nghiên cứu.",
+      "(1) Sinh viên; (2) Học viên; (3) Nghiên cứu sinh.",
+      "(1) Sinh viên cao đẳng; (2) Nghiên cứu sinh; (3) Học viên sau đại học."
+    ],
+    "answer": 2,
+    "explanation": "Theo Đ.80 Luật Giáo dục 2019, 5 tên gọi người học gồm: Trẻ em (mầm non); Học sinh (phổ thông, lớp đào tạo nghề, trung tâm GDNN–GDTX, dự bị ĐH); Sinh viên (cơ sở giáo dục đại học, trường cao đẳng); Học viên (trình độ thạc sĩ, cơ sở GDTX); Nghiên cứu sinh (trình độ tiến sĩ)."
+  },
+  {
+    "id": 48,
+    "topic": "Luật Giáo dục & Nhà giáo",
+    "question": "Một giáo viên phổ thông yêu cầu cả lớp bắt buộc đăng ký lớp học thêm tại nhà mình để thu tiền nếu muốn được ôn tập trọng tâm kiểm tra. Theo Luật Giáo dục 2019, hành vi này vi phạm quy định nào và đâu là quyền hợp pháp của nhà giáo?",
+    "options": [
+      "Không vi phạm Điều 22 nếu thu học phí thấp; nhà giáo có quyền tự ý điều chỉnh lại hoàn toàn mục tiêu chương trình giáo dục quốc gia.",
+      "Vi phạm điều cấm tại Điều 22 (ép học thêm thu tiền); nhà giáo có quyền dạy đúng chuyên ngành, bồi dưỡng, hưởng lương và nghỉ hè.",
+      "Chỉ là thiếu sót đạo đức không thuộc Điều 22; nhà giáo có quyền từ chối mọi đợt bồi dưỡng chuyên môn định kỳ.",
+      "Vi phạm hành vi xuyên tạc nội dung tại Điều 22; nhà giáo được quyền kêu gọi phụ huynh đóng góp quỹ bắt buộc."
+    ],
+    "answer": 1,
+    "explanation": "Theo Đ.22 Luật Giáo dục 2019, một trong 6 hành vi bị nghiêm cấm trong cơ sở giáo dục là \"Ép buộc học sinh học thêm để thu tiền\". Về quyền cơ bản, nhà giáo được giảng dạy theo chuyên ngành đào tạo, được đào tạo/bồi dưỡng nâng cao trình độ, được bảo vệ nhân phẩm/danh dự/thân thể và hưởng lương, phụ cấp, nghỉ hè theo quy định pháp luật."
+  },
+  {
+    "id": 49,
+    "topic": "Luật Bình đẳng giới",
+    "question": "Nhằm khắc phục sự chênh lệch lớn về tỷ lệ giới trong cơ quan dân cử, cơ quan nhà nước có thẩm quyền quy định tỷ lệ tối thiểu nữ ứng cử viên trong lĩnh vực Chính trị và áp dụng có thời hạn cho đến khi đạt mục tiêu. Theo Luật Bình đẳng giới, quy định này được đánh giá như thế nào?",
+    "options": [
+      "Là hành vi phân biệt đối xử ngược đối với nam giới, vi phạm nguyên tắc bình đẳng tuyệt đối trong bầu cử.",
+      "Là biểu hiện của định kiến giới hành chính nên chỉ được vận động tự nguyện chứ không quy định thành tỷ lệ.",
+      "Là chính sách ưu tiên vĩnh viễn không thời hạn nhằm bảo đảm tỷ lệ vượt trội cho nữ giới trong chính trị.",
+      "Là biện pháp thúc đẩy bình đẳng giới mang tính có thời hạn do cơ quan có thẩm quyền ban hành và không bị coi là phân biệt đối xử về giới."
+    ],
+    "answer": 3,
+    "explanation": "Theo Luật Bình đẳng giới: Biện pháp thúc đẩy bình đẳng giới do cơ quan nhà nước có thẩm quyền ban hành khi có sự chênh lệch lớn giữa nam và nữ ở 4 lĩnh vực (Chính trị, Kinh tế, Lao động, Giáo dục và đào tạo), mang tính có thời hạn (chấm dứt khi đạt mục đích) và KHÔNG bị coi là phân biệt đối xử về giới."
+  },
+  {
+    "id": 50,
+    "topic": "Luật Bình đẳng giới",
+    "question": "Luật Bình đẳng giới quy định bình đẳng giới trong 08 lĩnh vực nhưng chỉ áp dụng biện pháp thúc đẩy bình đẳng giới ở 04 lĩnh vực. Phương án nào liệt kê đúng 04 lĩnh vực KHÔNG áp dụng biện pháp thúc đẩy bình đẳng giới?",
+    "options": [
+      "Khoa học và công nghệ; Văn hóa, thông tin, thể dục, thể thao; Y tế; Gia đình.",
+      "Chính trị; Kinh tế; Lao động; Giáo dục và đào tạo theo Luật Bình đẳng giới.",
+      "Khoa học và công nghệ; Giáo dục và đào tạo; Y tế cộng đồng; Gia đình Việt Nam.",
+      "Chính trị quốc gia; Văn hóa, thông tin, thể dục, thể thao; Lao động; Gia đình."
+    ],
+    "answer": 0,
+    "explanation": "Theo Luật Bình đẳng giới, 8 lĩnh vực gồm: 4 lĩnh vực CÓ biện pháp thúc đẩy bình đẳng giới (Chính trị; Kinh tế; Lao động; Giáo dục và đào tạo) và 4 lĩnh vực KHÔNG quy định biện pháp thúc đẩy (Khoa học và công nghệ; Văn hóa, thông tin, thể dục, thể thao; Y tế; Gia đình)."
+  }
+]
