@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import {
   ChevronLeft,
   ChevronRight,
@@ -192,12 +193,14 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
         })}
       </div>
 
-      {/* Full-Screen Interactive Studio Lightbox */}
-      {activeItem && activeIndex !== null && (
-        <div
-          className="fixed inset-0 z-50 bg-[#060913]/94 backdrop-blur-md flex flex-col select-none animate-scale-in"
-          onClick={closeLightbox}
-        >
+      {/* Full-Screen Interactive Studio Lightbox (Portal to body so never trapped by parent transforms) */}
+      {activeItem &&
+        activeIndex !== null &&
+        createPortal(
+          <div
+            className="fixed inset-0 z-[100] w-screen h-[100dvh] bg-[#060913]/95 backdrop-blur-md flex flex-col select-none animate-fade-in"
+            onClick={closeLightbox}
+          >
           {/* Floating Top Header */}
           <div
             className="flex flex-wrap items-center justify-between gap-2 px-4 sm:px-6 py-3 bg-slate-900/85 backdrop-blur-xl border-b border-white/10 text-white"
@@ -279,7 +282,7 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
 
           {/* Canvas area */}
           <div
-            className={`relative flex-1 overflow-hidden flex items-center justify-center p-2 sm:p-6 ${
+            className={`relative flex-1 min-h-0 overflow-hidden flex items-center justify-center p-2 sm:p-6 ${
               zoom > 1 ? (dragging ? 'cursor-grabbing' : 'cursor-grab') : 'cursor-zoom-in'
             }`}
             onClick={(e) => e.stopPropagation()}
@@ -399,8 +402,9 @@ export function MindmapGallery({ mindmaps }: MindmapGalleryProps) {
               </div>
             )}
           </div>
-        </div>
-      )}
+        </div>,
+          document.body
+        )}
     </div>
   );
 }

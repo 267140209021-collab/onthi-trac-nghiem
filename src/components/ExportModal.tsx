@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { createPortal } from 'react-dom';
 import {
   Check,
   Download,
@@ -151,9 +152,9 @@ export function ExportModal(props: ExportModalProps) {
     onClose();
   };
 
-  return (
+  return createPortal(
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-950/65 backdrop-blur-md print:hidden"
+      className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-slate-950/65 backdrop-blur-md print:hidden"
       onClick={onClose}
     >
       <div
@@ -407,6 +408,7 @@ export function ExportModal(props: ExportModalProps) {
           </button>
         </div>
       </div>
-    </div>
+    </div>,
+    document.body
   );
 }
