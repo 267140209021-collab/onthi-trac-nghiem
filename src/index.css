@@ -229,9 +229,24 @@
 }
 
 @media print {
+  @page {
+    size: A4;
+    margin: 14mm;
+  }
   body {
     background: #ffffff !important;
     color: #0f172a !important;
+  }
+  main {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+  .surface-card {
+    background: #ffffff !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
   }
   .print-avoid-break {
     break-inside: avoid;

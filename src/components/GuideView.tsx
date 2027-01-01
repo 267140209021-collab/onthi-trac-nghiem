@@ -4,6 +4,7 @@ import {
   ArrowLeft,
   ArrowRight,
   BookOpenText,
+  Download,
   List,
   Loader2,
   Network,
@@ -12,6 +13,8 @@ import {
   X,
 } from 'lucide-react';
 import type { GuideTab, StudyGuideMeta, Subject } from '../types';
+import { exportMindmapsPdf } from '../utils/exportDocument';
+import { ExportModal } from './ExportModal';
 import { MindmapGallery } from './MindmapGallery';
 
 interface GuideViewProps {
@@ -383,6 +386,7 @@ export function GuideView({
   const [loading, setLoading] = useState<boolean>(true);
   const [error, setError] = useState<string | null>(null);
   const [search, setSearch] = useState<string>('');
+  const [exportOpen, setExportOpen] = useState<boolean>(false);
 
   const activeGuide = useMemo(
     () => guides.find((g) => g.id === activeGuideId) ?? guides[0],
@@ -454,7 +458,7 @@ export function GuideView({
   return (
     <div className="space-y-5 animate-fade-up">
       {/* Top Bar */}
-      <div className="surface-card rounded-3xl p-4 sm:p-5 space-y-4">
+      <div className="surface-card rounded-3xl p-4 sm:p-5 space-y-4 print:hidden">
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
           <div className="flex items-center gap-3 min-w-0">
             <div
@@ -487,14 +491,32 @@ export function GuideView({
           </div>
 
           <div className="flex items-center gap-2 shrink-0">
-            {effectiveTab === 'theory' && hasTheory && (
+            {effectiveTab === 'theory' && hasTheory && !loading && !error && (
               <button
-                onClick={() => window.print()}
-                className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors cursor-pointer"
-                title="In hoặc Lưu thành PDF"
+                type="button"
+                onClick={() => setExportOpen(true)}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-indigo-600 hover:bg-indigo-700 text-white shadow-sm shadow-indigo-500/20 transition-colors cursor-pointer"
+                title="Xuất nội dung lý thuyết sạch (PDF A4, Word .doc hoặc HTML) — không dính tên web/URL"
+              >
+                <Download className="w-3.5 h-3.5" />
+                Xuất file
+              </button>
+            )}
+            {effectiveTab === 'mindmap' && hasMindmaps && (
+              <button
+                type="button"
+                onClick={() =>
+                  exportMindmapsPdf({
+                    title: activeGuide?.title ?? subject.name,
+                    mindmaps,
+                    includeCaptions: true,
+                  })
+                }
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-bold bg-teal-600 hover:bg-teal-700 text-white shadow-sm shadow-teal-500/20 transition-colors cursor-pointer"
+                title="In hoặc Lưu trọn bộ sơ đồ thành PDF A4 ngang sạch, không dính URL/tên web"
               >
                 <Printer className="w-3.5 h-3.5" />
-                In / PDF
+                Xuất PDF ({mindmaps.length} tấm)
               </button>
             )}
             <button
@@ -621,7 +643,7 @@ export function GuideView({
         <button
           type="button"
           onClick={() => onSelectTab('mindmap')}
-          className="w-full flex items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-gradient-to-r from-teal-50 to-emerald-50 dark:from-teal-950/40 dark:to-emerald-950/30 border border-teal-200/80 dark:border-teal-800/60 hover:border-teal-400 dark:hover:border-teal-600 text-left transition-all cursor-pointer group"
+          className="w-full flex items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-gradient-to-r from-teal-50 to-emerald-50 dark:from-teal-950/40 dark:to-emerald-950/30 border border-teal-200/80 dark:border-teal-800/60 hover:border-teal-400 dark:hover:border-teal-600 text-left transition-all cursor-pointer group print:hidden"
         >
           <div className="flex items-center gap-2.5 min-w-0">
             <Network className="w-5 h-5 text-teal-600 dark:text-teal-400 shrink-0" />
@@ -656,7 +678,7 @@ export function GuideView({
       ) : (
         <div className="space-y-4">
           {tocHeadings.length >= 2 && (
-            <div className="surface-card rounded-2xl p-3.5 sm:p-4">
+            <div className="surface-card rounded-2xl p-3.5 sm:p-4 print:hidden">
               <div className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-2">
                 <List className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
                 Mục lục nhảy nhanh
@@ -679,11 +701,19 @@ export function GuideView({
             </div>
           )}
 
-          <article className="surface-card rounded-3xl p-5 sm:p-8">
+          <article className="surface-card rounded-3xl p-5 sm:p-8 print:shadow-none print:border-0 print:rounded-none print:p-0 print:bg-white">
             {renderedBlocks}
           </article>
         </div>
       )}
+
+      <ExportModal
+        open={exportOpen}
+        onClose={() => setExportOpen(false)}
+        kind="theory"
+        title={activeGuide?.title ?? subject.name}
+        markdown={content}
+      />
     </div>
   );
 }

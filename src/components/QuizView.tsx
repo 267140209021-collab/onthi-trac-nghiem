@@ -5,6 +5,7 @@ import {
   ArrowUpDown,
   CheckCircle2,
   Clock,
+  Download,
   Filter,
   Flame,
   Grid2x2,
@@ -32,7 +33,9 @@ import type {
   QuizMeta,
   QuizProgress,
 } from '../types';
+import { questionsToExportItems } from '../utils/exportDocument';
 import { studySound } from '../utils/soundEngine';
+import { ExportModal, type QuestionScopeOption } from './ExportModal';
 
 interface QuizViewProps {
   quiz: QuizMeta;
@@ -113,6 +116,7 @@ export function QuizView({
   const [zenMode, setZenMode] = useState(false);
   const [noteOpen, setNoteOpen] = useState(false);
   const [noteDraft, setNoteDraft] = useState('');
+  const [exportOpen, setExportOpen] = useState(false);
 
   // Pin currently viewed question so answering in "unanswered" or "wrong" filter
   // doesn't immediately hide the question before the user sees the explanation.
@@ -672,6 +676,35 @@ export function QuizView({
     );
   };
 
+  const exportScopes = useMemo<QuestionScopeOption[]>(() => {
+    const allItems = questionsToExportItems(questions, progress.notes);
+    const filteredItems = questionsToExportItems(filteredQuestions, progress.notes);
+    if (filteredItems.length > 0 && filteredItems.length < allItems.length) {
+      return [
+        {
+          id: 'filtered',
+          label: 'Mục đang lọc',
+          items: filteredItems,
+          subtitle: `${filteredItems.length} câu hỏi đang lọc`,
+        },
+        {
+          id: 'all',
+          label: 'Toàn bộ bộ đề',
+          items: allItems,
+          subtitle: `${allItems.length} câu hỏi`,
+        },
+      ];
+    }
+    return [
+      {
+        id: 'all',
+        label: 'Toàn bộ bộ đề',
+        items: allItems,
+        subtitle: `${allItems.length} câu hỏi`,
+      },
+    ];
+  }, [questions, filteredQuestions, progress.notes]);
+
   return (
     <div className="space-y-5 animate-fade-up">
       {/* Top Quiz Bar (compact Zen bar when zenMode is on) */}
@@ -718,6 +751,16 @@ export function QuizView({
                 Thi thử
               </button>
             )}
+
+            <button
+              type="button"
+              onClick={() => setExportOpen(true)}
+              className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-bold bg-indigo-50 hover:bg-indigo-600 hover:text-white dark:bg-indigo-500/15 dark:hover:bg-indigo-600 text-indigo-700 dark:text-indigo-300 border border-indigo-200/80 dark:border-indigo-500/30 transition-colors cursor-pointer"
+              title="Xuất bộ câu hỏi sạch (PDF A4, Word .doc hoặc HTML) — không dính tên web/URL"
+            >
+              <Download className="w-3.5 h-3.5" />
+              Xuất đề
+            </button>
 
             <button
               onClick={() => onUpdateSettings({ soundEffects: !settings.soundEffects })}
@@ -1310,6 +1353,17 @@ export function QuizView({
           </div>
         </div>
       )}
+
+      <ExportModal
+        open={exportOpen}
+        onClose={() => setExportOpen(false)}
+        kind="questions"
+        title={quiz.title}
+        subtitle={`${questions.length} câu hỏi`}
+        items={exportScopes[0]?.items ?? []}
+        scopes={exportScopes}
+        defaultLayout="separate-key"
+      />
     </div>
   );
 }

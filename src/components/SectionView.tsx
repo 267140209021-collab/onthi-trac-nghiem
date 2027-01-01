@@ -1,17 +1,31 @@
+import { useState } from 'react';
 import {
   ArrowLeft,
   CheckCircle2,
   Clock,
+  Download,
   FileText,
   Flame,
+  Loader2,
   Network,
   Play,
   RotateCcw,
   Star,
   XCircle,
 } from 'lucide-react';
-import type { FilterType, GuideTab, QuizMode, QuizProgress, Section, Subject } from '../types';
+import type {
+  FilterType,
+  GuideTab,
+  Question,
+  QuizMeta,
+  QuizMode,
+  QuizProgress,
+  Section,
+  Subject,
+} from '../types';
+import { questionsToExportItems } from '../utils/exportDocument';
 import { summarizeProgress } from '../utils/storage';
+import { ExportModal } from './ExportModal';
 
 interface SectionViewProps {
   subject: Subject;
@@ -34,6 +48,26 @@ export function SectionView({
   onOpenGuide,
 }: SectionViewProps) {
   const accent = subject.color ?? '#4f46e5';
+  const [exportTarget, setExportTarget] = useState<{
+    quiz: QuizMeta;
+    questions: Question[];
+  } | null>(null);
+  const [loadingExportId, setLoadingExportId] = useState<string | null>(null);
+
+  const handleOpenExport = async (quiz: QuizMeta) => {
+    setLoadingExportId(quiz.id);
+    try {
+      const url = quiz.file.startsWith('./') ? quiz.file : `./${quiz.file}`;
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const data = (await res.json()) as Question[];
+      setExportTarget({ quiz, questions: data });
+    } catch {
+      window.alert('Không thể tải dữ liệu bộ đề để xuất file.');
+    } finally {
+      setLoadingExportId(null);
+    }
+  };
 
   return (
     <div className="space-y-6 animate-fade-up">
@@ -200,6 +234,21 @@ export function SectionView({
                     )}
 
                     <button
+                      type="button"
+                      onClick={() => void handleOpenExport(quiz)}
+                      disabled={loadingExportId === quiz.id}
+                      className="inline-flex items-center justify-center gap-1.5 px-3.5 py-3 rounded-2xl font-semibold text-sm bg-slate-100/90 hover:bg-indigo-50 hover:text-indigo-700 dark:bg-slate-800 dark:hover:bg-indigo-500/20 text-slate-700 dark:text-slate-200 border border-slate-200/70 dark:border-slate-700/60 transition-colors cursor-pointer disabled:opacity-60"
+                      title="Xuất bộ đề sạch (PDF A4, Word .doc hoặc HTML) — không dính tên web/URL"
+                    >
+                      {loadingExportId === quiz.id ? (
+                        <Loader2 className="w-4 h-4 animate-spin" />
+                      ) : (
+                        <Download className="w-4 h-4" />
+                      )}
+                      <span className="hidden sm:inline">Xuất</span>
+                    </button>
+
+                    <button
                       onClick={() => onStartQuiz(quiz.id, { mode: 'exam' })}
                       className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-2xl font-bold text-sm bg-violet-50 hover:bg-violet-600 hover:text-white dark:bg-violet-500/15 dark:hover:bg-violet-600 text-violet-700 dark:text-violet-300 border border-violet-200/80 dark:border-violet-500/30 transition-all cursor-pointer active:scale-[0.98]"
                       title="Thi thử tính giờ đếm ngược, ẩn đáp án và cắm cờ câu khó"
@@ -241,6 +290,21 @@ export function SectionView({
           })}
         </div>
       </div>
+
+      {exportTarget && (
+        <ExportModal
+          open={true}
+          onClose={() => setExportTarget(null)}
+          kind="questions"
+          title={exportTarget.quiz.title}
+          subtitle={`${exportTarget.questions.length} câu hỏi`}
+          items={questionsToExportItems(
+            exportTarget.questions,
+            allProgress[exportTarget.quiz.id]?.notes
+          )}
+          defaultLayout="separate-key"
+        />
+      )}
     </div>
   );
 }

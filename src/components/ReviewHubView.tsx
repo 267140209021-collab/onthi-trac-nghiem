@@ -6,6 +6,7 @@ import {
   BookOpenCheck,
   Check,
   CheckCircle2,
+  Download,
   Eye,
   EyeOff,
   Filter,
@@ -13,7 +14,6 @@ import {
   Layers,
   ListChecks,
   Loader2,
-  Printer,
   RotateCcw,
   Search,
   Shuffle,
@@ -24,6 +24,8 @@ import {
   Zap,
 } from 'lucide-react';
 import type { Question, QuizMeta, QuizProgress, Section, Subject } from '../types';
+import type { ExportQuestionItem } from '../utils/exportDocument';
+import { ExportModal, type QuestionScopeOption } from './ExportModal';
 
 interface ReviewHubViewProps {
   subject: Subject;
@@ -103,6 +105,7 @@ export function ReviewHubView({
   const [revealedKeys, setRevealedKeys] = useState<Record<string, boolean>>({});
   // Local checklist of mastered/read items
   const [masteredKeys, setMasteredKeys] = useState<string[]>(() => loadMasteredKeys(subject.id));
+  const [exportOpen, setExportOpen] = useState(false);
 
   // Interactive Flash-Quiz drill mode
   const [drillItems, setDrillItems] = useState<ReviewItem[] | null>(null);
@@ -723,6 +726,49 @@ export function ReviewHubView({
   const masteredPct =
     counts.all > 0 ? Math.min(100, Math.round((counts.mastered / counts.all) * 100)) : 0;
 
+  const toExportList = useCallback(
+    (list: ReviewItem[]): ExportQuestionItem[] =>
+      list.map((it) => ({
+        id: it.question.id,
+        question: it.question.question,
+        options: it.question.options,
+        answer: it.question.answer,
+        explanation: it.question.explanation,
+        topic: it.question.topic,
+        note: allProgress[it.quiz.id]?.notes?.[it.question.id],
+      })),
+    [allProgress]
+  );
+
+  const exportScopes = useMemo<QuestionScopeOption[]>(() => {
+    const filteredList = toExportList(filteredItems);
+    const allList = toExportList(allItems);
+    if (filteredItems.length < allItems.length && filteredItems.length > 0) {
+      return [
+        {
+          id: 'filtered',
+          label: 'Danh sách đang lọc',
+          items: filteredList,
+          subtitle: `${filteredList.length} câu hỏi cần ôn (${subject.name})`,
+        },
+        {
+          id: 'all',
+          label: 'Tất cả câu cần ôn',
+          items: allList,
+          subtitle: `${allList.length} câu hỏi cần ôn (${subject.name})`,
+        },
+      ];
+    }
+    return [
+      {
+        id: 'all',
+        label: 'Tất cả câu cần ôn',
+        items: filteredList.length > 0 ? filteredList : allList,
+        subtitle: `${(filteredList.length > 0 ? filteredList : allList).length} câu hỏi cần ôn (${subject.name})`,
+      },
+    ];
+  }, [filteredItems, allItems, subject.name, toExportList]);
+
   return (
     <div className="space-y-6 animate-fade-up">
       {/* Hero Banner */}
@@ -739,7 +785,7 @@ export function ReviewHubView({
             <h1 className="text-xl sm:text-2xl font-extrabold tracking-tight">
               Tổng hợp câu cần ôn — {subject.name}
             </h1>
-            <p className="text-amber-50 text-xs sm:text-sm max-w-2xl leading-relaxed print:text-slate-600">
+            <p className="text-amber-50 text-xs sm:text-sm max-w-2xl leading-relaxed print:hidden">
               Tự động gom toàn bộ câu <strong>❌ Từng làm sai</strong>, <strong>🔥 Câu khó</strong> và{' '}
               <strong>⭐ Câu hay</strong> trên tất cả các bộ đề của môn học này để bạn đọc lướt nhanh trên máy tính hoặc điện thoại trước khi vào phòng thi.
             </p>
@@ -756,18 +802,17 @@ export function ReviewHubView({
                 Luyện nhanh {filteredItems.length} câu này
               </button>
             )}
-            <button
-              type="button"
-              onClick={() => {
-                if (displayMode === 'flashcard') setDisplayMode('compact');
-                window.setTimeout(() => window.print(), 100);
-              }}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-xs sm:text-sm transition-colors cursor-pointer"
-              title="In hoặc Lưu thành PDF để đọc offline"
-            >
-              <Printer className="w-4 h-4" />
-              In / Lưu PDF
-            </button>
+            {counts.all > 0 && (
+              <button
+                type="button"
+                onClick={() => setExportOpen(true)}
+                className="inline-flex items-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-xs sm:text-sm transition-colors cursor-pointer"
+                title="Xuất sổ tay ôn tập sạch (PDF A4, Word .doc hoặc HTML) — không dính tên web/URL"
+              >
+                <Download className="w-4 h-4" />
+                Xuất file
+              </button>
+            )}
             <button
               type="button"
               onClick={onBack}
@@ -1055,6 +1100,16 @@ export function ReviewHubView({
           {filteredItems.map((item, idx) => renderCard(item, idx + 1))}
         </div>
       )}
+
+      <ExportModal
+        open={exportOpen}
+        onClose={() => setExportOpen(false)}
+        kind="questions"
+        title={`Tổng hợp câu cần ôn — ${subject.name}`}
+        items={exportScopes[0]?.items ?? []}
+        scopes={exportScopes}
+        defaultLayout="study-inline"
+      />
     </div>
   );
 }
