@@ -175,27 +175,51 @@
           "mindmaps": [
             {
               "id": "mm-ll-1",
-              "title": "Chương I: Nhà nước & Pháp luật",
-              "subtitle": "Nguồn gốc Nhà nước (5 thuyết phi Mác-xít, Mác–Lênin, 3 lần phân công LĐ), bản chất – 5 dấu hiệu – kiểu & hình thức NN, 3 chức năng & 3 thuộc tính pháp luật, Đ.2 Hiến pháp 2013.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v2-01-nha-nuoc-phap-luat.webp"
+              "title": "Chương I (Tấm 1): Nguồn gốc, Bản chất & 5 Dấu hiệu Nhà nước",
+              "subtitle": "5 thuyết phi Mác-xít (kèm đại diện & luận điểm), Học thuyết Mác – Lênin (2 tiền đề + 3 lần phân công LĐ & hệ quả), bản chất giai cấp – xã hội và 5 dấu hiệu đặc trưng có nhánh giải thích.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v3-01-nguon-goc-ban-chat-nha-nuoc.webp"
             },
             {
               "id": "mm-ll-2",
-              "title": "Chương II: QPPL, Văn bản QPPL & Quan hệ PL",
-              "subtitle": "3 bộ phận QPPL (Giả định – Quy định – Chế tài), thứ bậc VBQPPL (Hiến pháp → Tỉnh/Xã 01/7/2025), hiệu lực (45N/10N/07N) – cấm hồi tố – 5 nguyên tắc áp dụng, 3 yếu tố QHPL & sự kiện pháp lý.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v2-02-qppl-vbqppl-qhpl.webp"
+              "title": "Chương I (Tấm 2): Kiểu – Hình thức Nhà nước & Pháp luật cơ bản",
+              "subtitle": "4 kiểu NN (Tư hữu vs Công hữu, 3 hình thức ra đời NN XHCN, Đ.2 HP 2013), 3 yếu tố hình thức NN, 2 con đường hình thành – 4 bản chất – 3 chức năng – 3 thuộc tính & 4 kiểu pháp luật (Án lệ).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v3-02-kieu-nha-nuoc-phap-luat-co-ban.webp"
             },
             {
               "id": "mm-ll-3",
-              "title": "Chương III: VPPL, Trách nhiệm PL & Pháp chế",
-              "subtitle": "5 dấu hiệu VPPL & bẫy thi, 4 yếu tố cấu thành & 4 hình thức lỗi, 5 loại trách nhiệm pháp lý (Hình sự – Hành chính – Dân sự – Kỷ luật – Công vụ), 6 bảo đảm & 4 biện pháp tăng cường pháp chế XHCN.",
-              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v2-03-vppl-tnpl-phap-che.webp"
+              "title": "Chương II (Tấm 3): Quy phạm pháp luật & Hệ thống VBQPPL",
+              "subtitle": "3 bộ phận QPPL (Giả định – Quy định – Chế tài & bẫy khuyết chế tài), 11 bậc VBQPPL Trung ương – Ngành – Địa phương (bỏ huyện 01/7/2025), hiệu lực 45N/10N/07N, cấm hồi tố & 5 nguyên tắc xung đột.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v3-03-qppl-he-thong-vbqppl.webp"
             },
             {
               "id": "mm-ll-4",
-              "title": "Chương IV: Luật Hiến pháp 2013",
-              "subtitle": "Mốc Hiến pháp 2013 (28/11/2013 – 01/01/2014), 4 nguyên tắc bầu cử, quyền công dân (18/21 tuổi) & KT–XH, bộ máy NN Trung ương (Đại xá QH vs Đặc xá CTN, giải thích UBTVQH), chính quyền 2 cấp & sửa đổi HP (1/3 – 2/3).",
-              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v2-04-luat-hien-phap.webp"
+              "title": "Chương II (Tấm 4): Quan hệ pháp luật & Sự kiện pháp lý",
+              "subtitle": "3 yếu tố cấu thành QHPL (Chủ thể = NLPL + NLHV, Nội dung, Khách thể), phân loại Sự biến vs Hành vi pháp lý (hợp pháp / bất hợp pháp) và 4 bẫy phân biệt kinh điển Chương II.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v3-04-quan-he-phap-luat-su-kien-pl.webp"
+            },
+            {
+              "id": "mm-ll-5",
+              "title": "Chương III (Tấm 5): Vi phạm pháp luật & 4 Hình thức lỗi",
+              "subtitle": "5 dấu hiệu VPPL & bẫy thi (suy nghĩ xấu, mất nhận thức), Mặt khách quan – Khách thể – Chủ thể (loại trừ) và giải thích chi tiết từng dấu hiệu của 4 hình thức lỗi (Cố ý trực tiếp/gián tiếp, Vô ý quá tự tin/cẩu thả).",
+              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v3-05-vi-pham-phap-luat-4-loi.webp"
+            },
+            {
+              "id": "mm-ll-6",
+              "title": "Chương III (Tấm 6): 5 Loại Trách nhiệm PL & Pháp chế XHCN",
+              "subtitle": "Chủ thể áp dụng & chế tài đặc trưng của 5 loại TNPL (Hình sự – Hành chính – Dân sự – Kỷ luật – Công vụ), nguyên tắc áp dụng, 6 bảo đảm thực hiện & 4 biện pháp tăng cường pháp chế XHCN.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v3-06-5-loai-tnpl-phap-che-xhcn.webp"
+            },
+            {
+              "id": "mm-ll-7",
+              "title": "Chương IV (Tấm 7): Hiến pháp 2013 — Chính trị, Quyền & KT–XH",
+              "subtitle": "Mốc 28/11/2013 – 01/01/2014, Đ.4 Đảng CSVN, 5 TC CT–XH, giải thích 4 nguyên tắc bầu cử & mốc 18/21 tuổi, Đ.14 hạn chế quyền chỉ theo luật (5 lý do), 4 nghĩa vụ & Kinh tế – Giáo dục – KHCN.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v3-07-hien-phap-2013-ct-quyen-ktxh.webp"
+            },
+            {
+              "id": "mm-ll-8",
+              "title": "Chương IV (Tấm 8): Bộ máy Nhà nước & Sửa đổi Hiến pháp",
+              "subtitle": "Thẩm quyền & nguyên tắc hoạt động của 6 cơ quan Trung ương (QH, UBTVQH, CTN, CP, TAND, VKSND), Chính quyền 2 cấp từ 01/7/2025 (HĐND/UBND tỉnh – xã), Đ.120 sửa đổi HP (1/3 – 2/3) & 3 bẫy kinh điển.",
+              "image": "data/phap-luat-dai-cuong/mindmaps/ly-luan-v3-08-bo-may-nha-nuoc-sua-doi-hp.webp"
             }
           ]
         },
