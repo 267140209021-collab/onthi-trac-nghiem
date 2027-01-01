@@ -1,0 +1,977 @@
+[
+  {
+    "id": 1,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Đặc điểm nào sau đây giúp phân biệt rõ nhất quy phạm pháp luật với quy phạm đạo đức và điều lệ của tổ chức xã hội?",
+    "options": [
+      "Do Nhà nước ban hành hoặc thừa nhận và bảo đảm thực hiện bằng quyền lực cưỡng chế nhà nước",
+      "Chỉ điều chỉnh mối quan hệ nội bộ giữa các hội viên tự nguyện gia nhập tổ chức xã hội đó",
+      "Thể hiện quan niệm đạo lý truyền thống và được thực hiện hoàn toàn trên cơ sở tự giác cá nhân",
+      "Được hình thành tự phát trong đời sống cộng đồng và duy trì chủ yếu nhờ dư luận xã hội tiến bộ"
+    ],
+    "answer": 0,
+    "explanation": "Quy phạm pháp luật có tính bắt buộc chung, do Nhà nước ban hành hoặc thừa nhận và được bảo đảm thực hiện bằng sức mạnh quyền lực, cưỡng chế nhà nước."
+  },
+  {
+    "id": 2,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Nhận định nào sau đây phản ánh đúng tính chất áp dụng của một quy phạm pháp luật?",
+    "options": [
+      "Chỉ áp dụng một lần duy nhất đối với một cá nhân hoặc một vụ việc cụ thể đã xác định từ trước",
+      "Chỉ có hiệu lực thi hành đối với đội ngũ cán bộ, công chức đang làm việc trong cơ quan nhà nước",
+      "Tự động chấm dứt hiệu lực ngay sau khi đã được cơ quan tư pháp áp dụng để giải quyết một tranh chấp",
+      "Được áp dụng nhiều lần trong không gian và thời gian đối với mọi chủ thể thuộc hoàn cảnh dự liệu"
+    ],
+    "answer": 3,
+    "explanation": "Quy phạm pháp luật mang tính quy phạm phổ biến, là quy tắc xử sự chung được áp dụng lặp đi lặp lại nhiều lần cho mọi đối tượng ở trong điều kiện, hoàn cảnh đã dự liệu."
+  },
+  {
+    "id": 3,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Theo lý luận chung về pháp luật, cơ cấu đầy đủ về mặt logic của một quy phạm pháp luật theo mô hình \"Nếu – Thì – Khác\" bao gồm ba bộ phận nào?",
+    "options": [
+      "Điều kiện phát sinh, biện pháp khuyến khích và trình tự thực thi quy phạm pháp luật",
+      "Giả định, quy định và chế tài gắn kết chặt chẽ với nhau trong một quy tắc xử sự",
+      "Mặt khách quan, mặt chủ quan và mức độ trách nhiệm pháp lý của người vi phạm",
+      "Chủ thể điều chỉnh, nội dung điều chỉnh và khách thể bảo vệ của quy phạm pháp luật"
+    ],
+    "answer": 1,
+    "explanation": "Một quy phạm pháp luật hoàn chỉnh về mặt logic gồm 3 bộ phận: Giả định (Nếu...), Quy định (Thì...) và Chế tài (Khác / nếu làm trái thì...)."
+  },
+  {
+    "id": 4,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Trong cơ cấu ba bộ phận của quy phạm pháp luật, bộ phận nào giữ vai trò trung tâm và lý do là gì?",
+    "options": [
+      "Bộ phận chế tài, vì trực tiếp ấn định mức xử phạt nghiêm khắc nhất đối với mọi hành vi vi phạm luật",
+      "Bộ phận giả định, vì xác định chính xác phạm vi lãnh thổ và thời hạn hiệu lực của văn bản luật",
+      "Bộ phận quy định, vì nêu trực tiếp quy tắc xử sự bắt buộc thể hiện ý chí Nhà nước đối với chủ thể",
+      "Bộ phận giải thích, vì làm rõ các thuật ngữ pháp lý chuyên ngành trong toàn bộ hệ thống pháp luật"
+    ],
+    "answer": 2,
+    "explanation": "Quy định là bộ phận trung tâm của QPPL vì nó trực tiếp nêu lên quy tắc xử sự (được làm gì, phải làm gì, cấm làm gì) thể hiện ý chí của Nhà nước."
+  },
+  {
+    "id": 5,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Bộ phận Giả định trong quy phạm pháp luật trả lời trực tiếp cho nhóm câu hỏi nhận diện nào dưới đây?",
+    "options": [
+      "Nếu chủ thể không tuân thủ đúng quy tắc xử sự thì sẽ phải gánh chịu hậu quả bất lợi nào?",
+      "Ai? Khi nào? Ở đâu? Trong điều kiện, hoàn cảnh nào thì chủ thể chịu tác động của quy phạm?",
+      "Cơ quan nhà nước nào có thẩm quyền ban hành và tổ chức kiểm tra việc thi hành điều luật?",
+      "Chủ thể được phép làm gì, buộc phải làm gì hoặc bị nghiêm cấm thực hiện hành vi cụ thể nào?"
+    ],
+    "answer": 1,
+    "explanation": "Giả định mô tả chủ thể, thời gian, địa điểm, điều kiện, hoàn cảnh chịu sự tác động của QPPL, trả lời cho các câu hỏi: Ai? Khi nào? Trong hoàn cảnh nào?"
+  },
+  {
+    "id": 6,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét về tính chất mệnh lệnh của quy tắc xử sự, bộ phận Quy định trong quy phạm pháp luật thường được phân thành ba nhóm chính nào?",
+    "options": [
+      "Quy định giản đơn, quy định phức tạp và quy định hỗn hợp theo số lượng tình huống giả định",
+      "Quy định cố định, quy định lựa chọn và quy định tùy nghi theo mức độ xử phạt vi phạm",
+      "Quy định cấm đoán, quy định bắt buộc và quy định trao quyền cho các chủ thể tham gia",
+      "Quy định hình sự, quy định hành chính và quy định dân sự tương ứng với từng ngành luật"
+    ],
+    "answer": 2,
+    "explanation": "Bộ phận Quy định nêu quy tắc xử sự theo ba dạng chủ yếu: cấm đoán (không được làm), bắt buộc (phải làm) và trao quyền (được làm / có quyền làm)."
+  },
+  {
+    "id": 7,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Bản chất pháp lý của bộ phận Chế tài trong cơ cấu quy phạm pháp luật là gì?",
+    "options": [
+      "Trình tự, thủ tục hành chính bắt buộc để cơ quan nhà nước sửa đổi, bổ sung văn bản pháp luật",
+      "Các điều kiện kinh tế, xã hội cần thiết để cá nhân và tổ chức có thể tham gia giao dịch dân sự",
+      "Các biện pháp động viên, khen thưởng vật chất dành cho chủ thể thực hiện tốt nghĩa vụ pháp lý",
+      "Những hậu quả pháp lý bất lợi Nhà nước dự kiến áp dụng khi chủ thể làm trái bộ phận quy định"
+    ],
+    "answer": 3,
+    "explanation": "Chế tài nêu lên những hậu quả pháp lý bất lợi (hình phạt, phạt tiền, bồi thường, kỷ luật...) mà Nhà nước dự kiến áp dụng khi chủ thể không thực hiện đúng quy định."
+  },
+  {
+    "id": 8,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Nhận định nào sau đây là ĐÚNG về cách trình bày các bộ phận của quy phạm pháp luật trong một điều luật cụ thể?",
+    "options": [
+      "Một điều luật nếu không ghi rõ bộ phận chế tài ngay trong cùng điều đó thì không còn giá trị pháp lý",
+      "Mọi điều luật trong văn bản pháp luật bắt buộc phải viết đầy đủ cả ba bộ phận giả định, quy định và chế tài",
+      "Các bộ phận trong mọi điều luật luôn phải sắp xếp cứng nhắc theo đúng thứ tự: giả định, quy định rồi chế tài",
+      "Không phải mọi điều luật đều viết đủ cả ba bộ phận; bộ phận chế tài có thể nằm ở điều khác hoặc văn bản khác"
+    ],
+    "answer": 3,
+    "explanation": "Không phải mọi điều luật đều thể hiện đủ 3 bộ phận trong cùng một điều; có thể khuyết chế tài (quy định ở điều luật khác hoặc văn bản QPPL khác) và thứ tự trình bày có thể linh hoạt."
+  },
+  {
+    "id": 9,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Mối quan hệ giữa \"quy phạm pháp luật\" và \"điều luật\" trong các văn bản quy phạm pháp luật được hiểu đúng như thế nào?",
+    "options": [
+      "Quy phạm pháp luật là tên gọi khác của văn bản luật, còn điều luật là các chương lớn trong bộ luật",
+      "Một điều luật có thể chứa nhiều quy phạm pháp luật, hoặc một quy phạm có thể trình bày ở nhiều điều luật",
+      "Mỗi điều luật luôn luôn đồng nhất tuyệt đối và chỉ được phép chứa đựng duy nhất một quy phạm pháp luật",
+      "Một quy phạm pháp luật hoàn chỉnh không bao giờ được tách ra trình bày tại hai văn bản pháp luật khác nhau"
+    ],
+    "answer": 1,
+    "explanation": "Điều luật là hình thức thể hiện bên ngoài, còn QPPL là nội dung quy tắc xử sự. Một điều luật có thể chứa nhiều QPPL và một QPPL có thể thể hiện rải rác ở nhiều điều luật hoặc văn bản khác nhau."
+  },
+  {
+    "id": 10,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét điều luật: \"Người điều khiển xe mô tô, xe gắn máy tham gia giao thông đường bộ phải đội mũ bảo hiểm có cài quai đúng quy cách.\" Điều luật này thể hiện những bộ phận nào của quy phạm pháp luật?",
+    "options": [
+      "Có bộ phận Giả định và Quy định bắt buộc, khuyết bộ phận Chế tài trong điều luật này",
+      "Chỉ có duy nhất bộ phận Quy định cấm đoán, không xác định chủ thể và hoàn cảnh áp dụng",
+      "Có đầy đủ cả ba bộ phận Giả định, Quy định trao quyền và Chế tài xử phạt hành chính",
+      "Chỉ có bộ phận Giả định và bộ phận Chế tài, khuyết bộ phận Quy định ở văn bản khác"
+    ],
+    "answer": 0,
+    "explanation": "\"Người điều khiển xe mô tô, xe gắn máy tham gia giao thông đường bộ\" là Giả định; \"phải đội mũ bảo hiểm có cài quai đúng quy cách\" là Quy định bắt buộc. Điều luật khuyết Chế tài (quy định tại Nghị định xử phạt VPHC)."
+  },
+  {
+    "id": 11,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét quy phạm: \"Người nào thấy người khác đang ở trong tình trạng nguy hiểm đến tính mạng, tuy có điều kiện mà không cứu giúp dẫn đến hậu quả người đó chết, thì bị phạt cảnh cáo, phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm.\" Bộ phận nào sau đây là Giả định?",
+    "options": [
+      "\"phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm\" đối với người phạm tội",
+      "Nghĩa vụ ngầm định yêu cầu mọi công dân phải cứu giúp người đang gặp nguy hiểm đến tính mạng",
+      "\"Người nào thấy người khác... tuy có điều kiện mà không cứu giúp dẫn đến hậu quả người đó chết\"",
+      "\"thì bị phạt cảnh cáo, phạt cải tạo không giam giữ đến 02 năm hoặc phạt tù từ 03 tháng đến 02 năm\""
+    ],
+    "answer": 2,
+    "explanation": "Phần mô tả chủ thể và tình huống phạm tội (\"Người nào thấy người khác đang ở trong tình trạng nguy hiểm đến tính mạng, tuy có điều kiện mà không cứu giúp dẫn đến hậu quả người đó chết\") là Giả định."
+  },
+  {
+    "id": 12,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét quy phạm: \"Người nào trộm cắp tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng thì bị phạt cải tạo không giam giữ đến 03 năm hoặc phạt tù từ 06 tháng đến 03 năm.\" Nhận xét nào sau đây là chính xác?",
+    "options": [
+      "Điều luật chỉ chứa duy nhất bộ phận Quy định bắt buộc mà không có Giả định và Chế tài hình sự",
+      "Điều luật thể hiện rõ Giả định và Chế tài; bộ phận Quy định (cấm trộm cắp tài sản) được thể hiện ẩn",
+      "Điều luật trình bày rõ Giả định và Quy định trao quyền, còn Chế tài được dẫn chiếu sang bộ luật dân sự",
+      "Cụm từ \"trộm cắp tài sản của người khác trị giá từ 2.000.000 đồng đến dưới 50.000.000 đồng\" là Chế tài"
+    ],
+    "answer": 1,
+    "explanation": "Trong các điều luật phần các tội phạm của BLHS, Giả định (hành vi trộm cắp...) và Chế tài (hình phạt...) được viết trực tiếp, còn Quy định (cấm trộm cắp tài sản của người khác) nằm ở dạng ẩn."
+  },
+  {
+    "id": 13,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét quy phạm: \"Nam từ đủ 20 tuổi trở lên, nữ từ đủ 18 tuổi trở lên có quyền tự nguyện kết hôn nếu không thuộc các trường hợp cấm kết hôn.\" Bộ phận Quy định trong quy phạm này thuộc loại nào?",
+    "options": [
+      "Quy định trao quyền, cho phép chủ thể tự nguyện lựa chọn thực hiện hay không thực hiện việc kết hôn",
+      "Quy định bắt buộc, đòi hỏi mọi nam nữ đến độ tuổi luật định đều phải đăng ký kết hôn ngay lập tức",
+      "Quy định cấm đoán, nghiêm cấm mọi cá nhân tự do quyết định việc kết hôn khi chưa có ý kiến gia đình",
+      "Bộ phận chế tài dân sự, quy định hậu quả pháp lý đối với hành vi không kết hôn khi đã đủ tuổi luật định"
+    ],
+    "answer": 0,
+    "explanation": "Cụm từ \"có quyền tự nguyện kết hôn\" thể hiện Quy định trao quyền (tùy nghi), cho phép chủ thể đủ điều kiện được lựa chọn thực hiện quyền của mình."
+  },
+  {
+    "id": 14,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét quy phạm trong Luật Giáo dục: \"Nhà giáo không được xúc phạm danh dự, nhân phẩm, xâm phạm thân thể của người học.\" Hãy xác định đúng chủ thể trong Giả định và loại Quy định của điều luật này.",
+    "options": [
+      "Chủ thể trong Giả định là \"Nhà giáo\"; bộ phận Quy định thuộc loại quy định cấm đoán hành vi",
+      "Chủ thể trong Giả định là \"cơ sở giáo dục\"; điều luật đã trình bày đầy đủ cả bộ phận Chế tài",
+      "Chủ thể trong Giả định là \"Nhà giáo\"; bộ phận Quy định thuộc loại quy định tùy nghi lựa chọn",
+      "Chủ thể trong Giả định là \"người học\"; bộ phận Quy định thuộc loại quy định trao quyền tự do"
+    ],
+    "answer": 0,
+    "explanation": "\"Nhà giáo\" là chủ thể nêu ở bộ phận Giả định; cụm từ \"không được xúc phạm danh dự, nhân phẩm, xâm phạm thân thể của người học\" là Quy định cấm đoán."
+  },
+  {
+    "id": 15,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét điều luật trong pháp luật lao động: \"Người sử dụng lao động phải trả lương trực tiếp, đầy đủ, đúng hạn cho người lao động theo thỏa thuận.\" Cụm từ \"phải trả lương trực tiếp, đầy đủ, đúng hạn cho người lao động theo thỏa thuận\" là bộ phận nào?",
+    "options": [
+      "Bộ phận Chế tài buộc người sử dụng lao động bồi thường thiệt hại khi vi phạm hợp đồng",
+      "Bộ phận Quy định thuộc loại quy định trao quyền cho phép doanh nghiệp tùy ý lựa chọn cách trả lương",
+      "Bộ phận Quy định thuộc loại quy định bắt buộc nêu nghĩa vụ xử sự của người sử dụng lao động",
+      "Bộ phận Giả định xác định hoàn cảnh và điều kiện phát sinh tranh chấp lao động cá nhân"
+    ],
+    "answer": 2,
+    "explanation": "Cụm từ bắt đầu bằng \"phải...\" trực tiếp nêu nghĩa vụ xử sự bắt buộc phải làm, nên đây là bộ phận Quy định (loại quy định bắt buộc)."
+  },
+  {
+    "id": 16,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét quy phạm dân sự: \"Bên vay tài sản là tiền thì phải trả đủ tiền khi đến hạn; nếu không trả đúng hạn thì phải trả lãi trên nợ gốc quá hạn theo quy định.\" Phân tích nào dưới đây là ĐÚNG về cơ cấu của quy phạm này?",
+    "options": [
+      "\"Bên vay tài sản là tiền\" là bộ phận Quy định; \"phải trả đủ tiền khi đến hạn\" là bộ phận Chế tài dân sự",
+      "Cả hai vế của câu luật đều chỉ là bộ phận Giả định mô tả điều kiện xác lập hợp đồng vay tài sản",
+      "Đủ ba bộ phận: Giả định (bên vay tiền/quá hạn), Quy định (trả đủ tiền) và Chế tài (trả lãi quá hạn)",
+      "Chỉ gồm hai bộ phận là Giả định và Quy định; hoàn toàn không có bộ phận Chế tài trong câu luật"
+    ],
+    "answer": 2,
+    "explanation": "Quy phạm này thể hiện đủ cả 3 bộ phận: Giả định (bên vay tài sản là tiền; khi đến hạn / nếu không trả đúng hạn), Quy định (phải trả đủ tiền khi đến hạn) và Chế tài (phải trả lãi trên nợ gốc quá hạn)."
+  },
+  {
+    "id": 17,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét quy phạm xử phạt hành chính: \"Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng đối với người điều khiển xe ô tô không chấp hành hiệu lệnh của đèn tín hiệu giao thông.\" Cách trình bày các bộ phận trong điều khoản này có đặc điểm gì?",
+    "options": [
+      "Bộ phận Chế tài được đặt ở đầu câu trước bộ phận Giả định, còn bộ phận Quy định được thể hiện ẩn",
+      "Bộ phận Giả định được đặt ở đầu câu, tiếp theo là Quy định trao quyền và cuối câu là bộ phận Chế tài",
+      "Bộ phận Quy định bắt buộc đặt ở đầu câu, tiếp theo là Giả định và khuyết hoàn toàn bộ phận Chế tài",
+      "Điều khoản chỉ chứa duy nhất bộ phận Chế tài hành chính mà không có Giả định xác định đối tượng áp dụng"
+    ],
+    "answer": 0,
+    "explanation": "\"Phạt tiền từ 4.000.000 đồng đến 6.000.000 đồng\" là Chế tài đặt trước; \"đối với người điều khiển xe ô tô không chấp hành hiệu lệnh của đèn tín hiệu giao thông\" là Giả định; Quy định (phải chấp hành hiệu lệnh đèn tín hiệu) nằm ở dạng ẩn."
+  },
+  {
+    "id": 18,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét điều luật: \"Cá nhân có quyền lập di chúc để định đoạt tài sản của mình sau khi chết.\" Tại sao điều luật này chỉ có Giả định và Quy định mà không cần ghi Chế tài ngay trong điều luật?",
+    "options": [
+      "Vì chủ thể trong điều luật là cá nhân nên được miễn trừ toàn bộ trách nhiệm pháp lý trước các cơ quan nhà nước",
+      "Vì đây là quy phạm trao quyền cho cá nhân tự lựa chọn, không buộc lập di chúc nên không đặt chế tài",
+      "Vì việc lập di chúc chỉ thuộc phạm vi điều chỉnh của phong tục tập quán, không mang tính pháp lý",
+      "Vì pháp luật dân sự không bao giờ sử dụng bất kỳ hình thức chế tài nào để điều chỉnh quan hệ xã hội"
+    ],
+    "answer": 1,
+    "explanation": "Đây là quy định trao quyền (\"có quyền lập di chúc\"). Cá nhân có thể lập hoặc không lập di chúc mà không vi phạm pháp luật, nên điều luật không đặt chế tài cho việc không sử dụng quyền này."
+  },
+  {
+    "id": 19,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét quy định: \"Sinh viên mang tài liệu không được phép vào phòng thi thì bị đình chỉ thi và nhận điểm 0 đối với môn thi đó.\" Bộ phận nào sau đây là Chế tài của quy phạm?",
+    "options": [
+      "\"thì bị đình chỉ thi và nhận điểm 0 đối với môn thi đó\" áp dụng cho thí sinh vi phạm",
+      "\"Sinh viên mang tài liệu không được phép vào phòng thi\" trong kỳ thi kết thúc học phần",
+      "Cả cụm từ xác định đối tượng \"Sinh viên\" lẫn hoàn cảnh \"vào phòng thi\" của điều khoản",
+      "Quy tắc ngầm định nghiêm cấm thí sinh sử dụng tài liệu trái quy chế trong giờ làm bài"
+    ],
+    "answer": 0,
+    "explanation": "Chế tài là hậu quả pháp lý bất lợi dự kiến áp dụng khi chủ thể làm trái quy định — ở đây là \"bị đình chỉ thi và nhận điểm 0 đối với môn thi đó\"."
+  },
+  {
+    "id": 20,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét Điều 47 Hiến pháp 2013: \"Mọi người có nghĩa vụ nộp thuế theo luật định.\" Nhận định nào sau đây phân tích chính xác cơ cấu của điều luật này?",
+    "options": [
+      "Gồm Giả định (\"Mọi người\") và Quy định bắt buộc (\"có nghĩa vụ nộp thuế...\"); chế tài ở luật khác",
+      "Điều luật có đủ ba bộ phận Giả định, Quy định và Chế tài xử phạt hành vi trốn thuế ngay trong câu",
+      "Điều luật chỉ có bộ phận Chế tài tài chính, không nêu chủ thể áp dụng và quy tắc xử sự cụ thể",
+      "\"Mọi người\" là Quy định bắt buộc, còn \"có nghĩa vụ nộp thuế theo luật định\" là bộ phận Giả định"
+    ],
+    "answer": 0,
+    "explanation": "\"Mọi người\" là Giả định; \"có nghĩa vụ nộp thuế theo luật định\" là Quy định bắt buộc. Điều luật không viết trực tiếp Chế tài vì chế tài xử phạt trốn thuế nằm ở luật thuế, nghị định hành chính và BLHS."
+  },
+  {
+    "id": 21,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét điều luật trong Luật Hôn nhân và Gia đình: \"Nghiêm cấm hành vi tảo hôn, cưỡng ép kết hôn, lừa dối kết hôn, cản trở kết hôn.\" Điều luật này thể hiện rõ nhất loại quy định nào?",
+    "options": [
+      "Bộ phận chế tài hình sự, xác định mức phạt tù cụ thể đối với các hành vi vi phạm chế độ hôn nhân",
+      "Quy định bắt buộc, yêu cầu cơ quan tư pháp phải tiến hành hòa giải trước khi đăng ký kết hôn",
+      "Quy định cấm đoán, đặt ra những hành vi mà mọi chủ thể tuyệt đối không được phép thực hiện",
+      "Quy định trao quyền, cho phép công dân lựa chọn phương thức giải quyết tranh chấp hôn nhân"
+    ],
+    "answer": 2,
+    "explanation": "Cụm từ \"Nghiêm cấm hành vi...\" là dấu hiệu điển hình của Quy định cấm đoán, nêu rõ những hành vi pháp luật không cho phép thực hiện."
+  },
+  {
+    "id": 22,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét quy phạm: \"Người lao động được nghỉ làm việc, hưởng nguyên lương trong những ngày lễ, tết theo quy định của Bộ luật Lao động.\" Bộ phận Quy định trong câu này là phần nào?",
+    "options": [
+      "\"theo quy định của Bộ luật Lao động\" nhằm dẫn chiếu sang các mức xử phạt đối với doanh nghiệp",
+      "Toàn bộ câu luật là bộ phận Giả định phức tạp vì có nhắc đến đối tượng và thời điểm áp dụng",
+      "\"được nghỉ làm việc, hưởng nguyên lương\" thể hiện quyền lợi pháp lý mà người lao động được hưởng",
+      "\"Người lao động\" và hoàn cảnh thời gian \"trong những ngày lễ, tết theo quy định của Bộ luật Lao động\""
+    ],
+    "answer": 2,
+    "explanation": "\"Người lao động\" và \"trong những ngày lễ, tết...\" là Giả định (Ai? Khi nào?); phần \"được nghỉ làm việc, hưởng nguyên lương\" nêu quyền được hưởng nên là bộ phận Quy định (trao quyền)."
+  },
+  {
+    "id": 23,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét quy phạm dân sự: \"Người nào có hành vi xâm phạm tính mạng, sức khỏe, danh dự, nhân phẩm, tài sản của người khác mà gây thiệt hại thì phải bồi thường.\" Bộ phận nào là Chế tài và thuộc nhóm chế tài nào?",
+    "options": [
+      "\"thì phải bồi thường\" là bộ phận chế tài và mang tính chất của chế tài dân sự bồi hoàn thiệt hại",
+      "\"mà gây thiệt hại\" là bộ phận chế tài và thuộc nhóm chế tài xử phạt vi phạm hành chính",
+      "\"xâm phạm tính mạng, sức khỏe, danh dự, nhân phẩm, tài sản của người khác\" và thuộc chế tài hình sự",
+      "Điều luật hoàn toàn không có chế tài mà chỉ gồm Giả định và Quy định cấm đoán xâm phạm tài sản"
+    ],
+    "answer": 0,
+    "explanation": "\"Người nào có hành vi xâm phạm... mà gây thiệt hại\" là Giả định; \"thì phải bồi thường\" là bộ phận Chế tài (chế tài dân sự mang tính bồi hoàn thiệt hại)."
+  },
+  {
+    "id": 24,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Xét quy định: \"Sinh viên sư phạm được Nhà nước hỗ trợ tiền đóng học phí và chi phí sinh hoạt; nếu sau khi tốt nghiệp không công tác trong ngành giáo dục theo cam kết thì phải bồi hoàn kinh phí hỗ trợ.\" Phần \"thì phải bồi hoàn kinh phí hỗ trợ\" giữ vai trò là bộ phận nào?",
+    "options": [
+      "Bộ phận Quy định trao quyền cho sinh viên sư phạm lựa chọn hưởng chính sách hỗ trợ học tập",
+      "Bộ phận Giả định mô tả điều kiện tuyển sinh đầu vào của các trường đại học đào tạo giáo viên",
+      "Bộ phận Quy định cấm đoán không cho sinh viên sư phạm chuyển đổi ngành nghề sau khi ra trường",
+      "Bộ phận Chế tài nêu hậu quả pháp lý bất lợi khi chủ thể không thực hiện đúng cam kết ban đầu"
+    ],
+    "answer": 3,
+    "explanation": "\"thì phải bồi hoàn kinh phí hỗ trợ\" nêu hậu quả pháp lý bất lợi về tài chính áp dụng khi sinh viên vi phạm cam kết công tác trong ngành giáo dục, do đó là bộ phận Chế tài."
+  },
+  {
+    "id": 25,
+    "topic": "1. Quy phạm pháp luật & Cơ cấu 3 bộ phận",
+    "question": "Văn bản hoặc mệnh lệnh nào sau đây KHÔNG phải là quy phạm pháp luật?",
+    "options": [
+      "Quyết định xử phạt 2.000.000 đồng của cảnh sát giao thông với riêng anh Nguyễn Văn A vì đi ngược chiều",
+      "Điều khoản trong Luật Giáo dục quy định chuẩn trình độ đào tạo đối với giáo viên mầm non và phổ thông",
+      "Quy định của Luật Giao thông buộc người đi bộ phải đi đúng phần đường, vỉa hè dành cho người đi bộ",
+      "Điều khoản trong Bộ luật Dân sự quy định cá nhân có quyền để lại tài sản của mình cho người khác thừa kế"
+    ],
+    "answer": 0,
+    "explanation": "Quyết định xử phạt riêng anh Nguyễn Văn A là văn bản áp dụng pháp luật cá biệt (chỉ áp dụng một lần cho một chủ thể cụ thể), không mang tính quy phạm phổ biến như QPPL."
+  },
+  {
+    "id": 26,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Dấu hiệu pháp lý nào sau đây là tiêu chuẩn cốt lõi để xác định một văn bản là Văn bản quy phạm pháp luật (VBQPPL)?",
+    "options": [
+      "Được soạn thảo bởi bất kỳ cơ quan hành chính nào và có chữ ký xác nhận của thủ trưởng đơn vị",
+      "Chỉ cần mang tiêu đề là Quyết định hoặc Nghị quyết và được phổ biến rộng rãi trên báo chí",
+      "Chứa quy tắc xử sự chung, được ban hành đúng thẩm quyền, hình thức và trình tự luật định",
+      "Áp dụng một lần đối với vụ việc cụ thể nhằm giải quyết khiếu nại hành chính của công dân"
+    ],
+    "answer": 2,
+    "explanation": "VBQPPL phải có chứa quy phạm pháp luật (quy tắc xử sự chung, áp dụng nhiều lần), được ban hành đúng thẩm quyền, hình thức, trình tự và thủ tục theo luật định."
+  },
+  {
+    "id": 27,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Trong hệ thống văn bản quy phạm pháp luật nước CHXHCN Việt Nam, văn bản nào giữ vị trí có hiệu lực pháp lý cao nhất?",
+    "options": [
+      "Nghị quyết liên tịch giữa Chính phủ với Đoàn Chủ tịch Ủy ban Trung ương MTTQ Việt Nam",
+      "Hiến pháp nước CHXHCN Việt Nam — văn bản tối cao mà mọi văn bản khác không được trái",
+      "Pháp lệnh của Ủy ban thường vụ Quốc hội ban hành trong thời gian Quốc hội không họp",
+      "Bộ luật Hình sự và Bộ luật Dân sự do Quốc hội thông qua theo thủ tục đặc biệt"
+    ],
+    "answer": 1,
+    "explanation": "Hiến pháp là luật cơ bản, đứng vị trí số 1 có hiệu lực pháp lý cao nhất trong toàn bộ hệ thống VBQPPL Việt Nam."
+  },
+  {
+    "id": 28,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Theo thứ bậc hiệu lực của Luật Ban hành VBQPPL 2015, văn bản nào dưới đây có hiệu lực pháp lý cao hơn Nghị định của Chính phủ?",
+    "options": [
+      "Thông tư liên tịch giữa Chánh án Tòa án nhân dân tối cao với Viện trưởng Viện kiểm sát nhân dân tối cao",
+      "Nghị quyết của Hội đồng Thẩm phán Tòa án nhân dân tối cao hướng dẫn áp dụng thống nhất pháp luật",
+      "Lệnh, Quyết định của Chủ tịch nước và Pháp lệnh, Nghị quyết của Ủy ban thường vụ Quốc hội",
+      "Quyết định của Thủ tướng Chính phủ về chế độ hỗ trợ giáo dục tại vùng khó khăn"
+    ],
+    "answer": 2,
+    "explanation": "Thứ bậc từ cao xuống thấp: Hiến pháp → Bộ luật/Luật/NQ QH → Pháp lệnh/NQ UBTVQH → Lệnh/QĐ Chủ tịch nước → Nghị định Chính phủ → QĐ Thủ tướng → NQ HĐTP TANDTC → Thông tư."
+  },
+  {
+    "id": 29,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Theo thứ bậc hiệu lực từ cao xuống thấp, vị trí xếp hạng đúng của bốn loại văn bản ở Trung ương dưới đây là gì?",
+    "options": [
+      "Nghị định Chính phủ → Quyết định Thủ tướng → Nghị quyết HĐTP TAND tối cao → Thông tư Bộ trưởng",
+      "Nghị quyết HĐTP TAND tối cao → Nghị định Chính phủ → Quyết định Thủ tướng → Thông tư Bộ trưởng",
+      "Nghị định Chính phủ → Thông tư Bộ trưởng → Quyết định Thủ tướng → Nghị quyết HĐTP TAND tối cao",
+      "Quyết định Thủ tướng → Nghị định Chính phủ → Nghị quyết HĐTP TAND tối cao → Thông tư Bộ trưởng"
+    ],
+    "answer": 0,
+    "explanation": "Theo Luật Ban hành VBQPPL 2015, thứ bậc hiệu lực lần lượt là: (5) Nghị định của Chính phủ → (6) Quyết định của Thủ tướng Chính phủ → (7) Nghị quyết HĐTP TAND tối cao → (8) Thông tư của Bộ trưởng."
+  },
+  {
+    "id": 30,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Theo Luật Ban hành VBQPPL 2015, Quốc hội có thẩm quyền ban hành những loại văn bản quy phạm pháp luật nào sau đây?",
+    "options": [
+      "Hiến pháp, Bộ luật, Luật, Pháp lệnh và Nghị quyết liên tịch",
+      "Hiến pháp, Bộ luật, Luật, Pháp lệnh và Nghị định",
+      "Hiến pháp, Bộ luật, Luật và Nghị quyết của Quốc hội",
+      "Bộ luật, Luật, Pháp lệnh và Lệnh công bố luật"
+    ],
+    "answer": 2,
+    "explanation": "Quốc hội ban hành Hiến pháp, Bộ luật, Luật và Nghị quyết. Quốc hội KHÔNG ban hành Pháp lệnh (thuộc thẩm quyền của Ủy ban thường vụ Quốc hội)."
+  },
+  {
+    "id": 31,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Cơ quan nào dưới đây có thẩm quyền ban hành \"Pháp lệnh\" trong hệ thống văn bản quy phạm pháp luật Việt Nam?",
+    "options": [
+      "Ủy ban thường vụ Quốc hội nước CHXHCN Việt Nam",
+      "Chủ tịch nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+      "Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam"
+    ],
+    "answer": 0,
+    "explanation": "Pháp lệnh, Nghị quyết của UBTVQH và Nghị quyết liên tịch giữa UBTVQH với ĐCT UBTƯ MTTQ Việt Nam thuộc thẩm quyền ban hành của Ủy ban thường vụ Quốc hội."
+  },
+  {
+    "id": 32,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Chủ tịch nước CHXHCN Việt Nam có thẩm quyền ban hành những loại văn bản quy phạm pháp luật nào?",
+    "options": [
+      "Nghị định và Chỉ thị điều hành công tác đối ngoại",
+      "Pháp lệnh và Nghị quyết theo ủy quyền của Quốc hội",
+      "Lệnh và Thông tư hướng dẫn về quốc tịch, đặc xá",
+      "Lệnh và Quyết định của Chủ tịch nước"
+    ],
+    "answer": 3,
+    "explanation": "Theo hệ thống VBQPPL, Chủ tịch nước ban hành Lệnh và Quyết định (đứng ngay sau Pháp lệnh/NQ của UBTVQH và trên Nghị định của Chính phủ)."
+  },
+  {
+    "id": 33,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Nhận định nào sau đây phân biệt ĐÚNG thẩm quyền ban hành VBQPPL của Chính phủ và Thủ tướng Chính phủ?",
+    "options": [
+      "Chính phủ ban hành Nghị định và Thông tư hướng dẫn; Thủ tướng Chính phủ ban hành Pháp lệnh và Lệnh",
+      "Cả Chính phủ và Thủ tướng Chính phủ đều có thẩm quyền ban hành Nghị định và Thông tư trong quản lý nhà nước",
+      "Chính phủ ban hành Quyết định hành chính chung; Thủ tướng Chính phủ ban hành Nghị định thi hành luật",
+      "Chính phủ ban hành Nghị định (và NQ liên tịch với ĐCT UBTƯ MTTQ VN); Thủ tướng ban hành Quyết định"
+    ],
+    "answer": 3,
+    "explanation": "Chính phủ ban hành Nghị định (và NQ liên tịch với ĐCT UBTƯ MTTQ VN), KHÔNG ban hành Thông tư; Thủ tướng Chính phủ ban hành Quyết định."
+  },
+  {
+    "id": 34,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Trong hệ thống cơ quan tư pháp, bộ ngành và kiểm toán ở Trung ương, sự ghép cặp nào sau đây là CHÍNH XÁC?",
+    "options": [
+      "HĐTP TANDTC ra Nghị quyết; Chánh án, Viện trưởng, Bộ trưởng ra Thông tư; Tổng KTNN ra Quyết định",
+      "Tổng Kiểm toán nhà nước ban hành Thông tư; Chánh án TAND tối cao ban hành Pháp lệnh xét xử",
+      "Viện trưởng VKSND tối cao ban hành Quyết định; Thủ trưởng cơ quan ngang bộ ban hành Lệnh và Nghị quyết",
+      "Hội đồng Thẩm phán TAND tối cao ban hành Thông tư; Bộ trưởng ban hành Nghị định chuyên ngành"
+    ],
+    "answer": 0,
+    "explanation": "HĐTP TAND tối cao ban hành Nghị quyết; Chánh án TANDTC, Viện trưởng VKSNDTC, Bộ trưởng, Thủ trưởng cơ quan ngang bộ ban hành Thông tư; Tổng Kiểm toán nhà nước ban hành Quyết định."
+  },
+  {
+    "id": 35,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Ở chính quyền địa phương, Hội đồng nhân dân (HĐND) và Ủy ban nhân dân (UBND) lần lượt ban hành loại văn bản quy phạm pháp luật nào?",
+    "options": [
+      "HĐND ban hành Pháp lệnh địa phương; UBND ban hành Nghị định triển khai luật tại địa bàn",
+      "HĐND ban hành Quyết định và Thông tư; UBND ban hành Nghị quyết và Chỉ thị điều hành",
+      "Cả HĐND và UBND các cấp ở địa phương đều thống nhất ban hành chung loại văn bản là Nghị quyết",
+      "HĐND ban hành Nghị quyết; UBND ban hành Quyết định trong phạm vi thẩm quyền được giao"
+    ],
+    "answer": 3,
+    "explanation": "Nguyên tắc dễ nhớ: cơ quan đại diện quyền lực ở địa phương (HĐND) ban hành Nghị quyết; cơ quan chấp hành – hành chính (UBND) ban hành Quyết định."
+  },
+  {
+    "id": 36,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Theo cập nhật tổ chức chính quyền địa phương từ ngày 01/7/2025 tại Việt Nam, hệ thống chính quyền địa phương ban hành VBQPPL thay đổi như thế nào so với mô hình 3 cấp trước đây?",
+    "options": [
+      "Giữ nguyên đầy đủ 3 cấp tỉnh, huyện, xã và bổ sung thêm cấp vùng kinh tế trọng điểm",
+      "Bỏ hoàn toàn thẩm quyền ban hành VBQPPL của cả cấp tỉnh và cấp xã, chỉ giữ lại cấp huyện",
+      "Chuyển sang mô hình chính quyền địa phương 2 cấp (cấp tỉnh và cấp xã), bỏ cấp huyện",
+      "Sáp nhập toàn bộ UBND cấp tỉnh vào các Bộ chuyên ngành ở Trung ương để thống nhất ban hành Thông tư"
+    ],
+    "answer": 2,
+    "explanation": "Từ ngày 01/7/2025, Việt Nam tổ chức chính quyền địa phương theo mô hình 2 cấp (tỉnh – xã), bỏ cấp huyện; theo Luật 2015 trước đó từng có 3 cấp tỉnh – huyện – xã và đơn vị HC-KT đặc biệt."
+  },
+  {
+    "id": 37,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Văn bản nào dưới đây KHÔNG thuộc hệ thống văn bản quy phạm pháp luật theo Luật Ban hành VBQPPL?",
+    "options": [
+      "Quyết định của Thủ tướng Chính phủ quy định chính sách tín dụng đối với học sinh, sinh viên",
+      "Nghị quyết của Hội đồng nhân dân cấp tỉnh quy định mức học phí giáo dục công lập",
+      "Thông tư của Bộ trưởng Bộ Giáo dục và Đào tạo quy định quy chế tuyển sinh đại học",
+      "Công văn hướng dẫn nghiệp vụ của Bộ Giáo dục và Đào tạo và Quyết định bổ nhiệm Hiệu trưởng"
+    ],
+    "answer": 3,
+    "explanation": "Công văn hướng dẫn nghiệp vụ và Quyết định bổ nhiệm cá nhân (văn bản áp dụng pháp luật cá biệt) không nằm trong hệ thống VBQPPL theo Luật Ban hành VBQPPL."
+  },
+  {
+    "id": 38,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Theo giáo trình căn cứ Luật Ban hành VBQPPL 2015, thời điểm có hiệu lực của toàn bộ hoặc một phần VBQPPL do cơ quan nhà nước ở Trung ương ban hành được quy định như thế nào (trừ trường hợp rút gọn)?",
+    "options": [
+      "Không sớm hơn 45 ngày kể từ ngày thông qua hoặc ký ban hành",
+      "Không sớm hơn 60 ngày kể từ ngày thông qua hoặc ký ban hành",
+      "Không sớm hơn 30 ngày kể từ ngày thông qua hoặc ký ban hành",
+      "Không sớm hơn 15 ngày kể từ ngày thông qua hoặc ký ban hành"
+    ],
+    "answer": 0,
+    "explanation": "Theo giáo trình (Luật Ban hành VBQPPL 2015), thời điểm có hiệu lực của VBQPPL do cơ quan Trung ương ban hành không sớm hơn 45 ngày kể từ ngày thông qua hoặc ký ban hành."
+  },
+  {
+    "id": 39,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Theo giáo trình (Luật Ban hành VBQPPL 2015), mốc thời điểm có hiệu lực sớm nhất đối với VBQPPL của chính quyền cấp tỉnh và cấp huyện, xã lần lượt là bao nhiêu ngày?",
+    "options": [
+      "Cấp tỉnh không sớm hơn 30 ngày; cấp huyện và cấp xã không sớm hơn 15 ngày",
+      "Cấp tỉnh không sớm hơn 20 ngày; cấp huyện và cấp xã không sớm hơn 05 ngày",
+      "Cấp tỉnh không sớm hơn 10 ngày; cấp huyện và cấp xã không sớm hơn 07 ngày",
+      "Cấp tỉnh không sớm hơn 15 ngày; cấp huyện và cấp xã không sớm hơn 10 ngày"
+    ],
+    "answer": 2,
+    "explanation": "Bộ ba con số vàng về thời điểm có hiệu lực trong giáo trình: Trung ương không sớm hơn 45 ngày, cấp tỉnh không sớm hơn 10 ngày, cấp huyện và cấp xã không sớm hơn 07 ngày."
+  },
+  {
+    "id": 40,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Theo quy định về đăng Công báo trong giáo trình Pháp luật đại cương, cơ quan ban hành VBQPPL phải gửi văn bản để đăng Công báo trong thời hạn bao nhiêu ngày kể từ ngày công bố hoặc ký ban hành?",
+    "options": [
+      "Trong thời hạn 03 ngày kể từ ngày công bố hoặc ký ban hành",
+      "Trong thời hạn 07 ngày kể từ ngày công bố hoặc ký ban hành",
+      "Trong thời hạn 05 ngày kể từ ngày công bố hoặc ký ban hành",
+      "Trong thời hạn 10 ngày kể từ ngày công bố hoặc ký ban hành"
+    ],
+    "answer": 0,
+    "explanation": "VBQPPL phải được gửi đến cơ quan Công báo để đăng Công báo trong thời hạn 03 ngày kể từ ngày công bố hoặc ký ban hành."
+  },
+  {
+    "id": 41,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Quy định nào sau đây là ĐÚNG về thẩm quyền đặt ra hiệu lực trở về trước (hồi tố) của văn bản quy phạm pháp luật?",
+    "options": [
+      "Cả cơ quan Trung ương lẫn HĐND, UBND cấp tỉnh đều được quy định hồi tố khi có yêu cầu cấp bách về ngân sách",
+      "Chỉ cơ quan Trung ương được quy định khi thật cần thiết; chính quyền địa phương tuyệt đối không được hồi tố",
+      "Mọi cơ quan nhà nước từ Trung ương đến cấp xã đều không bao giờ được phép quy định hiệu lực trở về trước",
+      "Chỉ duy nhất Chính phủ và Chủ tịch UBND cấp tỉnh có thẩm quyền quy định hồi tố đối với văn bản do mình ban hành"
+    ],
+    "answer": 1,
+    "explanation": "Chỉ trong trường hợp thật cần thiết để bảo đảm lợi ích chung, cơ quan Trung ương mới được quy định hiệu lực trở về trước; chính quyền địa phương tuyệt đối không được quy định hồi tố."
+  },
+  {
+    "id": 42,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Pháp luật Việt Nam NGHIÊM CẤM quy định hiệu lực trở về trước (hồi tố) trong trường hợp nào dưới đây?",
+    "options": [
+      "Giảm nhẹ mức xử phạt vi phạm hành chính đối với những vụ việc đang trong quá trình xem xét giải quyết",
+      "Miễn giảm nghĩa vụ đóng góp hoặc hỗ trợ bổ sung tài chính cho người dân vùng bị thiên tai",
+      "Xóa bỏ trách nhiệm pháp lý đối với hành vi trước đây bị coi là vi phạm nhưng nay không còn nguy hại",
+      "Quy định trách nhiệm pháp lý mới cho hành vi trước đó không bị xử lý, hoặc tăng nặng trách nhiệm"
+    ],
+    "answer": 3,
+    "explanation": "Pháp luật nghiêm cấm hồi tố nhằm quy định trách nhiệm pháp lý mới đối với hành vi mà lúc thực hiện pháp luật không quy định TNPL, hoặc quy định TNPL nặng hơn."
+  },
+  {
+    "id": 43,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Tình huống: Ngày 01/10/2025, UBND tỉnh X ban hành Quyết định điều chỉnh tăng mức phí sử dụng hạ tầng và ghi rõ hiệu lực áp dụng trở về trước từ ngày 01/8/2025 để truy thu. Quyết định này có hợp pháp không?",
+    "options": [
+      "Trái pháp luật, vì địa phương tuyệt đối không được hồi tố và cấm hồi tố làm tăng nghĩa vụ bất lợi",
+      "Trái pháp luật duy nhất ở chỗ thời gian hồi tố vượt quá 45 ngày kể từ ngày Chủ tịch UBND tỉnh ký ban hành",
+      "Hợp pháp, vì UBND cấp tỉnh có toàn quyền quyết định thời điểm hiệu lực văn bản trong địa bàn tỉnh",
+      "Hợp pháp nếu được HĐND tỉnh X biểu quyết thông qua bổ sung trong kỳ họp cuối năm ngay sau đó"
+    ],
+    "answer": 0,
+    "explanation": "Quyết định của UBND tỉnh X trái pháp luật vì chính quyền địa phương tuyệt đối không được quy định hiệu lực trở về trước (hồi tố), hơn nữa lại đặt ra nghĩa vụ tài chính bất lợi."
+  },
+  {
+    "id": 44,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Tình huống: Anh H thực hiện hành vi vi phạm hành chính vào tháng 3 khi Nghị định cũ quy định phạt tiền 10 triệu đồng. Tháng 5, trước khi ra quyết định xử phạt, Nghị định mới có hiệu lực giảm mức phạt hành vi đó xuống còn 4 triệu đồng. Cơ quan có thẩm quyền phải áp dụng văn bản nào?",
+    "options": [
+      "Áp dụng mức phạt trung bình là 7 triệu đồng để bảo đảm hài hòa giữa Nghị định cũ và Nghị định mới",
+      "Áp dụng Nghị định mới với mức phạt 4 triệu đồng vì văn bản mới quy định trách nhiệm pháp lý nhẹ hơn",
+      "Miễn hoàn toàn việc xử phạt vì có sự xung đột giữa hai nghị định của Chính phủ trong cùng một năm",
+      "Áp dụng Nghị định cũ với mức phạt 10 triệu đồng vì hành vi xảy ra tại thời điểm Nghị định cũ còn hiệu lực"
+    ],
+    "answer": 1,
+    "explanation": "Theo nguyên tắc 4 áp dụng VBQPPL: khi văn bản mới quy định trách nhiệm pháp lý nhẹ hơn hoặc không quy định trách nhiệm pháp lý nữa thì áp dụng quy định của văn bản mới (hồi tố có lợi)."
+  },
+  {
+    "id": 45,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Theo nguyên tắc chung về áp dụng VBQPPL theo thời gian, đối với một hành vi xảy ra tại một thời điểm cụ thể thì áp dụng văn bản nào?",
+    "options": [
+      "Áp dụng văn bản đang có hiệu lực tại thời điểm xảy ra hành vi, trừ trường hợp hồi tố có lợi hơn",
+      "Cho phép người thực hiện hành vi tùy ý lựa chọn văn bản có hiệu lực trước hoặc sau thời điểm vi phạm",
+      "Tạm dừng giải quyết vụ việc để chờ Quốc hội ban hành luật mới điều chỉnh riêng cho hành vi đã xảy ra",
+      "Luôn luôn áp dụng văn bản được ban hành sớm nhất trong lịch sử lập pháp về lĩnh vực xã hội đó"
+    ],
+    "answer": 0,
+    "explanation": "Nguyên tắc 1: VBQPPL được áp dụng từ thời điểm bắt đầu có hiệu lực; áp dụng văn bản đang có hiệu lực đối với hành vi xảy ra tại thời điểm đó (trừ trường hợp có quy định hiệu lực trở về trước có lợi)."
+  },
+  {
+    "id": 46,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Tình huống: Thông tư do Bộ trưởng Bộ Y ban hành năm 2025 có một điều khoản mâu thuẫn với Nghị định của Chính phủ ban hành năm 2023 về cùng một vấn đề điều kiện hành nghề. Cơ quan áp dụng pháp luật xử lý theo nguyên tắc nào?",
+    "options": [
+      "Áp dụng Thông tư của Bộ trưởng Bộ Y vì văn bản này được ban hành sau nên cập nhật thực tiễn hơn",
+      "Áp dụng Nghị định của Chính phủ vì khi có mâu thuẫn thì áp dụng văn bản có hiệu lực pháp lý cao hơn",
+      "Áp dụng Thông tư đối với cơ quan thuộc Bộ Y quản lý, còn các ngành khác thì áp dụng Nghị định Chính phủ",
+      "Tạm đình chỉ hiệu lực của cả Nghị định và Thông tư cho đến khi Quốc hội trực tiếp phân xử"
+    ],
+    "answer": 1,
+    "explanation": "Theo nguyên tắc 2: khi các VBQPPL có quy định khác nhau về cùng một vấn đề thì áp dụng văn bản có hiệu lực pháp lý cao hơn. Nghị định của Chính phủ có hiệu lực cao hơn Thông tư của Bộ trưởng (bất kể Thông tư ban hành sau)."
+  },
+  {
+    "id": 47,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Tình huống: Chính phủ ban hành Nghị định số 12 năm 2021 và sau đó ban hành Nghị định số 45 năm 2025 có quy định khác nhau về cùng một vấn đề chuyên môn mà chưa nêu rõ điều khoản bãi bỏ. Phải áp dụng văn bản nào?",
+    "options": [
+      "Áp dụng Nghị định nào có số lượng điều khoản chi tiết hơn đối với trường hợp đang giải quyết",
+      "Bắt buộc yêu cầu Tòa án nhân dân tối cao lựa chọn một trong hai Nghị định để áp dụng thống nhất",
+      "Áp dụng Nghị định số 45 năm 2025 theo nguyên tắc cùng một cơ quan thì áp dụng văn bản ra sau",
+      "Áp dụng Nghị định số 12 năm 2021 vì văn bản ra đời trước đã tạo lập trật tự pháp lý ổn định hơn"
+    ],
+    "answer": 2,
+    "explanation": "Theo nguyên tắc 3: khi các VBQPPL do cùng một cơ quan ban hành có quy định khác nhau về cùng một vấn đề thì áp dụng quy định của văn bản ban hành sau."
+  },
+  {
+    "id": 48,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Tình huống: Một quy định trong Luật Thương mại Việt Nam có nội dung khác với quy định của một Điều ước quốc tế mà Việt Nam là thành viên về cùng một vấn đề giao thương. Nguyên tắc áp dụng pháp luật ở đây là gì?",
+    "options": [
+      "Bắt buộc ưu tiên áp dụng Luật Thương mại Việt Nam trong mọi tình huống để giữ vững chủ quyền",
+      "Ưu tiên áp dụng quy định của Điều ước quốc tế mà Việt Nam là thành viên, trừ trường hợp Hiến pháp",
+      "Chỉ áp dụng Điều ước quốc tế sau khi Quốc hội Việt Nam sửa đổi toàn bộ Luật Thương mại cho trùng khớp",
+      "Cho phép doanh nghiệp tùy chọn áp dụng Luật Việt Nam hoặc Điều ước quốc tế theo thỏa thuận riêng"
+    ],
+    "answer": 1,
+    "explanation": "Theo nguyên tắc 5: trường hợp VBQPPL trong nước và Điều ước quốc tế mà CHXHCN Việt Nam là thành viên có quy định khác nhau về cùng một vấn đề thì áp dụng quy định của Điều ước quốc tế đó, trừ Hiến pháp."
+  },
+  {
+    "id": 49,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Điểm ngoại lệ đặc biệt trong nguyên tắc giải quyết xung đột giữa văn bản quy phạm pháp luật trong nước và Điều ước quốc tế mà Việt Nam là thành viên là gì?",
+    "options": [
+      "Nếu quy định của Điều ước quốc tế trái với Pháp lệnh của UBTVQH thì phải ưu tiên áp dụng Pháp lệnh",
+      "Nếu quy định của Điều ước quốc tế trái với Hiến pháp Việt Nam thì phải ưu tiên áp dụng Hiến pháp",
+      "Nếu quy định của Điều ước quốc tế trái với Nghị định của Chính phủ thì phải ưu tiên áp dụng Nghị định",
+      "Nếu quy định của Điều ước quốc tế trái với Bộ luật Dân sự thì phải ưu tiên áp dụng Bộ luật Dân sự"
+    ],
+    "answer": 1,
+    "explanation": "Hiến pháp có hiệu lực pháp lý tối cao; nguyên tắc ưu tiên Điều ước quốc tế có ngoại lệ duy nhất là \"trừ Hiến pháp\"."
+  },
+  {
+    "id": 50,
+    "topic": "2. Hệ thống Văn bản QPPL, Hiệu lực & Nguyên tắc áp dụng",
+    "question": "Thứ tự sắp xếp ĐÚNG theo chiều giảm dần hiệu lực pháp lý của bốn văn bản quy phạm pháp luật sau đây là gì?",
+    "options": [
+      "Pháp lệnh UBTVQH → Quyết định Thủ tướng → Nghị định Chính phủ → Nghị quyết HĐND cấp tỉnh",
+      "Nghị định Chính phủ → Pháp lệnh UBTVQH → Quyết định Thủ tướng → Nghị quyết HĐND cấp tỉnh",
+      "Pháp lệnh UBTVQH → Nghị định Chính phủ → Quyết định Thủ tướng → Nghị quyết HĐND cấp tỉnh",
+      "Quyết định Thủ tướng → Pháp lệnh UBTVQH → Nghị định Chính phủ → Nghị quyết HĐND cấp tỉnh"
+    ],
+    "answer": 2,
+    "explanation": "Theo thứ bậc trong Luật Ban hành VBQPPL 2015: Pháp lệnh UBTVQH (bậc 3) → Nghị định Chính phủ (bậc 5) → Quyết định Thủ tướng (bậc 6) → Nghị quyết HĐND cấp tỉnh (bậc 9)."
+  },
+  {
+    "id": 51,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Khái niệm nào sau đây diễn đạt chính xác nhất bản chất của Quan hệ pháp luật (QHPL)?",
+    "options": [
+      "Quan hệ tổ chức hành chính chỉ tồn tại nội bộ giữa các cơ quan nhà nước cấp trên và cấp dưới",
+      "Quan hệ xã hội được QPPL điều chỉnh, trong đó các bên có quyền và nghĩa vụ được Nhà nước bảo đảm",
+      "Mối liên hệ đạo đức, tình cảm giữa những người thân trong gia đình được duy trì nhờ phong tục tập quán",
+      "Mọi mối quan hệ giao tiếp hằng ngày phát sinh tự nhiên giữa các cá nhân trong đời sống cộng đồng"
+    ],
+    "answer": 1,
+    "explanation": "QHPL là quan hệ xã hội được các quy phạm pháp luật điều chỉnh, trong đó các bên tham gia có quyền chủ thể và nghĩa vụ pháp lý tương ứng, được Nhà nước bảo đảm thực hiện."
+  },
+  {
+    "id": 52,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Đặc điểm nào sau đây KHÔNG phải là đặc trưng cơ bản của Quan hệ pháp luật?",
+    "options": [
+      "Xuất hiện và tồn tại trên cơ sở quy phạm pháp luật điều chỉnh quan hệ xã hội tương ứng",
+      "Các bên tham gia gắn bó với nhau bởi quyền chủ thể và nghĩa vụ pháp lý mang tính tương ứng",
+      "Mang tính ý chí (ý chí của Nhà nước và ý chí của các bên chủ thể tham gia quan hệ)",
+      "Được thực hiện hoàn toàn dựa vào sự tự nguyện, không có sự bảo đảm bằng cưỡng chế nhà nước"
+    ],
+    "answer": 3,
+    "explanation": "QHPL được bảo đảm thực hiện bằng sức mạnh cưỡng chế nhà nước (không chỉ dựa vào sự tự nguyện hay dư luận xã hội)."
+  },
+  {
+    "id": 53,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Trong các mối quan hệ xã hội sau đây, mối quan hệ nào KHÔNG phải là quan hệ pháp luật?",
+    "options": [
+      "Quan hệ ký hợp đồng thuê phòng trọ giữa sinh viên đại học và chủ nhà trọ",
+      "Quan hệ kết bạn và hẹn nhau đi xem phim cuối tuần giữa hai sinh viên cùng lớp đại học",
+      "Quan hệ vay vốn tín dụng sinh viên giữa gia đình sinh viên và Ngân hàng Chính sách xã hội",
+      "Quan hệ đăng ký kết hôn hợp pháp giữa nam và nữ tại Ủy ban nhân dân cấp xã"
+    ],
+    "answer": 1,
+    "explanation": "Quan hệ bạn bè, hẹn đi xem phim là quan hệ xã hội thông thường (không được QPPL điều chỉnh và không làm phát sinh quyền, nghĩa vụ pháp lý mang tính cưỡng chế)."
+  },
+  {
+    "id": 54,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Cấu thành của một Quan hệ pháp luật hoàn chỉnh bao gồm đúng ba yếu tố nào sau đây?",
+    "options": [
+      "Mặt khách quan, mặt chủ quan và mức độ lỗi của các bên tham gia giao dịch",
+      "Năng lực pháp luật, năng lực hành vi và sự kiện pháp lý phát sinh trong thực tế",
+      "Giả định, quy định và chế tài của quy phạm pháp luật điều chỉnh quan hệ đó",
+      "Chủ thể, nội dung (quyền, nghĩa vụ pháp lý) và khách thể của quan hệ pháp luật"
+    ],
+    "answer": 3,
+    "explanation": "3 yếu tố cấu thành QHPL là: Chủ thể, Nội dung (quyền chủ thể & nghĩa vụ pháp lý) và Khách thể. Tránh nhầm với 3 bộ phận của QPPL hoặc 4 yếu tố cấu thành VPPL."
+  },
+  {
+    "id": 55,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Để trở thành chủ thể của Quan hệ pháp luật, cá nhân hoặc tổ chức phải có Năng lực chủ thể. Công thức đúng của Năng lực chủ thể là gì?",
+    "options": [
+      "Năng lực chủ thể = Quyền chủ thể + Nghĩa vụ pháp lý tương ứng",
+      "Năng lực chủ thể = Năng lực pháp luật + Năng lực hành vi",
+      "Năng lực chủ thể = Năng lực hành vi + Năng lực chịu trách nhiệm hình sự",
+      "Năng lực chủ thể = Năng lực tài chính + Năng lực nhận thức xã hội"
+    ],
+    "answer": 1,
+    "explanation": "Năng lực chủ thể của cá nhân, tổ chức được cấu thành từ hai thuộc tính gắn bó mật thiết: Năng lực pháp luật + Năng lực hành vi."
+  },
+  {
+    "id": 56,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Nhận định nào sau đây là ĐÚNG về thời điểm phát sinh và chấm dứt Năng lực pháp luật dân sự của cá nhân?",
+    "options": [
+      "Phát sinh khi cá nhân được cấp thẻ căn cước công dân và chấm dứt khi ra nước ngoài sinh sống",
+      "Phát sinh khi cá nhân đủ 15 tuổi có thu nhập riêng và chấm dứt khi cá nhân mất việc làm",
+      "Chỉ phát sinh khi cá nhân đủ 18 tuổi và chấm dứt khi cá nhân đến tuổi nghỉ hưu",
+      "Phát sinh từ khi cá nhân sinh ra và chấm dứt khi cá nhân đó chết đi"
+    ],
+    "answer": 3,
+    "explanation": "Năng lực pháp luật của cá nhân là khả năng có quyền và nghĩa vụ pháp lý do Nhà nước quy định, phát sinh từ khi sinh ra và chấm dứt khi chết."
+  },
+  {
+    "id": 57,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Năng lực hành vi của cá nhân được hiểu đúng là gì và phụ thuộc chủ yếu vào những yếu tố nào?",
+    "options": [
+      "Là khả năng tự mình xác lập, thực hiện quyền và nghĩa vụ pháp lý; phụ thuộc chủ yếu vào độ tuổi và khả năng nhận thức",
+      "Là khả năng nắm giữ tài sản thừa kế từ cha mẹ; phụ thuộc hoàn toàn vào thời điểm cá nhân được khai sinh hợp pháp",
+      "Là quyền yêu cầu cơ quan tư pháp bảo vệ lợi ích; phụ thuộc duy nhất vào nơi đăng ký thường trú của cá nhân đó",
+      "Là khả năng được hưởng mọi quyền công dân theo Hiến pháp; phụ thuộc chủ yếu vào trình độ học vấn và mức thu nhập cá nhân"
+    ],
+    "answer": 0,
+    "explanation": "Năng lực hành vi là khả năng bằng chính hành vi của mình xác lập, thực hiện quyền và nghĩa vụ pháp lý, phụ thuộc chủ yếu vào độ tuổi và tình trạng nhận thức, điều khiển hành vi."
+  },
+  {
+    "id": 58,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Điểm khác biệt cơ bản giữa cá nhân và tổ chức (pháp nhân) về thời điểm phát sinh năng lực pháp luật và năng lực hành vi là gì?",
+    "options": [
+      "Ở cá nhân, hai năng lực phát sinh đồng thời khi sinh ra; ở tổ chức, năng lực hành vi chỉ có sau 5 năm hoạt động",
+      "Tổ chức chỉ có năng lực hành vi mà không có năng lực pháp luật; cá nhân chỉ có năng lực pháp luật mà không có năng lực hành vi",
+      "Ở cả cá nhân và tổ chức, năng lực hành vi luôn xuất hiện trước năng lực pháp luật một khoảng thời gian nhất định",
+      "Cá nhân có NLPL từ khi sinh, NLHV phát triển theo độ tuổi; tổ chức có đồng thời cả hai năng lực khi thành lập hợp pháp"
+    ],
+    "answer": 3,
+    "explanation": "Cá nhân có NLPL từ khi sinh ra, còn NLHV phát triển dần theo độ tuổi và trí tuệ. Tổ chức (pháp nhân) có NLPL và NLHV phát sinh đồng thời khi thành lập hợp pháp và chấm dứt đồng thời khi giải thể/phá sản."
+  },
+  {
+    "id": 59,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Tình huống: Bé An (5 tuổi) được ông nội để lại di chúc thừa kế một căn nhà hợp pháp. Nhận định nào sau đây là ĐÚNG về tư cách chủ thể của bé An?",
+    "options": [
+      "Căn nhà bắt buộc phải sung công quỹ nhà nước vì trẻ em dưới 6 tuổi không được đứng tên quyền sở hữu tài sản",
+      "Bé An không thể nhận thừa kế vì chưa đủ 18 tuổi nên hoàn toàn chưa có năng lực pháp luật dân sự",
+      "Bé An đã có đủ cả năng lực pháp luật lẫn năng lực hành vi đầy đủ để tự mình ký hợp đồng bán căn nhà đó",
+      "Bé An có năng lực pháp luật để thừa kế nhà, nhưng giao dịch phải qua người đại diện vì chưa có NLHV"
+    ],
+    "answer": 3,
+    "explanation": "Bé An có năng lực pháp luật từ khi sinh ra nên hoàn toàn có quyền hưởng thừa kế căn nhà; tuy nhiên bé chưa có năng lực hành vi nên mọi giao dịch quản lý, định đoạt phải thông qua người đại diện theo pháp luật."
+  },
+  {
+    "id": 60,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Tình huống: Ông M mắc bệnh tâm thần nặng, không còn khả năng nhận thức và làm chủ hành vi nên đã bị Tòa án ra quyết định tuyên bố mất năng lực hành vi dân sự. Ông M còn năng lực pháp luật không?",
+    "options": [
+      "Không còn, vì khi mất năng lực hành vi thì mọi quyền và nghĩa vụ pháp lý của công dân cũng chấm dứt ngay lập tức",
+      "Vẫn còn năng lực pháp luật dân sự (quyền sở hữu tài sản, hưởng thừa kế...), chỉ mất năng lực hành vi dân sự",
+      "Bị mất đồng thời cả năng lực pháp luật lẫn quốc tịch Việt Nam kể từ ngày bản án của Tòa án có hiệu lực",
+      "Chỉ còn năng lực pháp luật nếu được Ủy ban nhân dân cấp xã cấp giấy xác nhận gia hạn từng năm một"
+    ],
+    "answer": 1,
+    "explanation": "Người bị Tòa án tuyên bố mất năng lực hành vi dân sự chỉ mất khả năng tự mình thực hiện giao dịch (NLHVDS), còn năng lực pháp luật dân sự của họ vẫn tồn tại cho đến khi chết."
+  },
+  {
+    "id": 61,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Yếu tố \"Nội dung\" của một Quan hệ pháp luật bao gồm những thành phần nào sau đây?",
+    "options": [
+      "Các tài sản vật chất, tiền tệ và giá trị tinh thần mà các bên mong muốn đạt được",
+      "Quyền chủ thể và nghĩa vụ pháp lý tương ứng của các bên tham gia quan hệ pháp luật",
+      "Tên gọi, địa chỉ và năng lực hành vi của cá nhân, tổ chức tham gia ký kết hợp đồng",
+      "Những sự biến tự nhiên và hành vi pháp lý làm phát sinh hoặc chấm dứt quan hệ xã hội"
+    ],
+    "answer": 1,
+    "explanation": "Nội dung của QHPL gồm hai mặt gắn bó chặt chẽ là quyền chủ thể (điều chủ thể được làm, được yêu cầu) và nghĩa vụ pháp lý (điều chủ thể phải làm hoặc không được làm)."
+  },
+  {
+    "id": 62,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Nội dung nào sau đây phản ánh đầy đủ nhất bản chất của \"Quyền chủ thể\" trong Quan hệ pháp luật?",
+    "options": [
+      "Là hậu quả pháp lý bất lợi mà chủ thể buộc phải gánh chịu trước Tòa án khi vi phạm thỏa thuận hợp đồng",
+      "Là quyền tự do hành động không có bất kỳ giới hạn nào miễn là đem lại lợi ích vật chất lớn nhất cho bản thân",
+      "Là khả năng xử sự theo pháp luật cho phép, yêu cầu bên kia thực hiện nghĩa vụ và nhờ Nhà nước bảo vệ",
+      "Là sự bắt buộc tuyệt đối buộc chủ thể phải nộp tài sản cho cơ quan quản lý nhà nước theo định kỳ"
+    ],
+    "answer": 2,
+    "explanation": "Quyền chủ thể thể hiện ở 3 khả năng: tự mình xử sự theo khuôn khổ pháp luật cho phép; yêu cầu bên kia thực hiện nghĩa vụ tương ứng; yêu cầu cơ quan nhà nước bảo vệ khi quyền bị xâm phạm."
+  },
+  {
+    "id": 63,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Đặc trưng cốt lõi của \"Nghĩa vụ pháp lý\" trong Quan hệ pháp luật là gì?",
+    "options": [
+      "Là lợi ích kinh tế trực tiếp mà các bên chủ thể cùng hướng tới khi thỏa thuận giao kết hợp đồng",
+      "Là những việc làm mang tính khuyên răn đạo đức mà chủ thể có thể tùy ý từ chối thực hiện",
+      "Là quyền năng đặc biệt giúp chủ thể đơn phương thay đổi toàn bộ điều khoản của pháp luật hiện hành",
+      "Là cách xử sự bắt buộc phải làm (hoặc không được làm) và phải chịu trách nhiệm nếu làm trái"
+    ],
+    "answer": 3,
+    "explanation": "Nghĩa vụ pháp lý là sự cần thiết, bắt buộc chủ thể phải xử sự nhất định (hành động hoặc không hành động) nhằm đáp ứng quyền của chủ thể bên kia; nếu vi phạm sẽ phải gánh chịu trách nhiệm pháp lý."
+  },
+  {
+    "id": 64,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Trong lý luận về Quan hệ pháp luật, \"Khách thể\" của Quan hệ pháp luật được định nghĩa như thế nào?",
+    "options": [
+      "Là những cá nhân và tổ chức có đủ năng lực chủ thể trực tiếp tham gia vào quan hệ pháp luật",
+      "Là toàn bộ các quyền lợi và nghĩa vụ pháp lý tương ứng được ghi nhận trong hợp đồng giữa các bên",
+      "Là những giá trị vật chất, tinh thần hoặc lợi ích xã hội mà các bên hướng tới khi tham gia QHPL",
+      "Là văn bản quy phạm pháp luật do cơ quan nhà nước có thẩm quyền ban hành để điều chỉnh quan hệ đó"
+    ],
+    "answer": 2,
+    "explanation": "Khách thể của QHPL là những giá trị vật chất, tinh thần hoặc lợi ích xã hội mà các bên chủ thể hướng tới nhằm thỏa mãn nhu cầu của mình khi tham gia QHPL."
+  },
+  {
+    "id": 65,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Tình huống: Anh A ký hợp đồng mua căn hộ chung cư của chị B với giá 3 tỷ đồng. Yếu tố nào dưới đây là Khách thể của quan hệ pháp luật mua bán này?",
+    "options": [
+      "Hành vi ký tên công chứng bản hợp đồng mua bán nhà ở tại văn phòng công chứng địa phương",
+      "Anh A và chị B — hai cá nhân có đầy đủ năng lực hành vi dân sự trực tiếp ký kết hợp đồng",
+      "Nghĩa vụ giao căn hộ đúng hẹn của chị B và nghĩa vụ thanh toán đủ 3 tỷ đồng của anh A",
+      "Căn hộ chung cư và số tiền 3 tỷ đồng mà anh A và chị B cùng hướng tới để thỏa mãn lợi ích"
+    ],
+    "answer": 3,
+    "explanation": "Trong QHPL mua bán nhà: Anh A và chị B là Chủ thể; quyền/nghĩa vụ giao nhà và trả tiền là Nội dung; căn hộ chung cư và khoản tiền 3 tỷ đồng là Khách thể."
+  },
+  {
+    "id": 66,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Tình huống: Sinh viên M ký hợp đồng vay 20 triệu đồng của Ngân hàng Chính sách xã hội để đóng học phí đại học. Trong quan hệ pháp luật vay tài sản này, Khách thể là yếu tố nào?",
+    "options": [
+      "Quyền yêu cầu giải ngân của sinh viên M và nghĩa vụ hoàn trả gốc, lãi đúng hạn sau khi ra trường",
+      "Khoản tiền vay 20 triệu đồng và lợi ích tài sản (tiền vốn, lãi vay) mà các bên cùng hướng tới",
+      "Bộ luật Dân sự và Quyết định của Thủ tướng Chính phủ về chương trình tín dụng sinh viên",
+      "Sinh viên M và Ngân hàng Chính sách xã hội nơi trực tiếp phê duyệt hồ sơ tín dụng"
+    ],
+    "answer": 1,
+    "explanation": "Khách thể của QHPL vay tiền là khoản tiền vay 20 triệu đồng và lợi ích vật chất (vốn sử dụng học tập, lãi suất) mà sinh viên M và ngân hàng hướng tới."
+  },
+  {
+    "id": 67,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Tình huống: Anh K và chị H tự nguyện đăng ký kết hôn hợp pháp tại Ủy ban nhân dân xã. Khách thể của quan hệ pháp luật hôn nhân giữa hai người thuộc loại giá trị nào?",
+    "options": [
+      "Nghĩa vụ chung thủy, yêu thương và cùng nhau chăm sóc con cái theo Luật Hôn nhân và Gia đình",
+      "Tờ giấy chứng nhận đăng ký kết hôn do Chủ tịch Ủy ban nhân dân xã ký cấp cho hai người",
+      "Giá trị tinh thần, tình cảm gia đình và lợi ích chung của vợ chồng trong đời sống hôn nhân",
+      "Hành vi cùng đến trụ sở Ủy ban nhân dân xã nộp hồ sơ và ký vào sổ hộ tịch theo thủ tục"
+    ],
+    "answer": 2,
+    "explanation": "Khách thể của QHPL không chỉ là giá trị vật chất mà còn có thể là giá trị tinh thần. Trong QHPL hôn nhân, khách thể là giá trị tinh thần, tình cảm gia đình và lợi ích chung của đời sống vợ chồng."
+  },
+  {
+    "id": 68,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Tình huống: Sinh viên T ký hợp đồng thuê phòng trọ của bà P với giá 2,5 triệu đồng/tháng. Trong quan hệ pháp luật này, \"nghĩa vụ trả tiền thuê đúng hạn của T và quyền nhận tiền thuê của bà P\" thuộc yếu tố cấu thành nào?",
+    "options": [
+      "Thuộc yếu tố Khách thể vì liên quan đến số tiền 2,5 triệu đồng thanh toán hằng tháng",
+      "Thuộc yếu tố Nội dung vì thể hiện trực tiếp quyền chủ thể và nghĩa vụ pháp lý tương ứng",
+      "Thuộc yếu tố Chủ thể vì gắn trực tiếp với nhân thân của sinh viên T và chủ nhà trọ là bà P",
+      "Thuộc yếu tố Sự kiện pháp lý vì làm chấm dứt hợp đồng thuê trọ sau mỗi kỳ thanh toán"
+    ],
+    "answer": 1,
+    "explanation": "Quyền nhận tiền thuê của bà P và nghĩa vụ trả tiền thuê đúng hạn của sinh viên T chính là yếu tố Nội dung của QHPL thuê nhà."
+  },
+  {
+    "id": 69,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Vai trò của \"Sự kiện pháp lý\" đối với Quan hệ pháp luật là gì?",
+    "options": [
+      "Là điều kiện độ tuổi và sức khỏe tâm thần giúp cá nhân được công nhận có năng lực hành vi đầy đủ",
+      "Là toàn bộ các quy phạm pháp luật được Quốc hội ban hành nhằm định hướng hành vi của mọi công dân",
+      "Là những sự kiện thực tế xảy ra mà pháp luật gắn với việc phát sinh, thay đổi hoặc chấm dứt QHPL",
+      "Là bản án cuối cùng của Tòa án nhân dân giải quyết dứt điểm mọi tranh chấp phát sinh trong xã hội"
+    ],
+    "answer": 2,
+    "explanation": "Sự kiện pháp lý là những hoàn cảnh, tình huống thực tế xảy ra mà pháp luật gắn liền với việc làm phát sinh, thay đổi hoặc chấm dứt một quan hệ pháp luật cụ thể."
+  },
+  {
+    "id": 70,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Tiêu chí cơ bản để phân loại Sự kiện pháp lý thành \"Sự biến pháp lý\" và \"Hành vi pháp lý\" là gì?",
+    "options": [
+      "Căn cứ vào việc sự kiện đó thuộc phạm vi điều chỉnh của luật hình sự hay luật dân sự",
+      "Căn cứ vào chủ thể chịu tác động của sự kiện là cơ quan nhà nước hay cá nhân công dân",
+      "Căn cứ vào mức độ thiệt hại về tài sản lớn hay nhỏ mà sự kiện đó gây ra cho xã hội",
+      "Căn cứ vào dấu hiệu ý chí của con người (sự kiện xảy ra có phụ thuộc vào ý chí con người hay không)"
+    ],
+    "answer": 3,
+    "explanation": "Căn cứ vào ý chí con người, sự kiện pháp lý chia thành 2 loại: Sự biến pháp lý (không phụ thuộc ý chí con người) và Hành vi pháp lý (phụ thuộc ý chí con người)."
+  },
+  {
+    "id": 71,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Tình huống: Một cơn bão lớn đổ bộ làm tốc mái và hư hại nặng ngôi nhà đã mua bảo hiểm thiên tai của ông D, làm phát sinh quan hệ bồi thường giữa công ty bảo hiểm và ông D. Cơn bão trong tình huống này thuộc loại sự kiện pháp lý nào?",
+    "options": [
+      "Không phải sự kiện pháp lý vì thiên tai chỉ là hiện tượng tự nhiên không liên quan đến pháp luật",
+      "Sự biến pháp lý vì xảy ra hoàn toàn khách quan, không phụ thuộc vào ý chí của con người",
+      "Hành vi pháp lý hợp pháp vì đã kích hoạt quyền nhận tiền bồi thường theo hợp đồng bảo hiểm",
+      "Hành vi pháp lý bất hợp pháp vì gây thiệt hại nghiêm trọng đến tài sản của công dân"
+    ],
+    "answer": 1,
+    "explanation": "Cơn bão là hiện tượng tự nhiên xảy ra khách quan, không phụ thuộc ý chí con người, nhưng pháp luật gắn nó với việc phát sinh quan hệ bồi thường bảo hiểm → là Sự biến pháp lý."
+  },
+  {
+    "id": 72,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Tình huống: Cụ X qua đời do tuổi già sức yếu, làm chấm dứt quan hệ hôn nhân giữa cụ với vợ và làm phát sinh quan hệ thừa kế tài sản cho các con. Cái chết tự nhiên của cụ X là loại sự kiện pháp lý nào?",
+    "options": [
+      "Hành vi pháp lý hợp pháp do chính cá nhân thực hiện để chuyển giao tài sản cho người thân",
+      "Hành vi pháp lý bất hợp pháp làm xâm hại đến sự ổn định của quan hệ hôn nhân và gia đình",
+      "Sự biến pháp lý vì diễn ra theo quy luật sinh học khách quan, không phụ thuộc ý chí con người",
+      "Sự kiện xã hội thông thường không có tác động làm phát sinh hay chấm dứt quan hệ pháp luật"
+    ],
+    "answer": 2,
+    "explanation": "Cái chết tự nhiên do tuổi già, bệnh tật xảy ra không phụ thuộc ý chí con người và làm chấm dứt QHPL hôn nhân, phát sinh QHPL thừa kế → là Sự biến pháp lý."
+  },
+  {
+    "id": 73,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Tình huống: Sau khi tốt nghiệp đại học sư phạm, chị L trúng tuyển viên chức và ký hợp đồng làm việc với một trường THPT công lập, làm phát sinh quan hệ pháp luật lao động – viên chức. Việc ký hợp đồng này thuộc loại sự kiện pháp lý nào?",
+    "options": [
+      "Hành vi pháp lý hợp pháp vì thể hiện sự tự nguyện, có ý chí của các bên phù hợp quy định pháp luật",
+      "Sự biến pháp lý vì việc ký hợp đồng là kết quả tất yếu diễn ra sau khi hoàn thành chương trình học",
+      "Hành vi pháp lý bất hợp pháp nếu trường THPT không trình hợp đồng lên Quốc hội phê duyệt",
+      "Không phải sự kiện pháp lý mà chỉ là khách thể vật chất của quan hệ giáo dục đào tạo"
+    ],
+    "answer": 0,
+    "explanation": "Việc ký kết hợp đồng làm việc phụ thuộc vào ý chí của các bên và phù hợp với quy định của pháp luật nên là Hành vi pháp lý hợp pháp."
+  },
+  {
+    "id": 74,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "Tình huống: Anh Q điều khiển xe mô tô cố tình vượt đèn đỏ tại ngã tư và bị cảnh sát giao thông lập biên bản xử phạt vi phạm hành chính. Hành vi vượt đèn đỏ của anh Q thuộc loại sự kiện pháp lý nào?",
+    "options": [
+      "Nội dung của quan hệ pháp luật dân sự giữa anh Q và lực lượng cảnh sát giao thông",
+      "Hành vi pháp lý hợp pháp vì sau đó anh Q đã tự nguyện chấp hành việc nộp tiền phạt",
+      "Sự biến pháp lý bất ngờ xảy ra ngoài ý muốn chủ quan của người tham gia giao thông",
+      "Hành vi pháp lý bất hợp pháp, làm phát sinh quan hệ pháp luật về xử phạt vi phạm hành chính"
+    ],
+    "answer": 3,
+    "explanation": "Hành vi cố tình vượt đèn đỏ phụ thuộc vào ý chí con người và trái quy định pháp luật giao thông, làm phát sinh QHPL xử phạt VPHC → là Hành vi pháp lý bất hợp pháp."
+  },
+  {
+    "id": 75,
+    "topic": "3. Quan hệ pháp luật & Sự kiện pháp lý",
+    "question": "So sánh hai tình huống làm chấm dứt quyền nhân thân và phát sinh quan hệ thừa kế: (1) Ông A qua đời do đột quỵ tự nhiên; (2) Ông B tử vong do bị đối tượng C cố ý dùng hung khí sát hại. Phân loại sự kiện pháp lý nào sau đây là ĐÚNG?",
+    "options": [
+      "Trường hợp (1) là sự biến pháp lý; trường hợp (2) là hành vi pháp lý bất hợp pháp của đối tượng C",
+      "Cả hai trường hợp đều là hành vi pháp lý bất hợp pháp vì đều làm chấm dứt quan hệ hôn nhân",
+      "Cả hai trường hợp đều là sự biến pháp lý vì hậu quả cuối cùng đều dẫn đến cái chết của con người",
+      "Trường hợp (1) là hành vi pháp lý hợp pháp; trường hợp (2) là sự biến pháp lý ngoài ý chí của ông B"
+    ],
+    "answer": 0,
+    "explanation": "Đột quỵ tự nhiên xảy ra khách quan không phụ thuộc ý chí con người nên là Sự biến pháp lý; hành vi cố ý sát hại phụ thuộc ý chí tội phạm và trái pháp luật nên là Hành vi pháp lý bất hợp pháp (vừa làm phát sinh QHPL hình sự, vừa phát sinh QHPL thừa kế/bồi thường)."
+  }
+]
