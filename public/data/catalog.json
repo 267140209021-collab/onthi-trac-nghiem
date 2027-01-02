@@ -523,38 +523,38 @@
         },
         {
           "id": "pldc-phan-giua-ky-chuong-1-4",
-          "name": "Phần 2: Phần Giữa kỳ — Chương I–IV: Lý luận chung & Hiến pháp (300 câu)",
-          "description": "Soạn mới hoàn toàn 300 câu hỏi chuẩn kiểm định Python (0 lộ độ dài, giàu tình huống phân tích điều luật & bẫy thi), khớp 1-1 với tài liệu Lý luận chung & 4 sơ đồ tư duy Chương I–IV.",
+          "name": "Phần 2: Phần Giữa kỳ — Chương I–IV: Lý luận chung & Hiến pháp (160 câu tinh gọn)",
+          "description": "Tuyển chọn tinh gọn 160 câu trọng tâm hay ra thi nhất (40 câu/chương), chuẩn kiểm định Python (0 lộ độ dài, 0 trùng lặp), phủ đủ 100% lý thuyết & 8 sơ đồ tư duy Chương I–IV.",
           "quizzes": [
             {
-              "id": "pldc-gk-chuong1-v2",
-              "title": "Chương I: Nhà nước & Pháp luật (75 câu • Soạn mới)",
-              "description": "3 phần: Nguồn gốc Nhà nước (5 thuyết phi Mác-xít, Mác–Lênin, 3 lần phân công LĐ), Bản chất – 5 dấu hiệu – kiểu/hình thức NN & Đ.2 HP 2013, Bản chất – chức năng – thuộc tính – kiểu Pháp luật & Án lệ.",
-              "questionCount": 75,
+              "id": "pldc-gk-chuong1-v3",
+              "title": "Chương I: Nhà nước & Pháp luật (40 câu • Tinh gọn)",
+              "description": "Phủ đủ 3 phần: Nguồn gốc Nhà nước (5 thuyết phi Mác-xít, Mác–Lênin, 3 lần phân công LĐ), Bản chất – 5 dấu hiệu – kiểu/hình thức NN & Đ.2 HP 2013, Bản chất – chức năng – thuộc tính – kiểu Pháp luật & Án lệ.",
+              "questionCount": 40,
               "file": "data/phap-luat-dai-cuong/gk-chuong1-nha-nuoc-phap-luat.json",
               "guideId": "ly-luan-chung"
             },
             {
-              "id": "pldc-gk-chuong2-v2",
-              "title": "Chương II: QPPL, Văn bản QPPL & Quan hệ PL (75 câu • Soạn mới)",
-              "description": "3 phần: Cơ cấu 3 bộ phận QPPL (15 bài tập phân tích điều luật cụ thể), Hệ thống VBQPPL – hiệu lực (45N/10N/07N) – hồi tố – 5 nguyên tắc xung đột, 3 yếu tố QHPL & Sự biến vs Hành vi pháp lý.",
-              "questionCount": 75,
+              "id": "pldc-gk-chuong2-v3",
+              "title": "Chương II: QPPL, Văn bản QPPL & Quan hệ PL (40 câu • Tinh gọn)",
+              "description": "Phủ đủ 3 phần: 3 bộ phận QPPL & bài tập phân tích điều luật, Thứ bậc VBQPPL – hiệu lực (45N/10N/07N) – cấm hồi tố – 5 nguyên tắc xung đột, 3 yếu tố QHPL & Sự biến vs Hành vi pháp lý.",
+              "questionCount": 40,
               "file": "data/phap-luat-dai-cuong/gk-chuong2-qppl-vbqppl-qhpl.json",
               "guideId": "ly-luan-chung"
             },
             {
-              "id": "pldc-gk-chuong3-v2",
-              "title": "Chương III: VPPL, 5 loại Trách nhiệm PL & Pháp chế (70 câu • Soạn mới)",
-              "description": "3 phần: 5 dấu hiệu & 4 yếu tố cấu thành VPPL (9 tình huống phân biệt 4 hình thức lỗi), 18 tình huống phân biệt & kết hợp 5 loại TNPL (Hình sự – Hành chính – Dân sự – Kỷ luật – Công vụ), 6 bảo đảm & 4 biện pháp tăng cường Pháp chế XHCN.",
-              "questionCount": 70,
+              "id": "pldc-gk-chuong3-v3",
+              "title": "Chương III: VPPL, 5 loại Trách nhiệm PL & Pháp chế (40 câu • Tinh gọn)",
+              "description": "Phủ đủ 3 phần: 5 dấu hiệu & 4 yếu tố cấu thành VPPL (tình huống phân biệt 4 hình thức lỗi), Phân biệt & kết hợp 5 loại TNPL (Hình sự – Hành chính – Dân sự – Kỷ luật – Công vụ), 6 bảo đảm & 4 biện pháp tăng cường Pháp chế XHCN.",
+              "questionCount": 40,
               "file": "data/phap-luat-dai-cuong/gk-chuong3-vppl-tnpl-phap-che.json",
               "guideId": "ly-luan-chung"
             },
             {
-              "id": "pldc-gk-chuong4-v2",
-              "title": "Chương IV: Luật Hiến pháp 2013 & Chính quyền 2 cấp (80 câu • Soạn mới)",
-              "description": "4 phần: Chế độ chính trị & KT–XH (28/11/2013, 4 nguyên tắc bầu cử, 5 TC CT–XH), Quyền & NV công dân (18/21 tuổi, chỉ hạn chế theo luật), Bộ máy NN Trung ương (Đại xá vs Đặc xá, UBTVQH giải thích HP/luật), Chính quyền 2 cấp 01/7/2025 & Sửa đổi HP (1/3 – 2/3).",
-              "questionCount": 80,
+              "id": "pldc-gk-chuong4-v3",
+              "title": "Chương IV: Luật Hiến pháp 2013 & Chính quyền 2 cấp (40 câu • Tinh gọn)",
+              "description": "Phủ đủ 4 phần: Chế độ chính trị & KT–XH (28/11/2013, 4 nguyên tắc bầu cử, 5 TC CT–XH), Quyền & NV công dân (18/21 tuổi, chỉ hạn chế theo luật), Bộ máy NN Trung ương (Đại xá vs Đặc xá, UBTVQH giải thích HP/luật), Chính quyền 2 cấp 01/7/2025 & Sửa đổi HP (1/3 – 2/3).",
+              "questionCount": 40,
               "file": "data/phap-luat-dai-cuong/gk-chuong4-luat-hien-phap.json",
               "guideId": "ly-luan-chung"
             }

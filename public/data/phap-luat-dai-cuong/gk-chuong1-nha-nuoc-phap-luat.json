@@ -15,70 +15,44 @@
   {
     "id": 2,
     "topic": "1. Nguồn gốc ra đời Nhà nước",
-    "question": "Trong quá trình phát triển, Thuyết thần học về nguồn gốc Nhà nước được phân chia thành ba phái cơ bản nào?",
+    "question": "Những học giả nào sau đây là đại diện tiêu biểu của Thuyết gia trưởng về nguồn gốc ra đời Nhà nước?",
     "options": [
-      "Phái thần quyền, phái gia trưởng và phái khế ước",
-      "Phái giáo hội, phái quý tộc và phái cộng hòa",
-      "Phái quân sự, phái dân tộc và phái pháp quyền",
-      "Phái giáo quyền, phái quân chủ và phái dân quyền"
+      "Petorazitki, Phoreder và Bodin",
+      "Hobbes, Locke và Rousseau",
+      "Hume, Gumplowicz và Dühring",
+      "Aristote, Bodin và More"
     ],
     "answer": 3,
-    "explanation": "Theo giáo trình Pháp luật đại cương, Thuyết thần học chia thành ba phái cơ bản: phái giáo quyền, phái quân chủ và phái dân quyền, khác nhau ở chủ thể được Thượng đế trao quyền lực."
+    "explanation": "Thuyết gia trưởng coi Nhà nước là kết quả phát triển tự nhiên từ gia đình và quyền gia trưởng, với các đại diện tiêu biểu là Aristote, Bodin và More."
   },
   {
     "id": 3,
     "topic": "1. Nguồn gốc ra đời Nhà nước",
-    "question": "Những học giả nào sau đây là đại diện tiêu biểu của Thuyết gia trưởng về nguồn gốc ra đời Nhà nước?",
+    "question": "Luận điểm cốt lõi của Thuyết khế ước xã hội khi giải thích sự ra đời của Nhà nước là gì?",
     "options": [
-      "Aristote, Bodin và More",
-      "Hobbes, Locke và Rousseau",
-      "Hume, Gumplowicz và Dühring",
-      "Petorazitki, Phoreder và Bodin"
+      "Nhà nước là kết quả của bản hợp đồng giữa các cá nhân và chủ quyền nhà nước thuộc về nhân dân",
+      "Nhà nước xuất hiện khi một thị tộc chiến thắng sử dụng bạo lực vũ trang để nô dịch thị tộc chiến bại",
+      "Nhà nước ra đời do nhu cầu tâm lý muốn lệ thuộc vào thủ lĩnh và giáo sĩ trong cộng đồng nguyên thủy",
+      "Nhà nước hình thành tự nhiên từ quy mô mở rộng của các hộ gia đình dưới sự dẫn dắt của gia trưởng"
     ],
     "answer": 0,
-    "explanation": "Thuyết gia trưởng coi Nhà nước là kết quả phát triển tự nhiên từ gia đình và quyền gia trưởng, với các đại diện tiêu biểu là Aristote, Bodin và More."
+    "explanation": "Thuyết khế ước xã hội khẳng định Nhà nước là sản phẩm của một khế ước (hợp đồng) ký kết giữa những con người sống trong trạng thái tự nhiên, qua đó khẳng định chủ quyền thuộc về nhân dân."
   },
   {
     "id": 4,
     "topic": "1. Nguồn gốc ra đời Nhà nước",
-    "question": "Luận điểm cốt lõi của Thuyết khế ước xã hội khi giải thích sự ra đời của Nhà nước là gì?",
-    "options": [
-      "Nhà nước ra đời do nhu cầu tâm lý muốn lệ thuộc vào thủ lĩnh và giáo sĩ trong cộng đồng nguyên thủy",
-      "Nhà nước xuất hiện khi một thị tộc chiến thắng sử dụng bạo lực vũ trang để nô dịch thị tộc chiến bại",
-      "Nhà nước là kết quả của bản hợp đồng giữa các cá nhân và chủ quyền nhà nước thuộc về nhân dân",
-      "Nhà nước hình thành tự nhiên từ quy mô mở rộng của các hộ gia đình dưới sự dẫn dắt của gia trưởng"
-    ],
-    "answer": 2,
-    "explanation": "Thuyết khế ước xã hội khẳng định Nhà nước là sản phẩm của một khế ước (hợp đồng) ký kết giữa những con người sống trong trạng thái tự nhiên, qua đó khẳng định chủ quyền thuộc về nhân dân."
-  },
-  {
-    "id": 5,
-    "topic": "1. Nguồn gốc ra đời Nhà nước",
-    "question": "Nhóm nhà tư tưởng nào sau đây là những đại diện tiêu biểu của Thuyết khế ước xã hội?",
-    "options": [
-      "Aristote, Jean Bodin, Thomas More và Gumplowicz",
-      "Thomas Hobbes, Locke, Montesquieu và Rousseau",
-      "David Hume, E. Dühring, Petorazitki và Phoreder",
-      "Aristote, Jean Bodin, Gumplowicz và Dühring"
-    ],
-    "answer": 1,
-    "explanation": "Thuyết khế ước xã hội phát triển mạnh vào thế kỷ XVI–XVIII gắn liền với các nhà tư tưởng lớn như Thomas Hobbes, John Locke, Charles Montesquieu và Jean-Jacques Rousseau."
-  },
-  {
-    "id": 6,
-    "topic": "1. Nguồn gốc ra đời Nhà nước",
     "question": "Thuyết bạo lực với các đại diện Hume, Gumplowicz và Dühring cho rằng Nhà nước ra đời trực tiếp từ nguyên nhân nào?",
     "options": [
-      "Thị tộc chiến thắng sử dụng bạo lực để nô dịch và duy trì sự thống trị đối với thị tộc chiến bại",
       "Các gia đình huyết thống liên kết tự nguyện thành bộ lạc lớn dưới sự điều hành của người gia trưởng",
+      "Thị tộc chiến thắng sử dụng bạo lực để nô dịch và duy trì sự thống trị đối với thị tộc chiến bại",
       "Người dân ký kết thỏa thuận chung để lập ra bộ máy bảo vệ quyền tự do và tài sản cá nhân",
       "Nhu cầu tâm lý nguyên thủy muốn tìm chỗ dựa tinh thần khiến con người tôn sùng các giáo sĩ uy tín"
     ],
-    "answer": 0,
+    "answer": 1,
     "explanation": "Thuyết bạo lực (Hume, Gumplowicz, Dühring) lý giải Nhà nước xuất hiện trực tiếp từ việc sử dụng bạo lực giữa các thị tộc, trong đó thị tộc chiến thắng lập ra bộ máy đặc biệt để nô dịch thị tộc chiến bại."
   },
   {
-    "id": 7,
+    "id": 5,
     "topic": "1. Nguồn gốc ra đời Nhà nước",
     "question": "Hai học giả Petorazitki và Phoreder là những đại diện tiêu biểu cho học thuyết phi Mác-xít nào về nguồn gốc Nhà nước?",
     "options": [
@@ -91,202 +65,111 @@
     "explanation": "Petorazitki và Phoreder là đại diện tiêu biểu của Thuyết tâm lý, cho rằng Nhà nước ra đời từ nhu cầu tâm lý của con người nguyên thủy luôn muốn lệ thuộc vào các thủ lĩnh, giáo sĩ có sức mạnh hay uy tín."
   },
   {
-    "id": 8,
-    "topic": "1. Nguồn gốc ra đời Nhà nước",
-    "question": "Theo học thuyết Mác – Lênin, khẳng định nào diễn đạt chính xác nhất về tính chất lịch sử của Nhà nước?",
-    "options": [
-      "Nhà nước là hiện tượng tự nhiên vĩnh cửu, ra đời ngay đồng thời với sự xuất hiện của loài người trên Trái Đất",
-      "Nhà nước chỉ là sản phẩm tâm lý chủ quan, xuất hiện ngẫu nhiên khi con người muốn tìm sự bảo trợ",
-      "Nhà nước là phạm trù lịch sử, chỉ ra đời ở giai đoạn phát triển nhất định và sẽ tiêu vong khi hết điều kiện",
-      "Nhà nước tồn tại xuyên suốt mọi hình thái kinh tế – xã hội và không bao giờ mất đi dù xã hội đã hết giai cấp"
-    ],
-    "answer": 2,
-    "explanation": "Chủ nghĩa Mác – Lênin khẳng định Nhà nước là một phạm trù lịch sử có quá trình phát sinh, phát triển và tiêu vong; nó không tồn tại ngay từ đầu mà chỉ xuất hiện khi có tư hữu và mâu thuẫn giai cấp gay gắt."
-  },
-  {
-    "id": 9,
+    "id": 6,
     "topic": "1. Nguồn gốc ra đời Nhà nước",
     "question": "Theo quan điểm của chủ nghĩa Mác – Lênin, hai tiền đề trực tiếp dẫn đến sự ra đời của Nhà nước là gì?",
     "options": [
-      "Chế độ tư hữu về tư liệu sản xuất và mâu thuẫn giai cấp phát triển đến mức không thể điều hòa",
-      "Sự gia tăng nhanh chóng quy mô dân số và nhu cầu mở rộng lãnh thổ thông qua chiến tranh bộ lạc",
       "Sự hình thành các tôn giáo lớn và sự phát triển mạnh mẽ của hệ thống phong tục tập quán thị tộc",
+      "Sự gia tăng nhanh chóng quy mô dân số và nhu cầu mở rộng lãnh thổ thông qua chiến tranh bộ lạc",
+      "Chế độ tư hữu về tư liệu sản xuất và mâu thuẫn giai cấp phát triển đến mức không thể điều hòa",
       "Nhu cầu xây dựng các công trình thủy lợi quy mô lớn và việc ký kết thỏa thuận giữa các bộ lạc"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "Học thuyết Mác – Lênin chỉ rõ hai tiền đề quyết định sự ra đời của Nhà nước: tiền đề kinh tế là chế độ tư hữu về tư liệu sản xuất và tiền đề xã hội là sự phân chia giai cấp với mâu thuẫn không thể điều hòa."
   },
   {
-    "id": 10,
+    "id": 7,
     "topic": "1. Nguồn gốc ra đời Nhà nước",
     "question": "Nội dung và hệ quả xã hội nổi bật của lần phân công lao động xã hội thứ nhất trong thời kỳ tan rã công xã nguyên thủy là gì?",
     "options": [
       "Thủ công nghiệp tách khỏi nông nghiệp, thúc đẩy sản xuất hàng hóa và đào sâu sự phân hóa giàu nghèo",
-      "Chăn nuôi tách khỏi trồng trọt, làm nảy sinh mầm mống chế độ tư hữu, chế độ nô lệ và chế độ phụ hệ",
       "Thương nghiệp ra đời thành ngành độc lập, làm xuất hiện tầng lớp thương nhân, đồng tiền và cho vay lãi",
+      "Chăn nuôi tách khỏi trồng trọt, làm nảy sinh mầm mống chế độ tư hữu, chế độ nô lệ và chế độ phụ hệ",
       "Nông nghiệp tách khỏi săn bắt hái lượm, giúp củng cố vững chắc chế độ sở hữu chung và chế độ mẫu hệ"
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "Lần phân công lao động xã hội thứ nhất là chăn nuôi tách khỏi trồng trọt, tạo ra sản phẩm dư thừa ban đầu, làm nảy sinh mầm mống chế độ tư hữu, xuất hiện nô lệ từ tù binh chiến tranh và chuyển từ mẫu hệ sang phụ hệ."
   },
   {
-    "id": 11,
+    "id": 8,
     "topic": "1. Nguồn gốc ra đời Nhà nước",
     "question": "Sự kiện nào đánh dấu lần phân công lao động xã hội thứ hai và tạo ra hệ quả xã hội trực tiếp nào sau đây?",
     "options": [
       "Chăn nuôi tách khỏi trồng trọt, dẫn đến việc xóa bỏ hoàn toàn lao động chung trong toàn bộ thị tộc",
-      "Thương nghiệp tách khỏi sản xuất, dẫn đến sự xuất hiện của đồng tiền kim loại và tư hữu ruộng đất",
+      "Thủ công nghiệp tách khỏi nông nghiệp, làm tăng nhanh năng suất và đào sâu sự phân hóa giàu nghèo",
       "Trồng trọt tách khỏi khai thác tự nhiên, dẫn đến việc hình thành ngay lập tức bộ máy nhà nước chủ nô",
-      "Thủ công nghiệp tách khỏi nông nghiệp, làm tăng nhanh năng suất và đào sâu sự phân hóa giàu nghèo"
+      "Thương nghiệp tách khỏi sản xuất, dẫn đến sự xuất hiện của đồng tiền kim loại và tư hữu ruộng đất"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "Lần phân công lao động xã hội thứ hai là thủ công nghiệp tách khỏi nông nghiệp. Nhờ công cụ kim loại và chuyên môn hóa, sản phẩm dư thừa tăng mạnh, nô lệ trở thành lực lượng sản xuất quan trọng và phân hóa giàu nghèo trở nên sâu sắc."
   },
   {
-    "id": 12,
+    "id": 9,
     "topic": "1. Nguồn gốc ra đời Nhà nước",
     "question": "Lần phân công lao động xã hội thứ ba gắn liền trực tiếp với lĩnh vực kinh tế và các hiện tượng xã hội nào?",
     "options": [
       "Chăn nuôi tách khỏi trồng trọt, tạo điều kiện hình thành các đàn gia súc chung và chế độ mẫu hệ",
       "Thủ công nghiệp tách khỏi nông nghiệp, thúc đẩy chế tạo đồ đá mới và duy trì kinh tế tự cung tự cấp",
-      "Thương nghiệp ra đời, kéo theo tầng lớp thương nhân, đồng tiền, cho vay lãi và tư hữu ruộng đất",
-      "Công nghiệp cơ khí ra đời, kéo theo sự hình thành đội ngũ công nhân làm thuê và các công ty cổ phần"
+      "Công nghiệp cơ khí ra đời, kéo theo sự hình thành đội ngũ công nhân làm thuê và các công ty cổ phần",
+      "Thương nghiệp ra đời, kéo theo tầng lớp thương nhân, đồng tiền, cho vay lãi và tư hữu ruộng đất"
     ],
-    "answer": 2,
+    "answer": 3,
     "explanation": "Lần phân công lao động xã hội thứ ba là thương nghiệp ra đời, làm xuất hiện tầng lớp thương nhân không trực tiếp sản xuất nhưng nắm quyền trao đổi, cùng với đồng tiền, hoạt động cho vay lãi và quyền tư hữu ruộng đất, phá vỡ hoàn toàn tổ chức thị tộc."
   },
   {
-    "id": 13,
-    "topic": "1. Nguồn gốc ra đời Nhà nước",
-    "question": "So sánh Thuyết gia trưởng và Thuyết khế ước xã hội, điểm khác biệt cơ bản về bản chất quyền lực nhà nước là gì?",
-    "options": [
-      "Thuyết gia trưởng coi quyền lực thuộc về tầng lớp giáo sĩ tôn giáo, còn Thuyết khế ước coi quyền lực thuộc về thủ lĩnh quân đội chiến thắng",
-      "Thuyết gia trưởng coi quyền lực mở rộng tự nhiên từ gia đình, còn Thuyết khế ước coi quyền lực do thỏa thuận và thuộc về nhân dân",
-      "Thuyết gia trưởng giải thích quyền lực dựa trên mâu thuẫn giai cấp đối kháng, còn Thuyết khế ước giải thích dựa trên chiến tranh bộ lạc",
-      "Thuyết gia trưởng cho rằng quyền lực có thể bị nhân dân thu hồi, còn Thuyết khế ước cho rằng quyền lực do Thượng đế ban tặng vĩnh viễn"
-    ],
-    "answer": 1,
-    "explanation": "Thuyết gia trưởng xem quyền lực nhà nước là sự mở rộng tự nhiên và bất bình đẳng của quyền người gia trưởng trong gia đình; ngược lại, Thuyết khế ước xã hội coi Nhà nước là sản phẩm thỏa thuận bình đẳng của các cá nhân và chủ quyền tối cao thuộc về nhân dân."
-  },
-  {
-    "id": 14,
+    "id": 10,
     "topic": "1. Nguồn gốc ra đời Nhà nước",
     "question": "Hạn chế chung căn bản của các học thuyết phi Mác-xít (thần học, gia trưởng, bạo lực, tâm lý, khế ước) khi lý giải nguồn gốc Nhà nước là gì?",
     "options": [
-      "Đều tách rời sự ra đời của Nhà nước khỏi cơ sở kinh tế tư hữu và mâu thuẫn giai cấp trong xã hội",
-      "Đều phủ nhận vai trò quản lý công việc chung của Nhà nước đối với đời sống vật chất của cộng đồng",
       "Đều khẳng định Nhà nước là tổ chức tự tiêu vong nhanh chóng sau khi giải quyết xong tranh chấp thị tộc",
+      "Đều phủ nhận vai trò quản lý công việc chung của Nhà nước đối với đời sống vật chất của cộng đồng",
+      "Đều tách rời sự ra đời của Nhà nước khỏi cơ sở kinh tế tư hữu và mâu thuẫn giai cấp trong xã hội",
       "Đều xem Nhà nước chỉ xuất hiện từ thời kỳ cận đại gắn liền với sự phát triển của thương mại hàng hải"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "Dù tiếp cận từ tôn giáo, gia đình, tâm lý, bạo lực hay thỏa thuận xã hội, các học thuyết phi Mác-xít đều mang tính duy tâm hoặc phi lịch sử vì không chỉ ra nguyên nhân kinh tế – xã hội sâu xa là chế độ tư hữu và mâu thuẫn giai cấp."
   },
   {
-    "id": 15,
-    "topic": "1. Nguồn gốc ra đời Nhà nước",
-    "question": "Vì sao Thuyết khế ước xã hội tuy còn hạn chế duy tâm nhưng vẫn có giá trị tư tưởng tiến bộ vượt trội so với Thuyết thần học và Thuyết gia trưởng?",
-    "options": [
-      "Vì học thuyết này lần đầu tiên phân tích chính xác vai trò kinh tế quyết định của ba lần phân công lao động xã hội lớn",
-      "Vì học thuyết này bảo vệ đặc quyền tuyệt đối của tầng lớp quý tộc phong kiến và quyền lực vô hạn của nhà vua",
-      "Vì học thuyết này khẳng định chủ quyền thuộc về nhân dân, bác bỏ quyền lực siêu nhiên và mở đường cho dân chủ tư sản",
-      "Vì học thuyết này chứng minh quyền lực nhà nước phát sinh trực tiếp từ chiến tranh chinh phục giữa các bộ lạc thời cổ đại"
-    ],
-    "answer": 2,
-    "explanation": "Trong bối cảnh chống chế độ quân chủ chuyên chế phong kiến, Thuyết khế ước xã hội mang giá trị cách mạng to lớn khi phủ nhận nguồn gốc thần thánh hay gia trưởng của ngôi vua, khẳng định chủ quyền thuộc về nhân dân và quyền thay đổi chính quyền nếu vi phạm khế ước."
-  },
-  {
-    "id": 16,
-    "topic": "1. Nguồn gốc ra đời Nhà nước",
-    "question": "Trong xã hội cộng sản nguyên thủy khi chưa có Nhà nước, trật tự chung của thị tộc và bộ lạc được duy trì chủ yếu bằng cơ chế nào?",
-    "options": [
-      "Bằng hệ thống pháp luật thành văn chặt chẽ kết hợp với đội quân thường trực chuyên nghiệp",
-      "Bằng các sắc lệnh hành chính bắt buộc do tù trưởng đơn phương ban hành và cưỡng chế bằng nhà tù",
-      "Bằng các bản án của tòa án tối cao và hệ thống thuế khóa thu trực tiếp từ từng hộ gia đình",
-      "Bằng quyền lực xã hội của cộng đồng qua Hội đồng thị tộc, dựa trên uy tín và phong tục tập quán"
-    ],
-    "answer": 3,
-    "explanation": "Xã hội cộng sản nguyên thủy chưa có bộ máy cưỡng chế tách rời dân cư; quyền lực hòa nhập vào xã hội, do Hội đồng thị tộc và tù trưởng thực thi dựa trên uy tín cá nhân, sự tự giác và phong tục tập quán chung."
-  },
-  {
-    "id": 17,
+    "id": 11,
     "topic": "1. Nguồn gốc ra đời Nhà nước",
     "question": "Trước nhận định: \"Ở đâu có con người sinh sống tập trung thành cộng đồng thì ở đó tất yếu tồn tại Nhà nước\", đánh giá nào đúng với quan điểm Mác – Lênin?",
     "options": [
       "Nhận định đúng, bởi bất kỳ cộng đồng dân cư tập trung nào cũng phải lập bộ máy quân đội và cảnh sát để duy trì đời sống",
-      "Nhận định sai, bởi xã hội cộng sản nguyên thủy có cộng đồng thị tộc nhưng chưa có tư hữu và giai cấp nên chưa có Nhà nước",
       "Nhận định đúng, bởi xét về bản chất lịch sử thì chế độ thị tộc thực chất đã là hình thức tổ chức sơ khai của Nhà nước chủ nô",
+      "Nhận định sai, bởi xã hội cộng sản nguyên thủy có cộng đồng thị tộc nhưng chưa có tư hữu và giai cấp nên chưa có Nhà nước",
       "Nhận định sai, bởi Nhà nước chỉ hình thành khi cộng đồng có đủ ba yếu tố là tôn giáo, chữ viết và đồng tiền kim loại"
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "Theo chủ nghĩa Mác – Lênin, xã hội cộng sản nguyên thủy đã có tổ chức cộng đồng (thị tộc, bào tộc, bộ lạc) và quyền lực xã hội, nhưng do chưa có tư hữu và đối kháng giai cấp nên hoàn toàn chưa có Nhà nước."
   },
   {
-    "id": 18,
-    "topic": "1. Nguồn gốc ra đời Nhà nước",
-    "question": "Trong giờ thảo luận, sinh viên Minh lập luận rằng Nhà nước xuất hiện do con người cổ đại luôn cảm thấy nhỏ bé trước thiên nhiên nên tự nguyện tôn sùng và lệ thuộc vào thủ lĩnh, pháp sư. Lập luận này tương đồng với học thuyết nào?",
-    "options": [
-      "Thuyết tâm lý về nguồn gốc ra đời của Nhà nước",
-      "Thuyết bạo lực về nguồn gốc ra đời của Nhà nước",
-      "Thuyết gia trưởng về nguồn gốc ra đời của Nhà nước",
-      "Thuyết khế ước xã hội về nguồn gốc của Nhà nước"
-    ],
-    "answer": 0,
-    "explanation": "Lập luận gắn sự ra đời của Nhà nước với nhu cầu tâm lý nguyên thủy muốn lệ thuộc, phục tùng các thủ lĩnh và giáo sĩ chính là nội dung cốt lõi của Thuyết tâm lý (đại diện Petorazitki, Phoreder)."
-  },
-  {
-    "id": 19,
-    "topic": "1. Nguồn gốc ra đời Nhà nước",
-    "question": "Một triều đại phong kiến tuyên truyền rằng ngôi vua là do \"Thiên mệnh\" trực tiếp trao cho hoàng đế, thần dân tuyệt đối không được trái ý nhà vua. Luận điệu này gần gũi nhất với bộ phận nào của Thuyết thần học?",
-    "options": [
-      "Phái quân chủ trong Thuyết thần học",
-      "Phái dân quyền trong Thuyết thần học",
-      "Phái giáo quyền trong Thuyết thần học",
-      "Phái khế ước trong Thuyết thần học"
-    ],
-    "answer": 0,
-    "explanation": "Trong ba phái của Thuyết thần học, phái quân chủ cho rằng Thượng đế trực tiếp trao quyền lực tối cao cho nhà vua (\"Thiên tử\"), từ đó đòi hỏi thần dân phải phục tùng tuyệt đối quyền lực quân chủ."
-  },
-  {
-    "id": 20,
-    "topic": "1. Nguồn gốc ra đời Nhà nước",
-    "question": "Vì sao việc chế độ phụ hệ thay thế chế độ mẫu hệ sau lần phân công lao động xã hội thứ nhất lại góp phần trực tiếp thúc đẩy quá trình hình thành Nhà nước?",
-    "options": [
-      "Vì đàn ông ngay lập tức thành lập các hội đồng lập pháp chuyên trách và ban hành hiến pháp thành văn cho toàn bộ lạc",
-      "Vì phụ nữ không còn tham gia sản xuất nông nghiệp khiến xã hội lập tức chuyển sang nền thương nghiệp",
-      "Vì đàn ông nắm tài sản chính là đàn gia súc, thúc đẩy tích tụ tài sản riêng, tư hữu và thừa kế theo dòng cha",
-      "Vì sự thay đổi này chấm dứt mọi cuộc chiến tranh giữa các thị tộc và tạo điều kiện ký kết bản khế ước xã hội chung"
-    ],
-    "answer": 2,
-    "explanation": "Sau khi chăn nuôi tách khỏi trồng trọt, người đàn ông giữ vai trò chủ yếu trong sản xuất và nắm giữ đàn gia súc, dẫn tới nhu cầu truyền lại tài sản riêng cho con đẻ theo dòng cha, làm tan rã sở hữu chung thị tộc và củng cố chế độ tư hữu."
-  },
-  {
-    "id": 21,
+    "id": 12,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Bản chất của Nhà nước được thể hiện qua sự thống nhất biện chứng giữa hai phương diện cơ bản nào?",
     "options": [
-      "Tính dân tộc và tính thời đại quốc tế",
+      "Tính giai cấp và vai trò xã hội của Nhà nước",
       "Tính cưỡng chế và tính tự nguyện xã hội",
       "Tính tập trung quyền lực và phân quyền lãnh thổ",
-      "Tính giai cấp và vai trò xã hội của Nhà nước"
+      "Tính dân tộc và tính thời đại quốc tế"
     ],
-    "answer": 3,
+    "answer": 0,
     "explanation": "Mọi Nhà nước đều có bản chất là sự thống nhất biện chứng giữa hai mặt: tính giai cấp (công cụ chuyên chính của giai cấp thống trị) và vai trò xã hội (tổ chức giải quyết các công việc chung phục vụ cộng đồng)."
   },
   {
-    "id": 22,
+    "id": 13,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Đặc điểm nào sau đây KHÔNG thuộc 5 dấu hiệu đặc trưng dùng để phân biệt Nhà nước với các tổ chức xã hội khác?",
     "options": [
       "Thiết lập quyền lực công cộng đặc biệt tách rời dân cư",
-      "Có chủ quyền quốc gia độc lập về đối nội và đối ngoại",
       "Hoạt động hoàn toàn dựa vào nguồn hội phí đóng góp tự nguyện",
+      "Có chủ quyền quốc gia độc lập về đối nội và đối ngoại",
       "Ban hành pháp luật và quản lý xã hội bằng pháp luật bắt buộc chung"
     ],
-    "answer": 2,
+    "answer": 1,
     "explanation": "Năm dấu hiệu đặc trưng của Nhà nước gồm: quyền lực công cộng đặc biệt, phân chia dân cư theo lãnh thổ – hành chính, chủ quyền quốc gia, ban hành pháp luật bắt buộc chung và quy định, thu thuế bắt buộc. Nguồn thu hội phí tự nguyện là đặc điểm của các tổ chức xã hội, không phải của Nhà nước."
   },
   {
-    "id": 23,
+    "id": 14,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Theo học thuyết Mác – Lênin về hình thái kinh tế – xã hội, lịch sử nhân loại đã và đang tồn tại bốn kiểu Nhà nước nào?",
     "options": [
@@ -299,20 +182,20 @@
     "explanation": "Tương ứng với các hình thái kinh tế – xã hội có giai cấp, lịch sử tồn tại 4 kiểu Nhà nước kế tiếp nhau: Nhà nước chủ nô, Nhà nước phong kiến, Nhà nước tư sản và Nhà nước xã hội chủ nghĩa."
   },
   {
-    "id": 24,
+    "id": 15,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Ba hình thức ra đời điển hình của kiểu Nhà nước xã hội chủ nghĩa trong lịch sử thế giới gồm những mô hình nào?",
     "options": [
-      "Nhà nước quân chủ lập hiến, Nhà nước cộng hòa tổng thống và Nhà nước liên bang",
       "Công xã Pari năm 1871, Cách mạng Tháng Mười Nga năm 1917 và Nhà nước dân chủ nhân dân",
+      "Nhà nước quân chủ lập hiến, Nhà nước cộng hòa tổng thống và Nhà nước liên bang",
       "Cách mạng tư sản Anh năm 1640, Cách mạng Pháp năm 1789 và Cách mạng Tháng Tám năm 1945",
       "Công xã nguyên thủy, Nhà nước cộng hòa Xô viết và Nhà nước phúc lợi Bắc Âu hiện đại"
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "Theo giáo trình, Nhà nước xã hội chủ nghĩa ra đời trong lịch sử gắn với 3 hình thức điển hình: Công xã Pari (1871), Cách mạng Tháng Mười Nga (1917 – Nhà nước Xô viết) và các Nhà nước dân chủ nhân dân sau Thế chiến II."
   },
   {
-    "id": 25,
+    "id": 16,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Theo Điều 2 Hiến pháp năm 2013, bản chất của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam được xác định chính xác là gì?",
     "options": [
@@ -325,46 +208,33 @@
     "explanation": "Điều 2 khoản 1 Hiến pháp năm 2013 khẳng định: \"Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam là nhà nước pháp quyền xã hội chủ nghĩa của Nhân dân, do Nhân dân, vì Nhân dân.\""
   },
   {
-    "id": 26,
+    "id": 17,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Theo Hiến pháp năm 2013, quyền lực của Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam được xây dựng trên nền tảng liên minh nào?",
     "options": [
       "Liên minh giữa tầng lớp doanh nhân với đội ngũ trí thức và người lao động tự do",
-      "Liên minh giữa các dân tộc đa số với cộng đồng người Việt Nam định cư ở nước ngoài",
       "Liên minh giữa giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức",
+      "Liên minh giữa các dân tộc đa số với cộng đồng người Việt Nam định cư ở nước ngoài",
       "Liên minh giữa lực lượng vũ trang nhân dân với các tổ chức chính trị – xã hội"
     ],
-    "answer": 2,
+    "answer": 1,
     "explanation": "Hiến pháp 2013 khẳng định tất cả quyền lực nhà nước thuộc về Nhân dân mà nền tảng là liên minh giữa giai cấp công nhân với giai cấp nông dân và đội ngũ trí thức."
   },
   {
-    "id": 27,
+    "id": 18,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Trong khoa học pháp lý, hình thức chính thể của Nhà nước được phân chia thành hai dạng cơ bản nào?",
     "options": [
       "Cấu trúc nhà nước đơn nhất và liên bang",
-      "Chính thể quân chủ và chính thể cộng hòa",
+      "Chính thể tập quyền và chính thể phân quyền",
       "Chế độ dân chủ và chế độ phản dân chủ",
-      "Chính thể tập quyền và chính thể phân quyền"
+      "Chính thể quân chủ và chính thể cộng hòa"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Hình thức chính thể phản ánh cách thức tổ chức và trình tự thành lập các cơ quan quyền lực tối cao của Nhà nước, gồm hai dạng cơ bản là chính thể quân chủ và chính thể cộng hòa."
   },
   {
-    "id": 28,
-    "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
-    "question": "Xét về hình thức cấu trúc Nhà nước, các quốc gia hiện đại được phân loại thành hai dạng cơ bản nào?",
-    "options": [
-      "Chính thể quân chủ tuyệt đối và quân chủ hạn chế",
-      "Chính thể cộng hòa quý tộc và cộng hòa dân chủ",
-      "Phương pháp dân chủ trực tiếp và dân chủ đại diện",
-      "Mô hình Nhà nước đơn nhất và Nhà nước liên bang"
-    ],
-    "answer": 3,
-    "explanation": "Hình thức cấu trúc Nhà nước là sự tổ chức Nhà nước thành các đơn vị hành chính – lãnh thổ và xác lập mối quan hệ giữa trung ương với địa phương, gồm hai dạng cơ bản là Nhà nước đơn nhất và Nhà nước liên bang (lịch sử còn có liên minh nhà nước)."
-  },
-  {
-    "id": 29,
+    "id": 19,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Chế độ chính trị (phương pháp thực hiện quyền lực nhà nước) được chia thành hai nhóm phương pháp cơ bản nào?",
     "options": [
@@ -377,124 +247,72 @@
     "explanation": "Chế độ chính trị là tổng thể các phương pháp, thủ đoạn mà cơ quan nhà nước sử dụng để thực hiện quyền lực nhà nước, chia thành hai loại cơ bản: phương pháp dân chủ (trực tiếp, đại diện) và phương pháp phản dân chủ (độc tài, quân phiệt, phát xít)."
   },
   {
-    "id": 30,
+    "id": 20,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Dấu hiệu \"thiết lập quyền lực công cộng đặc biệt\" của Nhà nước được hiểu chính xác như thế nào?",
     "options": [
-      "Quyền lực hòa nhập hoàn toàn vào cộng đồng dân cư và thực hiện dựa trên sự tự nguyện",
-      "Quyền lực thuộc về các tổ chức nghề nghiệp nhằm điều chỉnh lợi ích riêng của hội viên",
       "Quyền lực tách rời khỏi dân cư, có bộ máy chuyên trách cùng quân đội, cảnh sát và nhà tù",
+      "Quyền lực thuộc về các tổ chức nghề nghiệp nhằm điều chỉnh lợi ích riêng của hội viên",
+      "Quyền lực hòa nhập hoàn toàn vào cộng đồng dân cư và thực hiện dựa trên sự tự nguyện",
       "Quyền lực chỉ phát huy hiệu lực khi xảy ra chiến tranh biên giới hoặc tình trạng khẩn cấp"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Khác với quyền lực xã hội trong công xã nguyên thủy, quyền lực nhà nước là quyền lực công cộng đặc biệt tách rời khỏi dân cư, không còn hòa nhập với dân cư mà do một lớp người chuyên làm nhiệm vụ quản lý và các công cụ cưỡng chế (quân đội, cảnh sát, nhà tù) nắm giữ."
   },
   {
-    "id": 31,
+    "id": 21,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Việc Nhà nước phân chia và quản lý dân cư theo các đơn vị hành chính – lãnh thổ thay vì huyết thống đã dẫn đến hệ quả pháp lý đặc trưng nào?",
     "options": [
       "Xóa bỏ hoàn toàn mọi sự khác biệt về ngôn ngữ, phong tục và bản sắc văn hóa giữa các vùng miền",
-      "Hình thành chế định quốc tịch, xác lập mối quan hệ pháp lý bền vững giữa cá nhân và Nhà nước",
       "Chuyển toàn bộ thẩm quyền lập pháp về cho chính quyền cấp cơ sở tại từng khu dân cư",
+      "Hình thành chế định quốc tịch, xác lập mối quan hệ pháp lý bền vững giữa cá nhân và Nhà nước",
       "Chấm dứt hoàn toàn nghĩa vụ đóng góp tài chính của công dân đối với ngân sách trung ương"
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "Khác với thị tộc tập hợp dân cư theo huyết thống, Nhà nước phân chia dân cư theo đơn vị hành chính – lãnh thổ bất kể huyết thống, nghề nghiệp, giới tính; điều này dẫn tới sự ra đời của chế định quốc tịch."
   },
   {
-    "id": 32,
-    "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
-    "question": "Chủ quyền quốc gia — một trong năm dấu hiệu đặc trưng của Nhà nước — được thể hiện trên hai phương diện cơ bản nào?",
-    "options": [
-      "Quyền tối cao trong phạm vi lãnh thổ đối nội và quyền độc lập, bình đẳng trong quan hệ đối ngoại",
-      "Quyền miễn trừ tuyệt đối cho công dân ở nước ngoài và quyền ban hành tiền tệ dùng chung toàn cầu",
-      "Quyền can thiệp vào công việc nội bộ nước khác và quyền đơn phương sửa đổi điều ước quốc tế",
-      "Quyền chỉ định người đứng đầu các tổ chức quốc tế và quyền thiết lập thuế quan cho nước láng giềng"
-    ],
-    "answer": 0,
-    "explanation": "Chủ quyền quốc gia thể hiện tính tối cao của quyền lực nhà nước trong phạm vi lãnh thổ (đối nội) và tính độc lập, tự quyết, bình đẳng không lệ thuộc vào bên ngoài (đối ngoại)."
-  },
-  {
-    "id": 33,
+    "id": 22,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Vì sao trong xã hội chỉ duy nhất Nhà nước mới có quyền quy định và thu các loại thuế dưới hình thức bắt buộc?",
     "options": [
       "Để thay thế hoàn toàn quyền sở hữu tài sản hợp pháp của cá nhân và các doanh nghiệp tư nhân",
-      "Để hạn chế hoạt động thương mại quốc tế và duy trì nền kinh tế tự cung tự cấp trong nước",
+      "Để tạo nguồn tài chính ổn định nuôi dưỡng bộ máy chuyên trách và giải quyết công việc chung",
       "Để phân chia lợi nhuận đều nhau cho toàn bộ các hiệp hội xã hội và các tổ chức tôn giáo",
-      "Để tạo nguồn tài chính ổn định nuôi dưỡng bộ máy chuyên trách và giải quyết công việc chung"
+      "Để hạn chế hoạt động thương mại quốc tế và duy trì nền kinh tế tự cung tự cấp trong nước"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "Bộ máy nhà nước gồm những người chuyên trách quản lý không trực tiếp sản xuất vật chất, đồng thời Nhà nước phải đầu tư hạ tầng, y tế, giáo dục, quốc phòng... nên cần quyền thu thuế bắt buộc để bảo đảm nguồn ngân sách."
   },
   {
-    "id": 34,
+    "id": 23,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Điểm khác biệt nền tảng về cơ sở kinh tế giữa kiểu Nhà nước xã hội chủ nghĩa với ba kiểu Nhà nước chủ nô, phong kiến và tư sản là gì?",
     "options": [
       "Ba kiểu Nhà nước trước không thu thuế bằng tiền, còn Nhà nước XHCN mới bắt đầu thu thuế",
-      "Ba kiểu Nhà nước trước chỉ dựa vào nông nghiệp, còn Nhà nước XHCN chỉ dựa vào công nghiệp",
       "Ba kiểu Nhà nước trước dựa trên chế độ tư hữu tư liệu sản xuất, còn Nhà nước XHCN dựa trên chế độ công hữu",
+      "Ba kiểu Nhà nước trước chỉ dựa vào nông nghiệp, còn Nhà nước XHCN chỉ dựa vào công nghiệp",
       "Ba kiểu Nhà nước trước xóa bỏ hoàn toàn sở hữu cá nhân, còn Nhà nước XHCN bảo vệ tuyệt đối tư hữu độc quyền"
     ],
-    "answer": 2,
+    "answer": 1,
     "explanation": "Ba kiểu Nhà nước chủ nô, phong kiến và tư sản là các kiểu nhà nước bóc lột, cùng xây dựng trên nền tảng chế độ tư hữu về tư liệu sản xuất; ngược lại, Nhà nước XHCN xây dựng trên nền tảng chế độ công hữu về những tư liệu sản xuất chủ yếu."
   },
   {
-    "id": 35,
-    "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
-    "question": "Vì sao các nhà kinh điển Mác – Lênin nhận định Nhà nước xã hội chủ nghĩa là kiểu Nhà nước đặc biệt hay \"nửa nhà nước\"?",
-    "options": [
-      "Vì Nhà nước XHCN không tổ chức quân đội thường trực, không có hệ thống tòa án và không ban hành pháp luật bắt buộc",
-      "Vì Nhà nước XHCN là công cụ của đa số nhân dân lao động, mở rộng vai trò xã hội và tự tiêu vong khi hết giai cấp",
-      "Vì Nhà nước XHCN chỉ quản lý một nửa lãnh thổ quốc gia, phần còn lại giao cho các tổ chức xã hội tự quản",
-      "Vì Nhà nước XHCN chỉ duy trì duy nhất cơ quan lập pháp trung ương mà không tổ chức hệ thống cơ quan hành pháp"
-    ],
-    "answer": 1,
-    "explanation": "Lênin gọi Nhà nước XHCN là \"nửa nhà nước\" vì đây là kiểu nhà nước không còn nguyên nghĩa là bộ máy trấn áp của thiểu số bóc lột đối với đa số, mà là công cụ của đa số nhân dân lao động, dần thu hẹp chức năng trấn áp và tự tiêu vong khi chủ nghĩa cộng sản hoàn thiện."
-  },
-  {
-    "id": 36,
+    "id": 24,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Nguyên tắc tổ chức quyền lực bộ máy Nhà nước tư sản khác với bộ máy Nhà nước xã hội chủ nghĩa ở điểm cốt lõi nào?",
     "options": [
-      "Nhà nước tư sản giao toàn bộ quyền lực tối cao cho tòa án xét xử, còn Nhà nước XHCN giao toàn bộ quyền lực cho Chính phủ điều hành",
       "Nhà nước tư sản áp dụng phân quyền (tam quyền phân lập), còn Nhà nước XHCN tổ chức quyền lực thống nhất có phân công, phối hợp, kiểm soát",
+      "Nhà nước tư sản giao toàn bộ quyền lực tối cao cho tòa án xét xử, còn Nhà nước XHCN giao toàn bộ quyền lực cho Chính phủ điều hành",
       "Nhà nước tư sản không phân biệt lập pháp và hành pháp, còn Nhà nước XHCN tách rời tuyệt đối ba nhánh quyền lực",
       "Nhà nước tư sản tập trung toàn bộ quyền lực vào một cơ quan trung ương duy nhất, còn Nhà nước XHCN chia đều quyền lực cho từng địa phương"
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "Bộ máy Nhà nước tư sản tổ chức theo nguyên tắc phân quyền (tam quyền phân lập kiềm chế, đối trọng giữa lập pháp – hành pháp – tư pháp). Bộ máy Nhà nước XHCN tổ chức theo nguyên tắc quyền lực nhà nước là thống nhất thuộc về Nhân dân, có sự phân công, phối hợp và kiểm soát giữa các cơ quan."
   },
   {
-    "id": 37,
-    "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
-    "question": "Tiêu chí chủ yếu để phân biệt chính thể quân chủ tuyệt đối và chính thể quân chủ hạn chế là gì?",
-    "options": [
-      "Quyền lực tối cao của nhà vua có bị giới hạn bởi Hiến pháp, nghị viện và chính phủ hay không",
-      "Người đứng đầu nhà nước có được nhân dân trực tiếp bầu ra theo nhiệm kỳ cố định hay không",
-      "Quốc gia đó có chia thành nhiều bang tự trị với hệ thống tòa án và hiến pháp riêng hay không",
-      "Nhà nước đó sử dụng phương pháp dân chủ trực tiếp hay phương pháp trưng cầu ý dân định kỳ"
-    ],
-    "answer": 0,
-    "explanation": "Trong chính thể quân chủ tuyệt đối, nhà vua nắm toàn bộ quyền lực tối cao (lập pháp, hành pháp, tư pháp) không bị hạn chế; trong chính thể quân chủ hạn chế (lập hiến), quyền lực nhà vua bị giới hạn bởi Hiến pháp và chia sẻ với Nghị viện, Chính phủ."
-  },
-  {
-    "id": 38,
-    "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
-    "question": "Sự khác biệt cơ bản giữa chính thể cộng hòa quý tộc và chính thể cộng hòa dân chủ thể hiện ở khía cạnh nào?",
-    "options": [
-      "Chính thể cộng hòa quý tộc không tổ chức hệ thống cơ quan xét xử, còn cộng hòa dân chủ thiết lập hệ thống tòa án độc lập hoàn toàn",
-      "Chính thể cộng hòa quý tộc do nhà vua đứng đầu suốt đời, còn cộng hòa dân chủ do tổng thống đứng đầu",
-      "Ở cộng hòa quý tộc quyền bầu cơ quan tối cao chỉ thuộc tầng lớp quý tộc, còn ở cộng hòa dân chủ thuộc về toàn thể nhân dân",
-      "Ở cộng hòa quý tộc pháp luật mang tính bắt buộc chung với dân cư, còn ở cộng hòa dân chủ pháp luật chỉ mang tính khuyến nghị tự giác"
-    ],
-    "answer": 2,
-    "explanation": "Cả hai đều có cơ quan quyền lực tối cao được bầu ra theo nhiệm kỳ, nhưng trong cộng hòa quý tộc quyền bầu cử chỉ dành riêng cho tầng lớp quý tộc (như Sparta, La Mã cổ đại), còn trong cộng hòa dân chủ quyền đó về mặt pháp lý thuộc về toàn thể công dân."
-  },
-  {
-    "id": 39,
+    "id": 25,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Điểm khác biệt đặc trưng giữa Nhà nước đơn nhất (như Việt Nam) và Nhà nước liên bang (như Hoa Kỳ) là gì?",
     "options": [
@@ -507,98 +325,33 @@
     "explanation": "Nhà nước đơn nhất có chủ quyền chung duy nhất, một Hiến pháp, một hệ thống pháp luật và một hệ thống cơ quan nhà nước thống nhất từ trung ương tới địa phương. Nhà nước liên bang được cấu thành từ nhiều bang thành viên có dấu hiệu nhà nước, tồn tại hai hệ thống cơ quan và pháp luật (liên bang và bang)."
   },
   {
-    "id": 40,
-    "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
-    "question": "Nhà nước Việt Nam đầu tư ngân sách xây dựng hệ thống bệnh viện công lập, chương trình tiêm chủng mở rộng miễn phí và tuyến đường cao tốc Bắc – Nam phục vụ toàn dân. Hoạt động này thể hiện rõ nhất phương diện nào trong bản chất Nhà nước?",
-    "options": [
-      "Tính giai cấp trong việc duy trì sức mạnh trấn áp đối với các lực lượng chống đối chính quyền",
-      "Tính cưỡng chế tuyệt đối thông qua hoạt động của các lực lượng vũ trang chuyên nghiệp",
-      "Quyền lực tối cao trong việc phân định ranh giới hành chính – lãnh thổ",
-      "Vai trò xã hội của Nhà nước trong việc giải quyết các công việc chung của cộng đồng"
-    ],
-    "answer": 3,
-    "explanation": "Chăm sóc y tế cộng đồng, giáo dục, xây dựng giao thông, bảo vệ môi trường là những biểu hiện điển hình của vai trò xã hội của Nhà nước — quản lý và giải quyết các công việc chung vì lợi ích toàn xã hội."
-  },
-  {
-    "id": 41,
-    "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
-    "question": "Công đoàn Việt Nam thu đoàn phí từ đoàn viên và áp dụng Điều lệ Công đoàn trong nội bộ tổ chức, trong khi Nhà nước thu thuế và ban hành pháp luật áp dụng cho mọi cá nhân trên lãnh thổ. Sự đối chiếu này làm nổi bật dấu hiệu đặc trưng nào của Nhà nước?",
-    "options": [
-      "Phân chia dân cư theo huyết thống và thiết lập quyền lực tinh thần",
-      "Sở hữu chủ quyền đối ngoại và tổ chức theo mô hình nhà nước liên bang",
-      "Ban hành pháp luật bắt buộc chung và quy định, thu các loại thuế bắt buộc",
-      "Thực hiện chế độ tự quản nội bộ và quyên góp kinh phí theo tinh thần tự nguyện"
-    ],
-    "answer": 2,
-    "explanation": "Tổ chức xã hội như Công đoàn chỉ ban hành điều lệ áp dụng nội bộ và thu đoàn phí từ hội viên; duy nhất Nhà nước mới có quyền ban hành pháp luật bắt buộc chung với toàn xã hội và thu thuế mang tính bắt buộc."
-  },
-  {
-    "id": 42,
+    "id": 26,
     "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
     "question": "Tại Vương quốc Anh hiện nay, Nhà vua là nguyên thủ quốc gia theo nguyên tắc thế tập nhưng không trực tiếp điều hành đất nước, còn quyền lực thực tế thuộc về Nghị viện và Chính phủ do Thủ tướng đứng đầu. Đây là biểu hiện của hình thức chính thể nào?",
     "options": [
       "Chính thể quân chủ tuyệt đối thời phong kiến",
-      "Chính thể quân chủ hạn chế (quân chủ lập hiến)",
       "Chính thể cộng hòa đại nghị theo mô hình nghị viện",
+      "Chính thể quân chủ hạn chế (quân chủ lập hiến)",
       "Chính thể cộng hòa quý tộc của thiểu số"
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "Vương quốc Anh là hình mẫu điển hình của chính thể quân chủ hạn chế (quân chủ lập hiến/đại nghị): ngôi vua vẫn duy trì theo nguyên tắc cha truyền con nối nhưng quyền lực bị Hiến pháp giới hạn, mang tính biểu tượng, quyền lực thực tế thuộc Nghị viện và Chính phủ."
   },
   {
-    "id": 43,
-    "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
-    "question": "Hợp chúng quốc Hoa Kỳ có Hiến pháp liên bang, Quốc hội và Tòa án tối cao liên bang, đồng thời 50 bang thành viên đều có Hiến pháp riêng, Thống đốc riêng và hệ thống tòa án riêng. Đặc điểm tổ chức này xác định Hoa Kỳ thuộc hình thức cấu trúc Nhà nước nào?",
-    "options": [
-      "Cấu trúc Nhà nước liên bang",
-      "Cấu trúc Nhà nước đơn nhất",
-      "Mô hình liên minh các nhà nước",
-      "Chính thể quân chủ lập hiến"
-    ],
-    "answer": 0,
-    "explanation": "Sự tồn tại song song giữa hệ thống cơ quan quyền lực, Hiến pháp, pháp luật chung của toàn liên bang với hệ thống cơ quan, Hiến pháp, pháp luật riêng của từng bang thành viên là dấu hiệu điển hình của Nhà nước liên bang (như Hoa Kỳ, Đức, Ấn Độ...)."
-  },
-  {
-    "id": 44,
-    "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
-    "question": "Cứ 5 năm một lần, công dân Việt Nam đủ điều kiện đi bỏ phiếu bầu đại biểu Quốc hội và đại biểu Hội đồng nhân dân các cấp để thay mặt mình quyết định các vấn đề trọng đại của đất nước. Đây là hình thức thực hiện phương pháp dân chủ nào?",
-    "options": [
-      "Phương pháp dân chủ trực tiếp toàn dân",
-      "Phương pháp phản dân chủ mang tính mềm",
-      "Phương pháp tập quyền hành chính tuyệt đối",
-      "Phương pháp dân chủ đại diện (gián tiếp)"
-    ],
-    "answer": 3,
-    "explanation": "Dân chủ đại diện (dân chủ gián tiếp) là hình thức nhân dân thực hiện quyền lực nhà nước thông qua các cơ quan đại biểu do mình trực tiếp bầu ra như Quốc hội và Hội đồng nhân dân các cấp."
-  },
-  {
-    "id": 45,
-    "topic": "2. Bản chất, Dấu hiệu, Kiểu & Hình thức Nhà nước",
-    "question": "Khi một quốc gia tổ chức cuộc trưng cầu ý dân toàn quốc để mọi cử tri trực tiếp bỏ phiếu biểu quyết thông qua dự thảo Hiến pháp mới, hoạt động này thể hiện phương thức nào của chế độ chính trị?",
-    "options": [
-      "Phương pháp phản dân chủ tập quyền",
-      "Phương pháp dân chủ đại diện qua nghị viện",
-      "Phương pháp thực hiện dân chủ trực tiếp",
-      "Phương pháp phân quyền hành chính địa phương"
-    ],
-    "answer": 2,
-    "explanation": "Trưng cầu ý dân là biểu hiện điển hình của phương pháp dân chủ trực tiếp, khi người dân trực tiếp bày tỏ ý chí và tự mình bỏ phiếu quyết định những vấn đề quan trọng bậc nhất của quốc gia mà không thông qua cơ quan đại diện."
-  },
-  {
-    "id": 46,
+    "id": 27,
     "topic": "3. Những vấn đề cơ bản về Pháp luật",
     "question": "Theo học thuyết Mác – Lênin, nguồn gốc ra đời của pháp luật có mối liên hệ như thế nào với sự ra đời của Nhà nước?",
     "options": [
-      "Pháp luật ra đời cùng nguyên nhân kinh tế – xã hội và tồn tại song hành chặt chẽ với Nhà nước",
       "Pháp luật xuất hiện trước Nhà nước hàng nghìn năm trong lòng xã hội cộng sản nguyên thủy",
+      "Pháp luật ra đời cùng nguyên nhân kinh tế – xã hội và tồn tại song hành chặt chẽ với Nhà nước",
       "Pháp luật chỉ ra đời từ thời kỳ tư sản khi nhân loại phát minh ra máy in và văn bản thành văn",
       "Pháp luật hình thành độc lập hoàn toàn với Nhà nước, bắt nguồn từ các điều răn của tôn giáo"
     ],
-    "answer": 0,
+    "answer": 1,
     "explanation": "Theo chủ nghĩa Mác – Lênin, những nguyên nhân kinh tế – xã hội (tư hữu và mâu thuẫn giai cấp không thể điều hòa) dẫn tới sự ra đời của Nhà nước cũng chính là nguyên nhân dẫn tới sự ra đời của pháp luật; Nhà nước và pháp luật ra đời song hành, gắn bó mật thiết với nhau."
   },
   {
-    "id": 47,
+    "id": 28,
     "topic": "3. Những vấn đề cơ bản về Pháp luật",
     "question": "Trong lịch sử phát triển của xã hội loài người, pháp luật được hình thành thông qua hai con đường cơ bản nào?",
     "options": [
@@ -611,33 +364,20 @@
     "explanation": "Pháp luật hình thành theo hai con đường cơ bản: (1) Nhà nước chọn lọc, thừa nhận hoặc cải cách các phong tục, tập quán có sẵn nâng lên thành pháp luật; (2) Nhà nước trực tiếp sáng tạo ra các quy phạm pháp luật mới."
   },
   {
-    "id": 48,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "Con đường sáng tạo pháp luật mới của Nhà nước chủ yếu được thể hiện qua hai hình thức pháp lý nào sau đây?",
-    "options": [
-      "Tuyên truyền qua dư luận xã hội và tổ chức hòa giải tự nguyện ở khu dân cư",
-      "Ban hành văn bản quy phạm pháp luật và thừa nhận tiền lệ pháp hoặc án lệ",
-      "Tập hợp hương ước làng xã cổ truyền và ban hành điều lệ của các tổ chức xã hội",
-      "Ký kết hợp đồng lao động cá nhân và thiết lập nội quy sinh hoạt của gia đình"
-    ],
-    "answer": 1,
-    "explanation": "Bên cạnh việc thừa nhận tập quán pháp, hoạt động sáng tạo pháp luật mới của Nhà nước thể hiện tập trung qua hai hình thức: ban hành văn bản quy phạm pháp luật và thừa nhận tiền lệ pháp (án lệ)."
-  },
-  {
-    "id": 49,
+    "id": 29,
     "topic": "3. Những vấn đề cơ bản về Pháp luật",
     "question": "Theo giáo trình Pháp luật đại cương, bản chất của pháp luật được khái quát toàn diện qua bốn đặc tính cơ bản nào?",
     "options": [
-      "Tính lịch sử, tính vĩnh cửu, tính tôn giáo và tự phát",
-      "Tính cưỡng chế, tính phổ biến và tính giữ bí mật",
       "Tính giai cấp, giá trị xã hội, tính dân tộc và tính mở",
+      "Tính cưỡng chế, tính phổ biến và tính giữ bí mật",
+      "Tính lịch sử, tính vĩnh cửu, tính tôn giáo và tự phát",
       "Tính chủ quan, tính địa phương, tính khép kín và bất biến"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Giáo trình Pháp luật đại cương (TS. Lê Minh Toàn) khái quát bản chất pháp luật gồm bốn phương diện: tính giai cấp, giá trị xã hội, tính dân tộc và tính mở."
   },
   {
-    "id": 50,
+    "id": 30,
     "topic": "3. Những vấn đề cơ bản về Pháp luật",
     "question": "Ba chức năng cơ bản của pháp luật đối với đời sống xã hội bao gồm những chức năng nào?",
     "options": [
@@ -650,163 +390,59 @@
     "explanation": "Pháp luật thực hiện ba chức năng cơ bản là: chức năng điều chỉnh các quan hệ xã hội, chức năng bảo vệ các quan hệ xã hội và chức năng giáo dục."
   },
   {
-    "id": 51,
+    "id": 31,
     "topic": "3. Những vấn đề cơ bản về Pháp luật",
     "question": "Trong ba chức năng cơ bản của pháp luật, chức năng nào giữ vị trí cơ bản nhất và tác động thường xuyên nhất đến các quan hệ xã hội?",
     "options": [
       "Chức năng trừng phạt hình sự",
-      "Chức năng điều chỉnh quan hệ xã hội",
       "Chức năng giáo dục đạo đức xã hội",
+      "Chức năng điều chỉnh quan hệ xã hội",
       "Chức năng bảo vệ trật tự xét xử"
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "Chức năng điều chỉnh là chức năng cơ bản nhất của pháp luật, vì nó trực tiếp ghi nhận, định hướng và đưa các quan hệ xã hội quan trọng vào trật tự, khuôn khổ ổn định."
   },
   {
-    "id": 52,
+    "id": 32,
     "topic": "3. Những vấn đề cơ bản về Pháp luật",
     "question": "Ba thuộc tính cơ bản đặc trưng của pháp luật (phân biệt pháp luật với các quy phạm xã hội khác) là gì?",
     "options": [
       "Tính giai cấp sâu sắc, tính dân tộc bền vững và tính mở rộng trong hội nhập quốc tế",
-      "Tính tự nguyện tuyệt đối, tính đạo đức xã hội và tính truyền miệng trong đời sống dân gian",
+      "Tính quy phạm phổ biến, tính xác định chặt chẽ về mặt hình thức và tính cưỡng chế",
       "Tính linh hoạt, tính đa nghĩa và tính áp dụng riêng cho từng cá nhân",
-      "Tính quy phạm phổ biến, tính xác định chặt chẽ về mặt hình thức và tính cưỡng chế"
+      "Tính tự nguyện tuyệt đối, tính đạo đức xã hội và tính truyền miệng trong đời sống dân gian"
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "Pháp luật có ba thuộc tính cơ bản không thể tách rời: tính quy phạm phổ biến, tính xác định chặt chẽ về mặt hình thức và tính cưỡng chế (được bảo đảm thực hiện bằng quyền lực nhà nước)."
   },
   {
-    "id": 53,
+    "id": 33,
     "topic": "3. Những vấn đề cơ bản về Pháp luật",
     "question": "Tương ứng với các kiểu Nhà nước trong lịch sử, có bốn kiểu pháp luật kế tiếp nhau nào?",
     "options": [
-      "Pháp luật chủ nô, pháp luật phong kiến, pháp luật tư sản và pháp luật xã hội chủ nghĩa",
-      "Pháp luật tập quán, pháp luật tôn giáo, pháp luật án lệ và pháp luật thành văn",
       "Pháp luật cổ đại, pháp luật trung đại, pháp luật thương mại và pháp luật quốc tế",
+      "Pháp luật tập quán, pháp luật tôn giáo, pháp luật án lệ và pháp luật thành văn",
+      "Pháp luật chủ nô, pháp luật phong kiến, pháp luật tư sản và pháp luật xã hội chủ nghĩa",
       "Pháp luật dân sự, pháp luật hình sự, pháp luật hành chính và pháp luật hiến pháp"
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "Gắn liền với bốn kiểu Nhà nước trong lịch sử là bốn kiểu pháp luật tương ứng: kiểu pháp luật chủ nô, kiểu pháp luật phong kiến, kiểu pháp luật tư sản và kiểu pháp luật xã hội chủ nghĩa."
   },
   {
-    "id": 54,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "Trong kiểu pháp luật tư sản, hai hệ thống pháp luật lớn có ảnh hưởng sâu rộng nhất trên thế giới hiện nay là gì?",
-    "options": [
-      "Hệ thống pháp luật La Mã cổ đại và hệ thống pháp luật Hồi giáo",
-      "Hệ thống pháp luật dân chủ nhân dân và hệ thống pháp luật Xô viết",
-      "Hệ thống pháp luật Ănglô Xắcxông và hệ thống pháp luật châu Âu lục địa",
-      "Hệ thống pháp luật Bắc Âu và hệ thống pháp luật tập quán châu Phi"
-    ],
-    "answer": 2,
-    "explanation": "Kiểu pháp luật tư sản phát triển thành hai hệ thống (dòng họ) pháp luật lớn tiêu biểu: hệ thống pháp luật Ănglô Xắcxông (Common Law) và hệ thống pháp luật châu Âu lục địa (Civil Law)."
-  },
-  {
-    "id": 55,
+    "id": 34,
     "topic": "3. Những vấn đề cơ bản về Pháp luật",
     "question": "Tại Việt Nam hiện nay, cơ quan nào có thẩm quyền lựa chọn, thông qua và công bố án lệ để các Tòa án nghiên cứu, áp dụng trong xét xử?",
     "options": [
       "Ủy ban thường vụ Quốc hội nước CHXHCN Việt Nam",
       "Bộ Tư pháp phối hợp với Viện kiểm sát tối cao",
-      "Chánh án Tòa án nhân dân các tỉnh, thành phố trực thuộc",
-      "Hội đồng Thẩm phán Tòa án nhân dân tối cao Việt Nam"
+      "Hội đồng Thẩm phán Tòa án nhân dân tối cao Việt Nam",
+      "Chánh án Tòa án nhân dân các tỉnh, thành phố trực thuộc"
     ],
-    "answer": 3,
+    "answer": 2,
     "explanation": "Việt Nam chính thức công nhận chế định án lệ như một nguồn bổ trợ quan trọng của pháp luật, và cơ quan có thẩm quyền lựa chọn, thông qua, công bố án lệ là Hội đồng Thẩm phán Tòa án nhân dân tối cao."
   },
   {
-    "id": 56,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "\"Tính giai cấp\" trong bản chất của pháp luật được lý giải chính xác nhất như thế nào?",
-    "options": [
-      "Pháp luật chỉ áp dụng chế tài đối với tầng lớp bị trị mà miễn trừ hoàn toàn cho người cầm quyền",
-      "Pháp luật thể hiện ý chí của giai cấp thống trị được đề lên thành luật nhằm bảo vệ lợi ích của mình",
-      "Pháp luật phản ánh duy nhất tập quán sinh hoạt của tầng lớp trí thức mà không liên quan đến kinh tế",
-      "Pháp luật là bản thỏa thuận trung lập đứng trên mọi giai cấp và hoàn toàn không chịu tác động chính trị"
-    ],
-    "answer": 1,
-    "explanation": "Tính giai cấp của pháp luật thể hiện ở chỗ pháp luật trước hết phản ánh ý chí của giai cấp thống trị (được Nhà nước thể chế hóa thành quy tắc bắt buộc chung) nhằm điều chỉnh các quan hệ xã hội theo hướng bảo vệ lợi ích và địa vị của giai cấp thống trị."
-  },
-  {
-    "id": 57,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "\"Giá trị xã hội\" trong bản chất của pháp luật được biểu hiện tập trung ở nội dung nào sau đây?",
-    "options": [
-      "Pháp luật là công cụ duy trì trật tự chung và phản ánh nhu cầu, lợi ích hợp pháp của các tầng lớp dân cư",
-      "Pháp luật chỉ phục vụ riêng cho mục tiêu trấn áp chính trị mà không giải quyết các vấn đề dân sinh",
-      "Pháp luật xóa bỏ toàn bộ các quy phạm đạo đức và phong tục tập quán tốt đẹp trong cộng đồng",
-      "Pháp luật cho phép mọi cá nhân tự do lựa chọn tuân theo hoặc từ chối áp dụng tùy hoàn cảnh riêng"
-    ],
-    "answer": 0,
-    "explanation": "Bên cạnh tính giai cấp, pháp luật mang giá trị xã hội sâu sắc: nó là thước đo hành vi chuẩn mực giúp tổ chức đời sống chung, bảo vệ lợi ích công cộng và phản ánh phần nào nguyện vọng, lợi ích chính đáng của các giai tầng khác trong xã hội."
-  },
-  {
-    "id": 58,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "\"Tính dân tộc\" và \"tính mở\" trong bản chất của pháp luật thể hiện mối quan hệ nào sau đây?",
-    "options": [
-      "Pháp luật khước từ mọi giá trị truyền thống trong nước để sao chép nguyên bản luật pháp quốc tế",
-      "Pháp luật đóng cửa hoàn toàn với luật pháp nước ngoài để bảo vệ tuyệt đối các hủ tục lạc hậu",
-      "Pháp luật vừa kế thừa bản sắc văn hóa dân tộc vừa tiếp thu chọn lọc tinh hoa pháp lý nhân loại",
-      "Pháp luật chỉ điều chỉnh quan hệ giữa công dân trong nước mà không áp dụng cho yếu tố nước ngoài"
-    ],
-    "answer": 2,
-    "explanation": "Tính dân tộc đòi hỏi pháp luật phản ánh đặc điểm lịch sử, truyền thống, phong tục tốt đẹp của dân tộc; còn tính mở thể hiện khả năng tiếp thu có chọn lọc thành tựu pháp lý tiến bộ của thế giới và nội luật hóa điều ước quốc tế."
-  },
-  {
-    "id": 59,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "Chức năng điều chỉnh của pháp luật tác động vào các quan hệ xã hội chủ yếu thông qua cơ chế nào?",
-    "options": [
-      "Chỉ tuyên truyền khuyên nhủ bằng lương tâm mà không đặt ra bất kỳ nghĩa vụ cụ thể nào",
-      "Ghi nhận, định hướng, cho phép, bắt buộc hoặc cấm đoán hành vi để thiết lập trật tự xã hội",
-      "Chỉ can thiệp bằng bản án hình phạt sau khi hành vi vi phạm nghiêm trọng đã xảy ra trên thực tế",
-      "Giao toàn quyền quyết định chuẩn mực xử sự cho từng cá nhân mà không cần văn bản thống nhất"
-    ],
-    "answer": 1,
-    "explanation": "Chức năng điều chỉnh của pháp luật được thực hiện thông qua việc ghi nhận các quan hệ xã hội chủ yếu và định hướng cách xử sự của chủ thể bằng các phương thức cho phép, bắt buộc hoặc cấm đoán."
-  },
-  {
-    "id": 60,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "Chức năng bảo vệ của pháp luật được thực hiện nhằm mục đích và bằng phương thức chủ yếu nào?",
-    "options": [
-      "Ghi nhận quyền tự do tuyệt đối không giới hạn cho mọi cá nhân tham gia giao dịch dân sự",
-      "Kêu gọi người vi phạm tự sám hối trước cộng đồng mà không áp dụng bất kỳ hậu quả pháp lý nào",
-      "Khuyến khích công dân tham gia đóng góp ý kiến xây dựng dự thảo các văn bản luật mới",
-      "Bảo vệ các quan hệ xã hội hợp pháp thông qua việc xử lý, áp dụng chế tài với hành vi xâm hại"
-    ],
-    "answer": 3,
-    "explanation": "Khi các quan hệ xã hội đã được pháp luật điều chỉnh bị xâm phạm, chức năng bảo vệ phát huy tác dụng thông qua việc xác định hành vi vi phạm và áp dụng các biện pháp chế tài, trách nhiệm pháp lý tương ứng để khôi phục trật tự."
-  },
-  {
-    "id": 61,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "Chức năng giáo dục của pháp luật phát huy tác dụng thông qua cơ chế tác động nào đối với con người?",
-    "options": [
-      "Cưỡng chế bắt buộc người dân phải học thuộc lòng từng điều khoản của tất cả các bộ luật hiện hành",
-      "Thay thế hoàn toàn vai trò giáo dục của gia đình và nhà trường trong việc rèn luyện nhân cách",
-      "Tác động vào ý thức, nhận thức và tâm lý con người để hình thành thói quen tự giác tuân thủ pháp luật",
-      "Áp dụng mức phạt hành chính tối đa đối với mọi hành vi chưa phù hợp với phong tục địa phương"
-    ],
-    "answer": 2,
-    "explanation": "Chức năng giáo dục của pháp luật tác động vào ý thức, tình cảm và tâm lý xã hội, giúp con người nâng cao hiểu biết pháp lý, phân biệt đúng – sai và hình thành ý thức tự giác xử sự phù hợp với yêu cầu của pháp luật."
-  },
-  {
-    "id": 62,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "\"Tính quy phạm phổ biến\" của pháp luật khác với điều lệ của một tổ chức xã hội (như Điều lệ Hội Sinh viên) ở điểm cơ bản nào?",
-    "options": [
-      "Pháp luật là khuôn mẫu bắt buộc chung với mọi đối tượng trong phạm vi điều chỉnh, lặp lại nhiều lần",
-      "Pháp luật chỉ có hiệu lực thi hành một lần duy nhất đối với một cá nhân được nêu đích danh cụ thể",
-      "Pháp luật chỉ có giá trị ràng buộc đối với những người tự nguyện nộp đơn xin gia nhập làm thành viên",
-      "Pháp luật không có cấu trúc quy tắc rõ ràng mà thay đổi linh hoạt theo thỏa thuận từng nhóm nhỏ"
-    ],
-    "answer": 0,
-    "explanation": "Điều lệ tổ chức xã hội chỉ ràng buộc hội viên trong nội bộ tổ chức đó; trái lại, pháp luật có tính quy phạm phổ biến, là thước đo hành vi có hiệu lực bắt buộc chung đối với mọi cá nhân, tổ chức trong phạm vi điều chỉnh và được áp dụng lặp đi lặp lại nhiều lần."
-  },
-  {
-    "id": 63,
+    "id": 35,
     "topic": "3. Những vấn đề cơ bản về Pháp luật",
     "question": "Thuộc tính \"tính xác định chặt chẽ về mặt hình thức\" của pháp luật đòi hỏi yêu cầu cốt lõi nào sau đây?",
     "options": [
@@ -819,7 +455,7 @@
     "explanation": "Tính xác định chặt chẽ về mặt hình thức yêu cầu nội dung pháp luật phải được thể hiện trong những hình thức xác định (văn bản QPPL, tiền lệ pháp...), ngôn ngữ pháp lý chính xác, rõ ràng, một nghĩa và phải do cơ quan có thẩm quyền ban hành đúng trình tự, thủ tục luật định."
   },
   {
-    "id": 64,
+    "id": 36,
     "topic": "3. Những vấn đề cơ bản về Pháp luật",
     "question": "Thuộc tính nào là tiêu chí rõ rệt nhất giúp phân biệt quy phạm pháp luật với quy phạm đạo đức, phong tục tập quán và quy phạm tôn giáo?",
     "options": [
@@ -832,98 +468,46 @@
     "explanation": "Quy phạm đạo đức, tập quán và tôn giáo chủ yếu được bảo đảm bằng lương tâm, dư luận xã hội hoặc niềm tin tâm linh; chỉ duy nhất pháp luật mang tính cưỡng chế nhà nước, được bảo đảm thực hiện bằng sức mạnh của bộ máy quyền lực nhà nước."
   },
   {
-    "id": 65,
+    "id": 37,
     "topic": "3. Những vấn đề cơ bản về Pháp luật",
     "question": "Điểm khác biệt tiêu biểu về nguồn pháp luật giữa hệ thống pháp luật Ănglô Xắcxông và hệ thống pháp luật châu Âu lục địa là gì?",
     "options": [
-      "Hệ thống Ănglô Xắcxông nghiêm cấm sử dụng văn bản luật, còn hệ thống châu Âu lục địa nghiêm cấm xét xử công khai",
-      "Hệ thống Ănglô Xắcxông chỉ áp dụng ở châu Á, còn hệ thống châu Âu lục địa chỉ áp dụng ở châu Mỹ",
       "Hệ thống Ănglô Xắcxông coi trọng tiền lệ pháp từ bản án, còn hệ thống châu Âu lục địa coi trọng văn bản QPPL",
+      "Hệ thống Ănglô Xắcxông chỉ áp dụng ở châu Á, còn hệ thống châu Âu lục địa chỉ áp dụng ở châu Mỹ",
+      "Hệ thống Ănglô Xắcxông nghiêm cấm sử dụng văn bản luật, còn hệ thống châu Âu lục địa nghiêm cấm xét xử công khai",
       "Hệ thống Ănglô Xắcxông coi trọng các tập quán tôn giáo cổ xưa, còn hệ thống châu Âu lục địa coi trọng hương ước làng xã"
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Hệ thống pháp luật Ănglô Xắcxông (Common Law, tiêu biểu là Anh, Mỹ) đề cao nguồn tiền lệ pháp (án lệ hình thành từ thực tiễn xét xử của Tòa án); còn hệ thống châu Âu lục địa (Civil Law, tiêu biểu là Pháp, Đức) coi trọng hệ thống văn bản quy phạm pháp luật thành văn được pháp điển hóa chặt chẽ."
   },
   {
-    "id": 66,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "Điểm tiến bộ vượt trội về bản chất của kiểu pháp luật xã hội chủ nghĩa so với ba kiểu pháp luật chủ nô, phong kiến và tư sản là gì?",
-    "options": [
-      "Hoàn toàn không cần sử dụng biện pháp cưỡng chế nhà nước khi xử lý các hành vi phạm tội",
-      "Xóa bỏ toàn bộ các quy phạm thành văn để chuyển sang điều chỉnh xã hội bằng quy phạm đạo đức",
-      "Thể hiện ý chí và bảo vệ lợi ích của đại đa số nhân dân lao động, hướng tới công bằng xã hội",
-      "Bảo vệ tuyệt đối đặc quyền chiếm hữu tư nhân về tư liệu sản xuất của thiểu số người giàu có"
-    ],
-    "answer": 2,
-    "explanation": "Trong khi ba kiểu pháp luật trước đều thể hiện ý chí của thiểu số giai cấp bóc lột, pháp luật XHCN mang tính nhân dân sâu sắc vì thể hiện ý chí, nguyện vọng và bảo vệ quyền, lợi ích hợp pháp của đại đa số nhân dân lao động."
-  },
-  {
-    "id": 67,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "Vì sao trong quá trình xây dựng hệ thống pháp luật, Nhà nước không chỉ dừng ở việc thừa nhận phong tục tập quán sẵn có mà còn phải sáng tạo pháp luật mới?",
-    "options": [
-      "Vì mọi phong tục tập quán trong dân gian đều hoàn toàn vô giá trị và luôn mâu thuẫn gay gắt với chuẩn mực đạo đức",
-      "Vì phong tục tập quán chỉ áp dụng được trong quan hệ hình sự mà không áp dụng trong dân sự",
-      "Vì Hiến pháp của mọi quốc gia trên thế giới đều nghiêm cấm tuyệt đối việc viện dẫn hay áp dụng tập quán trong xét xử",
-      "Vì phong tục tập quán thường tản mạn, cục bộ và không đủ điều chỉnh kịp thời các quan hệ mới phát sinh"
-    ],
-    "answer": 3,
-    "explanation": "Phong tục tập quán thường hình thành tự phát, mang tính cục bộ địa phương và biến đổi chậm; khi các quan hệ kinh tế – xã hội mới (như thương mại, tài chính, công nghệ, quản lý hành chính...) phát triển nhanh, Nhà nước tất yếu phải trực tiếp sáng tạo pháp luật mới để điều chỉnh kịp thời và thống nhất."
-  },
-  {
-    "id": 68,
+    "id": 38,
     "topic": "3. Những vấn đề cơ bản về Pháp luật",
     "question": "Trên xe buýt đông người, sinh viên Lan chủ động đứng dậy nhường ghế cho một cụ già vì cho rằng đó là hành động đúng đắn và tránh bị mọi người xung quanh chê trách. Hành vi này chịu sự điều chỉnh trực tiếp của loại quy phạm nào?",
     "options": [
       "Quy phạm pháp luật hành chính có kèm chế tài xử phạt bắt buộc",
-      "Quy phạm đạo đức được bảo đảm bằng lương tâm và dư luận xã hội",
       "Quy phạm tôn giáo được bảo đảm bằng giáo luật của tổ chức tín ngưỡng",
+      "Quy phạm đạo đức được bảo đảm bằng lương tâm và dư luận xã hội",
       "Tiền lệ pháp do Hội đồng Thẩm phán Tòa án tối cao ban hành"
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "Nhường ghế cho người cao tuổi trên xe buýt không phải nghĩa vụ bị cưỡng chế xử phạt bằng pháp luật mà là chuẩn mực ứng xử thuộc quy phạm đạo đức, được bảo đảm thực hiện nhờ lương tâm cá nhân và sự đánh giá của dư luận xã hội."
   },
   {
-    "id": 69,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "Pháp luật giao thông đường bộ quy định người điều khiển xe máy bắt buộc phải đội mũ bảo hiểm cài quai đúng quy cách; nếu vi phạm sẽ bị Cảnh sát giao thông lập biên bản xử phạt tiền. Tình huống này minh họa trực tiếp thuộc tính nào của pháp luật?",
-    "options": [
-      "Tính cưỡng chế gắn liền với tính quy phạm phổ biến của pháp luật",
-      "Tính tự nguyện tuyệt đối và sự điều chỉnh hoàn toàn bằng dư luận xã hội",
-      "Tính mở trong việc tiếp thu các nguyên tắc của điều ước quốc tế",
-      "Tính dân tộc phản ánh phong tục tập quán lâu đời của cộng đồng"
-    ],
-    "answer": 0,
-    "explanation": "Quy định đội mũ bảo hiểm áp dụng bắt buộc cho mọi người tham gia giao thông bằng xe máy (tính quy phạm phổ biến) và việc Cảnh sát giao thông xử phạt tiền người vi phạm thể hiện rõ tính cưỡng chế được bảo đảm bằng quyền lực nhà nước."
-  },
-  {
-    "id": 70,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "Bộ luật Dân sự quy định cụ thể hình thức, điều kiện có hiệu lực và quyền, nghĩa vụ của các bên khi ký kết hợp đồng mua bán nhà ở để giao dịch diễn ra minh bạch, ổn định. Quy định này thể hiện rõ nhất chức năng nào của pháp luật?",
-    "options": [
-      "Chức năng điều chỉnh các quan hệ xã hội của pháp luật",
-      "Chức năng bảo vệ trật tự bằng hình phạt tù nghiêm khắc",
-      "Chức năng cưỡng chế xử phạt hành chính trực tiếp",
-      "Chức năng giáo dục ý thức qua phiên tòa xét xử lưu động"
-    ],
-    "answer": 0,
-    "explanation": "Việc pháp luật đặt ra khuôn khổ chuẩn mực về điều kiện, quyền và nghĩa vụ giúp các chủ thể xác lập và thực hiện hợp đồng mua bán đúng trật tự ngay từ đầu là biểu hiện điển hình của chức năng điều chỉnh."
-  },
-  {
-    "id": 71,
+    "id": 39,
     "topic": "3. Những vấn đề cơ bản về Pháp luật",
     "question": "Khi anh K có hành vi đột nhập nhà hàng xóm trộm cắp tài sản có giá trị lớn, Tòa án căn cứ Bộ luật Hình sự tuyên phạt tù giam và buộc anh K bồi thường thiệt hại cho bị hại. Hoạt động xét xử này thể hiện trực tiếp chức năng nào của pháp luật?",
     "options": [
       "Chức năng định hướng mở rộng giao dịch dân sự tự nguyện",
-      "Chức năng bảo vệ các quan hệ xã hội hợp pháp bị xâm hại",
+      "Chức năng phân công quyền lực giữa các cơ quan lập pháp",
       "Chức năng ghi nhận phong tục tập quán mới trong dân gian",
-      "Chức năng phân công quyền lực giữa các cơ quan lập pháp"
+      "Chức năng bảo vệ các quan hệ xã hội hợp pháp bị xâm hại"
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Quyền sở hữu tài sản hợp pháp của công dân đã bị hành vi trộm cắp xâm hại; việc Tòa án áp dụng chế tài hình sự và dân sự để xử lý người vi phạm, khôi phục quyền lợi bị hại chính là biểu hiện trực tiếp của chức năng bảo vệ của pháp luật."
   },
   {
-    "id": 72,
+    "id": 40,
     "topic": "3. Những vấn đề cơ bản về Pháp luật",
     "question": "Sau khi theo dõi phiên tòa xét xử lưu động về tội tổ chức đua xe trái phép tại địa phương, nhiều thanh niên nhận thức sâu sắc hậu quả pháp lý và tự giác chấp hành nghiêm quy tắc giao thông. Hiệu quả này minh họa trực tiếp chức năng nào của pháp luật?",
     "options": [
@@ -934,44 +518,5 @@
     ],
     "answer": 3,
     "explanation": "Phiên tòa xét xử lưu động tác động mạnh mẽ vào nhận thức, tâm lý của người dân và thanh niên xung quanh, giúp họ hiểu rõ ranh giới đúng – sai và tự giác tuân thủ pháp luật, thể hiện sinh động chức năng giáo dục của pháp luật."
-  },
-  {
-    "id": 73,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "Tập quán tôn trọng quyền hưởng di sản thừa kế trong gia đình đã tồn tại lâu đời trong đời sống dân gian; khi xây dựng Bộ luật Dân sự, Nhà nước kế thừa tinh thần tiến bộ đó và luật hóa thành các điều khoản cụ thể. Đây là biểu hiện của con đường hình thành pháp luật nào?",
-    "options": [
-      "Con đường sao chép nguyên văn án lệ của hệ thống pháp luật nước ngoài",
-      "Con đường ký kết thỏa thuận tự nguyện giữa các hộ gia đình không qua Nhà nước",
-      "Con đường Nhà nước thừa nhận, cải cách phong tục tập quán nâng lên thành pháp luật",
-      "Con đường ban hành điều lệ nội bộ của các hội đồng dòng họ tại địa phương"
-    ],
-    "answer": 2,
-    "explanation": "Nhà nước chọn lọc, cải cách những yếu tố tiến bộ của phong tục tập quán có sẵn và nâng lên thành quy phạm pháp luật trong Bộ luật Dân sự chính là con đường hình thành pháp luật thứ nhất (thừa nhận/cải cách phong tục tập quán)."
-  },
-  {
-    "id": 74,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "Khi giải quyết một vụ án dân sự phức tạp mà văn bản luật chưa quy định trực tiếp tình huống tương tự, Thẩm phán tại Việt Nam nghiên cứu và viện dẫn một bản án mẫu đã được Hội đồng Thẩm phán TAND tối cao công bố trước đó. Nguồn pháp luật được áp dụng trong trường hợp này là gì?",
-    "options": [
-      "Án lệ (tiền lệ pháp) được Nhà nước Việt Nam công nhận",
-      "Phong tục tập quán địa phương lưu truyền bằng truyền miệng",
-      "Nghị quyết của Hội đồng nhân dân cấp tỉnh nơi xảy ra tranh chấp",
-      "Điều ước quốc tế song phương về thương mại hàng hải quốc tế"
-    ],
-    "answer": 0,
-    "explanation": "Án lệ là những lập luận, phán quyết trong bản án, quyết định đã có hiệu lực pháp luật của Tòa án về một vụ việc cụ thể được Hội đồng Thẩm phán TAND tối cao lựa chọn, công bố để các Tòa án nghiên cứu, áp dụng trong xét xử các vụ việc tương tự."
-  },
-  {
-    "id": 75,
-    "topic": "3. Những vấn đề cơ bản về Pháp luật",
-    "question": "Một văn bản quy định quy tắc xử sự do cơ quan nhà nước ban hành nhưng sử dụng ngôn từ mập mờ, đa nghĩa khiến mỗi địa phương hiểu và áp dụng theo một cách trái ngược nhau. Văn bản đó đã vi phạm trực tiếp thuộc tính cơ bản nào của pháp luật?",
-    "options": [
-      "Tính giai cấp trong mục tiêu bảo vệ lợi ích của giai cấp cầm quyền",
-      "Tính xác định chặt chẽ về mặt hình thức của pháp luật",
-      "Tính mở trong việc tiếp thu các giá trị pháp lý tiến bộ của nhân loại",
-      "Tính cưỡng chế được bảo đảm bằng lực lượng vũ trang nhân dân"
-    ],
-    "answer": 1,
-    "explanation": "Thuộc tính xác định chặt chẽ về mặt hình thức yêu cầu văn bản pháp luật phải diễn đạt bằng ngôn ngữ pháp lý chuẩn mực, chính xác, rõ ràng, một nghĩa để bảo đảm hiểu và áp dụng thống nhất trên toàn quốc; ngôn từ mập mờ, đa nghĩa vi phạm trực tiếp thuộc tính này."
   }
 ]

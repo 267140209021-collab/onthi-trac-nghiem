@@ -4,12 +4,12 @@
     "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
     "question": "Theo lý luận chung về nhà nước và pháp luật, một hành vi chỉ bị coi là vi phạm pháp luật khi hội tụ đầy đủ 5 dấu hiệu cơ bản nào sau đây?",
     "options": [
-      "Hành vi xác định, trái pháp luật, gây thiệt hại cho xã hội, có lỗi và phải bị trừng phạt theo quy định pháp luật.",
-      "Hành vi xác định, trái chuẩn mực đạo đức, gây bức xúc dư luận, có động cơ xấu và phải bị tổ chức xã hội lên án.",
       "Ý định nguy hiểm, trái quy tắc nội bộ, gây thiệt hại vật chất, có mục đích vụ lợi và phải bị cơ quan xử lý kỷ luật.",
+      "Hành vi xác định, trái chuẩn mực đạo đức, gây bức xúc dư luận, có động cơ xấu và phải bị tổ chức xã hội lên án.",
+      "Hành vi xác định, trái pháp luật, gây thiệt hại cho xã hội, có lỗi và phải bị trừng phạt theo quy định pháp luật.",
       "Hành vi có ý chí, trái phong tục tập quán, gây tổn thất tinh thần, có lỗi cố ý và phải bị Tòa án nhân dân kết tội."
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "Vi phạm pháp luật có đủ 5 dấu hiệu nhận diện: (1) Hành vi xác định (hành động hoặc không hành động); (2) Trái pháp luật; (3) Gây thiệt hại cho xã hội; (4) Có lỗi; (5) Phải bị trừng phạt theo quy định của pháp luật."
   },
   {
@@ -31,11 +31,11 @@
     "question": "Bác sĩ trực cấp cứu thấy một nạn nhân tai nạn giao thông đang trong tình trạng nguy kịch đến tính mạng nhưng vì lý do cá nhân đã cố tình bỏ mặc không cứu chữa dù có đủ điều kiện, khiến nạn nhân tử vong. Dấu hiệu hành vi vi phạm pháp luật ở đây thể hiện dưới dạng nào?",
     "options": [
       "Hành vi hành động trái pháp luật, tức là trực tiếp làm những việc mà pháp luật nghiêm cấm thực hiện.",
-      "Hành vi không hành động trái pháp luật, tức là không thực hiện nghĩa vụ mà pháp luật buộc phải làm.",
+      "Hành vi chỉ trái chuẩn mực đạo đức nghề nghiệp y khoa nên không cấu thành vi phạm pháp luật.",
       "Sự biến pháp lý bất khả kháng xảy ra hoàn toàn nằm ngoài ý chí chủ quan của đội ngũ y bác sĩ trực.",
-      "Hành vi chỉ trái chuẩn mực đạo đức nghề nghiệp y khoa nên không cấu thành vi phạm pháp luật."
+      "Hành vi không hành động trái pháp luật, tức là không thực hiện nghĩa vụ mà pháp luật buộc phải làm."
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Hành vi xác định trong vi phạm pháp luật có thể tồn tại dưới hai dạng: hành động (làm điều pháp luật cấm) hoặc không hành động (không làm điều pháp luật bắt buộc phải làm, như không cứu giúp người đang ở trong tình trạng nguy hiểm đến tính mạng)."
   },
   {
@@ -44,67 +44,41 @@
     "question": "Ông B mắc bệnh tâm thần nặng; trong một cơn phát bệnh làm mất hoàn toàn khả năng nhận thức và điều khiển hành vi, ông B đã dùng gậy sắt đập vỡ kính ô tô của hàng xóm. Nhận định nào sau đây đúng nhất theo lý luận pháp luật?",
     "options": [
       "Ông B đã vi phạm pháp luật dân sự và phải tự mình chịu trách nhiệm bồi thường toàn bộ thiệt hại về tài sản.",
-      "Ông B đã vi phạm pháp luật hành chính vì hành vi đập phá tài sản xâm hại trật tự xã hội.",
+      "Hành vi của ông B trái pháp luật nhưng không phải vi phạm pháp luật vì chủ thể không có lỗi và mất nhận thức.",
       "Ông B vẫn bị coi là vi phạm pháp luật hình sự nhưng được Tòa án xem xét giảm nhẹ hình phạt.",
-      "Hành vi của ông B trái pháp luật nhưng không phải vi phạm pháp luật vì chủ thể không có lỗi và mất nhận thức."
+      "Ông B đã vi phạm pháp luật hành chính vì hành vi đập phá tài sản xâm hại trật tự xã hội."
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "Người mất khả năng nhận thức và điều khiển hành vi do bệnh tâm thần không có năng lực trách nhiệm pháp lý và không có lỗi khi thực hiện hành vi. Thiếu dấu hiệu lỗi nên hành vi trái pháp luật đó không phải là vi phạm pháp luật."
   },
   {
     "id": 5,
     "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
-    "question": "Trên một chuyến xe buýt đông khách, sinh viên C thấy một cụ già đứng gần mình nhưng vẫn ngồi yên bấm điện thoại, không nhường ghế và bị nhiều hành khách phê phán gay gắt. Dưới góc độ pháp lý, hành vi của C được đánh giá như thế nào?",
-    "options": [
-      "Không phải vi phạm pháp luật vì hành vi chỉ trái chuẩn mực đạo đức xã hội chứ không trái quy định pháp luật.",
-      "Là vi phạm pháp luật hành chính ở mức độ ít nghiêm trọng vì đã gây ảnh hưởng xấu đến văn hóa giao thông công cộng.",
-      "Là vi phạm pháp luật dưới dạng không hành động vì C có đủ điều kiện nhường ghế nhưng cố tình từ chối thực hiện.",
-      "Là vi phạm quy tắc kỷ luật công cộng và phải chịu chế tài cảnh cáo từ cơ quan quản lý giao thông đô thị."
-    ],
-    "answer": 0,
-    "explanation": "Mọi vi phạm pháp luật đều phải có tính trái pháp luật. Hành vi không nhường ghế trên xe buýt đi ngược chuẩn mực đạo đức, ứng xử văn minh nhưng pháp luật không quy định bắt buộc nên không phải là vi phạm pháp luật."
-  },
-  {
-    "id": 6,
-    "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
-    "question": "Dù ông D đã cắt tỉa cành và chằng chống cẩn thận trước mùa mưa bão, một cơn lốc xoáy cực mạnh bất ngờ quật đổ cây cổ thụ trong sân nhà ông làm sập một phần mái nhà hàng xóm. Vì sao sự việc này không cấu thành vi phạm pháp luật của ông D?",
-    "options": [
-      "Vì thiệt hại về mái nhà chưa đạt đến mức tối thiểu để các cơ quan nhà nước có thẩm quyền xem xét xử lý.",
-      "Vì sự cố bắt nguồn từ thiên tai bất khả kháng, không phải là hành vi trái pháp luật và có lỗi của ông D.",
-      "Vì giữa ông D và hộ gia đình hàng xóm không tồn tại hợp đồng dân sự ràng buộc nghĩa vụ bảo vệ tài sản.",
-      "Vì cây xanh đổ trong khuôn viên đất ở thuộc quyền sở hữu tư nhân không thuộc phạm vi điều chỉnh pháp luật."
-    ],
-    "answer": 1,
-    "explanation": "Cơn lốc xoáy bất ngờ là sự biến tự nhiên nằm ngoài ý chí con người. Ông D đã thực hiện đầy đủ biện pháp phòng ngừa nên không có hành vi trái pháp luật và không có lỗi, do đó không phải vi phạm pháp luật."
-  },
-  {
-    "id": 7,
-    "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
     "question": "Ban đêm, chị E bị một kẻ lạ mặt dùng dao khống chế để cướp tài sản. Để tự bảo vệ tính mạng, chị E vơ thanh gỗ gần đó đánh trúng tay tên cướp làm rơi dao rồi bỏ chạy, khiến tên cướp bị gãy cổ tay. Vì sao hành vi của chị E không phải vi phạm pháp luật?",
     "options": [
       "Vì chị E chỉ có lỗi vô ý do quá hoảng loạn nên được loại trừ hoàn toàn yếu tố mặt chủ quan của hành vi vi phạm.",
       "Vì tên cướp là người có hành vi sai trái trước nên không còn được pháp luật bảo vệ quyền bất khả xâm phạm thân thể.",
-      "Vì hành vi của chị E thuộc trường hợp phòng vệ chính đáng được pháp luật cho phép nên không trái luật.",
-      "Vì mức độ thương tích gãy cổ tay không đủ nghiêm trọng để xác lập mối quan hệ nhân quả với hành vi."
+      "Vì mức độ thương tích gãy cổ tay không đủ nghiêm trọng để xác lập mối quan hệ nhân quả với hành vi.",
+      "Vì hành vi của chị E thuộc trường hợp phòng vệ chính đáng được pháp luật cho phép nên không trái luật."
     ],
-    "answer": 2,
+    "answer": 3,
     "explanation": "Hành vi chống trả một cách cần thiết người đang có hành vi xâm phạm các lợi ích hợp pháp là phòng vệ chính đáng — hành vi có ích cho xã hội, được pháp luật cho phép nên không mang tính trái pháp luật, không phải vi phạm pháp luật."
   },
   {
-    "id": 8,
+    "id": 6,
     "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
     "question": "Cấu thành của một vi phạm pháp luật hoàn chỉnh luôn được hợp thành từ 4 yếu tố cơ bản nào sau đây?",
     "options": [
-      "Giả định, quy định, chế tài và hậu quả pháp lý bất lợi phát sinh đối với chủ thể thực hiện hành vi.",
+      "Mặt khách quan, khách thể, mặt chủ quan và chủ thể của một hành vi vi phạm pháp luật cụ thể.",
       "Chủ thể, nội dung quyền nghĩa vụ, khách thể quan hệ và sự kiện pháp lý làm thay đổi quan hệ xã hội.",
       "Hành vi trái pháp luật, mức độ thiệt hại thực tế và cơ quan có thẩm quyền áp dụng chế tài.",
-      "Mặt khách quan, khách thể, mặt chủ quan và chủ thể của một hành vi vi phạm pháp luật cụ thể."
+      "Giả định, quy định, chế tài và hậu quả pháp lý bất lợi phát sinh đối với chủ thể thực hiện hành vi."
     ],
-    "answer": 3,
+    "answer": 0,
     "explanation": "Một vi phạm pháp luật gồm 4 yếu tố cấu thành: mặt khách quan, khách thể, mặt chủ quan và chủ thể. (Lưu ý không nhầm với 3 bộ phận của QPPL là giả định – quy định – chế tài, hay 3 yếu tố của QHPL là chủ thể – nội dung – khách thể)."
   },
   {
-    "id": 9,
+    "id": 7,
     "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
     "question": "Trong 4 yếu tố cấu thành vi phạm pháp luật, yếu tố nào bao gồm những biểu hiện ra bên ngoài như hành vi trái pháp luật, hậu quả thiệt hại và mối quan hệ nhân quả giữa hành vi với hậu quả?",
     "options": [
@@ -117,124 +91,59 @@
     "explanation": "Mặt khách quan của vi phạm pháp luật là những biểu hiện ra bên ngoài thế giới khách quan, bao gồm hành vi trái pháp luật, hậu quả thiệt hại cho xã hội, mối quan hệ nhân quả giữa hành vi và hậu quả (cùng thời gian, địa điểm, công cụ, phương tiện)."
   },
   {
-    "id": 10,
-    "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
-    "question": "Lúc 19 giờ, anh K điều khiển xe máy vượt đèn đỏ tại ngã tư và đâm trúng người đi bộ đúng phần đường, khiến nạn nhân bị gãy chân với chi phí điều trị 30 triệu đồng. Các tình tiết \"hành vi vượt đèn đỏ, hậu quả gãy chân và mối liên hệ nhân quả\" thuộc yếu tố cấu thành nào?",
-    "options": [
-      "Mặt khách quan của vi phạm pháp luật.",
-      "Khách thể của vi phạm pháp luật.",
-      "Mặt chủ quan của vi phạm pháp luật.",
-      "Chủ thể của vi phạm pháp luật."
-    ],
-    "answer": 0,
-    "explanation": "Hành vi trái pháp luật (vượt đèn đỏ), hậu quả thực tế (gãy chân, thiệt hại 30 triệu đồng), mối quan hệ nhân quả trực tiếp cũng như thời gian, địa điểm xảy ra sự việc đều là các dấu hiệu của mặt khách quan."
-  },
-  {
-    "id": 11,
+    "id": 8,
     "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
     "question": "Lợi dụng đêm tối, đối tượng X cạy cửa nhà chị M lấy trộm chiếc máy tính xách tay trị giá 25 triệu đồng. Trong cấu thành vi phạm pháp luật này, \"quyền sở hữu tài sản hợp pháp của chị M được pháp luật bảo vệ\" là yếu tố nào?",
     "options": [
-      "Mặt khách quan của vi phạm pháp luật, thể hiện trực tiếp mức độ thiệt hại vật chất thực tế đã xảy ra đối với bị hại.",
-      "Công cụ và phương tiện phạm tội mà chủ thể vi phạm đã sử dụng để đạt được mục đích chiếm đoạt tài sản.",
       "Khách thể của vi phạm pháp luật, tức là quan hệ xã hội được pháp luật bảo vệ nhưng đã bị hành vi xâm hại.",
+      "Công cụ và phương tiện phạm tội mà chủ thể vi phạm đã sử dụng để đạt được mục đích chiếm đoạt tài sản.",
+      "Mặt khách quan của vi phạm pháp luật, thể hiện trực tiếp mức độ thiệt hại vật chất thực tế đã xảy ra đối với bị hại.",
       "Mặt chủ quan của vi phạm pháp luật, thể hiện mục đích tư lợi bất chính thúc đẩy đối tượng X hành động."
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Khách thể của vi phạm pháp luật là quan hệ xã hội được pháp luật bảo vệ nhưng bị hành vi vi phạm xâm hại (ở đây là quan hệ sở hữu tài sản hợp pháp của chị M). Chiếc máy tính chỉ là đối tượng tác động vật chất."
   },
   {
-    "id": 12,
-    "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
-    "question": "Do lời qua tiếng lại tại quán ăn, anh H đã dùng chai thủy tinh đánh vào đầu anh V gây tỷ lệ tổn thương cơ thể 20%. Khách thể bị xâm hại trong vi phạm pháp luật này là gì?",
-    "options": [
-      "Chiếc chai thủy tinh được sử dụng làm hung khí và không gian kinh doanh của chủ quán ăn nơi xảy ra xô xát.",
-      "Chi phí thuốc men, viện phí điều trị thương tích và thu nhập bị mất của anh V khi nằm viện.",
-      "Tâm lý bức xúc nhất thời và hành vi cố ý dùng vũ lực tấn công người khác tại quán ăn của anh H.",
-      "Quyền bất khả xâm phạm về sức khỏe, thân thể của công dân được pháp luật nhà nước công nhận và bảo vệ."
-    ],
-    "answer": 3,
-    "explanation": "Khách thể của vi phạm pháp luật luôn là quan hệ xã hội được pháp luật bảo vệ bị xâm hại. Trong hành vi cố ý gây thương tích, khách thể bị xâm hại trực tiếp là quyền bất khả xâm phạm về sức khỏe, thân thể của con người."
-  },
-  {
-    "id": 13,
+    "id": 9,
     "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
     "question": "Để một cá nhân được xác định là có năng lực trách nhiệm pháp lý và trở thành chủ thể của vi phạm pháp luật, cá nhân đó phải đáp ứng điều kiện cốt lõi nào?",
     "options": [
-      "Đạt đến độ tuổi nhất định theo quy định pháp luật và có khả năng nhận thức, điều khiển hành vi của mình.",
+      "Không thuộc diện được miễn trừ trách nhiệm công vụ và đang tham gia một quan hệ lao động hợp pháp cụ thể.",
       "Đã đủ 18 tuổi trở lên trong mọi lĩnh vực pháp luật và có tài sản riêng đủ để thực hiện nghĩa vụ bồi thường.",
       "Có trình độ học vấn tối thiểu theo quy định, có hộ khẩu thường trú ổn định và hiểu rõ nội dung văn bản luật.",
-      "Không thuộc diện được miễn trừ trách nhiệm công vụ và đang tham gia một quan hệ lao động hợp pháp cụ thể."
+      "Đạt đến độ tuổi nhất định theo quy định pháp luật và có khả năng nhận thức, điều khiển hành vi của mình."
     ],
-    "answer": 0,
+    "answer": 3,
     "explanation": "Chủ thể vi phạm pháp luật là cá nhân phải có năng lực trách nhiệm pháp lý, gồm hai điều kiện: đạt độ tuổi do từng ngành luật quy định (không phải lúc nào cũng là 18 tuổi) và có khả năng nhận thức, điều khiển hành vi."
   },
   {
-    "id": 14,
-    "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
-    "question": "Công ty TNHH X cố ý xây dựng đường ống ngầm xả trực tiếp nước thải công nghiệp chưa qua xử lý vượt quy chuẩn ra sông, làm cá nuôi của người dân chết hàng loạt. Nhận định nào sau đây là chính xác về yếu tố chủ thể?",
-    "options": [
-      "Chỉ duy nhất cá nhân giám đốc điều hành mới có thể là chủ thể vi phạm pháp luật vì tổ chức không có tâm lý.",
-      "Công ty TNHH X hoàn toàn có thể là chủ thể của vi phạm pháp luật vì chủ thể bao gồm cả cá nhân và tổ chức.",
-      "Tổ chức chỉ là khách thể của quan hệ quản lý môi trường nên không bao giờ trở thành chủ thể vi phạm pháp luật.",
-      "Công ty TNHH X chỉ bị coi là chủ thể vi phạm khi toàn bộ người lao động trong công ty đều trực tiếp xả thải."
-    ],
-    "answer": 1,
-    "explanation": "Chủ thể của vi phạm pháp luật bao gồm cá nhân có năng lực trách nhiệm pháp lý và tổ chức (như doanh nghiệp, cơ quan, pháp nhân thương mại). Vì vậy Công ty TNHH X hoàn toàn có thể là chủ thể vi phạm pháp luật."
-  },
-  {
-    "id": 15,
+    "id": 10,
     "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
     "question": "Mặt chủ quan của vi phạm pháp luật bao gồm những yếu tố tâm lý bên trong nào, và yếu tố nào mang tính bắt buộc trong mọi vi phạm pháp luật?",
     "options": [
       "Gồm nhận thức, ý chí và cảm xúc; trong đó cảm xúc bất mãn là yếu tố bắt buộc phải chứng minh.",
       "Gồm lỗi, hậu quả và quan hệ nhân quả; trong đó hậu quả vật chất là yếu tố bắt buộc phải có.",
-      "Gồm hành vi, động cơ và hoàn cảnh phạm tội; trong đó hoàn cảnh thực hiện là yếu tố bắt buộc.",
-      "Gồm lỗi, động cơ và mục đích; trong đó lỗi là yếu tố bắt buộc phải tồn tại trong mọi vi phạm."
+      "Gồm lỗi, động cơ và mục đích; trong đó lỗi là yếu tố bắt buộc phải tồn tại trong mọi vi phạm.",
+      "Gồm hành vi, động cơ và hoàn cảnh phạm tội; trong đó hoàn cảnh thực hiện là yếu tố bắt buộc."
     ],
-    "answer": 3,
+    "answer": 2,
     "explanation": "Mặt chủ quan của vi phạm pháp luật gồm 3 yếu tố: lỗi, động cơ và mục đích. Trong đó, lỗi là yếu tố bắt buộc phải có để xác định vi phạm pháp luật, còn động cơ và mục đích không phải lúc nào cũng là dấu hiệu bắt buộc."
   },
   {
-    "id": 16,
-    "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
-    "question": "Vì đố kỵ khi thấy đồng nghiệp được đề bạt trưởng bộ môn (1), anh T đã cố ý cắt ghép hình ảnh sai sự thật phát tán lên mạng xã hội nhằm hạ uy tín khiến đồng nghiệp bị hủy quyết định bổ nhiệm (2). Trong mặt chủ quan, yếu tố (1) và (2) lần lượt là gì?",
-    "options": [
-      "(1) là mục đích vi phạm; (2) là động cơ vi phạm của chủ thể.",
-      "(1) là lỗi cố ý gián tiếp; (2) là lỗi cố ý trực tiếp của chủ thể.",
-      "(1) là động cơ vi phạm; (2) là mục đích vi phạm của chủ thể.",
-      "(1) là nguyên nhân khách quan; (2) là hậu quả thực tế của hành vi."
-    ],
-    "answer": 2,
-    "explanation": "Động cơ là động lực tâm lý bên trong thúc đẩy chủ thể thực hiện hành vi trái pháp luật (sự đố kỵ). Mục đích là kết quả cụ thể trong ý thức mà chủ thể mong muốn đạt tới (hạ uy tín để đồng nghiệp bị hủy quyết định bổ nhiệm)."
-  },
-  {
-    "id": 17,
-    "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
-    "question": "Đặc trưng tâm lý cốt lõi nhất để nhận diện hình thức lỗi cố ý trực tiếp là gì?",
-    "options": [
-      "Chủ thể nhận thức rõ hành vi nguy hiểm cho xã hội, thấy trước hậu quả tất yếu và mong muốn hậu quả xảy ra.",
-      "Nhận thức rõ hành vi nguy hiểm cho xã hội, thấy trước hậu quả nhưng hoàn toàn tin tưởng sẽ ngăn ngừa được.",
-      "Không nhận thức được tính nguy hiểm của hành vi và không thấy trước hậu quả dù theo nghĩa vụ phải thấy trước.",
-      "Nhận thức rõ hành vi nguy hiểm, thấy trước hậu quả có thể xảy ra nhưng không mong muốn và để mặc hậu quả."
-    ],
-    "answer": 0,
-    "explanation": "Lỗi cố ý trực tiếp thể hiện ở lý trí (nhận thức rõ hành vi nguy hiểm, thấy trước hậu quả tất yếu hoặc có thể xảy ra) và ý chí (mong muốn hậu quả đó xảy ra)."
-  },
-  {
-    "id": 18,
+    "id": 11,
     "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
     "question": "Do mâu thuẫn kéo dài trong tranh chấp ranh giới đất, ông P chuẩn bị sẵn dao nhọn sang nhà ông Q đâm liên tiếp nhiều nhát vào vùng ngực với ý định tước đoạt tính mạng nạn nhân, khiến ông Q tử vong. Hình thức lỗi của ông P là gì?",
     "options": [
-      "Lỗi cố ý gián tiếp vì hành vi xuất phát từ mâu thuẫn đất đai kéo dài trước đó.",
       "Lỗi cố ý trực tiếp vì ông P nhận thức rõ hành vi nguy hiểm và mong muốn hậu quả xảy ra.",
+      "Lỗi cố ý gián tiếp vì hành vi xuất phát từ mâu thuẫn đất đai kéo dài trước đó.",
       "Lỗi vô ý vì quá tự tin vì ông P nghĩ rằng vết thương sẽ không dẫn tới hậu quả chết người.",
       "Lỗi vô ý do cẩu thả vì ông P thiếu kiềm chế cảm xúc cá nhân khi giải quyết tranh chấp."
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "Ông P chuẩn bị hung khí, tấn công vùng trọng yếu với ý định rõ ràng tước đoạt tính mạng ông Q, tức là nhận thức rõ tính nguy hiểm, thấy trước hậu quả chết người và mong muốn hậu quả xảy ra — đây là lỗi cố ý trực tiếp."
   },
   {
-    "id": 19,
+    "id": 12,
     "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
     "question": "Để chống trộm, anh H giăng dây điện trần nối thẳng nguồn điện sinh hoạt quanh ao cá mà không đặt biển cảnh báo. Anh biết rõ người đi ngang vướng vào sẽ bị điện giật chết nhưng mặc kệ với suy nghĩ \"ai vào thì tự chịu\". Kết quả một người dân đi soi ếch bị giật tử vong. Hình thức lỗi của anh H là gì?",
     "options": [
@@ -247,20 +156,7 @@
     "explanation": "Anh H nhận thức rõ việc giăng điện trần có thể gây chết người (thấy trước hậu quả), tuy mục đích là giữ cá (không mong muốn ai chết) nhưng lại có ý thức bỏ mặc hậu quả xảy ra — đây là tình huống kinh điển của lỗi cố ý gián tiếp."
   },
   {
-    "id": 20,
-    "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
-    "question": "Trong lúc tức giận vì bị nhắc nhở đỗ xe sai quy định, anh V cầm nửa viên gạch ném mạnh về phía nhóm người đang đứng trước cổng siêu thị. Anh V không nhằm làm ai bị thương nhưng biết rõ gạch có thể trúng người và bất chấp hậu quả, làm một cháu bé chấn thương vùng đầu. Đây là hình thức lỗi nào?",
-    "options": [
-      "Lỗi vô ý do cẩu thả vì anh V không quan sát cẩn thận vị trí cháu bé đang đứng ở cổng siêu thị trước khi ném.",
-      "Lỗi vô ý vì quá tự tin vì anh V chỉ muốn hù dọa nhân viên bảo vệ siêu thị chứ không cố ý gây thương tích.",
-      "Lỗi cố ý trực tiếp vì anh V thực hiện hành động ném gạch trong trạng thái hoàn toàn tỉnh táo.",
-      "Lỗi cố ý gián tiếp vì anh V thấy trước hậu quả nguy hiểm có thể xảy ra nhưng có ý thức để mặc nó."
-    ],
-    "answer": 3,
-    "explanation": "Anh V biết rõ ném gạch vào đám đông có thể gây thương tích cho người khác, tuy không mong muốn hậu quả nhưng cố tình bỏ mặc cho hậu quả xảy ra. Thái độ tâm lý này là lỗi cố ý gián tiếp."
-  },
-  {
-    "id": 21,
+    "id": 13,
     "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
     "question": "Tài xế L có 15 năm kinh nghiệm lái xe đường dài. Khi đi qua đoạn đèo hẹp có sương mù dày đặc, L thấy rõ việc vượt ẩu ở khúc cua khuất tầm nhìn rất dễ gây tai nạn, nhưng tin chắc tay lái lão luyện của mình sẽ xử lý kịp. Hậu quả xe va chạm xe ngược chiều làm hai hành khách bị thương nặng. Hình thức lỗi của L là gì?",
     "options": [
@@ -273,59 +169,33 @@
     "explanation": "Tài xế L đã thấy trước khả năng gây tai nạn nhưng quá tin vào kinh nghiệm lái xe của bản thân, cho rằng hậu quả sẽ không xảy ra hoặc có thể ngăn ngừa được. Đây là đặc trưng của lỗi vô ý vì quá tự tin."
   },
   {
-    "id": 22,
-    "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
-    "question": "Trong giờ thực hành hóa học, dù biết rõ thao tác rót dung môi dễ bay hơi gần ngọn đèn cồn đang cháy có thể gây bùng lửa, nhân viên kỹ thuật N vẫn tin rằng mình rót rất khéo và nhanh nên lửa sẽ không bắt vào bình. Hậu quả hóa chất bùng cháy làm hỏng thiết bị và bỏng tay một sinh viên. Lỗi của N là gì?",
-    "options": [
-      "Lỗi vô ý vì quá tự tin.",
-      "Lỗi vô ý do cẩu thả.",
-      "Lỗi cố ý gián tiếp.",
-      "Lỗi cố ý trực tiếp."
-    ],
-    "answer": 0,
-    "explanation": "Nhân viên N thấy trước nguy cơ cháy nổ có thể xảy ra nhưng quá tin vào sự khéo léo của bản thân, cho rằng hậu quả sẽ không xảy ra. Thái độ tâm lý này thuộc hình thức lỗi vô ý vì quá tự tin."
-  },
-  {
-    "id": 23,
+    "id": 14,
     "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
     "question": "Do chủ quan không thực hiện đúng quy trình đối chiếu nhãn thuốc và hồ sơ bệnh án trước khi tiêm, điều dưỡng S đã lấy nhầm lọ thuốc gây sốc phản vệ nặng cho bệnh nhân. S hoàn toàn không nghĩ đến khả năng tiêm nhầm, dù theo nghiệp vụ bắt buộc phải thấy trước và có thể thấy trước. Lỗi của S là gì?",
     "options": [
       "Lỗi cố ý gián tiếp vì điều dưỡng S đã bỏ qua bước kiểm tra bắt buộc trong quy trình chuyên môn.",
-      "Lỗi vô ý vì quá tự tin vì điều dưỡng S biết thuốc dễ nhầm lẫn nhưng tin mình sẽ xử lý được sốc.",
+      "Lỗi vô ý do cẩu thả vì S không thấy trước hậu quả mặc dù phải thấy trước và có thể thấy trước.",
       "Không có lỗi vì sự cố tiêm nhầm hoàn toàn xảy ra ngoài ý muốn chủ quan của nhân viên y tế.",
-      "Lỗi vô ý do cẩu thả vì S không thấy trước hậu quả mặc dù phải thấy trước và có thể thấy trước."
+      "Lỗi vô ý vì quá tự tin vì điều dưỡng S biết thuốc dễ nhầm lẫn nhưng tin mình sẽ xử lý được sốc."
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "Lỗi vô ý do cẩu thả xảy ra khi chủ thể không thấy trước hành vi của mình có thể gây hậu quả nguy hại cho xã hội, mặc dù theo nghĩa vụ nghề nghiệp và hoàn cảnh cụ thể thì phải thấy trước và có thể thấy trước."
   },
   {
-    "id": 24,
-    "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
-    "question": "Sau khi sửa chữa trên giàn giáo tầng 4, công nhân R tiện tay đặt chiếc búa sắt sát mép tấm ván hẹp mà không kiểm tra độ chắc chắn, hoàn toàn không ngờ búa bị rung rơi xuống làm một người đi bộ phía dưới chấn thương nặng. Hình thức lỗi của công nhân R là gì?",
-    "options": [
-      "Lỗi vô ý vì quá tự tin vì R thấy búa sắp rơi nhưng tin mình sẽ kịp giữ lại.",
-      "Lỗi cố ý gián tiếp vì R biết rõ giàn giáo tầng 4 nằm ngay sát lối người đi bộ.",
-      "Lỗi vô ý do cẩu thả vì R thiếu thận trọng, không thấy trước hậu quả đáng lẽ phải thấy trước.",
-      "Sự kiện bất ngờ không có lỗi vì việc búa rung trượt khỏi tấm ván là tác động vật lý tự nhiên."
-    ],
-    "answer": 2,
-    "explanation": "Công nhân R làm việc trên cao có nghĩa vụ bảo đảm an toàn dụng cụ, đáng lẽ phải thấy trước và có thể thấy trước nguy cơ rơi búa nếu đặt sát mép ván, nhưng do cẩu thả đã không thấy trước — đây là lỗi vô ý do cẩu thả."
-  },
-  {
-    "id": 25,
+    "id": 15,
     "topic": "1. Vi phạm pháp luật & 4 Yếu tố cấu thành",
     "question": "Điểm giống nhau và khác nhau căn bản giữa \"lỗi cố ý gián tiếp\" và \"lỗi vô ý vì quá tự tin\" nằm ở khía cạnh tâm lý nào của chủ thể vi phạm?",
     "options": [
-      "Giống nhau ở việc đều mong muốn hậu quả xảy ra; khác nhau ở mức độ nghiêm trọng của thiệt hại vật chất thực tế.",
       "Giống nhau ở việc đều thấy trước hậu quả và không mong muốn; khác nhau giữa để mặc hậu quả với tin sẽ ngăn ngừa được.",
+      "Giống nhau ở việc đều mong muốn hậu quả xảy ra; khác nhau ở mức độ nghiêm trọng của thiệt hại vật chất thực tế.",
       "Giống nhau ở việc đều không thấy trước hậu quả nguy hiểm; khác nhau ở chỗ một bên do cẩu thả còn một bên do thiếu hiểu biết.",
       "Giống nhau ở chỗ đều không có động cơ tư lợi; khác nhau ở chỗ một bên áp dụng cho hình sự còn một bên áp dụng cho dân sự."
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "Cả hai hình thức lỗi đều có điểm chung là chủ thể thấy trước hậu quả có thể xảy ra và không mong muốn nó xảy ra. Điểm phân biệt ranh giới là thái độ ý chí: cố ý gián tiếp thì \"để mặc\" hậu quả, còn vô ý vì quá tự tin thì \"tin rằng hậu quả không xảy ra hoặc ngăn ngừa được\"."
   },
   {
-    "id": 26,
+    "id": 16,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Theo quy định của pháp luật Việt Nam, chủ thể nào có thẩm quyền duy nhất trong việc áp dụng trách nhiệm hình sự (tuyên hình phạt) đối với người phạm tội?",
     "options": [
@@ -338,7 +208,7 @@
     "explanation": "Trách nhiệm hình sự là loại trách nhiệm pháp lý nghiêm khắc nhất và chỉ do Tòa án nhân dân áp dụng thông qua bản án có hiệu lực pháp luật theo trình tự tố tụng tư pháp chặt chẽ."
   },
   {
-    "id": 27,
+    "id": 17,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Trong 5 loại trách nhiệm pháp lý cơ bản, loại trách nhiệm nào có tính chất chế tài nghiêm khắc nhất, gắn với các hình phạt quy định trong Bộ luật Hình sự như phạt tù, chung thân, tử hình?",
     "options": [
@@ -351,449 +221,254 @@
     "explanation": "Trách nhiệm hình sự có tính chất chế tài nghiêm khắc nhất trong hệ thống trách nhiệm pháp lý, có thể tước đoạt tự do, tài sản hoặc thậm chí tước bỏ quyền sống (tử hình) theo quy định của Bộ luật Hình sự."
   },
   {
-    "id": 28,
+    "id": 18,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Đặc trưng nổi bật về chủ thể áp dụng và trình tự xử lý của trách nhiệm hành chính là gì?",
     "options": [
       "Chỉ do Tòa án nhân dân các cấp tuyên phạt thông qua phiên tòa xét xử sơ thẩm công khai.",
       "Do thủ trưởng cơ quan hoặc giám đốc doanh nghiệp áp dụng trong phạm vi nội bộ đơn vị.",
-      "Chủ yếu do cơ quan quản lý nhà nước, người có thẩm quyền áp dụng ngoài trình tự tư pháp.",
-      "Do cơ quan trọng tài thương mại hoặc các bên tranh chấp tự thỏa thuận áp dụng chế tài."
+      "Do cơ quan trọng tài thương mại hoặc các bên tranh chấp tự thỏa thuận áp dụng chế tài.",
+      "Chủ yếu do cơ quan quản lý nhà nước, người có thẩm quyền áp dụng ngoài trình tự tư pháp."
     ],
-    "answer": 2,
+    "answer": 3,
     "explanation": "Trách nhiệm hành chính chủ yếu do các cơ quan quản lý hành chính nhà nước và người có thẩm quyền (UBND, Công an, Thanh tra, Quản lý thị trường...) áp dụng nhanh chóng theo trình tự hành chính ngoài tư pháp."
   },
   {
-    "id": 29,
+    "id": 19,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Tính chất chế tài đặc trưng nhất của trách nhiệm dân sự so với các loại trách nhiệm pháp lý khác là gì?",
     "options": [
-      "Chủ yếu mang tính bồi hoàn thiệt hại về tài sản và khôi phục lại tình trạng ban đầu.",
-      "Chủ yếu mang tính trừng trị nghiêm khắc nhằm tước đoạt quyền tự do thân thể của người vi phạm.",
       "Chủ yếu mang tính xử lý nội bộ nhằm duy trì kỷ cương, nề nếp làm việc trong cơ quan công sở.",
+      "Chủ yếu mang tính trừng trị nghiêm khắc nhằm tước đoạt quyền tự do thân thể của người vi phạm.",
+      "Chủ yếu mang tính bồi hoàn thiệt hại về tài sản và khôi phục lại tình trạng ban đầu.",
       "Chủ yếu mang tính cưỡng chế hành chính thông qua biện pháp phạt tiền sung công quỹ nhà nước."
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "Trách nhiệm dân sự (do Tòa án nhân dân giải quyết khi có tranh chấp) có tính chất đặc trưng là bồi hoàn thiệt hại vật chất, khắc phục tổn thất tinh thần và khôi phục lại tình trạng ban đầu cho bên bị xâm hại."
   },
   {
-    "id": 30,
+    "id": 20,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Chủ thể áp dụng và các hình thức chế tài đặc trưng của trách nhiệm kỷ luật bao gồm nội dung nào sau đây?",
     "options": [
       "Do Tòa án nhân dân các cấp áp dụng với các hình phạt như cảnh cáo, cải tạo không giam giữ và tù có thời hạn.",
-      "Do thủ trưởng cơ quan, người đứng đầu đơn vị, giám đốc áp dụng: khiển trách, cảnh cáo, cách chức, sa thải.",
+      "Do Tòa án hành chính áp dụng với biện pháp chủ yếu là hủy quyết định hành chính trái luật và bồi thường.",
       "Do cơ quan quản lý nhà nước áp dụng với các chế tài như phạt tiền, tước giấy phép hành nghề và tịch thu tang vật.",
-      "Do Tòa án hành chính áp dụng với biện pháp chủ yếu là hủy quyết định hành chính trái luật và bồi thường."
+      "Do thủ trưởng cơ quan, người đứng đầu đơn vị, giám đốc áp dụng: khiển trách, cảnh cáo, cách chức, sa thải."
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Trách nhiệm kỷ luật áp dụng đối với cán bộ, công chức, viên chức, người lao động hoặc học sinh, sinh viên vi phạm kỷ luật nội bộ; do thủ trưởng cơ quan, người đứng đầu đơn vị, giám đốc áp dụng với các chế tài khiển trách, cảnh cáo, cách chức, buộc thôi việc, sa thải..."
   },
   {
-    "id": 31,
+    "id": 21,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Trách nhiệm công vụ được hiểu chính xác nhất là loại trách nhiệm pháp lý phát sinh trong trường hợp nào sau đây?",
     "options": [
       "Khi cán bộ, công chức đi làm muộn hoặc vi phạm nghiêm trọng quy chế làm việc nội bộ của cơ quan nhà nước.",
       "Khi công dân không thực hiện nghĩa vụ nộp thuế hoặc cản trở, chống đối người thi hành công vụ tại địa phương.",
-      "Khi doanh nghiệp ký kết hợp đồng cung ứng hàng hóa với cơ quan nhà nước nhưng giao hàng chậm so với tiến độ.",
-      "Khi quyết định, hành vi hành chính trái luật gây thiệt hại, do cơ quan có thẩm quyền hoặc Tòa án hành chính xử lý."
+      "Khi quyết định, hành vi hành chính trái luật gây thiệt hại, do cơ quan có thẩm quyền hoặc Tòa án hành chính xử lý.",
+      "Khi doanh nghiệp ký kết hợp đồng cung ứng hàng hóa với cơ quan nhà nước nhưng giao hàng chậm so với tiến độ."
     ],
-    "answer": 3,
+    "answer": 2,
     "explanation": "Trách nhiệm công vụ do cơ quan có thẩm quyền hoặc Tòa án hành chính áp dụng nhằm buộc bồi thường thiệt hại do quyết định hành chính hoặc hành vi hành chính trái pháp luật của cơ quan, người thi hành công vụ gây ra."
   },
   {
-    "id": 32,
+    "id": 22,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Nhận định nào sau đây phản ánh đúng mối quan hệ giữa các loại trách nhiệm pháp lý khi xử lý một hành vi vi phạm pháp luật?",
     "options": [
       "Một hành vi vi phạm pháp luật trong mọi trường hợp chỉ có thể bị áp dụng duy nhất một loại trách nhiệm pháp lý.",
-      "Một chủ thể đã chấp hành xong trách nhiệm hình sự thì mặc nhiên được miễn hoàn toàn nghĩa vụ bồi thường dân sự.",
       "Một hành vi vi phạm pháp luật có thể làm phát sinh đồng thời nhiều loại trách nhiệm pháp lý khác nhau.",
+      "Một chủ thể đã chấp hành xong trách nhiệm hình sự thì mặc nhiên được miễn hoàn toàn nghĩa vụ bồi thường dân sự.",
       "Một hành vi vi phạm luôn phải chịu đồng thời cả trách nhiệm hình sự và trách nhiệm hành chính để tăng tính răn đe."
     ],
-    "answer": 2,
+    "answer": 1,
     "explanation": "Một hành vi vi phạm pháp luật có thể đồng thời xâm hại nhiều quan hệ xã hội khác nhau nên có thể làm phát sinh nhiều loại trách nhiệm pháp lý cùng lúc (ví dụ: vừa chịu trách nhiệm hình sự vừa bồi thường trách nhiệm dân sự, hoặc vừa chịu trách nhiệm hình sự vừa bị kỷ luật buộc thôi việc)."
   },
   {
-    "id": 33,
+    "id": 23,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Anh T điều khiển xe mô tô vượt đèn đỏ, không đội mũ bảo hiểm (chưa gây tai nạn) nên bị Cảnh sát giao thông lập biên bản ra quyết định phạt tiền 2,5 triệu đồng và tước quyền sử dụng giấy phép lái xe 2 tháng. Anh T đang phải chịu loại trách nhiệm pháp lý nào?",
     "options": [
-      "Trách nhiệm hành chính.",
       "Trách nhiệm hình sự.",
+      "Trách nhiệm hành chính.",
       "Trách nhiệm dân sự.",
       "Trách nhiệm kỷ luật."
     ],
-    "answer": 0,
+    "answer": 1,
     "explanation": "Hành vi vi phạm quy tắc giao thông đường bộ chưa cấu thành tội phạm, bị người có thẩm quyền của cơ quan quản lý nhà nước (CSGT) phạt tiền và tước giấy phép lái xe là điển hình của trách nhiệm hành chính."
   },
   {
-    "id": 34,
+    "id": 24,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Công ty xây dựng A ký hợp đồng thi công nhà xưởng cho Công ty B nhưng chậm bàn giao 45 ngày không có lý do bất khả kháng, gây đình trệ dây chuyền sản xuất. Tòa án nhân dân phán quyết Công ty A phải nộp tiền phạt vi phạm hợp đồng và bồi thường thiệt hại. Đây là loại trách nhiệm pháp lý nào?",
     "options": [
       "Trách nhiệm hành chính do vi phạm trật tự quản lý nhà nước về tiến độ xây dựng.",
-      "Trách nhiệm dân sự do vi phạm nghĩa vụ hợp đồng và phải bồi hoàn thiệt hại tài sản.",
       "Trách nhiệm công vụ do ảnh hưởng trực tiếp đến kế hoạch sản xuất kinh doanh địa phương.",
+      "Trách nhiệm dân sự do vi phạm nghĩa vụ hợp đồng và phải bồi hoàn thiệt hại tài sản.",
       "Trách nhiệm kỷ luật do ban lãnh đạo Công ty A thiếu trách nhiệm trong tổ chức thi công."
     ],
-    "answer": 1,
+    "answer": 2,
     "explanation": "Tranh chấp phát sinh từ việc vi phạm hợp đồng giữa hai doanh nghiệp, được Tòa án nhân dân giải quyết bằng biện pháp phạt vi phạm hợp đồng và bồi thường thiệt hại tài sản thuộc phạm vi trách nhiệm dân sự."
   },
   {
-    "id": 35,
+    "id": 25,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Thầy giáo H nhiều lần tự ý bỏ tiết dạy không xin phép và vi phạm quy chế chuyên môn của nhà trường. Sau khi họp Hội đồng kỷ luật, Hiệu trưởng trường THPT ban hành quyết định kỷ luật bằng hình thức cảnh cáo đối với thầy H. Thầy H đang chịu loại trách nhiệm pháp lý nào?",
     "options": [
       "Trách nhiệm hành chính trong lĩnh vực quản lý nhà nước về giáo dục phổ thông.",
       "Trách nhiệm công vụ do làm ảnh hưởng đến quyền học tập của học sinh trong trường.",
-      "Trách nhiệm dân sự do vi phạm cam kết thực hiện giờ giảng trong hợp đồng viên chức.",
-      "Trách nhiệm kỷ luật do người đứng đầu đơn vị áp dụng đối với viên chức vi phạm."
+      "Trách nhiệm kỷ luật do người đứng đầu đơn vị áp dụng đối với viên chức vi phạm.",
+      "Trách nhiệm dân sự do vi phạm cam kết thực hiện giờ giảng trong hợp đồng viên chức."
     ],
-    "answer": 3,
+    "answer": 2,
     "explanation": "Hiệu trưởng là người đứng đầu đơn vị sự nghiệp công lập áp dụng hình thức cảnh cáo đối với giáo viên vi phạm quy chế chuyên môn, kỷ luật nội bộ — đây là trách nhiệm kỷ luật."
   },
   {
-    "id": 36,
-    "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
-    "question": "Nhân viên kho K của một doanh nghiệp tư nhân tự ý bỏ việc 6 ngày cộng dồn trong vòng 30 ngày không có lý do chính đáng, vi phạm nội quy lao động hợp pháp của công ty. Giám đốc doanh nghiệp ra quyết định sa thải anh K. Biện pháp xử lý này thuộc loại trách nhiệm pháp lý nào?",
-    "options": [
-      "Trách nhiệm kỷ luật do Giám đốc doanh nghiệp áp dụng bằng hình thức sa thải.",
-      "Trách nhiệm hành chính do vi phạm quy định pháp luật về quản lý lao động.",
-      "Trách nhiệm dân sự do làm gián đoạn hoạt động xuất nhập hàng hóa của công ty.",
-      "Trách nhiệm hình sự do cố ý gây thiệt hại nghiêm trọng cho doanh nghiệp tư nhân."
-    ],
-    "answer": 0,
-    "explanation": "Sa thải là hình thức chế tài đặc trưng của trách nhiệm kỷ luật lao động, do Giám đốc doanh nghiệp (người sử dụng lao động) áp dụng đối với người lao động vi phạm nghiêm trọng nội quy."
-  },
-  {
-    "id": 37,
+    "id": 26,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Ủy ban nhân dân một địa phương ban hành quyết định thu hồi đất trái trình tự pháp luật và tổ chức cưỡng chế phá dỡ công trình hợp pháp của hộ ông M, gây thiệt hại 500 triệu đồng. Tòa án hành chính tuyên hủy quyết định trái luật và buộc cơ quan nhà nước bồi thường toàn bộ thiệt hại. Đây là loại trách nhiệm pháp lý nào?",
     "options": [
       "Trách nhiệm hành chính giữa các cơ quan quản lý nhà nước trong lĩnh vực đất đai.",
       "Trách nhiệm kỷ luật nội bộ của tập thể lãnh đạo Ủy ban nhân dân đối với cấp trên.",
-      "Trách nhiệm công vụ do quyết định, hành vi hành chính trái luật gây thiệt hại.",
-      "Trách nhiệm hình sự đối với pháp nhân công quyền ban hành quyết định sai trái."
+      "Trách nhiệm hình sự đối với pháp nhân công quyền ban hành quyết định sai trái.",
+      "Trách nhiệm công vụ do quyết định, hành vi hành chính trái luật gây thiệt hại."
     ],
-    "answer": 2,
+    "answer": 3,
     "explanation": "Việc bồi thường thiệt hại do quyết định hành chính (thu hồi đất trái luật) và hành vi hành chính (cưỡng chế sai) gây ra theo phán quyết của Tòa án hành chính chính là trách nhiệm công vụ."
   },
   {
-    "id": 38,
-    "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
-    "question": "Một cơ quan quản lý chuyên ngành ban hành quyết định tạm giữ trái pháp luật lô hàng nông sản tươi sống của Hợp tác xã X, khiến toàn bộ số hàng bị hư hỏng nặng. Cơ quan có thẩm quyền sau đó ra quyết định buộc bồi thường thiệt hại cho Hợp tác xã X. Trường hợp này thể hiện loại trách nhiệm pháp lý nào?",
-    "options": [
-      "Trách nhiệm dân sự thông thường phát sinh từ quan hệ hợp đồng mua bán hàng nông sản.",
-      "Trách nhiệm công vụ phát sinh từ quyết định hành chính trái pháp luật gây thiệt hại.",
-      "Trách nhiệm hành chính do cơ quan quản lý vi phạm quy trình kiểm định chất lượng hàng hóa.",
-      "Trách nhiệm kỷ luật áp dụng chung cho toàn bộ công chức của cơ quan chuyên ngành."
-    ],
-    "answer": 1,
-    "explanation": "Quyết định tạm giữ hàng hóa trái pháp luật là quyết định hành chính sai trái của cơ quan thi hành công vụ; nghĩa vụ bồi thường thiệt hại cho tổ chức bị xâm hại thuộc về trách nhiệm công vụ."
-  },
-  {
-    "id": 39,
-    "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
-    "question": "Đối tượng X bị Tòa án nhân dân xét xử công khai và tuyên phạt 8 năm tù giam về tội mua bán trái phép chất ma túy theo quy định của Bộ luật Hình sự. Loại trách nhiệm pháp lý mà X phải gánh chịu là gì?",
-    "options": [
-      "Trách nhiệm hành chính đặc biệt do mức độ nguy hiểm cao cho trật tự công cộng.",
-      "Trách nhiệm công vụ do xâm hại nghiêm trọng chính sách quản lý chất gây nghiện.",
-      "Trách nhiệm dân sự do gây ảnh hưởng tiêu cực đến sức khỏe của nhiều người dân.",
-      "Trách nhiệm hình sự do Tòa án nhân dân áp dụng hình phạt tù theo Bộ luật Hình sự."
-    ],
-    "answer": 3,
-    "explanation": "Hình phạt 8 năm tù giam do Tòa án nhân dân tuyên đối với tội phạm mua bán trái phép chất ma túy theo Bộ luật Hình sự là biểu hiện điển hình của trách nhiệm hình sự."
-  },
-  {
-    "id": 40,
+    "id": 27,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Ông D lái ô tô trong tình trạng say rượu, gây tai nạn giao thông nghiêm trọng làm một người đi đường tử vong và hư hỏng nặng xe máy của nạn nhân. Tòa án nhân dân tuyên phạt ông D 4 năm tù giam, đồng thời buộc ông bồi thường 350 triệu đồng cho gia đình nạn nhân. Ông D phải chịu đồng thời những loại trách nhiệm pháp lý nào?",
     "options": [
-      "Trách nhiệm hình sự và trách nhiệm dân sự.",
+      "Trách nhiệm hình sự và trách nhiệm công vụ.",
       "Trách nhiệm hình sự và trách nhiệm hành chính.",
       "Trách nhiệm hành chính và trách nhiệm dân sự.",
-      "Trách nhiệm hình sự và trách nhiệm công vụ."
+      "Trách nhiệm hình sự và trách nhiệm dân sự."
     ],
-    "answer": 0,
+    "answer": 3,
     "explanation": "Mức án 4 năm tù giam theo Bộ luật Hình sự là trách nhiệm hình sự; nghĩa vụ bồi thường 350 triệu đồng thiệt hại về tính mạng và tài sản cho gia đình nạn nhân là trách nhiệm dân sự."
   },
   {
-    "id": 41,
-    "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
-    "question": "Ông N là trưởng phòng tại một cơ quan nhà nước đã lợi dụng chức vụ nhận hối lộ để làm sai lệch hồ sơ cấp phép. Tòa án nhân dân tuyên phạt ông N 7 năm tù giam; đồng thời Thủ trưởng cơ quan ban hành quyết định buộc thôi việc ông N. Ông N phải chịu những loại trách nhiệm pháp lý nào?",
-    "options": [
-      "Trách nhiệm hình sự và trách nhiệm hành chính.",
-      "Trách nhiệm công vụ và trách nhiệm dân sự.",
-      "Trách nhiệm hình sự và trách nhiệm kỷ luật.",
-      "Trách nhiệm hành chính và trách nhiệm kỷ luật."
-    ],
-    "answer": 2,
-    "explanation": "Bản án 7 năm tù giam do Tòa án nhân dân tuyên là trách nhiệm hình sự; quyết định buộc thôi việc do Thủ trưởng cơ quan áp dụng đối với công chức vi phạm là trách nhiệm kỷ luật."
-  },
-  {
-    "id": 42,
+    "id": 28,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Cơ sở chế biến thực phẩm Y xả nước thải vượt quy chuẩn ra kênh thủy lợi (chưa đến mức truy cứu trách nhiệm hình sự), làm chết cá nuôi của 5 hộ dân. Cơ quan chức năng ra quyết định phạt tiền 80 triệu đồng, còn Tòa án buộc cơ sở Y bồi thường toàn bộ thiệt hại cho các hộ dân. Cơ sở Y phải chịu những loại trách nhiệm pháp lý nào?",
     "options": [
-      "Trách nhiệm hình sự và trách nhiệm dân sự.",
       "Trách nhiệm hành chính và trách nhiệm dân sự.",
+      "Trách nhiệm hình sự và trách nhiệm dân sự.",
       "Trách nhiệm hành chính và trách nhiệm công vụ.",
       "Trách nhiệm kỷ luật và trách nhiệm dân sự."
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "Việc cơ quan chức năng xử phạt 80 triệu đồng đối với hành vi xả thải vượt chuẩn chưa đến mức tội phạm là trách nhiệm hành chính; việc Tòa án buộc bồi thường thiệt hại cá chết cho người dân là trách nhiệm dân sự."
   },
   {
-    "id": 43,
-    "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
-    "question": "Một viên chức điều khiển xe máy khi có nồng độ cồn (chưa gây tai nạn) bị Cảnh sát giao thông phạt tiền và tước giấy phép lái xe. Sau khi nhận thông báo từ công an, Thủ trưởng đơn vị đã ra quyết định kỷ luật khiển trách viên chức này theo quy định về kỷ cương công vụ. Viên chức đó đã chịu những loại trách nhiệm pháp lý nào?",
-    "options": [
-      "Trách nhiệm hành chính và trách nhiệm kỷ luật.",
-      "Trách nhiệm hành chính và trách nhiệm công vụ.",
-      "Trách nhiệm hình sự và trách nhiệm kỷ luật.",
-      "Trách nhiệm dân sự và trách nhiệm kỷ luật."
-    ],
-    "answer": 0,
-    "explanation": "Phạt tiền và tước giấy phép lái xe do Cảnh sát giao thông áp dụng là trách nhiệm hành chính; quyết định khiển trách của Thủ trưởng đơn vị là trách nhiệm kỷ luật."
-  },
-  {
-    "id": 44,
-    "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
-    "question": "Bà P đăng nhiều bài viết bịa đặt lên mạng xã hội xúc phạm nghiêm trọng danh dự, uy tín của chị Q. Khi chị Q khởi kiện, Tòa án nhân dân buộc bà P phải gỡ bỏ bài viết, công khai xin lỗi cải chính và bồi thường tổn thất tinh thần. Biện pháp Tòa án áp dụng thuộc loại trách nhiệm pháp lý nào?",
-    "options": [
-      "Trách nhiệm hình sự do hành vi xâm phạm trực tiếp danh dự nhân phẩm công dân.",
-      "Trách nhiệm hành chính do vi phạm quy định quản lý thông tin trên môi trường mạng.",
-      "Trách nhiệm kỷ luật do vi phạm chuẩn mực ứng xử văn minh trong cộng đồng dân cư.",
-      "Trách nhiệm dân sự nhằm khôi phục danh dự và bồi thường thiệt hại cho chị Q."
-    ],
-    "answer": 3,
-    "explanation": "Trong vụ án dân sự do chị Q khởi kiện, phán quyết của Tòa án nhân dân buộc gỡ bài, xin lỗi cải chính công khai và bồi thường thiệt hại tổn thất tinh thần là chế tài của trách nhiệm dân sự."
-  },
-  {
-    "id": 45,
+    "id": 29,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Cả trách nhiệm hình sự và trách nhiệm hành chính đều có chế tài \"phạt tiền\". Dấu hiệu pháp lý chuẩn xác nhất để phân biệt hai trường hợp phạt tiền này là gì?",
     "options": [
       "Phạt tiền hình sự luôn có mức phạt lớn hơn rất nhiều so với mọi trường hợp xử phạt tiền hành chính.",
-      "Phạt tiền hình sự do Tòa án tuyên theo BLHS; phạt tiền hành chính chủ yếu do cơ quan quản lý áp dụng.",
+      "Phạt tiền hình sự nộp vào quỹ bồi thường cho nạn nhân; phạt tiền hành chính nộp trực tiếp cho người lập biên bản.",
       "Phạt tiền hình sự chỉ áp dụng đối với cá nhân người nước ngoài; phạt tiền hành chính chỉ áp dụng cho tổ chức kinh tế.",
-      "Phạt tiền hình sự nộp vào quỹ bồi thường cho nạn nhân; phạt tiền hành chính nộp trực tiếp cho người lập biên bản."
+      "Phạt tiền hình sự do Tòa án tuyên theo BLHS; phạt tiền hành chính chủ yếu do cơ quan quản lý áp dụng."
     ],
-    "answer": 1,
+    "answer": 3,
     "explanation": "Điểm phân biệt cốt lõi nằm ở chủ thể áp dụng và tính chất hành vi: phạt tiền trong trách nhiệm hình sự là hình phạt do duy nhất Tòa án tuyên đối với tội phạm theo BLHS (để lại án tích), còn phạt tiền hành chính chủ yếu do cơ quan quản lý nhà nước áp dụng cho vi phạm hành chính."
   },
   {
-    "id": 46,
-    "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
-    "question": "Anh G bị Chủ tịch UBND xã ra quyết định xử phạt \"cảnh cáo\" vì tự ý đốt rác gây khói bụi khu dân cư; còn anh K bị Giám đốc bệnh viện ra quyết định \"cảnh cáo\" vì bỏ trực chuyên môn. Hai quyết định cảnh cáo này tương ứng với những loại trách nhiệm pháp lý nào?",
-    "options": [
-      "Anh G chịu trách nhiệm kỷ luật; anh K chịu trách nhiệm hành chính.",
-      "Cả anh G và anh K đều chịu trách nhiệm hành chính vì đều bị phạt cảnh cáo.",
-      "Anh G chịu trách nhiệm hành chính; anh K chịu trách nhiệm kỷ luật.",
-      "Anh G chịu trách nhiệm công vụ; anh K chịu trách nhiệm dân sự."
-    ],
-    "answer": 2,
-    "explanation": "Dù cùng tên gọi là \"cảnh cáo\", quyết định của Chủ tịch UBND xã xử phạt hành vi đốt rác là trách nhiệm hành chính; còn quyết định của Giám đốc bệnh viện xử lý nhân viên bỏ trực là trách nhiệm kỷ luật."
-  },
-  {
-    "id": 47,
-    "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
-    "question": "Cơ quan Công an bắt quả tang đối tượng trộm cắp tài sản trị giá 60 triệu đồng, đã hoàn tất kết luận điều tra và chuyển hồ sơ sang Viện kiểm sát truy tố. Cơ quan nào có thẩm quyền ra bản án tuyên hình phạt tù đối với đối tượng này?",
-    "options": [
-      "Cơ quan Cảnh sát điều tra nơi trực tiếp phát hiện và bắt giữ đối tượng.",
-      "Viện kiểm sát nhân dân đã ban hành cáo trạng truy tố đối tượng ra trước pháp luật.",
-      "Ủy ban nhân dân cấp tỉnh nơi đối tượng cư trú và thực hiện hành vi trộm cắp tài sản.",
-      "Tòa án nhân dân có thẩm quyền xét xử vụ án hình sự theo quy định pháp luật."
-    ],
-    "answer": 3,
-    "explanation": "Công an có thẩm quyền điều tra, Viện kiểm sát thực hành quyền công tố và truy tố, nhưng chỉ duy nhất Tòa án nhân dân mới có quyền xét xử và tuyên hình phạt (áp dụng trách nhiệm hình sự)."
-  },
-  {
-    "id": 48,
+    "id": 30,
     "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
     "question": "Kế toán trưởng Z của một trường công lập đã lập khống chứng từ chiếm đoạt 400 triệu đồng ngân sách. Z bị Tòa án nhân dân tuyên phạt 6 năm tù, buộc hoàn trả đủ 400 triệu đồng cho nhà trường, đồng thời bị Hiệu trưởng kỷ luật buộc thôi việc. Z phải chịu đồng thời những loại trách nhiệm pháp lý nào?",
     "options": [
-      "Trách nhiệm hình sự, trách nhiệm dân sự và trách nhiệm kỷ luật.",
       "Trách nhiệm hình sự, trách nhiệm hành chính và trách nhiệm kỷ luật.",
+      "Trách nhiệm hình sự, trách nhiệm dân sự và trách nhiệm kỷ luật.",
       "Trách nhiệm công vụ, trách nhiệm dân sự và trách nhiệm kỷ luật.",
       "Trách nhiệm hình sự, trách nhiệm công vụ và trách nhiệm hành chính."
     ],
-    "answer": 0,
+    "answer": 1,
     "explanation": "Hình phạt 6 năm tù là trách nhiệm hình sự; nghĩa vụ hoàn trả 400 triệu đồng chiếm đoạt là trách nhiệm dân sự (bồi hoàn tài sản); quyết định buộc thôi việc của Hiệu trưởng là trách nhiệm kỷ luật."
   },
   {
-    "id": 49,
-    "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
-    "question": "Đoàn kiểm tra phát hiện một cửa hàng tạp hóa bày bán nhiều sản phẩm bánh kẹo quá hạn sử dụng nhưng chưa gây hậu quả ngộ độc cho người tiêu dùng. Đội Quản lý thị trường ra quyết định phạt tiền 15 triệu đồng và buộc tiêu hủy toàn bộ hàng hóa vi phạm. Cửa hàng chịu loại trách nhiệm pháp lý nào?",
-    "options": [
-      "Trách nhiệm dân sự do vi phạm quyền được sử dụng hàng hóa an toàn của khách hàng.",
-      "Trách nhiệm hành chính do cơ quan quản lý nhà nước áp dụng ngoài trình tự tư pháp.",
-      "Trách nhiệm hình sự do hành vi buôn bán hàng kém chất lượng gây nguy hiểm cộng đồng.",
-      "Trách nhiệm công vụ do cửa hàng không chấp hành đúng giấy phép đăng ký kinh doanh."
-    ],
-    "answer": 1,
-    "explanation": "Đội Quản lý thị trường là cơ quan quản lý nhà nước có thẩm quyền xử phạt vi phạm hành chính (phạt tiền, buộc tiêu hủy tang vật vi phạm) theo trình tự ngoài tư pháp — đây là trách nhiệm hành chính."
-  },
-  {
-    "id": 50,
-    "topic": "2. Phân biệt 5 loại Trách nhiệm pháp lý",
-    "question": "Trong quá trình tổ chức cưỡng chế giải tỏa hành lang an toàn giao thông, do sai sót trong xác định mốc giới, lực lượng thi hành công vụ đã phá dỡ nhầm tường rào nằm trong diện tích đất ở hợp pháp của hộ ông T. Cơ chế bồi thường thiệt hại cho hộ ông T thuộc loại trách nhiệm pháp lý nào?",
-    "options": [
-      "Trách nhiệm hành chính do vi phạm quy định về trật tự xây dựng tại khu dân cư.",
-      "Trách nhiệm kỷ luật nhằm khắc phục sai sót chuyên môn của lực lượng cưỡng chế.",
-      "Trách nhiệm công vụ do hành vi hành chính trái pháp luật gây thiệt hại cho công dân.",
-      "Trách nhiệm hình sự do hành vi cố ý hủy hoại tài sản hợp pháp của hộ gia đình."
-    ],
-    "answer": 2,
-    "explanation": "Thiệt hại gây ra trực tiếp từ hành vi hành chính trái pháp luật (phá dỡ nhầm tài sản hợp pháp khi thi hành công vụ) làm phát sinh trách nhiệm công vụ nhằm bồi thường thiệt hại cho hộ ông T."
-  },
-  {
-    "id": 51,
+    "id": 31,
     "topic": "3. Pháp chế Xã hội chủ nghĩa",
     "question": "Nhận định nào sau đây diễn đạt chính xác nhất khái niệm và bản chất cốt lõi của pháp chế xã hội chủ nghĩa?",
     "options": [
       "Là toàn bộ hệ thống các văn bản quy phạm pháp luật do Quốc hội và Chính phủ ban hành trong từng giai đoạn lịch sử.",
-      "Là quyền lực cưỡng chế tuyệt đối của cơ quan công an và tòa án trong việc điều tra, xét xử mọi vụ án hình sự.",
+      "Là chế độ trong đó mọi cơ quan, tổ chức và công dân phải tôn trọng, tuân thủ nghiêm chỉnh Hiến pháp và pháp luật.",
       "Là quy chế làm việc nội bộ bắt buộc áp dụng riêng đối với cán bộ, công chức trong bộ máy hành chính nhà nước.",
-      "Là chế độ trong đó mọi cơ quan, tổ chức và công dân phải tôn trọng, tuân thủ nghiêm chỉnh Hiến pháp và pháp luật."
+      "Là quyền lực cưỡng chế tuyệt đối của cơ quan công an và tòa án trong việc điều tra, xét xử mọi vụ án hình sự."
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "Pháp chế XHCN là chế độ đặc biệt của đời sống chính trị – xã hội, đòi hỏi mọi cơ quan nhà nước, tổ chức kinh tế, tổ chức xã hội và mọi công dân đều phải tôn trọng và triệt để tuân theo Hiến pháp, pháp luật."
   },
   {
-    "id": 52,
-    "topic": "3. Pháp chế Xã hội chủ nghĩa",
-    "question": "Yêu cầu \"tất cả mọi cơ quan nhà nước, tổ chức chính trị – xã hội và mọi công dân đều bình đẳng, tuân thủ nghiêm chỉnh pháp luật, không ai được đứng trên hoặc đứng ngoài pháp luật\" thể hiện đặc trưng nào của pháp chế XHCN?",
-    "options": [
-      "Tính phổ biến và bắt buộc chung của pháp chế đối với mọi chủ thể trong xã hội.",
-      "Tính linh hoạt cho phép áp dụng pháp luật khác nhau tùy theo vị trí công tác.",
-      "Tính tự nguyện dựa chủ yếu vào sự vận động của các tổ chức xã hội quần chúng.",
-      "Tính địa phương hóa nhằm bảo đảm mỗi tỉnh thành có chuẩn mực pháp lý riêng."
-    ],
-    "answer": 0,
-    "explanation": "Một yêu cầu cơ bản của pháp chế XHCN là mọi cơ quan, tổ chức, cá nhân đều phải nghiêm chỉnh chấp hành Hiến pháp và pháp luật; không một chủ thể nào có đặc quyền đứng trên hay đứng ngoài pháp luật."
-  },
-  {
-    "id": 53,
+    "id": 32,
     "topic": "3. Pháp chế Xã hội chủ nghĩa",
     "question": "Mối quan hệ biện chứng giữa \"pháp luật\" và \"pháp chế xã hội chủ nghĩa\" được hiểu đúng như thế nào?",
     "options": [
-      "Pháp luật và pháp chế là hai khái niệm đồng nhất hoàn toàn nên có thể dùng thay thế cho nhau trong mọi trường hợp.",
-      "Pháp chế ra đời trước làm cơ sở hình thành pháp luật; pháp luật chỉ là kết quả phụ thuộc hoàn toàn vào pháp chế.",
       "Pháp luật là cơ sở, tiền đề của pháp chế; pháp chế là phương thức hiện thực hóa pháp luật vào đời sống xã hội.",
+      "Pháp chế ra đời trước làm cơ sở hình thành pháp luật; pháp luật chỉ là kết quả phụ thuộc hoàn toàn vào pháp chế.",
+      "Pháp luật và pháp chế là hai khái niệm đồng nhất hoàn toàn nên có thể dùng thay thế cho nhau trong mọi trường hợp.",
       "Pháp luật và pháp chế tồn tại độc lập với nhau; một quốc gia có thể xây dựng pháp chế vững mạnh mà không cần pháp luật."
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Pháp luật là tiền đề, cơ sở để xác lập pháp chế (không thể có pháp chế nếu không có pháp luật); ngược lại, pháp chế là phương tiện đưa các quy phạm pháp luật từ văn bản vào cuộc sống một cách nghiêm chỉnh, thống nhất."
   },
   {
-    "id": 54,
-    "topic": "3. Pháp chế Xã hội chủ nghĩa",
-    "question": "Vì sao một quốc gia dù đã ban hành số lượng rất lớn các đạo luật và văn bản dưới luật nhưng vẫn có thể ở trong tình trạng pháp chế yếu kém?",
-    "options": [
-      "Vì số lượng văn bản pháp luật càng nhiều thì hiệu lực điều chỉnh tối cao của Hiến pháp càng bị thu hẹp lại.",
-      "Vì pháp chế đòi hỏi pháp luật phải được thực thi nghiêm chỉnh trong đời sống chứ không chỉ trên giấy.",
-      "Vì pháp chế chỉ phụ thuộc vào số lượng cơ quan tòa án chứ không liên quan đến chất lượng văn bản luật.",
-      "Vì hệ thống pháp luật hiện đại không cần văn bản thành văn mà chủ yếu dựa vào tập quán truyền thống."
-    ],
-    "answer": 1,
-    "explanation": "Có pháp luật mới chỉ là điều kiện cần. Nếu luật ban hành ra nhưng bị coi nhẹ, thi hành tùy tiện, vi phạm không bị xử lý nghiêm minh thì pháp chế vẫn yếu kém, không phát huy được hiệu lực thực tế."
-  },
-  {
-    "id": 55,
+    "id": 33,
     "topic": "3. Pháp chế Xã hội chủ nghĩa",
     "question": "Việc nghiêm cấm chính quyền địa phương tự đặt ra các thủ tục, điều kiện trái với Hiến pháp, luật của Quốc hội và văn bản của cơ quan nhà nước cấp trên nhằm thực hiện trực tiếp yêu cầu cơ bản nào của pháp chế XHCN?",
     "options": [
-      "Bảo đảm tính tối cao của Hiến pháp, luật và tính thống nhất của pháp chế trên toàn quốc.",
-      "Thu hẹp hoàn toàn quyền chủ động quản lý kinh tế – xã hội của chính quyền địa phương.",
       "Chuyển toàn bộ thẩm quyền giải quyết khiếu nại hành chính về các cơ quan Trung ương.",
+      "Thu hẹp hoàn toàn quyền chủ động quản lý kinh tế – xã hội của chính quyền địa phương.",
+      "Bảo đảm tính tối cao của Hiến pháp, luật và tính thống nhất của pháp chế trên toàn quốc.",
       "Thay thế mọi quyết định quản lý của địa phương bằng hướng dẫn của các đoàn thể xã hội."
     ],
-    "answer": 0,
+    "answer": 2,
     "explanation": "Pháp chế XHCN đòi hỏi phải bảo đảm tính tối cao của Hiến pháp và luật, đồng thời bảo đảm tính thống nhất của pháp chế trong phạm vi cả nước — tránh tình trạng cục bộ, \"phép vua thua lệ làng\"."
   },
   {
-    "id": 56,
-    "topic": "3. Pháp chế Xã hội chủ nghĩa",
-    "question": "Một cán bộ giữ chức vụ lãnh đạo cấp cao có hành vi tham nhũng vẫn bị cơ quan chức năng phát hiện, khởi tố và Tòa án nhân dân xét xử nghiêm minh như mọi công dân khác. Sự việc này thể hiện rõ yêu cầu nào của pháp chế XHCN?",
-    "options": [
-      "Ưu tiên áp dụng biện pháp giáo dục nội bộ trước khi xem xét trách nhiệm trước pháp luật.",
-      "Khuyến khích cá nhân vi phạm tự thỏa thuận bồi thường dân sự để thay thế toàn bộ hình phạt hình sự.",
-      "Tập trung xử lý vi phạm trong khu vực nhà nước nhằm làm gương cho các thành phần kinh tế tư nhân.",
-      "Mọi hành vi vi phạm pháp luật đều phải bị xử lý nghiêm minh, công bằng, không có ngoại lệ."
-    ],
-    "answer": 3,
-    "explanation": "Pháp chế XHCN yêu cầu mọi hành vi vi phạm pháp luật bất kể do ai thực hiện đều phải bị phát hiện kịp thời và xử lý nghiêm minh, bình đẳng trước pháp luật, không có vùng cấm, không có ngoại lệ."
-  },
-  {
-    "id": 57,
+    "id": 34,
     "topic": "3. Pháp chế Xã hội chủ nghĩa",
     "question": "Theo giáo trình Pháp luật đại cương, 6 bảo đảm thực hiện pháp chế xã hội chủ nghĩa bao gồm những bảo đảm nào sau đây?",
     "options": [
-      "Kinh tế, văn hóa, giáo dục, quân sự, đối ngoại và an ninh trật tự.",
-      "Lập pháp, hành pháp, tư pháp, kiểm sát, thanh tra và kiểm toán.",
       "Kinh tế, chính trị, tư tưởng, pháp lý, tổ chức và xã hội.",
+      "Lập pháp, hành pháp, tư pháp, kiểm sát, thanh tra và kiểm toán.",
+      "Kinh tế, văn hóa, giáo dục, quân sự, đối ngoại và an ninh trật tự.",
       "Chính trị, đạo đức, tập quán, tôn giáo, tài chính và công nghệ."
     ],
-    "answer": 2,
+    "answer": 0,
     "explanation": "Hệ thống 6 bảo đảm thực hiện pháp chế XHCN gồm: bảo đảm kinh tế, bảo đảm chính trị, bảo đảm tư tưởng, bảo đảm pháp lý, bảo đảm tổ chức và bảo đảm xã hội."
   },
   {
-    "id": 58,
+    "id": 35,
     "topic": "3. Pháp chế Xã hội chủ nghĩa",
     "question": "Nhà nước đẩy mạnh phát triển kinh tế bền vững, nâng cao đời sống vật chất cho nhân dân, đồng thời bảo đảm đầy đủ nguồn kinh phí và cơ sở vật chất cho hoạt động xây dựng, thi hành pháp luật. Đây là biểu hiện của bảo đảm nào trong 6 bảo đảm thực hiện pháp chế XHCN?",
     "options": [
-      "Bảo đảm về tổ chức bộ máy bảo vệ pháp luật.",
       "Bảo đảm về kinh tế cho việc thực hiện pháp chế.",
+      "Bảo đảm về tổ chức bộ máy bảo vệ pháp luật.",
       "Bảo đảm về tư tưởng và ý thức chấp hành luật.",
       "Bảo đảm về pháp lý thông qua chế tài tài chính."
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "Bảo đảm kinh tế tạo nền tảng vật chất, ổn định đời sống nhân dân (giảm nguyên nhân kinh tế dẫn đến vi phạm) và cấp kinh phí, phương tiện cần thiết cho hoạt động xây dựng, bảo vệ pháp luật."
   },
   {
-    "id": 59,
-    "topic": "3. Pháp chế Xã hội chủ nghĩa",
-    "question": "Việc củng cố vững chắc vai trò lãnh đạo của Đảng Cộng sản Việt Nam, tăng cường khối đại đoàn kết toàn dân tộc và phát huy quyền làm chủ thực chất của Nhân dân thuộc nhóm bảo đảm nào của pháp chế XHCN?",
-    "options": [
-      "Bảo đảm về xã hội thông qua hoạt động thiện nguyện cộng đồng.",
-      "Bảo đảm về pháp lý thông qua cơ chế giám sát xét xử của Tòa án.",
-      "Bảo đảm về kinh tế nhằm huy động nguồn lực đầu tư công của đất nước.",
-      "Bảo đảm về chính trị cho quá trình xây dựng và thực hiện pháp chế."
-    ],
-    "answer": 3,
-    "explanation": "Bảo đảm chính trị của pháp chế XHCN thể hiện ở sự lãnh đạo đúng đắn của Đảng Cộng sản Việt Nam, sự vững mạnh của hệ thống chính trị và việc phát huy dân chủ, quyền làm chủ của Nhân dân."
-  },
-  {
-    "id": 60,
+    "id": 36,
     "topic": "3. Pháp chế Xã hội chủ nghĩa",
     "question": "Các trường đại học sư phạm đưa học phần Pháp luật đại cương vào chương trình đào tạo và thường xuyên tổ chức cuộc thi \"Sinh viên với pháp luật\" nhằm bồi dưỡng ý thức tự giác tôn trọng pháp luật cho người học. Hoạt động này trực tiếp góp phần thực hiện bảo đảm nào?",
     "options": [
-      "Bảo đảm về tư tưởng trong thực hiện pháp chế XHCN.",
+      "Bảo đảm về tổ chức trong kiện toàn cơ quan tư pháp.",
       "Bảo đảm về kinh tế trong đầu tư hạ tầng giáo dục.",
       "Bảo đảm về pháp lý trong ban hành văn bản quy phạm.",
-      "Bảo đảm về tổ chức trong kiện toàn cơ quan tư pháp."
+      "Bảo đảm về tư tưởng trong thực hiện pháp chế XHCN."
     ],
-    "answer": 0,
+    "answer": 3,
     "explanation": "Bảo đảm tư tưởng chú trọng tuyên truyền, phổ biến, giáo dục pháp luật, nâng cao trình độ văn hóa và ý thức pháp luật để mỗi công dân tự giác tôn trọng, chấp hành pháp luật."
   },
   {
-    "id": 61,
-    "topic": "3. Pháp chế Xã hội chủ nghĩa",
-    "question": "Quốc hội thường xuyên rà soát, sửa đổi các đạo luật nhằm khắc phục tình trạng quy định chồng chéo, mâu thuẫn, bịt kín các kẽ hở pháp lý và hoàn thiện cơ chế chế tài xử lý vi phạm. Hoạt động này thể hiện bảo đảm nào của pháp chế XHCN?",
-    "options": [
-      "Bảo đảm về tư tưởng nhằm thay đổi nhận thức pháp lý của cử tri.",
-      "Bảo đảm về pháp lý nhằm tạo hệ thống quy định đồng bộ, minh bạch.",
-      "Bảo đảm về kinh tế nhằm cắt giảm chi phí tuân thủ cho doanh nghiệp.",
-      "Bảo đảm về xã hội nhằm khuyến khích nhân dân tham gia hòa giải cơ sở."
-    ],
-    "answer": 1,
-    "explanation": "Bảo đảm pháp lý thể hiện ở việc xây dựng hệ thống pháp luật đầy đủ, đồng bộ, rõ ràng, thống nhất, khắc phục kẽ hở và quy định đầy đủ cơ chế bảo vệ, xử lý nghiêm các hành vi vi phạm."
-  },
-  {
-    "id": 62,
+    "id": 37,
     "topic": "3. Pháp chế Xã hội chủ nghĩa",
     "question": "Nhà nước sắp xếp tinh gọn bộ máy hành chính, kiện toàn hệ thống cơ quan Tòa án, Viện kiểm sát, Công an, Thanh tra và chú trọng đào tạo nâng cao năng lực, phẩm chất đội ngũ cán bộ, công chức thực thi công vụ. Đây là nội dung của bảo đảm nào?",
     "options": [
@@ -806,85 +481,33 @@
     "explanation": "Bảo đảm tổ chức tập trung vào việc kiện toàn bộ máy nhà nước (đặc biệt là các cơ quan bảo vệ pháp luật) tinh gọn, hiệu lực, hiệu quả và xây dựng đội ngũ cán bộ, công chức đủ năng lực, phẩm chất."
   },
   {
-    "id": 63,
-    "topic": "3. Pháp chế Xã hội chủ nghĩa",
-    "question": "Mặt trận Tổ quốc Việt Nam, Hội Liên hiệp Phụ nữ, Đoàn Thanh niên và các cơ quan báo chí tích cực giám sát hoạt động công vụ, phản biện xã hội và lên tiếng phê phán các hành vi coi thường pháp luật. Hoạt động này thuộc nhóm bảo đảm nào của pháp chế XHCN?",
-    "options": [
-      "Bảo đảm về xã hội phát huy sức mạnh giám sát của nhân dân và đoàn thể.",
-      "Bảo đảm về pháp lý thông qua quyền trực tiếp tuyên án của tổ chức xã hội.",
-      "Bảo đảm về tổ chức nhằm thay thế chức năng của cơ quan điều tra hình sự.",
-      "Bảo đảm về kinh tế thông qua việc huy động kinh phí hoạt động báo chí."
-    ],
-    "answer": 0,
-    "explanation": "Bảo đảm xã hội thể hiện qua vai trò giám sát, phản biện của Mặt trận Tổ quốc, các tổ chức chính trị – xã hội, báo chí, dư luận xã hội và sự tham gia tích cực của đông đảo quần chúng nhân dân."
-  },
-  {
-    "id": 64,
-    "topic": "3. Pháp chế Xã hội chủ nghĩa",
-    "question": "Điểm khác biệt cơ bản giữa \"bảo đảm tư tưởng\" và \"bảo đảm pháp lý\" trong hệ thống 6 bảo đảm thực hiện pháp chế XHCN là gì?",
-    "options": [
-      "Bảo đảm tư tưởng chỉ dành cho học sinh sinh viên; bảo đảm pháp lý chỉ dành cho cơ quan công an và tòa án.",
-      "Bảo đảm tư tưởng tập trung vào nguồn kinh phí hoạt động công vụ; bảo đảm pháp lý tập trung vào tinh gọn bộ máy hành chính.",
-      "Bảo đảm tư tưởng do các tổ chức quốc tế hỗ trợ thực hiện; bảo đảm pháp lý do chính quyền cấp xã trực tiếp ban hành.",
-      "Bảo đảm tư tưởng nâng cao ý thức tự giác tuân thủ luật; bảo đảm pháp lý hoàn thiện quy định và chế tài xử lý."
-    ],
-    "answer": 3,
-    "explanation": "Bảo đảm tư tưởng tác động vào mặt nhận thức, giáo dục ý thức pháp luật và đạo đức để mọi người tự giác chấp hành; còn bảo đảm pháp lý tập trung vào chất lượng hệ thống quy phạm, trình tự thủ tục và cơ chế xử lý vi phạm."
-  },
-  {
-    "id": 65,
+    "id": 38,
     "topic": "3. Pháp chế Xã hội chủ nghĩa",
     "question": "Theo giáo trình Pháp luật đại cương, có 4 biện pháp tăng cường pháp chế xã hội chủ nghĩa; trong đó biện pháp nào giữ vai trò cơ bản và bao trùm nhất?",
     "options": [
-      "Hoàn thiện hệ thống pháp luật xã hội chủ nghĩa đồng bộ, thống nhất.",
       "Tăng cường sự lãnh đạo của Đảng đối với công tác pháp chế.",
+      "Hoàn thiện hệ thống pháp luật xã hội chủ nghĩa đồng bộ, thống nhất.",
       "Tăng cường công tác tổ chức thực hiện pháp luật ở các cấp.",
       "Tăng cường kiểm tra, giám sát và xử lý nghiêm vi phạm pháp luật."
     ],
-    "answer": 1,
+    "answer": 0,
     "explanation": "4 biện pháp tăng cường pháp chế XHCN gồm: (1) Tăng cường sự lãnh đạo của Đảng (biện pháp cơ bản, bao trùm); (2) Hoàn thiện hệ thống pháp luật XHCN; (3) Tăng cường tổ chức thực hiện pháp luật; (4) Tăng cường kiểm tra, giám sát, xử lý nghiêm vi phạm."
   },
   {
-    "id": 66,
-    "topic": "3. Pháp chế Xã hội chủ nghĩa",
-    "question": "Vì sao \"tăng cường sự lãnh đạo của Đảng\" được khẳng định là biện pháp cơ bản, bao trùm trong việc tăng cường pháp chế xã hội chủ nghĩa ở Việt Nam?",
-    "options": [
-      "Vì Đảng đề ra đường lối, chủ trương định hướng xây dựng, thực thi pháp luật và kiểm tra hệ thống chính trị.",
-      "Vì các nghị quyết của tổ chức Đảng trực tiếp thay thế toàn bộ Hiến pháp và các bộ luật do Quốc hội thông qua hằng năm.",
-      "Vì cấp ủy Đảng các địa phương trực tiếp thay mặt Tòa án nhân dân ra phán quyết xét xử những vụ án hình sự phức tạp.",
-      "Vì chỉ khi có sự lãnh đạo của Đảng thì các văn bản quy phạm pháp luật mới được phép gửi đăng Công báo."
-    ],
-    "answer": 0,
-    "explanation": "Đảng Cộng sản Việt Nam lãnh đạo Nhà nước và xã hội bằng đường lối, chủ trương, chính sách lớn định hướng cho hoạt động xây dựng, thực hiện và bảo vệ pháp luật, đồng thời Đảng hoạt động trong khuôn khổ Hiến pháp và pháp luật."
-  },
-  {
-    "id": 67,
-    "topic": "3. Pháp chế Xã hội chủ nghĩa",
-    "question": "Để khắc phục tình trạng một số văn bản hướng dẫn còn chồng chéo với luật mới ban hành, các bộ ngành phối hợp rà soát, hệ thống hóa, pháp điển hóa và xây dựng dự án luật sửa đổi trình Quốc hội. Việc làm này thuộc biện pháp tăng cường pháp chế nào?",
-    "options": [
-      "Tăng cường công tác kiểm tra, giám sát và xử lý vi phạm pháp luật.",
-      "Tăng cường sự lãnh đạo của tổ chức Đảng tại các cơ quan hành chính.",
-      "Hoàn thiện hệ thống pháp luật xã hội chủ nghĩa kịp thời và đồng bộ.",
-      "Tăng cường công tác tổ chức xét xử lưu động tại các địa phương."
-    ],
-    "answer": 2,
-    "explanation": "Rà soát, hệ thống hóa, pháp điển hóa và xây dựng, sửa đổi các dự án luật để xóa bỏ mâu thuẫn, chồng chéo là nội dung cốt lõi của biện pháp hoàn thiện hệ thống pháp luật XHCN."
-  },
-  {
-    "id": 68,
+    "id": 39,
     "topic": "3. Pháp chế Xã hội chủ nghĩa",
     "question": "Chính phủ đẩy mạnh cải cách thủ tục hành chính gắn với chuyển đổi số, triển khai phổ biến giáo dục pháp luật đến tận thôn bản và tổ chức tập huấn nghiệp vụ thi hành luật cho cán bộ cơ sở. Những giải pháp này trực tiếp thuộc biện pháp tăng cường pháp chế nào?",
     "options": [
       "Hoàn thiện hệ thống pháp luật thông qua việc ban hành mới các bộ luật cơ bản.",
-      "Tăng cường sự lãnh đạo của Đảng thông qua công tác kết nạp đảng viên mới.",
+      "Tăng cường công tác tổ chức thực hiện pháp luật đi vào thực tiễn đời sống.",
       "Tăng cường xử lý hình sự nghiêm khắc đối với mọi vi phạm hành chính ở cơ sở.",
-      "Tăng cường công tác tổ chức thực hiện pháp luật đi vào thực tiễn đời sống."
+      "Tăng cường sự lãnh đạo của Đảng thông qua công tác kết nạp đảng viên mới."
     ],
-    "answer": 3,
+    "answer": 1,
     "explanation": "Phổ biến giáo dục pháp luật, tập huấn nghiệp vụ cho cán bộ và cải cách thủ tục hành chính nhằm đưa các quy định pháp luật vào cuộc sống một cách thuận lợi, hiệu quả là nội dung của biện pháp tăng cường tổ chức thực hiện pháp luật."
   },
   {
-    "id": 69,
+    "id": 40,
     "topic": "3. Pháp chế Xã hội chủ nghĩa",
     "question": "Quốc hội tổ chức đoàn giám sát tối cao về công tác quản lý sử dụng đất đai; đồng thời Thanh tra Chính phủ tiến hành thanh tra đột xuất các dự án có dấu hiệu sai phạm và chuyển hồ sơ sang cơ quan điều tra xử lý theo quy định. Hoạt động này thể hiện biện pháp nào?",
     "options": [
@@ -895,18 +518,5 @@
     ],
     "answer": 1,
     "explanation": "Giám sát tối cao của Quốc hội, thanh tra chuyên ngành và chuyển hồ sơ xử lý nghiêm minh sai phạm là biểu hiện trực tiếp của biện pháp tăng cường kiểm tra, giám sát và xử lý nghiêm vi phạm pháp luật."
-  },
-  {
-    "id": 70,
-    "topic": "3. Pháp chế Xã hội chủ nghĩa",
-    "question": "Đối với sinh viên Sư phạm — những nhà giáo tương lai, hành động thiết thực nào sau đây góp phần trực tiếp củng cố pháp chế xã hội chủ nghĩa trong đời sống học đường và xã hội?",
-    "options": [
-      "Chỉ cần tập trung chuyên sâu vào kiến thức bộ môn giảng dạy, còn việc giữ gìn pháp chế là nhiệm vụ riêng của cơ quan công an và tòa án.",
-      "Tránh né mọi vấn đề liên quan đến quy định pháp luật và im lặng trước các hành vi gian lận thi cử để giữ hòa khí tập thể lớp học.",
-      "Tự giác chấp hành pháp luật, nội quy nhà trường, tích cực tuyên truyền giáo dục pháp luật và phê phán mọi hành vi sai trái.",
-      "Áp dụng linh hoạt các quy định nội bộ theo tình cảm cá nhân để giúp học sinh và bạn bè tránh bị xử lý khi mắc sai phạm."
-    ],
-    "answer": 2,
-    "explanation": "Mỗi công dân, đặc biệt là sinh viên Sư phạm, góp phần tăng cường pháp chế XHCN bằng cách tự giác sống và làm việc theo Hiến pháp, pháp luật, chấp hành nghiêm nội quy nhà trường, tích cực phổ biến giáo dục pháp luật và kiên quyết đấu tranh với các hành vi vi phạm."
   }
 ]
