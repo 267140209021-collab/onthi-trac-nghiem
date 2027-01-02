@@ -665,6 +665,14 @@ export function ReviewHubView({
     ];
   }, [filteredItems, scopeFilteredByLocation, subject.name, toExportList]);
 
+  const repeatWrongPool = useMemo(
+    () =>
+      scopeFilteredByLocation.filter(
+        (it) => it.repeatWrongCount > 0 && (!hideMastered || !it.isMastered)
+      ),
+    [scopeFilteredByLocation, hideMastered]
+  );
+
   // ==================== INTERACTIVE A-B-C-D DRILL VIEW ====================
   if (drillItems) {
     const drillDoneCount = Object.keys(drillAnswers).length;
@@ -1265,14 +1273,6 @@ export function ReviewHubView({
       </article>
     );
   };
-
-  const repeatWrongPool = useMemo(
-    () =>
-      scopeFilteredByLocation.filter(
-        (it) => it.repeatWrongCount > 0 && (!hideMastered || !it.isMastered)
-      ),
-    [scopeFilteredByLocation, hideMastered]
-  );
 
   return (
     <div className="space-y-6 animate-fade-up">
