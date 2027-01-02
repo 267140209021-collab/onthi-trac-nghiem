@@ -150,20 +150,23 @@ export function QuizView({
       if (topicFilter !== 'all' && q.topic !== topicFilter) return false;
       const ans = progress.answers[q.id];
       const isAnswered = ans !== undefined;
+      const isCorrect =
+        isAnswered &&
+        (progress.correctMap[q.id] !== undefined ? progress.correctMap[q.id] : ans === q.answer);
       switch (f) {
         case 'starred':
           return progress.starred.includes(q.id);
         case 'hard':
           return progress.hard.includes(q.id);
         case 'wrong':
-          return isAnswered && ans !== q.answer;
+          return isAnswered && !isCorrect;
         case 'unanswered':
           return !isAnswered;
         default:
           return true;
       }
     },
-    [progress.answers, progress.hard, progress.starred, topicFilter]
+    [progress.answers, progress.correctMap, progress.hard, progress.starred, topicFilter]
   );
 
   const filterCounts = useMemo(() => {
@@ -180,10 +183,14 @@ export function QuizView({
       const ans = progress.answers[q.id];
       if (ans === undefined) {
         unanswered++;
-      } else if (ans === q.answer) {
-        correct++;
       } else {
-        wrong++;
+        const ok =
+          progress.correctMap[q.id] !== undefined ? progress.correctMap[q.id] : ans === q.answer;
+        if (ok) {
+          correct++;
+        } else {
+          wrong++;
+        }
       }
     }
     return {
@@ -195,7 +202,7 @@ export function QuizView({
       correct,
       answered: topicPool.length - unanswered,
     };
-  }, [questions, topicFilter, progress.answers, progress.hard, progress.starred]);
+  }, [questions, topicFilter, progress.answers, progress.correctMap, progress.hard, progress.starred]);
 
   const filteredQuestions = useMemo(() => {
     return orderedQuestions.filter((q) => matchesBaseFilter(q, filter) || q.id === pinnedId);
@@ -632,7 +639,11 @@ export function QuizView({
           {filteredQuestions.map((q) => {
             const ans = progress.answers[q.id];
             const answered = ans !== undefined;
-            const correct = answered && ans === q.answer;
+            const correct =
+              answered &&
+              (progress.correctMap[q.id] !== undefined
+                ? progress.correctMap[q.id]
+                : ans === q.answer);
             const active = currentQuestion?.id === q.id;
             const starred = progress.starred.includes(q.id);
             const hard = progress.hard.includes(q.id);

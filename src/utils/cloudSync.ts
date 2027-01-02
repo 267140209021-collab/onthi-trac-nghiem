@@ -66,6 +66,9 @@ function normalizeQuizProgress(raw: Partial<QuizProgress> | undefined): QuizProg
     starred: Array.isArray(raw?.starred) ? raw.starred : [],
     hard: Array.isArray(raw?.hard) ? raw.hard : [],
     notes: raw?.notes && typeof raw.notes === 'object' ? raw.notes : {},
+    reviewMastered: Array.isArray(raw?.reviewMastered) ? raw.reviewMastered : [],
+    repeatWrong:
+      raw?.repeatWrong && typeof raw.repeatWrong === 'object' ? raw.repeatWrong : {},
     currentQuestionId:
       typeof raw?.currentQuestionId === 'number' ? raw.currentQuestionId : null,
     updatedAt: typeof raw?.updatedAt === 'number' ? raw.updatedAt : 0,
@@ -73,7 +76,13 @@ function normalizeQuizProgress(raw: Partial<QuizProgress> | undefined): QuizProg
 }
 
 function quizDataScore(p: QuizProgress): number {
-  return Object.keys(p.answers).length * 2 + p.starred.length + p.hard.length;
+  return (
+    Object.keys(p.answers).length * 2 +
+    p.starred.length +
+    p.hard.length +
+    (p.reviewMastered?.length ?? 0) +
+    Object.keys(p.repeatWrong ?? {}).length
+  );
 }
 
 function progressEquals(a: QuizProgress | undefined, b: QuizProgress | undefined): boolean {

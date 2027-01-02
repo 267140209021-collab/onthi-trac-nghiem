@@ -21,6 +21,8 @@ export function createEmptyProgress(): QuizProgress {
     starred: [],
     hard: [],
     notes: {},
+    reviewMastered: [],
+    repeatWrong: {},
     currentQuestionId: null,
     updatedAt: 0,
   };
@@ -86,6 +88,9 @@ export function loadQuizProgress(quizId: string): QuizProgress {
       starred: Array.isArray(parsed.starred) ? parsed.starred : [],
       hard: Array.isArray(parsed.hard) ? parsed.hard : [],
       notes: parsed.notes && typeof parsed.notes === 'object' ? parsed.notes : {},
+      reviewMastered: Array.isArray(parsed.reviewMastered) ? parsed.reviewMastered : [],
+      repeatWrong:
+        parsed.repeatWrong && typeof parsed.repeatWrong === 'object' ? parsed.repeatWrong : {},
       currentQuestionId:
         typeof parsed.currentQuestionId === 'number' ? parsed.currentQuestionId : null,
       updatedAt: typeof parsed.updatedAt === 'number' ? parsed.updatedAt : 0,
@@ -179,6 +184,9 @@ export function restoreFromBackup(rawJson: string): {
             starred: Array.isArray(prog.starred) ? prog.starred : [],
             hard: Array.isArray(prog.hard) ? prog.hard : [],
             notes: prog.notes && typeof prog.notes === 'object' ? prog.notes : {},
+            reviewMastered: Array.isArray(prog.reviewMastered) ? prog.reviewMastered : [],
+            repeatWrong:
+              prog.repeatWrong && typeof prog.repeatWrong === 'object' ? prog.repeatWrong : {},
             currentQuestionId:
               typeof prog.currentQuestionId === 'number' ? prog.currentQuestionId : null,
             updatedAt: typeof prog.updatedAt === 'number' ? prog.updatedAt : Date.now(),

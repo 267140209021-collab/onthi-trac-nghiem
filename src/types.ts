@@ -66,6 +66,8 @@ export interface QuizProgress {
   starred: number[];
   hard: number[];
   notes?: Record<number, string>;
+  reviewMastered?: number[];
+  repeatWrong?: Record<number, number>;
   currentQuestionId: number | null;
   updatedAt: number;
 }
